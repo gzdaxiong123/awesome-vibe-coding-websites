@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A wedding planner: set BRAND to the studio, SHOW_TITLE to the couple's names and CITY_NAME to the venue's invented harbor, then retime the starter show to the reception finale.
-- A classroom teacher: write AUDIENCE for students, shorten SHOW_DURATION to fit a lesson, and use the shell library to demonstrate timing, color and burst position.
-- A festival organizer: name the skyline after your fictional festival grounds, raise SHOW_DURATION for a longer finale, and share the URL hash link as the public preview.
-- A creative coding workshop: keep the default studio name, point AUDIENCE at first-time coders, and let participants duplicate and reorder events on the three timeline tracks.
+- A lakeside festival organizer: set BRAND and SHOW_TITLE to your event, rename CITY_NAME to your waterfront, and extend SHOW_DURATION for a longer finale sequence.
+- A classroom teacher demonstrating physics: keep the default shells, lower SHOW_DURATION to a short span, and use the timeline to show how burst position and timing change the scene.
+- A creative coder building a portfolio piece: set AUDIENCE to fellow coders, replace the starter events with your own shell and color combinations, and share the URL hash as the project link.
+- An event concept studio pitching a harbor celebration: set BRAND to the studio, SHOW_TITLE to the client's working title, and adapt the skyline name for each invented venue.
 
 ## FAQ
 
-### How do I change the city skyline and show title in the Fireworks Show Maker?
-The Fireworks Show Maker template keeps its content in one editable file, so you set CITY_NAME to your invented waterfront place and SHOW_TITLE to the celebration name, then rewrite the header, document title and helper copy to match. The skyline itself is drawn in code as an original cluster of towers, antennas and warm windows, so you adjust the scene there rather than swapping in a photograph.
+### How do I create a firework show in the browser with this template?
+The Fireworks Show Maker opens on a starter show above the fictional Port Aurelia skyline. Pick one of five shells in the shell library, give it one of the six named colors, place it on one of three timeline tracks, then drag to set its burst position and timing. The playhead scrubs, and Play with sound restarts the timeline with synthesized launches and crackles.
 
-### Can I share a fireworks show I composed without hosting a server or making an account?
-Yes. The Fireworks Show Maker stores the whole show as versioned data in the URL hash and the Share show button copies a reproducible link. Nothing is uploaded and no account is needed, and the seeded simulation means the recipient sees the same shell geometry and timing when they open the link.
+### What can I change in the Fireworks Show Maker template without touching the code?
+Five variables drive the page: BRAND sets the studio name, SHOW_TITLE the show title above the canvas, CITY_NAME the invented skyline name, AUDIENCE the helper copy, and SHOW_DURATION the show length from 12 to 60 seconds, scaling starter-event times when it changes. Shell definitions, named colors and starter events live in the same content file, so a full rewrite of the show stays in one place.
 
-### What shell types and colors can I use in the Fireworks Show Maker?
-The Fireworks Show Maker offers five shells: Peony for an even radial bloom, Ring for a halo with an inner echo, Willow for long falling golden trails, Comet for five staggered mini-blooms, and Crackle. Each shell takes one of six named colors, and its burst position and timing are set on three timeline tracks with drag controls, keyboard nudges and a scrubbable playhead.
+### Does the Fireworks Show Maker need a server, account or sound files?
+No. The Fireworks Show Maker is a static build with no backend, no external APIs and no account. Sound is generated at runtime with Web Audio after you press Play, so there are no audio downloads. Sharing encodes the show into the URL hash on your device and copies a reproducible link; nothing is uploaded, and the same link restores the same show for anyone who opens it.
 
-### Is the Fireworks Show Maker free to use and what does Pro add?
-The Fireworks Show Maker is a free template, so its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also gives Pro members the full prompt and the source code of the demos. The live page shows the brief, stack and variables publicly either way.
+### Is there a free AI website prompt maker I can use to build a fireworks show?
+The Fireworks Show Maker prompt is free to read and use for personal, non-commercial projects under CC BY-NC 4.0, and its DESIGN.md is free too. Commercial or client work needs Pro, which also unlocks the full prompt for Pro templates and the source code of the demos. You can add the template to a project with npx vibefather add fireworks-show-maker.
 
-### Does the fireworks show make sound, and how do I keep it accessible?
-The Fireworks Show Maker synthesizes launches, bursts and crackles with Web Audio after an explicit user gesture, so there are no audio files to download. For accessibility it respects reduced-motion by skipping autoplay and showing a static tableau, offers keyboard alternatives to dragging, caps particle counts, and keeps all assets local in a static build.
+### How does the shared link keep the same fireworks show when someone else opens it?
+The Fireworks Show Maker derives all random variation from a stable seed based on each event's id and particle index, so burst geometry, trails and reflections replay identically. The share action serializes the versioned show as base64url-encoded JSON under the #show= hash, validates it on import and caps shows at 60 events. Playback, seeking and shared links therefore produce the same performance without any network call.
 
 ### How do I build a fireworks show maker with AI?
 Copy the prompt from this page or run npx vibefather add fireworks-show-maker, replace [BRAND], [SHOW_TITLE], [CITY_NAME] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique residential developer: set COMMUNITY_NAME and DEVELOPER_NAME to your scheme, then replace the 48 lots and three home types in the data file with your own plot list and unit mix.
-- A build-to-rent operator: keep the lot plan and 3D model home, relabel statuses for available and reserved units, and point the Register-Interest form at your lettings team's inbox.
-- A relocating family browsing remotely: keep the neighbourhood commute map and First-Person walkthrough, and edit the copy to lead with schools, transport and the greenway path.
-- An architect showing a concept scheme: swap the three townhome models for your own designs, adjust the level floor plans, and use the upgrade toggles to present finish options to a planning committee.
+- A boutique developer launching a townhome phase: set COMMUNITY_NAME and STARTING_PRICE, replace the 48 lots with your release, and link Register Interest to your sales team's inbox.
+- A relocating-family focused estate: keep the commute map and mortgage estimator, and rewrite the gallery captions around schools, greenways and daily errands in your district.
+- An architect selling a single custom home: swap the three townhome models for your floor plans, trim the lot plan to one plot, and keep the walkable 3D tour and upgrade pricing.
+- A rental-to-ownership conversion brand: set DEVELOPER_NAME to your company, rework the Phase 1–4 timeline as build milestones, and point the Register-Interest form at your nurture list.
 
 ## FAQ
 
 ### How does the interactive 48-lot site plan work on the New Home Development Website template?
-The New Home Development Website template draws a 48-lot master site plan in code as an SVG. Clicking any lot opens its plot size, orientation, home type, status (Available, Reserved or Sold) and price. Filters let buyers narrow the plan by status, orientation and home type, so a relocating family can see only available south-facing lots in one view.
+The New Home Development Website template draws its 48-lot master plan in code as an SVG, so no map service is needed. Visitors click any lot to see plot size, orientation, home type, status (Available, Reserved or Sold) and price, then narrow the plan with status, orientation and type filters. To sell a real community, replace the generated lots with your own plot list and pricing.
 
-### Can buyers walk through a home in 3D and see upgrade pricing change live?
-Yes. The New Home Development Website template includes a walkable Three.js model home with a Dollhouse orbit view and a First-Person room walkthrough using WASD or arrow keys, with clickable stops in the Living Room, Chef's Kitchen, Dining Terrace and Upper Flex Study. Toggling Kitchen Finish, Flooring or Flex Space recolors the 3D surfaces and updates the running home total and estimated monthly mortgage immediately.
+### Can buyers walk through the 3D model home and see upgrade prices change live?
+Yes. The New Home Development Website template includes a walkable Three.js model home with two modes: a Dollhouse orbit view and a First-Person walkthrough with clickable room stops and WASD or arrow-key movement. Buyers toggle Kitchen Finish, Flooring and Flex Space upgrades, and the 3D surfaces recolor while the running home total and estimated monthly mortgage update immediately.
 
 ### What do I need to change to use this template for my own housing development?
-Set the four variables: COMMUNITY_NAME, DEVELOPER_NAME, DISTRICT_NAME and STARTING_PRICE. Then rewrite the headlines, paragraphs, labels and image paths for your own community, since the default copy is written for Alder Row in Cedarbrook Valley. The 48 lots, three home types, floor-plan geometry, upgrade options and Phase 1–4 construction phases live in one data file you can edit, and the four golden-hour photographs should be replaced with your own shoot.
+Set the four variables first: COMMUNITY_NAME, DEVELOPER_NAME, DISTRICT_NAME and STARTING_PRICE. Then rewrite the headlines, gallery captions and section copy for your community, and replace the generated 48 lots, three home types and upgrade options with your own. The template keeps all copy, image paths and links in one content file so you can swap them without touching the layout.
 
-### Does the New Home Development Website template include a mortgage calculator and lead form?
-The New Home Development Website template includes an interactive mortgage estimator that works alongside the live upgrade pricing, plus a Register-Interest form that stores submissions in the browser's localStorage. There is no backend or external API, so the form is a local capture rather than a connected CRM. You would wire it to your own mailing list or sales inbox before going live.
+### Does the New Home Development Website template include a mortgage calculator and a way to capture buyer leads?
+The New Home Development Website template includes an interactive mortgage estimator and a Register-Interest form that stores submissions in the browser with localStorage. There is no backend or external API, so to receive real leads you connect the form to your own mailing list or CRM. It also includes a Phase 1–4 construction progress timeline and a code-drawn neighbourhood commute map.
 
-### Can I use the New Home Development Website template for a client's new-build sales site?
-Commercial and client use of the New Home Development Website template needs a Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, while Pro templates show the brief, stack and variables publicly and the full prompt and demo source code to Pro members. You can install it with the VibeFather command line and adapt it for a developer client.
+### Can I use the New Home Development Website template for a client's property development?
+Commercial and client use of the New Home Development Website template needs Pro. Pro templates show the brief, stack and variables publicly and give Pro members the full prompt plus the source code of the demos. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
 ### How do I build a new home development website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add new-home-development-website, replace [COMMUNITY_NAME], [DEVELOPER_NAME], [DISTRICT_NAME] and [STARTING_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

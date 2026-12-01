@@ -80,27 +80,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A school science department: set BRAND to your school, keep the Solar System, and set AUDIENCE to your year group so captions and facts match what students already know.
-- A planetarium or museum microsite: keep the nine-stop tour, swap the street-pacing table for a walking route through your gallery, and set HOME_BODY to the body your exhibits feature.
-- A science publisher covering exoplanets: set SYSTEM to a red dwarf, list its seven planets in BODIES, and set CENTER_BODY to the star with real published figures.
-- A developer portfolio piece: keep the true-scale switch and time slider, set BRAND to your own name, and set AUDIENCE to hiring managers who want to see a Three.js build.
+- A middle school science teacher: set BRAND to your class or school, keep the Solar System defaults, and rewrite the captions for the grade level you teach.
+- A science museum microsite: set BRAND to the museum, tune AUDIENCE for walk-in visitors, and use the street table as a hands-on exhibit guide.
+- An exoplanet researcher: set SYSTEM and BODIES to a known red dwarf system, choose HOME_BODY as the most interesting world, and restate the facts from published figures.
+- A developer portfolio piece: keep the Solar System, set BRAND to your own name, and point the tour captions at the camera, scale switch and surface baking you built.
 
 ## FAQ
 
-### How does the true scale switch work in the Solar System 3D Explainer?
-In readable scale the planets are large enough to study. Flip to true scale and distances and sizes animate to their real proportions until every planet shrinks below one pixel, while a live readout shows how wide Earth is on screen. The tour ends by revealing true scale, followed by a table for pacing the whole system on a real street.
+### What does the true-scale switch actually show on the Solar System 3D Explainer?
+The Solar System 3D Explainer starts in readable scale, where planets are large enough to study. Flip the switch and sizes and distances animate to their real proportions until every planet shrinks below one pixel, while a live readout tells you how wide your home body is on screen. The point is to show how empty space really is, not to draw another poster that misleads.
 
-### Can I use the Solar System 3D Explainer for a different star system or exoplanets?
-Yes. All body data lives in one content file, and the scene reads only that data, so a different system needs no scene changes. Set SYSTEM, CENTER_BODY, BODIES and HOME_BODY, and your coding agent restates the real published figures in the same fields, with one tour stop per body and a recomputed readable-scale table.
+### Can I use the Solar System 3D Explainer to explain a different star system, like exoplanets around a red dwarf?
+Yes. The Solar System 3D Explainer keeps every number, caption and surface recipe in one content file, so you can set the SYSTEM, CENTER_BODY and BODIES variables to another star and its worlds. Your coding agent restates the real published figures in the same fields, picks surface recipes and palettes from the same set, and rebuilds the tour with one stop for the center body plus one per planet.
 
-### What is the scroll tour in the Solar System 3D Explainer?
-The tour is a nine-stop scroll journey from the Sun to Neptune with a scripted camera move at each stop. Each stop carries a caption and chips, and the tour ends with the true-scale reveal and the street-pacing table. Visitors can leave the tour at any time and return to Explore mode to drag, click planets or move the time slider.
+### How do I change the planets, facts and captions in the Solar System 3D Explainer?
+The Solar System 3D Explainer stores all copy and body data in one content file. Each body has a name, kind, kicker, note, a facts list, diameter, distance, orbit and rotation figures, a surface recipe with palette colors, an optional atmosphere and rings, and its tour stop details. Edit those entries and the scene, labels, panel and tour update without touching the 3D code.
 
-### How do I change the planets' facts and surfaces in the Solar System 3D Explainer?
-Each body in the content file holds its name, kicker, note, facts, diameter, distance, orbit and rotation, tilt, surface recipe and palette, atmosphere, rings and tour stop. Edit those fields and your agent rewrites the copy and restates the figures. Surfaces are drawn entirely in code, so no image files are needed and palettes come from the same recipe set.
+### Is the Solar System 3D Explainer good for classroom teaching or a museum display?
+The Solar System 3D Explainer is built for teachers projecting in class, museums, planetariums and science publishers. The nine-stop tour runs from the center body outward with a scripted camera move at each stop, and ends by revealing true scale plus a table for pacing the whole system out on a real street with a beach ball and seeds. It runs in the browser with no server.
 
-### Who is the Solar System 3D Explainer template designed for?
-The Solar System 3D Explainer suits science teachers, museums, planetariums, science publishers and developers who want an ambitious Three.js showcase. The default audience is middle school classrooms and curious adults, and the tone is calm and exact, with real numbers in US units and no cosmic hype words. The prompt is Pro, and commercial or client use needs Pro.
+### What do I need to run the Solar System 3D Explainer, and what happens on a device without WebGL?
+The Solar System 3D Explainer is a static site built with Vite, vanilla TypeScript, three.js, GSAP and Tailwind CSS, so it needs no backend or external APIs. Before creating the renderer it checks for WebGL2 and shows a fallback if the context is missing. Touch controls, a bottom sheet on phones and a reduced-motion path that swaps flights for cuts are part of the spec.
 
 ### How do I build a solar system 3D explainer with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add solar-system-3d-explainer, replace [BRAND], [SYSTEM], [CENTER_BODY] and [BODIES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

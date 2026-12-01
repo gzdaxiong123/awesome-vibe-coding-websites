@@ -11,7 +11,7 @@ The official promotional website for a fictional near-future mystery feature fil
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Landing](../../types/landing.md) |
+| Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Dark](../../styles/dark.md), [Editorial](../../styles/editorial.md), Cinematic |
 | Effects | Parallax, Audio, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + lucide-react |
@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie festival premiere: set FILM_TITLE and TAGLINE to your short, replace the four stills with your own frames, and swap the release waves for festival screening dates and venues.
-- A documentary release: keep the synopsis and billing block, change the score cues to your composer's tracks, and rewrite the Press Kit dossier with your production notes and contact details.
-- A film school showcase: set STUDIO_NAME to your program, trim the showtimes form to a single campus screening, and use the gallery Lightbox for student crew portraits shot from behind.
-- A streaming launch page: replace the theatrical release waves with platform and territory availability, and point the Watch Showtimes CTA to your streaming link instead of cinema listings.
+- A documentary distributor: set FILM_TITLE and TAGLINE to the feature, replace the four stills with festival and location frames, and rewrite the release waves for your screening tour.
+- A film festival programmer: keep the trailer hero and lightbox gallery, swap the synopsis for the programme note, and turn Find Showtimes into a venue and screening-time lookup.
+- An independent filmmaker with a short: set STUDIO_NAME to your own label, shorten the synopsis, and replace the soundtrack cues with the names of your own score tracks.
+- A streaming launch page: keep the hero, cast billing and press kit, and replace the international release schedule with your platform and territory rollout.
 
 ## FAQ
 
-### What sections does the Movie Promo Website template include?
-The Movie Promo Website template is a single page with a trailer-style hero cycling four night-train stills, a synopsis and director's note, a cast and crew billing block, a four-still gallery with a fullscreen Lightbox, a Web Audio score player with three cues, an international release schedule by wave, a Find Showtimes demo lookup, and a downloadable Press Kit.
+### What comes with the Movie Promo Website template?
+The Movie Promo Website template is a one-page cinematic promo site for a fictional near-future night-train mystery. It includes an animated trailer hero cycling through four graded widescreen stills, a synopsis and director's note, a cast and crew billing block, a stills gallery with fullscreen lightbox, a three-cue soundtrack player synthesized in the browser, an international release schedule by wave, a Find Showtimes demo lookup, and a downloadable press kit.
 
-### Is there a free movie trailer website template I can build with AI?
-Yes. The Movie Promo Website template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client use needs Pro. You can add it with npx vibefather add movie-promo-website and the demos are built from one published prompt.
+### Is there a movie trailer website template I can build with AI?
+Yes. The Movie Promo Website on VibeFather is a movie trailer website template built from one published prompt. It opens on a full-bleed animated hero that behaves like a trailer sequence, cycling four 16:9 night-train stills with parallax drift and title cards. You give an AI coding agent the prompt and your film title, director, studio and tagline, and it produces the site.
 
-### How do I change the film title, director and studio in the Movie Promo Website template?
-Set FILM_TITLE, DIRECTOR_NAME, STUDIO_NAME and TAGLINE in the template's variables, then rewrite every headline, paragraph and label in the content file to match. The layout, colors, fonts and motion stay as described. Replace the four night-train stills with images from your own film, keeping the same 16:9 grade.
+### How do I change the film title, director and studio on the Movie Promo Website?
+The Movie Promo Website template uses four variables: FILM_TITLE, DIRECTOR_NAME, STUDIO_NAME and TAGLINE. Set them to your own values and rewrite every headline, paragraph, label and image alt for your film, keeping the same length, tone and structure. The prompt keeps all copy and image paths in one content file so you can swap the text later without touching the layout.
 
-### How does the soundtrack player work in the Movie Promo Website template?
-The Movie Promo Website template synthesizes three atmospheric cues directly in the browser with the Web Audio API, so no audio files or external services are needed. Each cue has play and pause, animated frequency bars and volume control. You can swap the cue names and sound design in the score synthesizer to fit your own film.
+### How does the soundtrack player work without audio files?
+The Movie Promo Website template synthesizes its three score cues directly in the browser with the Web Audio API, so there are no audio files to host. The player offers play and pause, live animated frequency bars, and volume and mute controls, with clean start and stop teardown. The cues are Platform Rain, Carriage Four Signal and Sodium Horizon, and you can rename them to match your own score.
 
-### Can I use the Movie Promo Website template to promote a real film release?
-The Movie Promo Website template works as a promo page for a real film, but commercial use needs Pro. The Find Showtimes form is a client-side demo returning sample cinema listings, so connect it to your own ticketing or a manual territory list. The release schedule uses waves and formats rather than calendar dates, which you can edit in the content file.
+### Can I swap the night-train stills for my own film images?
+Yes. The Movie Promo Website template bundles four widescreen night-train stills and uses them in both the trailer hero and the stills gallery. Replace them with your own 16:9 images, keep the same file names and update the alt text. The prompt asks for stills with no close-up faces and no embedded text, and a consistent night teal and sodium orange grade so the hero sequence reads as one film.
 
 ### How do I build a movie promo website with AI?
 Copy the prompt from this page or run npx vibefather add movie-promo-website, replace [FILM_TITLE], [DIRECTOR_NAME], [STUDIO_NAME] and [TAGLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

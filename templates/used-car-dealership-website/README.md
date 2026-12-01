@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A family-run used-car lot: set BRAND, CITY and PHONE to your dealership, replace the 24 sample cars with your real listings and rewrite the inspection notes to match your own checks.
-- An RV and camper dealer: re-point the body-type filters to travel trailers, motorhomes and vans, swap the photo set for your units and keep the payment calculator for financing conversations.
-- A boat and marine equipment seller: change the make list to hull builders, relabel body types as boat classes and adjust the trade-in estimator ranges to outboard and trailer values.
-- A commercial fleet and work-truck seller: keep the pickup and diesel listings, set FOUNDER and EXPERIENCE to your fleet history and point the trade-in form at your fleet appraisal process.
+- An independent used-car lot: set BRAND, CITY, PHONE and FOUNDER, then replace the 24 sample vehicles with your real listings, prices and inspection scores.
+- A boat or RV dealer: rename the make and body-type chips to your categories, swap the photo mapping and rewrite the spec table fields to suit hulls or coach lengths.
+- A motorcycle or bike shop: keep the filters, calculator and compare, but change body types to bike styles and adjust the trade-in makes list to the brands you take in.
+- A single-owner dealer building trust: lead with the inspection highlights, return window and warranty months, and point the test-drive and trade-in forms at your own phone number.
 
 ## FAQ
 
-### How does the payment calculator on the Used Car Dealership Website work?
-The Used Car Dealership Website template includes an amortizing payment calculator on each vehicle detail view. Shoppers set the price (prefilled from the car), a down payment slider from $0 to $15,000, a term of 36, 48, 60 or 72 months and an APR slider from 3.9% to 14.9%. It shows the monthly figure in signal yellow plus amount financed, total interest and total of payments, with the note that it is an estimate, not an offer of credit.
+### How does the payment calculator on the Used Car Dealership Website template work?
+The Used Car Dealership Website template pre-fills a monthly payment from the selected car's price, then lets the shopper change the price, drag a down payment slider from $0 to $15,000, pick a 36, 48, 60 or 72 month term and set an APR between 3.9% and 14.9%. It shows the monthly figure in signal yellow plus amount financed, total interest and total of payments, with a note that it is an estimate, not an offer of credit.
 
-### Can shoppers compare cars and save favourites on the Used Car Dealership Website?
-Yes. The Used Car Dealership Website template lets a shopper add up to three cars to a compare tray that stays fixed at the bottom of the screen, then open a side-by-side table covering price, year, miles, body, fuel, transmission, inspection score and the one-line note, with differing values marked in signal yellow. A heart toggle saves cars to localStorage, and the saved page lists them or shows an empty state that links back to the inventory.
-
-### How do the inventory filters work on the Used Car Dealership Website?
-The Used Car Dealership Website template ships 24 fictional cars with live filters for make, body type and fuel as multi-select chips, plus sliders for maximum price, maximum mileage and minimum year, and a sort menu for price, mileage or newest year. A live count shows how many cars match, any active filter shows a Clear all chip, and a zero-result state says no cars match and invites the shopper to loosen a filter rather than showing an empty page.
-
-### How do I adapt the Used Car Dealership Website for boats, RVs or equipment?
-The Used Car Dealership Website template suits any inventory business once you re-point the filter lists and the photo set. In the content file, replace the six fictional makes with your brands, change the body types to your categories, and swap the four body-type photos plus the interior and showroom shots for your own. The compare table, saved cars and calculator follow the same fields, so the storefront keeps working without structural changes.
+### Can I use the Used Car Dealership Website template for a boat, RV or equipment dealer?
+The Used Car Dealership Website template suits any inventory business once you re-point the filter lists and the photo set. The prompt names RV, boat, bike and equipment dealers as a secondary audience, so you would swap the make and body-type chips for your own categories, rewrite the 24 sample vehicles in the content file, and map your photos by category instead of sedan, SUV, hatchback and pickup.
 
 ### What should I change first in the Used Car Dealership Website template?
-Start with the five variables: set BRAND, CITY, PHONE, FOUNDER and EXPERIENCE, then rewrite the dependent copy in the content file so no default brand remains. Next replace the 24 invented vehicles, prices and terms with your real listings and the trade-in sample figures with your own ranges. Finally swap the generic car photos for your lot photography, keeping the body-type mapping so cards and detail galleries stay consistent.
+Start with the five variables: set BRAND to your dealership name, CITY, PHONE, FOUNDER and EXPERIENCE, then rewrite the dependent copy in the content file so no default-brand remnants remain. After that, replace the 24 fictional vehicles and their prices with your real inventory, and set the calculator defaults and trade-in config to figures that match how you actually quote.
+
+### What does the trade-in estimator on the Used Car Dealership Website template show?
+The trade-in estimator on the Used Car Dealership Website template asks for year, make, model, mileage and condition, then returns a sample value range rather than a single number. It shows the age adjustment, mileage adjustment and condition multiplier behind the range, and its footnote says the figures only set expectations and the walkaround sets the real number. Submissions are saved in the browser.
+
+### How do the inventory filters and compare work on the Used Car Dealership Website template?
+Filters on the Used Car Dealership Website template combine make, body type and fuel chips with maximum price, maximum mileage and minimum year sliders, plus a sort dropdown and a live count such as showing 14 of 24. Shoppers can save cars with a heart and add up to three to a compare tray, which opens a side-by-side table where differing values are marked in signal yellow.
 
 ### How do I build an used car dealership website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add used-car-dealership-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A neighbourhood tree-planting group: set BRAND and PLACE to your area, make CAUSE planting street trees, and rewrite IMPACT_RATE so each gift maps to trees planted and streets shaded.
-- A community garden appeal: point GOAL at your raised beds or tool shed, swap the river map for a plot plan, and change the timeline to past growing seasons and work days.
-- A small library fundraising committee: set CAUSE to restoring the reading room, use the ledger for books added and hours open, and reword the volunteer form for shelving shifts.
-- A beach restoration crew: change PLACE to your coastline, adjust IMPACT_RATE to kilos of waste collected and metres of dune cleared, and rewrite the dispatches for past clean-up days.
+- A neighbourhood tree-planting group: set BRAND and PLACE to your ward, point CAUSE at your planting season, and set IMPACT_RATE so each gift maps to saplings and metres of pavement pit.
+- A community garden appeal: keep the meter and timeline, swap the river map for a plot plan, and rewrite the impact outcomes as raised beds, compost and tools.
+- A small library fundraiser: use GOAL for your shelving or roof target, replace the volunteer options with reading-session shifts, and rewrite the dispatches as past campaign seasons.
+- A beach restoration crew: set PLACE to your coastline, change the line drawings to dunes and tide lines, and make the volunteer form collect clean-up day availability.
 
 ## FAQ
 
-### How does the donation meter on the Nonprofit Donation Page work?
-The Nonprofit Donation Page shows a meter that fills toward your GOAL and carries milestone ticks at 25, 50, 75 and 100 percent. The starting raised total and donor count live in the content file, and when someone pledges through the impact calculator the meter moves to the new total without a page reload. No payment is taken and nothing is sent to a server.
+### Is there a free charity donation website template I can build with AI?
+Yes. The Nonprofit Donation Page template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can hand the prompt to an AI coding agent and get the full single-page campaign site: donation meter, impact calculator, timeline, volunteer form and FAQ. Commercial or client use needs Pro.
 
-### How do I change the impact rate so the slider shows my own cause's outcomes?
-Set IMPACT_RATE in the content file to one price and two outcomes, for example a fixed amount that removes one bag of litter and clears two metres of riverbank. The impact calculator then multiplies whatever the visitor picks on the slider by that rate and writes both outcomes in plain language, so the numbers stay consistent with your meter and copy.
+### What does the donation meter and impact calculator actually do?
+The Nonprofit Donation Page template fills a meter toward the GOAL with milestone ticks at 25, 50, 75 and 100 percent. The impact calculator turns a slider amount into concrete outcomes using IMPACT_RATE, so a gift shows bags of litter removed and metres of riverbank cleared. A pledge in the calculator moves the meter, and all maths and copy read from one content file.
 
-### What do I need to change first to turn this into my own campaign page?
-Change the five variables first: BRAND for the organisation name, CAUSE for what the campaign does, PLACE for the town or area, GOAL for the fundraising target and IMPACT_RATE for what a gift achieves. Then rewrite the hero, meter captions, timeline entries, volunteer form options and FAQ in the same content file so the copy matches your cause.
+### How do I change the cause, place and fundraising goal in this template?
+Set BRAND, CAUSE, PLACE, GOAL and IMPACT_RATE in the template's single content file. The default copy describes an invented river clean-up crew, so rewrite every headline, paragraph, label and illustration caption for your cause at the same length and tone. The meter target, milestone labels and calculator outputs all read from those variables, so nothing else needs editing.
 
-### Does the volunteer sign-up form send details anywhere?
-No. The volunteer form on the Nonprofit Donation Page validates fields in the browser and shows a ticket-style confirmation, but nothing is submitted to a server or stored. To collect real sign-ups you connect the form to your own mailing list or form service, or point people to an email address and phone number you control.
+### Does the volunteer sign-up form send data to a server?
+No. The Nonprofit Donation Page template validates the volunteer form in the browser and shows a ticket-style confirmation, but nothing is submitted anywhere. To collect real sign-ups you need to connect the form to your own mailing list or form service. The same applies to the donate buttons, which are pledges rather than live payment processing.
 
-### Where do the illustrations come from, and do I need photos?
-Every illustration on the Nonprofit Donation Page is drawn in SVG inside the template, including the river map, the vignettes in the timeline, the bag glyph and the check stamp. There are no photographs to license or replace. You can keep the drawings as they are or adjust the map and vignettes to match your place and cause.
+### Can I see donation page examples built from this prompt before I start?
+Yes. VibeFather shows two live demos of the Nonprofit Donation Page template, both built with Claude Opus 5.5 in Cursor: one for a river clean-up campaign and one for street tree planting. They show how the same structure reads with different causes. The prompt, stack and variables are public, and the full prompt plus demo source comes with Pro.
 
 ### How do I build a nonprofit donation page with AI?
 Copy the prompt from this page or run npx vibefather add nonprofit-donation-page, replace [BRAND], [CAUSE], [PLACE] and [GOAL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A writing coach: set BRAND to the studio name and DEFAULT_TASK to the current manuscript, then rename the six micro-habits to daily writing prompts.
-- A study group: set USER_NAME per student, lower DAILY_FOCUS_GOAL to a realistic revision target, and swap the habits for subject-specific revision blocks.
-- A wellness studio: change CALM_MOTTO to the studio line, relabel the break modes as breathing pauses, and use the journal as a short check-in log.
-- A solo maker tracking client sprints: set DEFAULT_TASK to the active project, and rename the task chips to your real client or project names.
+- A writing studio: set BRAND to your practice name, DEFAULT_TASK to your current manuscript, and swap the six micro-habits for daily word-count and reading goals.
+- A student study planner: set DAILY_FOCUS_GOAL to your exam target, rename the task chips to subjects, and keep the 28-day heatmap for revision consistency.
+- A wellness coach's client tool: set BRAND and USER_NAME per client, replace the habits with sleep, hydration, and movement routines, and use the Journal for check-ins.
+- A maker's deep-work log: set DEFAULT_TASK to your build sprint, keep the ambient mixer for focus, and use the weekly focus chart to track project momentum.
 
 ## FAQ
 
+### Is there a free focus timer and habit tracker app template I can build with AI?
+The Focus Timer & Habit Companion App on VibeFather is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can generate the full app with an AI coding agent, then customize the brand, user name, daily focus goal, and default task. Commercial or client work requires a VibeFather Pro license.
+
 ### How do I add a wine club signup to a winery website built with AI?
-The Focus Timer & Habit Companion App template is a Pomodoro timer and micro-habit tracker, not a winery site, so it has no wine club form to extend. For a winery, start from a hospitality or membership template on VibeFather, then ask your AI agent to add a signup card that collects name and email and posts to your mailing list provider. This template's habit list and journal form show how a simple capture form is structured if you want a reference.
+The Focus Timer & Habit Companion App template does not include a wine club signup or any winery sections. It is a Pomodoro timer and micro-habit tracker with Focus, Habits, Journal, and Stats views. For a winery site, you would need a different template or to build custom sections, because this template's variables cover brand, user name, motto, default task, and daily focus goal only.
 
-### What can I customize in the Focus Timer & Habit Companion App before using it?
-The Focus Timer & Habit Companion App template exposes five variables: BRAND for the app name, USER_NAME for the greeting, CALM_MOTTO for the header tagline, DEFAULT_TASK for the starting sprint label, and DAILY_FOCUS_GOAL for the daily target shown on the side rail and stats. Set them in the single content file, then rewrite the sample habits, task chips and journal entries to match the person or team the app is for.
+### Can Claude build a 3D product page from this template?
+No. The Focus Timer & Habit Companion App template is a single-page PWA for focus timing and habit tracking, not a 3D product page. Its visuals are code-drawn SVG rings, bar charts, and heatmaps, with no 3D elements. Claude Code and other AI coding agents can build the template as described, but a 3D product page would need a different prompt and template.
 
-### Does the Focus Timer & Habit Companion App play real audio files or generate sound in the browser?
-The Focus Timer & Habit Companion App synthesizes all of its audio in the browser with the Web Audio API. Soft Rain, Warm Brown Noise, Gentle Café Hum and the Completion Bell are generated in code, so the template ships with no MP3 files, no CDN audio streams and no external requests. The ambient mixer gives each channel its own slider and mute toggle, and a Test Bell button previews the chime.
+### How do I customize the Focus Timer & Habit Companion App for my own routine?
+Edit the variables in the content file: set BRAND to your app name, USER_NAME to your display name, CALM_MOTTO to your subtitle, DEFAULT_TASK to your usual sprint label, and DAILY_FOCUS_GOAL to your daily target. The Habits tab also lets users add custom habits and check off the six defaults, and the Journal stores one-line reflections in localStorage.
 
-### Where does the Focus Timer & Habit Companion App save habits, streaks and focus minutes?
-The Focus Timer & Habit Companion App stores habits, streak counts, journal reflections, focus history and the dark mode preference in the browser's localStorage. Everything stays on the device, so the template needs no backend, database or login. Clearing browser data resets the streaks and focus minutes, and two devices will not share the same history unless you add a sync service yourself.
-
-### Can I run the Focus Timer & Habit Companion App on a phone as an installable app?
-The Focus Timer & Habit Companion App is built as a static PWA-friendly site: the build outputs plain files, and under 768px it shows a fixed four-tab bar for Focus, Habits, Journal and Stats with no fake phone frame. You can host the built files on any static host and add it to a phone home screen. The template does not include a service worker or offline caching, so add those if you need full offline use.
+### What should I change first after generating the Focus Timer & Habit Companion App?
+Start with the variables in the content file: BRAND, USER_NAME, CALM_MOTTO, DEFAULT_TASK, and DAILY_FOCUS_GOAL. Then review the six default micro-habits and the task label options to match your audience. Check the mobile bottom tab bar and desktop side rail at 390x844 and 1440x900, and confirm the ambient sound mixer and timer ring behave as expected.
 
 ### How do I build a focus timer & habit companion app with AI?
 Copy the prompt from this page or run npx vibefather add focus-timer-habit-companion-app, replace [BRAND], [USER_NAME], [DAILY_FOCUS_GOAL] and [DEFAULT_TASK] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

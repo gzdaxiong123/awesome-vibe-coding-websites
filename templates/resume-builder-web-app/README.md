@@ -59,27 +59,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A career coach: set BRAND to your practice name, replace the sample with a recent graduate's coursework and campus roles, and keep the plain-text view for reviewing reading order.
-- An independent designer: start from installations, fabrication skills and short contracts, and add a custom section for client references.
-- A student applying for internships: set PROFESSION to the target role, hide the Workshops section until it is finished, and export JSON between sessions.
-- A food program coordinator: use CAREER_FOCUS to write kitchen and volunteer roles, then switch to Sidebar so supporting skills sit in a narrow column.
+- A career coach: set [BRAND] to your practice name, [CANDIDATE] to a sample graduate, and rewrite the summary and skills for campus and early-career clients.
+- An independent designer: keep the forest-green drawing board, set [PROFESSION] to your discipline, and swap the experience entries for installations, fabrication skills and short contracts.
+- A student building a first resume: replace the sample roles with coursework and campus responsibilities, then hide sections you have not filled in yet.
+- A maker applying to studio work: use the Technical layout, move the Projects section ahead of Experience, and add a custom section for workshops you have led.
 
 ## FAQ
 
-### How do I change the sample resume to my own name and job title?
-Open the Contact section in the Resume sections panel and edit the name, target role, location and email fields. The sheet updates as you type. For a different career entirely, change the BRAND, CANDIDATE, PROFESSION and CAREER_FOCUS variables in the prompt before building, so the employers, skills, education and project wording match your field rather than the exhibit designer sample.
+### How do I stop my resume from spilling onto a second page in the Resume Builder Web App?
+The Resume Builder Web App shows a page indicator that tells you when the visible content crosses a sheet boundary. Remove a bullet, hide an unfinished section through its section actions menu, or switch between the Classic, Sidebar and Technical layouts to change how tightly the material packs. The sheet updates as you type, so you can see the spill before you print.
 
-### Can I add a section that isn't in the default resume, like certifications or a fellowship?
-Yes. The Add section button in the Resume sections panel creates a custom titled section with a text field and bullets, which you can name Certifications, Fellowships or anything else. Custom sections behave like the built-in ones: drag them into position, hide them while unfinished, and they appear in the printed sheet and the plain-text reading view when visible.
+### Can I save my resume and come back to it later in the Resume Builder Web App?
+Changes in the Resume Builder Web App save in the browser on the current device, shown by the status dot beside the wordmark. To carry the editable sections and layout settings to another session or device, open the File menu and choose Export JSON, then Import JSON when you return. The print action opens a clean copy of the selected paper layout for saving as a PDF.
 
-### How does the resume builder keep my content to one page?
-The page indicator on the preview board tells you when content crosses a sheet boundary, so you can see the moment an extra bullet pushes an entry onto a second page. You can then shorten a highlight, hide an unfinished section, or switch between Classic, Sidebar and Technical layouts, which give the same material different amounts of space.
+### What do the Classic, Sidebar and Technical layouts change in the Resume Builder Web App?
+The three layouts in the Resume Builder Web App give the same material different priorities. Classic leaves a generous measure for a narrative application, Sidebar groups supporting details into a narrow column, and Technical packs short roles and projects close together. Each layout works on Letter or A4 paper, and you can move a project ahead of employment or add a custom section for a fellowship.
 
-### Where is my resume saved, and what happens if I switch computers?
-Changes save in the browser on the current device, and the header shows a Saved on this device status. To move the resume elsewhere, use File and Export JSON, which preserves the editable sections and layout settings; Import JSON restores them in another session. The print action opens a clean copy of the selected paper layout for saving as a PDF.
+### How do I check the reading order of my resume before printing it in the Resume Builder Web App?
+The Resume Builder Web App includes a plain-text view that lists every visible section in sequence, so you can read the document the way a parser or a person scanning quickly would. Hidden sections are omitted from that view and from every document output. Review the plain-text order, then use Print / PDF to open a clean copy of the selected paper layout.
 
-### What does the plain-text view do, and why should I check it before printing?
-The plain-text view shows every visible section in sequence, so you can read the resume the way an applicant tracking system or a screen reader might encounter it. It confirms that hidden sections stay out of the output and that the order of roles, projects and skills still makes sense before you print or export the sheet.
+### Is the Resume Builder Web App template free to use for my own job search?
+The Resume Builder Web App is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build your own resume workspace from it. Commercial and client use, such as a career coach running it for paying clients, needs Pro, which also includes the source code of the demos.
 
 ### How do I build a resume builder web app with AI?
 Copy the prompt from this page or run npx vibefather add resume-builder-web-app, replace [BRAND], [CANDIDATE], [PROFESSION] and [CAREER_FOCUS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

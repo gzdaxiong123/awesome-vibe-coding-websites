@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A ghost tour operator: set BRAND and CITY to your route, rename the four room cards after your stops, and swap the lock difficulty for a scare rating in the content file.
-- A mystery dinner company: keep the noir hero and booking panel, rewrite the room cards as dinner themes, and turn the team-building packages into private party tiers.
-- A small immersive theater: set SIGNATURE_ROOM to your current production, replace the key-prop photographs with set shots, and use the slot grid for showtimes.
-- A corporate team-night organizer: keep the briefing lounge photo, rewrite the three packages around group sizes, and point the booking hold at your phone number.
+- A ghost tour operator: set BRAND and CITY to your route, rename the room cards after your tours and swap difficulty locks for a scare level.
+- A mystery dinner company: keep the booking panel, relabel rooms as themed evenings and use the team-building tiers for private party bookings.
+- An immersive theater venue: set SIGNATURE_ROOM to your headline show, replace player counts with audience size and rewrite the FAQ for first-time attendees.
+- A small event space: use the package section for corporate hire, set RATE to your hourly rate and link the phone number to your booking line.
 
 ## FAQ
 
-### How do I change the rooms, prices and city in the Escape Room Website template?
-The Escape Room Website template keeps every string in one content file. Set the four variables — BRAND, CITY, SIGNATURE_ROOM and RATE — and the wordmark, hero eyebrow, room cards, booking total and team-building intro rewrite themselves. Room names, lock difficulty, player counts, teasers, day chips, time slots, packages and FAQ answers also live in that file, so you edit copy there rather than in the layout.
+### Is there a free escape room website template I can build with AI?
+The Escape Room Website template on VibeFather is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build and run the site yourself at no cost. Commercial use, client work and the demo source code need Pro. The template ships as one page with room cards, a client-side booking hold and team packages.
 
-### Does the booking panel in the Escape Room Website template take real reservations?
-No. The booking panel on the Escape Room Website template holds a slot in the visitor's browser only. It saves room, day, slot and party size locally under the brand name and labels the hold honestly, so nothing reaches a server and no payment is taken. To take real reservations, point the confirmed hold at your own booking system or add a phone number and email for manual follow-up.
+### How do I change the rooms, prices and city on the escape room template?
+The Escape Room Website template keeps all copy and data in one content file and exposes four variables: BRAND, CITY, SIGNATURE_ROOM and RATE. Set BRAND to your venue name, CITY to your location, SIGNATURE_ROOM to your flagship room and RATE to your per-player price. The hero, room cards, booking total math and team-building intro rewrite from those values. Room names, teasers, player counts and difficulty locks are edited in the same content file.
 
-### What do I need to change first in the Escape Room Website template?
-Start with the four variables in the content file: BRAND for the venue name, CITY for the hero eyebrow and footer address, SIGNATURE_ROOM for the flagship room that leads the cards and the default booking selection, and RATE for the per-player price used on every card and in the total. Then replace the six bundled photographs with your own rooms shot in the same single-light style.
+### How does the booking panel work if there is no backend?
+The Escape Room Website template holds a booking entirely in the browser. A visitor picks a weekday chip, an evening slot and a party size with the stepper, and the choice saves to localStorage under a key built from the brand name. The summary panel labels the hold honestly as saved on the device. There is no server, no database and no external API, so confirming a slot still happens by phone or your own booking system.
 
-### Can I use the Escape Room Website template for a ghost tour or mystery dinner instead?
-Yes. The Escape Room Website template sells atmosphere rather than a specific format, so ghost tours, mystery dinners and immersive theater fit the same structure. Keep the hero photograph, the four card slots and the booking panel, then rewrite the room names, teasers, lock difficulty and time slots in the content file to match your events, and adjust the team-building packages to your group offering.
+### What can I use the escape room template for besides an escape room?
+The Escape Room Website template suits any business that sells atmosphere. Ghost tours, mystery dinners, immersive theater and small event venues can all use the same dark layout, room or experience cards, slot hold and package section. The live demos show it built as downtown escape rooms and as a ghost tour company. Change the brand, city, flagship experience and rate, then rewrite the room copy in the content file.
 
-### Is the Escape Room Website template free, and how do I get the source code?
-The Escape Room Website template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and the live demos built by GLM-5.3 in ZCode and DeepSeek V4.1 Flash in DeepSeek Harness are public. Commercial or client work needs Pro, which also brings the full prompt and the demo source code. You can add the template to a project with npx vibefather add escape-room-website.
+### What should I change first after generating the escape room site?
+Start with the four variables: BRAND, CITY, SIGNATURE_ROOM and RATE. Then replace the six bundled photographs with your own shoot in the same noir grade, since the template's images are generated and show no real rooms. After that, edit the room cards, team-building packages and FAQ answers in the content file, and check the mobile menu and booking stepper on a phone.
 
 ### How do I build an escape room website with AI?
 Copy the prompt from this page or run npx vibefather add escape-room-website, replace [BRAND], [CITY], [SIGNATURE_ROOM] and [RATE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

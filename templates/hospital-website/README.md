@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A regional clinic network: set [HOSPITAL_NAME] and [REGION_NAME] to your group, keep the doctor directory and appointment flow, and cut the Locations page to your sites.
-- A maternity and family center: lead with the Maternity & Family department view, rewrite the hero for expecting parents, and point the appointment flow at your prenatal intake.
-- A community health nonprofit: repurpose the Foundation Giving tiers for donation drives and keep the Health Library for plain-English preventive articles.
-- A hospital careers page: keep the Careers listings and clinician profiles, swap the emergency banner for recruitment contact details, and simplify the portal preview.
+- A regional clinic network: set HOSPITAL_NAME and REGION_NAME, then swap the six departments for your specialties and list each clinic campus with its own parking and transit notes.
+- A children's hospital: keep the high-contrast layout, rewrite the Health Library articles in family-friendly plain English, and point the Maternity & Family department card at your pediatric services.
+- A referring clinician's landing page: keep the Find a Doctor directory and appointment pre-fill, and replace the Foundation Giving tiers with referral guidelines and contact details for your physician liaison team.
+- A community health center: set EMERGENCY_LINE to your nurse line, trim the Careers listings to your open roles, and use the Patient and Visitor Guide for sliding-scale eligibility and what to bring to a first visit.
 
 ## FAQ
 
-### How do I change the ER wait times and emergency banner on the hospital website?
-The Hospital Website template keeps the top emergency banner copy in the [EMERGENCY_LINE] variable, so you can replace the sample guidance with your own triage line and emergency instructions. The three campus ER wait times are sample data written into the content file, so edit those values or point them at your own figures. Keep the note that wait times are samples unless you have a live source feeding them.
+### Is there a free hospital website template I can build with AI?
+The Hospital Website template on VibeFather is a Pro template, not a free one. Its brief, stack and variables are public, but the full prompt and the demo source code come with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0; commercial or client work needs Pro.
 
-### Can I use the hospital website template for a clinic or private practice instead of a full hospital?
-Yes. The Hospital Website template works for a clinic or practice if you trim the scope: set [HOSPITAL_NAME] and [REGION_NAME] to your practice and area, keep the Find a Doctor directory and Appointment Request flow, and reduce the Locations page to your single site. The Department & Service views can become your service lines, and the Foundation Giving page can be dropped or repurposed for community programs.
+### How do I add a find-a-doctor directory with specialty and language filters to a hospital site?
+The Hospital Website template ships a Find a Doctor directory with filters for specialty, campus location, spoken language, an accepting-new-patients toggle and keyword search. Each result opens a full clinician profile with a direct appointment pre-fill. Replace the sample clinician names and specialties in the content file with your own staff, and keep every profile labelled as sample data until you swap in real records.
 
-### What does the Find a Doctor directory let patients filter by?
-The Find a Doctor directory in the Hospital Website template filters by specialty, campus location, spoken language and an accepting-new-patients toggle, plus a keyword search. Each result opens a full clinician profile with a direct appointment pre-fill, so a patient can move from search to a request without retyping. All profiles are fictional sample data, so replace them with your own clinicians before publishing.
+### Can I change the ER wait times and emergency banner to my own hospital's numbers?
+Yes. The Hospital Website template puts the top emergency banner copy in the EMERGENCY_LINE variable and the campus ER wait-time strip on the home and locations pages. Set EMERGENCY_LINE to your own guidance text and replace the sample wait times with your published figures. The template labels all wait times as sample data, so remove that note only once you are showing live numbers.
 
-### Is there a hospital website template I can build with AI and host as static files?
-The Hospital Website template on VibeFather builds to static files with no backend, server code or external APIs, so it can be hosted on any static host. It uses Vite with React, TypeScript and Tailwind CSS, and the build output is a folder of static assets. The appointment flow and patient portal are front-end previews with sample confirmations, so connect your own booking system if you need live requests.
+### What should I change first when adapting the Hospital Website template to my region?
+Start with the four variables: set HOSPITAL_NAME to your system, REGION_NAME to the area you serve, PHONE_MAIN to your main desk number and EMERGENCY_LINE to your emergency guidance. Then rewrite the home hero, department list and campus locations, and update the visiting hours, parking rates and what-to-bring details in the Patient and Visitor Guide.
 
-### How do I add a patient portal signup or link the mock portal to our real system?
-The Patient Portal in the Hospital Website template is an interactive preview with tabbed sample lab results, care messages and billing statements, not a working login. To use it for real, keep the layout and replace the sample records with links to your existing portal, or point the portal call-to-action at your vendor's sign-in page. The care message reply composer is a front-end demo, so it should not be presented as a live inbox.
+### Does the Hospital Website template include a patient portal and appointment booking flow?
+The Hospital Website template includes a guided Appointment Request flow that ends in an instant sample confirmation ticket, plus an interactive mock Patient Portal preview with tabbed Lab Results, Care Team Messages and a reply composer, and Billing Statements. Both are front-end previews with sample records and no backend, so connect them to your own scheduling or portal system before going live.
 
 ### How do I build a hospital website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add hospital-website, replace [HOSPITAL_NAME], [REGION_NAME], [PHONE_MAIN] and [EMERGENCY_LINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

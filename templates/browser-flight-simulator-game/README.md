@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A flight school or flying club: set BRAND to your school, AIRCRAFT_NAME to your trainer and HARBOR_NAME to your home airfield, then keep the Ring Course as a practice drill.
-- A tourism board for an island region: rename ARCHIPELAGO_NAME to your real chain, relabel the Mail Delivery harbor markers as your ports and towns, and feature the Runway Landing as an arrival challenge.
-- A game studio promoting a coastal flying title: use BRAND as the game name, tune the aircraft and island names to your world, and keep Photo Mode for shareable screenshots.
-- A creative developer's portfolio piece: set BRAND to your studio, keep the procedural archipelago, and point visitors to the Ring Course and Ghost Replay as the standout technical demo.
+- A flight school open day: set BRAND to the school, AIRCRAFT_NAME to your trainer and rewrite the Mail Delivery zones as airfield waypoints students fly.
+- A coastal tourism board: rename ARCHIPELAGO_NAME and HARBOR_NAME to your real region, then use Photo Mode snapshots as shareable promo images.
+- A game studio portfolio piece: keep the Ring Course and Ghost Replay, retheme BRAND and colors to your studio identity and link the footer to your work.
+- A kids' aviation club: set BRAND and AIRCRAFT_NAME to friendly fictional names, lean on Free Flight and Mail Delivery, and simplify the HUD copy for younger pilots.
 
 ## FAQ
 
-### What activities and game modes are included in the Browser Flight Simulator Game?
-The Browser Flight Simulator Game includes Free Flight plus three playable activities you can start at any time: a timed Ring Course with eight glowing rings and a saved Best-Run Ghost Plane replay, Mail Delivery with three harbor drop zones and a drop score, and Runway Landing graded out of 100 on touchdown glide slope and centerline alignment. All four run in the same full-viewport Three.js scene.
+### What can you actually do in the Browser Flight Simulator Game besides fly around?
+The Browser Flight Simulator Game includes three activities you can start at any time from the top bar: a timed Ring Course of glowing golden rings that saves your best run as a ghost plane replay, inter-island Mail Delivery with three harbor drop zones and a drop score, and scored Runway Landings graded out of 100 on touchdown glide slope and centerline alignment. Free Flight is always available too.
 
-### Do I need any 3D models, sound files or a server to run this flight simulator?
-No. The Browser Flight Simulator Game builds every island, beach, pine forest, harbor town, lighthouse, runway, cloud and aircraft procedurally in Three.js, synthesizes propeller, wind, ring and mail sounds with Web Audio, and ships as static files with no backend or external APIs. The build is a Vite project that outputs static files you can host anywhere.
+### How do the flight controls work in the Browser Flight Simulator Game?
+The Browser Flight Simulator Game uses an arcade flight model with pitch, roll and throttle, plus an automatic stall warning when airspeed drops too low. On desktop you fly with W/S for pitch, A/D for roll and Shift/Ctrl for throttle, or steer with the mouse; on mobile an on-screen touch pad gives you a virtual stick, throttle buttons and a drop button. Camera switches between Chase and Cockpit.
 
-### How do I turn the Browser Flight Simulator Game into a branded game for my own studio or project?
-Set the four variables in the prompt: BRAND for your flight club name, ARCHIPELAGO_NAME for your island chain, AIRCRAFT_NAME for your plane and HARBOR_NAME for your main harbor town. Then rewrite every headline, label and mission readout in the content file to match, keeping the same length and tone. The layout, colors and motion stay as described.
+### Is the Browser Flight Simulator Game free to use?
+The Browser Flight Simulator Game is a free template on VibeFather. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build and fly it yourself at no cost. Commercial or client use, and the source code of the live demos, require a VibeFather Pro license.
 
-### What controls does the flight simulator use on desktop and on a phone?
-On desktop the Browser Flight Simulator Game flies with W and S for pitch, A and D for roll, Shift and Ctrl for throttle, C to switch camera and Space to drop mail, with mouse steering also supported. On phones it swaps the legend for an on-screen touch pad with a virtual pitch and roll stick, throttle plus and minus buttons and a drop button.
+### Can I change the island name, aircraft and harbor town in the Browser Flight Simulator Game?
+Yes. The Browser Flight Simulator Game is built around four variables: BRAND for the flight club name, ARCHIPELAGO_NAME for the island chain, AIRCRAFT_NAME for the light aircraft and HARBOR_NAME for the main harbor town. Set them to your own fictional names and rewrite every headline, label and mission readout to match, keeping the same length and tone.
 
-### Is the Browser Flight Simulator Game template free to use?
-The Browser Flight Simulator Game prompt and its DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs a VibeFather Pro license, which also gives Pro members the full prompt and the source code of the demos. You can add it to a project with the VibeFather command line.
+### Does the Browser Flight Simulator Game need 3D models, audio files or a server to run?
+No. The Browser Flight Simulator Game builds every island, beach, pine forest, harbor town, lighthouse, runway, cloud and the aircraft procedurally in Three.js, with a custom ocean shader for waves and shoreline foam. Propeller, wind, ring chime and mail drop sounds are synthesized in the browser with Web Audio. The build is static files, so there is no backend and no external asset downloads.
 
 ### How do I build a browser flight simulator game with AI?
 Copy the prompt from this page or run npx vibefather add browser-flight-simulator-game, replace [BRAND], [ARCHIPELAGO_NAME], [AIRCRAFT_NAME] and [HARBOR_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

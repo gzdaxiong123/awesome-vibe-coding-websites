@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent podcast network: set the brand and queue tagline, make your flagship show the featured hero, and swap the six covers for your own artwork.
-- An audio essayist: keep the warm midnight-plum palette, rename the tabs around your essays, and set the default speed to your preferred listening pace.
-- A listener companion for a music label: point the featured show at your release series and use the Discover tab for label playlists and artist interviews.
-- A creator portfolio for a sound designer: replace episodes with case studies, keep the synthesized demo playback, and use the library for clips and reels.
+- An independent podcast network: set BRAND to your network name, FEATURED_SHOW to your flagship, and rewrite the Discover shows and cover artworks for your roster.
+- An audio essayist: keep the midnight plum palette, set LISTENER_NAME to your audience greeting and swap chapter labels for your essay sections and reading order.
+- A sound design studio: point QUEUE_TAGLINE at your practice, replace the synthesized demo segments with your own soundscape clips and keep the sleep timer for ambient listening.
+- A creator launching a listening companion: set DEFAULT_SPEED to your preferred pace and rework the Library bookmarks around your back catalogue and subscriber tiers.
 
 ## FAQ
 
-### Does the Podcast & Audio Player App template actually play audio, or is it just a visual mockup?
-The Podcast & Audio Player App template plays real audio through the Web Audio API, synthesized in the browser rather than loaded from files. Play and pause, scrubbing, minus 15 and plus 30 second skips, speed presets from 0.75x to 2.0x, volume and the sleep timer all work offline. The demo segments are an ambient intro pad and a warm talk-rhythm pulse, so you can test the whole player before connecting your own catalog.
+### Is there a real playable audio demo in the Podcast & Audio Player App template, or is it just a mockup?
+The Podcast & Audio Player App template ships with genuinely playable Web Audio API synthesized demo segments, an ambient intro pad and a warm talk-rhythm pulse, so play and pause, scrubbing, the -15s and +30s skip buttons, the 0.75x to 2.0x speed presets, volume and the sleep timer all work offline with no external audio files. You can replace the synthesized segments with your own episode audio later.
 
-### How do I change the podcast name, listener greeting and featured show in the player?
-The Podcast & Audio Player App template keeps its copy in one content file, so you set the brand name, listener name, featured show, default playback speed and queue tagline in a single place. Rewrite the headlines, paragraphs and labels in the same tone and length, then replace the six cover artworks with your own show art. Everything else, including the layout, colors and motion, stays as designed.
+### How do I change the app name, listener name and featured show in the Podcast & Audio Player App?
+The Podcast & Audio Player App template keeps all copy in one content file, so you set BRAND, LISTENER_NAME, FEATURED_SHOW, DEFAULT_SPEED and QUEUE_TAGLINE there and the header, greeting, Listen Now hero and player pick them up. If your values differ from the defaults, rewrite every headline, label and paragraph for them in the same tone and structure. Layout, colors, type and motion stay as described.
 
-### Can I use the Podcast & Audio Player App for a client podcast network or a commercial launch?
-The Podcast & Audio Player App template is a Pro template, so commercial and client work needs Pro. Pro members get the full prompt and the source code of the demos, while the brief, stack and variables are public. Free templates on VibeFather cover personal, non-commercial use only, and every DESIGN.md is free under CC BY-NC 4.0.
+### Can I use the Podcast & Audio Player App template for a client podcast network?
+Commercial and client use of the Podcast & Audio Player App template needs a Pro plan, because the template is a Pro one: its brief, stack and variables are public and the full prompt plus the demo source code come with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0, so a paid client project is not covered by that.
 
-### What is the drag queue and how does the Up Next panel work on desktop?
-The Podcast & Audio Player App template includes a queue where you reorder upcoming episodes by dragging, and the order persists in the browser between visits. On tablets and desktops the queue appears as a persistent Up Next rail beside the wide show workspace, while on phones the same queue lives in its own tab behind a bottom mini-player. Subscriptions, bookmarks and playback preferences are also saved locally.
+### How does the drag queue work in the Podcast & Audio Player App template?
+The Podcast & Audio Player App template lets listeners reorder episodes in the Up Next queue by dragging, and it keeps the new order in localStorage along with subscriptions, episode bookmarks, playback speed and sleep timer preferences. On desktop the queue sits in a persistent rail beside the show workspace; on mobile it lives in the Queue tab behind the bottom mini-player, so the same order survives a reload on either screen.
 
-### Which AI coding tools can build this podcast player from the prompt?
-The published prompt has been used to build live demos of the Podcast & Audio Player App template with Gemini 4 Neon in Antigravity, for an indie design and tech podcast network, and with GLM-5.4 in ZCode, for a soundscapes and audio essays catalog. You can run the same prompt in Claude Code, Codex, Cursor, Windsurf, GitHub Copilot or Gemini CLI. The VibeFather model comparison pages show how the demos differ.
+### How do I install the Podcast & Audio Player App template and run it locally?
+Run npx vibefather add podcast-audio-player-app to pull the Podcast & Audio Player App template into your project, then follow the setup notes: the build outputs static files with no backend or external APIs, fonts and the six cover artworks are bundled locally, and the Web Audio engine resumes the audio context on click. The demos were built by Gemini 4 Neon in Antigravity and GLM-5.4 in ZCode, so either agent can carry the edits.
 
 ### How do I build a podcast & audio player app with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add podcast-audio-player-app, replace [BRAND], [LISTENER_NAME], [FEATURED_SHOW] and [DEFAULT_SPEED] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

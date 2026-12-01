@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie illustrator launching a creature card series: set [BRAND] and [SERIES_NAME] to your set, then replace the twelve coded deep-sea SVG artworks with your own creatures in the card catalog.
-- A tabletop game studio previewing a collectible expansion: set [PACK_COUNT] and [BOX_PRICE] for your booster box, and rewrite the card lore and habitat stats to match your game world.
-- A card shop or hobby store taking reservations: keep the Booster Box reservation form, set [BOX_PRICE] to your pre-order price, and point the confirmation copy at your in-store pickup details.
-- A front-end designer showing 3D CSS work: keep the six foil finishes and tilt interactions, swap the deep-sea catalog for a portfolio set of specimen cards, and use the Deck Builder as a curated highlights tray.
+- An indie tabletop publisher: set [BRAND] and [SERIES_NAME] to your first set, swap the creature art for your characters, and keep the pack opening as a preview.
+- A trading card shop: keep the Collection Binder and Deck Builder, replace the booster box reservation with a stock request form for your own sealed product.
+- A fantasy illustrator: use the Detail Inspector and six foil finishes to present a portfolio series, with lore and stats rewritten as process notes.
+- A board game studio: relabel the deck synergy stats as team loadouts and use the pack sequence as a teaser for a crowdfunding campaign.
 
 ## FAQ
 
-### What is included in the Holographic Trading Card Showcase template?
-The Holographic Trading Card Showcase template is a single-page collector showcase for an original deep-sea card series. It includes a 3D tiltable hero card with six foil finishes, a pack opening sequence with a rare-card flash, a filterable Collection Binder saved in localStorage, a card detail inspector with lore and stats, a six-card Deck Builder, and a local Booster Box reservation form. All twelve creatures are drawn in code as layered SVG artwork.
+### How do I add a wine club signup to a winery website built with AI?
+The Holographic Trading Card Showcase template is not a winery site, but its booster box reservation form is the pattern to copy. Ask your AI agent to replace the reservation form with a wine club signup, keep the local save behaviour, and label the fields for name, email and bottles per shipment. Then point the confirmation copy at your own mailing list instead of a checkout.
 
-### How do I change the brand, series name, price and pack count in this template?
-Set [BRAND] to your publisher name, [SERIES_NAME] to your collection title, [BOX_PRICE] to your booster box price and [PACK_COUNT] to the number of packs per box. The defaults are Abyssal Foil Press, Hadal Bloom: Series I, $84 and 24 Foil Packs. The prompt asks the agent to rewrite every headline, paragraph, label and image for your values while keeping layout, colors, type and motion.
+### Can I use the Holographic Trading Card Showcase for a client project?
+Commercial and client use of the Holographic Trading Card Showcase needs a Pro membership. The template is a Pro template, so the brief, stack and variables are public while the full prompt and the demo source code come with Pro. Free templates and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### Can I use the Holographic Trading Card Showcase template for a client project?
-Commercial and client use of the Holographic Trading Card Showcase template requires Pro. The template is a Pro template, so the brief, stack and variables are public and Pro members get the full prompt plus the source code of the demos. Every DESIGN.md and free templates' prompts are licensed for personal, non-commercial use under CC BY-NC 4.0.
+### What are the six holographic foil finishes and how do I change them?
+The Holographic Trading Card Showcase ships with Rainbow, Galaxy, Cracked Ice, Etched Gold, Cosmos and Reverse foil treatments, each authored in CSS and shifting with viewing angle. To change them, ask your AI agent to restyle the foil layers in the stylesheet and keep the hover, touch drag and device orientation tilt intact. Visitors with reduced motion enabled see a static foil gradient instead.
 
-### How does the pack opening and collection saving work without a backend?
-The Holographic Trading Card Showcase opens packs through a staged Tear, Fan Out, Flip and Rare-Card Flash sequence, then saves pulled cards to localStorage. Owned card counts, the active six-card deck, the opened pack tally and the booster box reservation all persist in the browser. There is no backend, no server code and no live checkout, so the reservation form records intent locally.
+### How do the pack opening and collection binder work without a backend?
+The Holographic Trading Card Showcase runs entirely in the browser. Visitors rip virtual foil packs through a Tear, Fan Out, Flip and Rare-Card Flash sequence, and pulled cards, opened pack tally, the six-card deck and the booster box reservation all save to localStorage. There is no live checkout, no server code and no external API, so nothing is charged or shipped automatically.
 
-### How do the six holographic foil effects respond to touch and device motion?
-The Holographic Trading Card Showcase uses six CSS foil treatments named Rainbow, Galaxy, Cracked Ice, Etched Gold, Cosmos and Reverse. They shift hue and sheen with viewing angle as cards respond to mouse hover, mobile touch drag or device orientation, with 3D perspective tilting, directional glare and prismatic sparkle. When prefers-reduced-motion is enabled, each finish falls back to a calm static foil gradient.
+### How do I swap the deep-sea creatures for my own card artwork?
+The Holographic Trading Card Showcase draws its twelve deep-sea creatures as layered vector artwork in code, with stats, lore, rarity, habitat and foil type held in a catalog file. Ask your AI agent to replace those drawings with your own illustrations or image assets, then update the catalog entries so rarity, habitat and foil filters in the Collection Binder still match.
 
 ### How do I build a holographic trading card showcase with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add holographic-trading-card-showcase, replace [BRAND], [SERIES_NAME], [BOX_PRICE] and [PACK_COUNT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

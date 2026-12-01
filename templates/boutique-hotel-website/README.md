@@ -73,27 +73,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A coastal guesthouse: set BRAND and PLACE to the property, rewrite the room catalogue with your own rates in CURRENCY, and trim the dining section to breakfast only.
-- An island sauna retreat: change STAY to describe the cabins and sauna, replace the rooms catalogue with your cabin types, and point the guide page at shoreline and forest walks.
-- A family-run country inn: set BRAND to the inn, rewrite the menu highlights around the kitchen's dishes, and keep the booking widget for table and room enquiries.
-- A freelance web designer's hospitality portfolio: keep the layout, swap the hotel copy for a case study, and use the booking widget as a working demo of what you deliver.
+- A coastal guesthouse: set BRAND and PLACE to your village, rewrite the three room types and rates, and point the booking confirm step at your reservation system.
+- A countryside inn with a restaurant: keep the dining room and bar sections, swap the menu highlights and opening hours, and adjust the seasonal offers for your kitchen.
+- A walkers' base: rewrite the local guide entries and SVG map pins for your trails and landmarks, and set the room amenities to boot racks and drying space.
+- A freelancer building for a client hotel: change CURRENCY to the client's symbol, replace the coastal photos with the property's own shots, and rewrite the reviews and FAQ answers.
 
 ## FAQ
 
-### How does the booking widget on the Boutique Hotel Website template actually work?
-The Boutique Hotel Website template includes a client-side booking widget: a two-month date-range calendar that marks unavailable nights, a guest stepper limited by each room's capacity, a room picker, a nightly price breakdown with weekend supplement and local tax, and a confirmation screen with a reference code. Everything runs in the browser with no backend, so the confirm step is a placeholder you can later connect to the reservation system the property already uses.
+### How does the booking widget on the Boutique Hotel Website template work?
+The Boutique Hotel Website template includes a client-side booking widget: a two-month date-range calendar with unavailable nights, a guest stepper that respects each room's capacity, a room picker, a nightly price breakdown with weekend supplement and local tax, and a confirmation screen with a reference code. Everything runs in the browser, so you can later wire the confirm step to whatever reservation system the property already uses.
 
-### How do I change the hotel name, location and currency in this template?
-Set the four variables in the Boutique Hotel Website prompt: BRAND for the hotel name, PLACE for the headland, village or valley, STAY for the property description with its room count, and CURRENCY for the symbol used on every rate and total. All copy, rates, room data, menu items, offers, reviews, FAQ answers and map pins live in one content file, so you rewrite them in a single pass while the layout stays the same.
+### Can I change the hotel name, location and currency in the Boutique Hotel Website template?
+Yes. The Boutique Hotel Website template uses four variables: BRAND for the hotel name, PLACE for the location, STAY for the property description with its room count, and CURRENCY for every rate and total. All copy, rates, room data, menu items, offers, reviews, FAQ answers and guide entries live in one content file, so you can rewrite them in one pass while the layout stays the same.
 
-### Can I connect the booking confirmation to a real reservation system?
-Yes. The Boutique Hotel Website template keeps its booking logic in pure functions and runs entirely in the browser, so the confirmation screen with its reference code is a stand-in. You keep the calendar, guest stepper, room picker and price summary, then wire the confirm step to whatever reservation system the property uses. The prompt asks for no backend and no external APIs, so that connection is the part you add yourself.
+### What pages and sections does the Boutique Hotel Website template include?
+The Boutique Hotel Website template has three pages: a home page, a rooms page and a local guide. The home page covers the property, the restaurant and bar with opening hours and menu highlights, seasonal offers, guest reviews, an FAQ and a contact block with a hand-drawn SVG map. The rooms page holds the catalogue with sizes, capacities, nightly rates and amenities plus the booking widget. The guide page has an interactive SVG map of the area.
 
-### What pages and sections come with the Boutique Hotel Website template?
-The Boutique Hotel Website template has three pages: a home page, a rooms page and a local guide. The home page covers the property, the dining room and bar with opening hours and menu highlights, seasonal offers, guest reviews, an FAQ and a contact block with a hand-drawn SVG map. The rooms page holds the catalogue with sizes, capacities, nightly rates and amenities plus the booking widget, and the guide page has an interactive SVG map of local places.
+### Is there a luxury hotel website template I can build with AI?
+The Boutique Hotel Website template on VibeFather is a three-page site for a small independent hotel, guesthouse or inn, with a quiet coastal editorial look: warm off-white paper, deep sea-slate ink, a rust accent and Cormorant Garamond display type over Hanken Grotesk text. It is a Pro template, so the full prompt and the source code of the demos come with Pro membership. Commercial and client use also needs Pro.
 
-### How do I use this template for a client's guesthouse or inn?
-Commercial and client use of the Boutique Hotel Website template needs Pro, which also gives you the full prompt and the source code of the demos. Start by setting BRAND, PLACE, STAY and CURRENCY for the property, then rewrite the room names, rates, menu dishes, guide entries and FAQ answers in the single content file. Check that the room counts in the catalogue add up to the number in STAY, and swap the coastal and interior photographs for the property's own.
+### How do I adapt the Boutique Hotel Website template for a guesthouse or inn?
+Start with the four variables in the Boutique Hotel Website template: set BRAND to the property name, PLACE to the village or valley, STAY to what the place is with its room count, and CURRENCY to the local symbol. Then rewrite the room names, rates, menu dishes, guide entries and FAQ answers in the single content file. Keep the room counts in the catalogue adding up to the number in STAY.
 
 ### How do I build a boutique hotel website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add boutique-hotel-website, replace [BRAND], [PLACE], [STAY] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

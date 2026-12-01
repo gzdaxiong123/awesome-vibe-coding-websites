@@ -54,27 +54,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A classroom coding club: set BRAND to your club name, VILLAGE_NAME to your school, and use Region Build to let students copy a cottage and reshape it together.
-- A game studio portfolio piece: keep the sunset village but retheme the 12 hotbar materials to your studio palette and name the seed after your project.
-- A birthday or event page: set BRAND and VILLAGE_NAME to the party, then use the Glow Lantern blocks and Night cycle to light the village as a themed scene.
-- A creative coding tutorial: fix WORLD_SEED so every reader opens the same terrain, then walk through the Day, Sunset and Night cycle and the copy-paste region tool.
+- A classroom 3D design exercise: set [BRAND] to your course name, [VILLAGE_NAME] to the class project, and have students rebuild the cottage and bridge with the Region Build copy and paste tools.
+- A game studio prototype showcase: set [BRAND] to your studio, [VILLAGE_NAME] to your prototype world, keep the Sunset lighting for the opening frame and link the Save/Load drawer to your playtest notes.
+- A children's creative toy page: set [BRAND] to a friendly world name, [VILLAGE_NAME] to a storybook village, and lean on the 12 pastel materials and Starry Night lanterns for a calm, non-scary first scene.
+- A developer portfolio piece: set [BRAND] to your name, [VILLAGE_NAME] to your demo world, and keep the Fly toggle, 12-material hotbar and Region Build toolbar visible as proof of your Three.js work.
 
 ## FAQ
 
-### What do I see the moment the Voxel Sandbox Building Game template opens?
-The Voxel Sandbox Building Game opens on a full-viewport Three.js canvas overlooking a pre-built lakeside village at sunset: four pastel cottages with coral roofs and glowing lantern windows, a wooden footbridge across the lake, pink blossom trees, mint hills and a carved lavender-stone cave. There is no loading wall or flat empty grid, so the first frame already shows the world you can walk into.
+### What do you see when the Voxel Sandbox Building Game first opens?
+The Voxel Sandbox Building Game opens on a full-screen 3D pastel lakeside village at sunset. The first frame shows four cottages with coral roofs and glowing lantern windows, a wooden footbridge over a clear lake, pink blossom trees, rolling mint hills and a carved lavender-stone cave entrance. There is no loading wall or flat grid, so the scene is visible before you touch a control.
 
-### How do the 12 materials and the water and lantern blocks work in the Voxel Sandbox Building Game?
-The bottom hotbar holds 12 pastel materials: Mint Turf, Peach Sand, Coral Tile, Cream Plaster, Lavender Stone, Berry Brick, Timber, Blossom Leaves, Sky Glass, Glow Lantern, Water and Cloud Puff. Pick a slot with keys 1 to 9, 0, - and =, or click or tap it. Water spreads locally into adjacent lower air tiles, and Glow Lantern blocks visibly light nearby streets when you switch to Night.
+### How do I change the world seed or regenerate the terrain in the Voxel Sandbox Building Game?
+Open the World Save/Load popover in the top bar of the Voxel Sandbox Building Game. The Seed field defaults to the WORLD_SEED variable, 4821. Type a new number, choose Generate Seed to rebuild the terrain deterministically, then Save World to store it in browser localStorage. Load Saved restores a stored world and Reset Village returns to the default lakeside layout.
 
-### Can I copy a whole building and paste it somewhere else in the Voxel Sandbox Building Game?
-Yes. The Region Build toolbar in the Voxel Sandbox Building Game lets you set two corners with Mark A and Mark B, copy the selection, then use Paste Ahead to drop the structure in front of you, with a voxel count shown as feedback. It is useful for repeating cottages, terraces or bridges across the lakeside village without rebuilding each block by hand.
+### Can I copy and paste a whole building in the Voxel Sandbox Building Game?
+Yes. The Voxel Sandbox Building Game includes a Region Build toolbar with Mark A and Mark B to set two corners of a selection, Copy Selection to capture every voxel inside it, and Paste Ahead to place the structure in front of you. The toolbar reports the voxel count as feedback, so you can duplicate cottages, bridges or terraces without rebuilding them block by block.
 
-### How do I save a world I built in the Voxel Sandbox Building Game and load it again later?
-The World Save/Load drawer in the Voxel Sandbox Building Game stores custom worlds in your browser's localStorage. You can edit the numeric seed, generate a new terrain from it, save the current world, load a saved one, or reset back to the village. Saved worlds live in that browser only, so they do not follow you to another device or browser.
+### How do the 12 materials and the water and lantern blocks behave in the Voxel Sandbox Building Game?
+The Voxel Sandbox Building Game hotbar holds 12 pastel materials: Mint Turf, Peach Sand, Coral Tile, Cream Plaster, Lavender Stone, Berry Brick, Timber, Blossom Leaves, Sky Glass, Glow Lantern, Water and Cloud Puff. Water spreads locally into adjacent lower air tiles after you place it, and Glow Lantern blocks light up nearby streets when you switch the scene to Starry Night.
 
-### What should I change first in the Voxel Sandbox Building Game to make it my own?
-Start with the three variables: set BRAND to your sandbox title, VILLAGE_NAME to the name of your seeded village, and WORLD_SEED to a number that generates the terrain layout you want. Then rewrite the headlines, labels and shortcut copy in the content file so they match your names, keeping the same length and tone. The pastel palette, hotbar and HUD layout can stay as they are.
+### Is the Voxel Sandbox Building Game free to use, and can I rename the world and village?
+The Voxel Sandbox Building Game is a free template: its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, while commercial or client work needs a VibeFather Pro license. You set BRAND for the sandbox title, VILLAGE_NAME for the sunset village and WORLD_SEED for the default terrain, then rewrite the headlines and labels to match your own names.
 
 ### How do I build a voxel sandbox building game with AI?
 Copy the prompt from this page or run npx vibefather add voxel-sandbox-building-game, replace [BRAND], [VILLAGE_NAME] and [WORLD_SEED] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

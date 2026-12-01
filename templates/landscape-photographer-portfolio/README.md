@@ -54,27 +54,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A coastal fine-art photographer: set BRAND and CITY, keep the Coastlines series, and rewrite the print shop papers and sizes to match your own editions.
-- A desert and night-sky shooter: make Deserts and Night skies the lead series, set HERO_TITLE to your strongest frame, and cut the other two.
-- A photography workshop leader: keep the series pages as proof of work and rewrite the workshops list with your own locations, group sizes and prices.
-- An editorial photographer who licenses images: keep the licensing form and details panel, and trim the print shop to a small set of available prints.
+- A coastal fine-art photographer: set [BRAND] to your name, replace the four series with your own shore work and point the print shop at your paper and size options.
+- A desert and night-sky specialist: use the second live demo as a starting point, rewrite the series notes for your dune and dark-sky trips and keep the map pins on your locations.
+- A workshop-led photographer: set [CITY] to your base, fill the workshops section with your dates, prices and places left, and link the licensing form to your email.
+- A photo editor's portfolio: keep the full-bleed viewer and capture details, swap the print shop copy for editorial tear sheets and lead the journal with your field notes.
 
 ## FAQ
 
-### Can I sell prints from a Landscape Photographer Portfolio built with AI?
-Yes. The Landscape Photographer Portfolio template includes a print shop where every photograph is offered on three papers in three sizes, with a cart that saves itself in the browser. Buyers pick paper and size, then check out through your own process. A separate licensing form covers editorial and commercial use, so print sales and rights enquiries stay apart.
+### Is there a free landscape photographer portfolio template I can build with AI?
+Yes. The Landscape Photographer Portfolio on VibeFather is a free template: its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. It includes six pages, a full-bleed series viewer, capture details, a print shop with a self-remembering cart, workshops and a journal. Commercial or client use needs Pro, which also brings the source code of the demos.
 
 ### How do I swap in my own photographs and field notes?
-Replace the images under the same file names listed in the template and edit the copy in the content file, where photographs, series, print options, workshops and journal entries are stored as typed objects. Your titles, capture details, places and notes go there. Layout, palette and motion stay as they are, so the site keeps its look.
+The Landscape Photographer Portfolio keeps every photograph, series, print option, workshop and journal entry in one content file, and the images are referenced by file name. Replace your own images under the same names, then edit the notes, places and capture details in that file. Layout, palette and motion stay as they are, and the default photographs share one muted, atmospheric look.
 
-### What does the details panel show for each photograph?
-The details panel opens beside any photograph with the camera, lens and settings it was made with, plus place, weather and a one-line note. For the featured image the sample reads medium format, 45 mm, f/8, 1/60 s, ISO 100, tripod. Each entry also links to buy the print or open the series it belongs to.
+### What does the print shop include for selling landscape prints?
+The print shop in the Landscape Photographer Portfolio offers every picture on three papers in three sizes, with a cart that persists in the browser and remembers itself between visits. A licensing form covers editorial and commercial use, and each photograph's details panel links straight to buying it as a print. There is no backend or external API, so orders and payments need to be connected to your own checkout.
 
-### Is there a free landscape photography portfolio template I can build with AI?
-Yes. The Landscape Photographer Portfolio is a free VibeFather template, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also brings the source code of the demos. The page lists the stack, the six pages and the variables publicly.
+### Can I change the photographer name, home town and hero title?
+Yes. The Landscape Photographer Portfolio is built around three variables: BRAND for the photographer's name, CITY for the home town and HERO_TITLE for the title of the featured photograph. The defaults are Greta Lindholm, Bozeman and Sea Stack, First Light. When you change them, rewrite every headline, paragraph, label and image to match, keeping the same length, tone and structure.
 
-### How do the workshops and journal work on the photographer portfolio?
-The Landscape Photographer Portfolio template lists workshops with dates, prices and places left, so visitors can see what is open before they enquire. A short journal collects field notes written in the same quiet caption tone. Both sections read from the content file, so you add or remove entries there without touching the layout.
+### How does the capture details panel and the series map work?
+Clicking a photograph in the Landscape Photographer Portfolio opens a lightbox with a side panel listing the camera, lens and settings, place, weather and a one-line note, plus links to buy a print or view the series. The map is an inline SVG drawn in code, with contour lines and one ochre pin per series, so it needs no map service or tiles.
 
 ### How do I build a landscape photographer portfolio with AI?
 Copy the prompt from this page or run npx vibefather add landscape-photographer-portfolio, replace [BRAND], [CITY] and [HERO_TITLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

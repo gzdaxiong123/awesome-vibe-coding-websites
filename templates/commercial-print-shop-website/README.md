@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A sign maker: keep the calculator, replace the five print products with banner and rigid-sign sizes, and rewrite the file-prep checklist around vector artwork and bleed.
-- A promo-product house: re-point the quote table to apparel and branded goods, swap the catalog photos for product shots and keep the pickup-or-delivery logistics section.
-- A university print bureau: set BRAND to the campus shop, use CITY for the building, and add student-friendly turnaround copy alongside the same-day cutoff.
-- A family print shop: put the owner's name in FOUNDER, set EXPERIENCE to the shop's years, and rewrite the hero to lead with counter service and local pickup.
+- A sign maker: keep the calculator structure, swap the product list for banners, vehicle graphics and cut vinyl, and rewrite the stock factors for the materials you actually stock.
+- A promo-product house: set BRAND and CITY, replace the catalog with mugs, shirts and tote bags, and change the file-prep checklist to artwork and logo requirements for those items.
+- A neighborhood copy and print counter: set FOUNDER and EXPERIENCE to the owner, narrow the turnaround options to the cutoffs the counter can keep, and edit pickup copy to the real address.
+- A booklet and zine printer: keep business cards and flyers out of the catalog, lead with the booklet sizes and binding stocks, and rewrite the file-prep guide around page counts and bleed.
 
 ## FAQ
 
 ### How does the instant quote calculator on the Commercial Print Shop Website work?
-The quote calculator on the Commercial Print Shop Website takes product, size, paper, quantity and turnaround and returns a price with every factor printed on screen: the unit base, size factor, stock factor, quantity break and turnaround multiplier. All of it reads from one table in the code, so you can change a rate without touching the layout. Prices are invented sample data.
+The Commercial Print Shop Website calculator multiplies a unit base price by a size factor, a stock factor, the quantity, a quantity break and a turnaround multiplier, then rounds to whole dollars. The result panel prints each factor on screen, so a visitor sees the per-unit math rather than a mystery total. All rates live in one table in the site content, and every price is invented sample data.
 
-### Can I change the print products and prices in the Commercial Print Shop Website template?
-Yes. The Commercial Print Shop Website template keeps its catalog and quote table in one content file, so you can edit the five products, their sizes, paper chips, quantity breaks and turnaround multipliers in one place. Swap business cards, flyers, banners, stickers and booklets for your own range, and replace the sample rates with your shop's real numbers.
+### Can I change the print products and prices in the quote table?
+Yes. The Commercial Print Shop Website keeps its whole quote table in one content file: unit base prices per product and size, paper or stock factors, quantity breaks and turnaround multipliers. Edit that table and the calculator, the product catalog and the printed factor rows follow. The default catalog covers business cards, flyers, banners, stickers and booklets, and the copy notes that sign makers and promo houses can re-point the table.
 
-### What are the CITY, BRAND, PHONE, FOUNDER and EXPERIENCE variables for on the Commercial Print Shop Website?
-The five variables on the Commercial Print Shop Website set the shop name, town, phone number, press foreman and years of experience. They appear in the hero, the file-prep guide, the pickup copy, the footer and the tel: link. Change them and rewrite the dependent copy so no default-brand text remains anywhere on the page.
+### What do I need to change first in the Commercial Print Shop Website template?
+Start with the five variables: BRAND sets the shop name and the logomark, CITY places the shop in the hero and pickup copy, FOUNDER names the press foreman, PHONE builds the tel: link and the header chip, and EXPERIENCE fills the years-in-ink line. After that, replace the invented prices and specs in the quote table with your own rates before showing the page to customers.
 
-### Does the Commercial Print Shop Website actually upload customer files?
-No. The file-upload chip on the Commercial Print Shop Website is honestly simulated: clicking it attaches a fixed sample chip and a note saying nothing uploads. No real file input sends data and there is no backend. For live jobs you would connect the quote request to your own form service or email, then replace the demo chip with a real upload.
+### Is the file upload on the Commercial Print Shop Website real?
+No. The Commercial Print Shop Website uses an honestly simulated upload chip: clicking it attaches a fixed sample file chip reading menu-flyers-v3.pdf · 8.2 MB, with an X to remove it and a note saying nothing uploads. No file input sends data anywhere. The site is a static build with no backend, so a real upload would need to be connected to a form or storage service you run separately.
 
-### What should I change first in the Commercial Print Shop Website template?
-Start with the quote table in the Commercial Print Shop Website template, because every number on the page flows from it. Replace the sample unit bases, stock factors, quantity breaks and turnaround multipliers with your shop's rates, then set CITY, BRAND, PHONE, FOUNDER and EXPERIENCE. After that, rewrite the file-prep checklist and turnaround cutoffs to match how your press actually runs.
+### What is included in the Commercial Print Shop Website template besides the calculator?
+The Commercial Print Shop Website is a single page with a header and hero, a five-product catalog in print-buyer language, the instant quote calculator, a file-prep guide written as a pressman's checklist, a simulated upload chip, turnaround cutoffs and pickup-or-delivery logistics. It also draws its CMYK devices in code: registration marks, a four-swatch bar, halftone fields and misregistered headline shadows. Five generated photos show ink, paper and presses.
 
 ### How do I build a commercial print shop website with AI?
 Copy the prompt from this page or run npx vibefather add commercial-print-shop-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

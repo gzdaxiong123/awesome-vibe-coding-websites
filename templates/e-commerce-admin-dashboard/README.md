@@ -53,27 +53,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A candle studio owner: set [SHOP] to your studio name and [NICHE] to candles and home scent, then rewrite product names, SKUs and order items to match your catalog.
-- A coffee roaster packing orders: keep the Orders table and detail drawer, rename status chips to match your fulfillment steps and adjust the timeline labels.
-- A small apparel brand watching stock: use the Inventory view's low-stock alert rows and restock steppers as your daily reorder list, with thresholds set per product.
-- A developer showing an internal tool: keep the invented data, point the topbar Reset button at your own sample set and present the Overview KPIs as the demo's opening screen.
+- A candle studio owner: set SHOP to your studio name and NICHE to candles, then rewrite the seeded products, SKUs and order items to match your catalog.
+- A coffee roastery: keep the four views but rename top products to best-selling beans and adjust the revenue chart labels to your sales week.
+- A small bike shop: use the Inventory view as your parts shelf, setting low-stock thresholds and restock steppers to match your reorder points.
+- A freelance developer showing work: keep the invented data and present the dashboard as a portfolio piece, pointing the reset button at a fresh demo dataset.
 
 ## FAQ
 
-### What can I actually do inside the E-commerce Admin Dashboard template?
-The E-commerce Admin Dashboard template is a single-page admin app with four sidebar views. Overview shows four KPI cards with deltas, a 30-day revenue area chart, a top-products bar list and recent orders. Orders is a dense table with status chips, text search and filter tabs, and rows open a detail drawer with line items and a status timeline. Products has a list plus an editor form, and Inventory shows low-stock alerts with restock steppers.
+### What comes included in the E-commerce Admin Dashboard template?
+The E-commerce Admin Dashboard template is a single-page admin app with four sidebar views: Overview with four KPI cards, a 30-day revenue area chart and top products, Orders with a filterable table and detail drawer, Products with a list and editor form, and Inventory with low-stock alerts and restock steppers. Data is invented sample content seeded into localStorage, and a reset button restores it.
 
-### How do I change the store name and what it sells in the E-commerce Admin Dashboard template?
-Set the [SHOP] variable to your store name and [NICHE] to one lowercase phrase naming your catalog. [SHOP] feeds the wordmark, page title, footer, email address and the localStorage key, while [NICHE] rewrites product names, SKUs, overview copy and order items. The default values are Trailhead Supply selling outdoor gear and trail kit, so rewrite every headline and label to match your own store.
+### How do I change the store name and product catalog in the admin dashboard?
+Set the SHOP variable to your store name and the NICHE variable to what you sell. The E-commerce Admin Dashboard template uses SHOP in the wordmark, page title, footer and email address, and NICHE rewrites product names, SKUs, overview copy and order items. The sample data is seeded from those values, so reset the demo data after changing them to see your catalog.
 
-### Where does the E-commerce Admin Dashboard store its data, and how do I reset it?
-The E-commerce Admin Dashboard template keeps everything in the browser. Its invented dataset is seeded once into localStorage, and every edit, restock, status change and reset writes back to that same storage key. A Reset demo data button in the topbar opens a small confirmation popover, then reseeds the sample content and shows a toast. No backend, server code or external API is involved.
+### Is there a free e-commerce admin dashboard template I can build with AI?
+Yes. The E-commerce Admin Dashboard template is free, and its prompt is free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client work needs Pro, which also includes the source code of the demos. The page lists the full brief, stack and variables publicly, and the prompt is available to Pro members.
 
-### Is the E-commerce Admin Dashboard template free, and what do I get with Pro?
-The E-commerce Admin Dashboard template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which gives the full prompt and the demo source code. Free templates show the brief, stack and variables publicly, so you can read the structure before deciding.
+### How do I add a new product or restock inventory in the dashboard?
+In the Products view, the New product button opens a blank editor with a generated SKU; fill in name, price, stock and status, and Save writes the product to localStorage with a toast confirmation. In the Inventory view, low-stock rows have quick-restock steppers that raise stock and show a toast. The E-commerce Admin Dashboard template keeps all edits in the browser.
 
-### How do I add a new view or a different chart to the E-commerce Admin Dashboard template?
-Tell your AI agent which sidebar view to add and what it should contain, then point it at the existing view components and the content file. The E-commerce Admin Dashboard template keeps every label and sample record in one typed content file, so new products, orders or series points belong there. The revenue chart is hand-rolled inline SVG with a gradient fill and a hover crosshair, so a new chart follows the same pattern rather than a chart library.
+### Can I use the E-commerce Admin Dashboard template for a real store's back office?
+The E-commerce Admin Dashboard template is a front-end demo with invented data stored in localStorage, so it does not connect to a real store, database or payment system. It suits showing a back-office layout, prototyping an internal tool or learning the structure. For real orders and stock you would need to replace the seeded data with your own backend, which is outside what the template provides.
 
 ### How do I build an e-commerce admin dashboard with AI?
 Copy the prompt from this page or run npx vibefather add e-commerce-admin-dashboard, replace [SHOP] and [NICHE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

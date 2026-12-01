@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A student living on a termly grant: set OWNER_NAME and SAMPLE_MONTH to your term, replace the household income with a stipend and part-time work, and rename the flexible category to books and travel.
-- A freelance designer with uneven invoices: set BUDGET_CONTEXT to freelance work, rewrite the income sources as client payments, and keep the goals focused on tax set-aside and software subscriptions.
-- A couple merging finances: keep the two-income household context, change BRAND to your shared name, and adjust the eight category targets together in the Goals view so both partners see the same plan.
-- A budgeting coach showing a worked example: set SAMPLE_MONTH to a teaching month, use the reset action between sessions, and walk clients through the donut, daily chart and ledger in the same order.
+- A student on a fixed term allowance: set OWNER_NAME and BUDGET_CONTEXT to campus life, then trim the eight category budgets to rent, food, books and travel.
+- A freelance illustrator with irregular income: use the freelance sample, set CURRENCY to your code and adjust the Goals targets to smooth months between invoices.
+- A couple merging finances: set BUDGET_CONTEXT to a shared household, rename the flexible category and seed transactions from both income sources.
+- A budgeting coach showing a sample plan: set BRAND to your practice name, pick SAMPLE_MONTH and use the reset action so every visitor starts from the same clean example.
 
 ## FAQ
 
-### Where does the Personal Budget Dashboard store my transactions, and do I need to connect a bank account?
-The Personal Budget Dashboard keeps everything in your browser's localStorage, so there is no account, no bank sync and no external data request. Transactions and edited category targets save after each change and survive a page reload. A reset action restores the original sample month after confirmation. Because the data lives only in that browser, moving to another device or clearing site data starts from the seed again.
+### Is there a free personal budget dashboard template I can build with AI?
+Yes. The Personal Budget Dashboard is a free VibeFather template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build and run the budget app yourself at no cost. Commercial or client use needs Pro, which also gives you the source code of the demos.
 
-### How do I make the sample month and currency match my own budget instead of Maya's household?
-The Personal Budget Dashboard exposes five variables: BRAND, CURRENCY, OWNER_NAME, SAMPLE_MONTH and BUDGET_CONTEXT. Set OWNER_NAME to your name, SAMPLE_MONTH to the month you want the sample to cover, and CURRENCY to your ISO code so amounts format locally. Changing CURRENCY only reformats values, it does not convert them. BUDGET_CONTEXT is the phrase that drives the sample income sources, merchants and one flexible spending category, so rewrite those entries when you change it.
+### How do I add a wine club signup to a winery website built with AI?
+The Personal Budget Dashboard is a budgeting app, not a winery site, so it has no wine club form. If you want a signup on a winery site, start from a template that already has that section. This template's add-transaction dialog and localStorage saving show how a local form is built, but it stores budget entries, not memberships.
 
-### Can the Personal Budget Dashboard handle irregular freelance income instead of a fixed salary?
-The Personal Budget Dashboard's alternate demo, built by DeepSeek V4.1 Flash, turns the household plan into an independent illustrator's irregular-income budget while keeping the same layout and interactions. To do the same, set BUDGET_CONTEXT to a freelance phrase and rewrite the sample income sources and merchants so they reflect uneven payments. The ledger, donut, daily chart and goal bars all derive from the same transaction data, so they update together.
+### How do I change the sample household to my own name and budget?
+Set OWNER_NAME to your name, BUDGET_CONTEXT to a short phrase like "a two-income household" or "a freelance illustration budget", CURRENCY to your ISO code and SAMPLE_MONTH to the month you want to plan. Changing these rewrites the sample employers, merchants, notes and dates, so no household-specific content is left behind.
 
-### What can I change in the transaction ledger and the budget goals?
-The Personal Budget Dashboard ledger supports merchant and note search, category and type filters, and sorting by amount or date, with a designed empty state when nothing matches. Goals show spent, remaining and over-budget states, and an Adjust target dialog lets you change each category's target. The Add transaction dialog validates its fields before saving. Every total, chart series, percentage and progress bar is derived from the transactions, so one entry updates the whole workspace.
+### Does the Personal Budget Dashboard connect to my bank or store my data online?
+No. The Personal Budget Dashboard runs entirely in your browser with localStorage. There is no account, no bank sync, no backend and no external data request, so transactions and targets you add stay on your device. All merchants, employers, people and amounts in the sample are fictional, and the app gives no financial advice.
 
-### Is the Personal Budget Dashboard free to use, and what do I get with the template?
-The Personal Budget Dashboard is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and you can install it with the VibeFather command line or read the brief, stack and variables on the page. Commercial or client work needs Pro, which also includes the full prompt and the demo source code. The template ships with three pages: Overview, Transactions and Goals.
+### What can I change first in the Personal Budget Dashboard template?
+Start with the five variables: BRAND for the wordmark and storage namespace, OWNER_NAME, BUDGET_CONTEXT, CURRENCY and SAMPLE_MONTH. Then adjust the eight category budgets and the sample transactions to match your own month. The Overview, Transactions and Goals views share the same state, so edits update the summary, donut, daily chart and progress bars together.
 
 ### How do I build a personal budget dashboard with AI?
 Copy the prompt from this page or run npx vibefather add personal-budget-dashboard, replace [BRAND], [OWNER_NAME], [BUDGET_CONTEXT] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

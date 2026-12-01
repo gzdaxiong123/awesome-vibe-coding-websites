@@ -69,27 +69,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie developer shipping a usage dashboard: set BRAND and PRODUCT, then swap the pulse chart and counters for requests, errors and uptime figures your users check daily.
-- A small-shop cash-flow app: point AUDIENCE at shop owners, replace the analytics tiles with cash-in, cash-out and runway numbers, and rewrite the quote wall with owner testimonials.
-- A release analytics tool for engineering leads: keep the bento grid, change the bar chart to deploy frequency and the command palette entries to your own product actions.
-- An internal tool team presenting to approvers: set HEADLINE to the internal win, keep the pricing switch off the page and lead the closing band to a request-access form.
+- An indie hacker launching a usage dashboard: set BRAND and PRODUCT to your tool, swap the live-pulse chart data for your own metrics and point PRIMARY_CTA at your signup.
+- A startup founder pitching an internal tool: set AUDIENCE to the teams who will use it, rewrite the quote wall with pilot feedback and keep the pricing switch for seat-based plans.
+- A small-shop cash-flow app: replace the goal ring and bar chart with cash-in and cash-out figures, and rewrite the tile labels for shop owners rather than engineers.
+- A developer tools team: keep the command palette tile, change the palette items to your own commands and set HEADLINE to a short serif line about shipping releases.
 
 ## FAQ
 
-### What actually works inside the bento tiles on the Bento Grid SaaS Landing Page?
-The tiles on the Bento Grid SaaS Landing Page are interactive rather than decorative. A large pulse chart has range tabs and a hover crosshair, counters count up when they scroll into view, a bar chart shows tooltips, toggles can be switched, a goal ring fills, and a fake command palette opens with Cmd or Ctrl+K and filters a list using the keyboard. All motion turns off when reduced motion is requested.
+### What is included in the Bento Grid SaaS Landing Page template?
+The Bento Grid SaaS Landing Page template is a single-page SaaS homepage with an asymmetric twelve-column bento grid of working tiles: a live-pulse chart with range tabs, counters that count up on scroll, a goal ring, a bar chart with tooltips, switchable toggles and a command palette that opens with Cmd or Ctrl+K. Below the grid sit animated stats, a quote wall, pricing with a monthly and yearly switch, an accordion FAQ, a dark closing call-to-action band and a footer.
 
-### How do I change the brand name, product and hero headline on the Bento Grid SaaS Landing Page?
-The Bento Grid SaaS Landing Page is driven by five variables: BRAND, PRODUCT, AUDIENCE, HEADLINE and PRIMARY_CTA. Set those, then rewrite the copy in the single content file so tile labels, quotes, plan features, FAQ answers and palette items match your product. The prompt asks you to keep each string within about 20 percent of its original length so the grid and cards still hold their shape.
+### Is the Bento Grid SaaS Landing Page template free to use?
+The Bento Grid SaaS Landing Page template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, client work and the demo source code need Pro. Pro members see the full prompt for Pro templates, while this free template shows its brief, stack and variables publicly so you can judge the fit before starting.
 
-### Can the bento tiles show my own numbers instead of the sample team analytics data?
-Yes. The charts on the Bento Grid SaaS Landing Page are inline SVG fed by small data arrays, and the counters read their targets from the same content file. Replace those arrays and the stat labels with your own figures, then adjust the tile captions so they describe what the numbers mean for your audience. No backend or external API is involved, so the values are fixed until you edit them.
+### How do I change the brand, product and headline in the Bento Grid SaaS Landing Page?
+Set BRAND, PRODUCT, AUDIENCE, HEADLINE and PRIMARY_CTA to your own values, then rewrite every headline, tile label, stat, quote, plan feature, FAQ answer and palette item to match. All copy, plans, quotes, FAQ items, palette entries and chart data arrays live in one content file, so you can swap the invented team analytics product for your own in one place without touching the layout.
 
-### Is the Bento Grid SaaS Landing Page free to use, and what do I get?
-The Bento Grid SaaS Landing Page is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also covers the source code of the demos. The page shows the brief, stack and variables to everyone, and the full prompt to Pro members.
+### Can I use the Bento Grid SaaS Landing Page for a product that is not analytics?
+Yes. The Bento Grid SaaS Landing Page suits early-stage software products, internal tools and any service with numbers to show. Two of the live demos were rebuilt for a small-shop cash-flow app and a release analytics tool, so the tiles, charts and stats adapt to other kinds of products. Rewrite the tile labels, chart data and quotes so the numbers mean something for your product.
 
-### How do I make the pricing switch and FAQ work for my own plans?
-The pricing section on the Bento Grid SaaS Landing Page has a pill switch between monthly and yearly billing, prices that roll to their new values, and the middle plan shown on an ink card. Edit the plan names, prices and feature lines in the content file, keeping the same structure for each plan. The FAQ is an accordion fed by the same file, so replace the questions and answers there and the smooth height animation stays as it is.
+### How do the interactive tiles and animations work in the Bento Grid SaaS Landing Page?
+The tiles are real components, not screenshots. Counters animate from zero when half the element enters view, sparklines redraw on view and on hover, the command palette filters a hardcoded list and works with the keyboard, and the pricing switch rolls prices to their new values. Charts are inline SVG fed by small data arrays, and every animation turns off when reduced motion is requested.
 
 ### How do I build a bento grid SaaS landing page with AI?
 Copy the prompt from this page or run npx vibefather add bento-grid-saas-landing-page, replace [BRAND], [PRODUCT], [AUDIENCE] and [HEADLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

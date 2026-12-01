@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A coding bootcamp: set BRAND to your school, replace the 12 seeded pens with lesson exercises, and use DEFAULT_AUTHOR for instructor credit on each starter.
-- A creative coding portfolio: keep the 3D starter, rename TAGLINE to your focus, and publish your own canvas and CSS art pens in the gallery.
-- A design systems team: swap the starter templates for component demos, set EXPORT_PREFIX to your library name, and share snippets through URL hash links.
-- A JavaScript instructor: seed the gallery with progressive exercises, set DEFAULT_AUTHOR to your handle, and point students at the console panel to read errors.
+- A coding bootcamp: set BRAND to your school, replace the 12 seeded pens with lesson exercises and use DEFAULT_AUTHOR for instructor attribution on starter sketches.
+- A creative coding portfolio: set BRAND and TAGLINE to your studio, keep the Three.js starter as the landing sketch and link the gallery pens as project case studies.
+- A front-end course site: use EXPORT_PREFIX for student download naming, swap the starter templates for assignment scaffolds and keep the console panel for teaching runtime errors.
+- A design systems team: set BRAND to your library name, seed the gallery with component interaction pens and use URL sharing to send reproducible snippets to reviewers.
 
 ## FAQ
 
 ### What is included in the Online Code Playground template?
-The Online Code Playground template is a dark-mode HTML, CSS and JavaScript sandbox. It includes resizable syntax-highlighted editor panes with HTML tag autocomplete, a live sandboxed iframe preview, a line-numbered console that captures logs and runtime errors, five starter templates including a locally bundled Three.js scene, three layout modes, localStorage autosave, URL hash sharing, real ZIP export, and a gallery of 12 seeded pens.
+The Online Code Playground template is a dark-mode HTML, CSS and JavaScript sandbox with resizable syntax-highlighted editor panes, HTML tag autocomplete, a sandboxed live iframe preview, a line-numbered console that captures logs and runtime errors, five starter templates including a locally bundled Three.js scene, layout switching, localStorage autosave, URL hash sharing, client-side ZIP export and a gallery of 12 seeded interactive pens across two pages.
 
-### Can I share a pen I built in the Online Code Playground without a backend?
-Yes. The Online Code Playground template's Share URL button encodes your HTML, CSS and JavaScript into the URL hash and copies the link, so the project decodes straight from the address when someone opens it. There is no server or database involved. Keep in mind long sketches make long links, and the Export .zip button gives you index.html, style.css and script.js as a download instead.
+### Can I share a playground project with someone using a link?
+Yes. The Online Code Playground template encodes the HTML, CSS and JavaScript into the URL hash when you press Share URL, then copies the link. Opening that link decodes the project directly from the hash and loads it into the editor, so the person you send it to sees the same code without any account, backend or server involved.
 
-### How does the live console and error reporting work in the Online Code Playground template?
-The Online Code Playground template runs your code in a sandboxed iframe and captures console.log, console.warn, console.error, plus uncaught errors and unhandled promise rejections, passing them back with exact script line numbers. Entries appear timestamped in a collapsible console drawer with a Clear button and filter pills, and a mint status badge shows execution state and elapsed milliseconds after each run.
+### How do I rename the playground and change the default author?
+Set the BRAND variable to your playground name, which appears in the top IDE bar, document titles and exported README. TAGLINE fills the gallery banner and starter metadata, DEFAULT_AUTHOR sets the creator handle on new sketches and gallery attribution, and EXPORT_PREFIX sets the base filename for ZIP downloads. Change all four in the content file before building.
 
-### Do I need an internet connection for the Three.js starter in the Online Code Playground template?
-No. The Online Code Playground template bundles a local Three.js build from the installed package, so the 3D starter scene runs inside the sandboxed preview with zero CDN calls. Fonts are bundled locally too. That means the playground keeps working offline once built, and you avoid depending on an outside script host for the 3D sketch to load.
+### Does the Online Code Playground template need a backend or external CDN?
+No. The Online Code Playground template builds to static files with no backend, server code or external APIs. Three.js is bundled locally so sandboxed previews run offline with zero CDN calls, and fonts are bundled through Vite. Autosave uses localStorage, sharing uses the URL hash, and ZIP export runs entirely in the browser, so you can host the built files on any static host.
 
-### Can I change the playground name, tagline and export filename in the Online Code Playground template?
-Yes. The Online Code Playground template exposes four variables: BRAND sets the playground name in the top bar, document titles and exported README; TAGLINE is the short subtitle on the gallery banner; DEFAULT_AUTHOR is the creator handle on new sketches and gallery attribution; and EXPORT_PREFIX is the base filename used when you export a ZIP archive. The starter templates and seeded pens live in one data file you can edit.
+### Is the Online Code Playground template free to use?
+The Online Code Playground template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client use needs Pro, which also gives Pro members the full prompt and the source code of the demos. The brief, stack and variables are shown publicly on the template page.
 
 ### How do I build an online code playground with AI?
 Copy the prompt from this page or run npx vibefather add online-code-playground, replace [BRAND], [TAGLINE], [DEFAULT_AUTHOR] and [EXPORT_PREFIX] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

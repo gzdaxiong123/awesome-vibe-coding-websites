@@ -61,27 +61,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A solo SAT or ACT coach: set subjects to test prep, audience to juniors and seniors, and rewrite the sample progress rows around practice-test score bands rather than grades.
-- A university writing center freelancer: keep the editorial layout, set subjects to essay craft and study skills, and swap the packages for single-session and term-length editing support.
-- A music teacher offering lessons online: set subjects to piano and theory, adjust the hourly rate for 45-minute sessions, and rewrite the process steps around practice routines between lessons.
-- An adult language tutor: set audience to working professionals, move location details to online-only copy, and reframe the intro-call form around a short level assessment.
+- A solo writing coach: set SUBJECTS to essay writing and study skills, swap the math levels for drafting stages, and rewrite the sample progress notes as before-and-after drafts.
+- A test-prep tutor: set AUDIENCE to exam candidates, keep the four process steps, and rename the package cards around diagnostic, practice and review sessions.
+- A music teacher: set SUBJECTS to piano and theory, replace the progress examples with practice milestones, and link the intro-call form to your own scheduling.
+- An adult learner tutor: set AUDIENCE to adult professionals, rewrite the parent guidance into career-focused notes, and adjust the hourly rate and package totals.
 
 ## FAQ
 
-### What sections does the Private Tutor Website template include for a one-person tutoring practice?
-The Private Tutor Website template is a single-page site with a sticky header and mobile menu, a personal photographic hero, subject tabs with level-specific lesson content, four process steps, labeled sample student progress, package cards priced from the hourly rate, an interactive availability calendar, a free intro-call request form, and a dark footer. All sections live on one page.
+### Is there a free home tutor website template I can build with AI?
+The Private Tutor Website template on VibeFather is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build your own tutor site with an AI coding agent at no cost. Commercial or client use requires Pro, which also gives you the source code of the demos.
 
-### How do the package prices and the four-session total work in this tutoring template?
-The Private Tutor Website template parses the amount and currency from the hourly rate variable and calculates the four-session total as exactly four times that amount. Default is $68 per 60-minute session, so the four-session package reads $272. Change the rate once and every dependent price and package description is rewritten from that single value.
+### What should I change first in the Private Tutor Website template?
+Start with the six variables: BRAND, TUTOR_NAME, SUBJECTS, AUDIENCE, LOCATION and HOURLY_RATE. The template rewrites dependent lesson descriptions, packages, contact details and calls to action from those values. Then check the subject tabs, the sample progress section and the package cards against your own practice, and confirm that every sample outcome is still labeled as illustrative.
 
-### Can I change the subjects and audience from math and physics to something else?
-Yes. The Private Tutor Website template exposes subjects and audience as variables, and changing them rewrites the subject tabs, the level rows, lesson descriptions, the tutor bio, sample outcomes, FAQs and calls to action. The alternate demo turns the same layout into a writing and study-skills practice, so you can see how far the copy shifts when the subject changes.
+### How does the availability calendar and free intro-call booking work?
+The Private Tutor Website template includes a rolling sample availability calendar generated in the browser. A visitor picks a package, chooses a day and time from the calendar, and that selection carries into the intro-call request form. Field validation, local draft persistence and the confirmation state all run client-side, so no appointment is real and the site can be hosted as static files.
 
-### Is the availability calendar on the Private Tutor Website template connected to a real booking system?
-No. The Private Tutor Website template generates a rolling sample calendar in the browser and stores only the latest booking draft locally. Choosing a day and time carries into the intro-call form and ends in a confirmation state, but no appointment is presented as real. The finished site is a complete front end that a tutor can later connect to their own booking workflow.
+### Can the Private Tutor Website template be adapted for a writing tutor or a different subject?
+Yes. The template's alternate demo is a writing and study-skills practice, built from the same layout with different values. To adapt it, set SUBJECTS to your own subjects, rewrite the subject and level records, and update the tutor bio, sample outcomes, packages, FAQs and contact details. The prompt asks for every dependent piece of copy to be rewritten when variables change.
 
-### What should I change first when adapting the Private Tutor Website template to my own practice?
-Set the brand, tutor name, subjects, audience, location and hourly rate first, since dependent copy, packages, contact details and the tutor time zone are rewritten from them. Then replace the four fictional photographs with your own teaching scenes and review the sample progress labels so every outcome stays clearly marked as illustrative.
+### Where can I see private tutor website examples built from this prompt?
+Two live demos of the Private Tutor Website template are published on the page: a math and physics tutor built by Kimi K3.1 Pro with Kimi Code, and a writing and study tutor built by DeepSeek V4.1 Flash with DeepSeek Harness. Each demo shows the full single-page experience, including subject tabs, the four process steps, sample progress, packages and the availability calendar.
 
 ### How do I build a private tutor website with AI?
 Copy the prompt from this page or run npx vibefather add private-tutor-website, replace [BRAND], [TUTOR_NAME], [SUBJECTS] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A one-person goldsmith studio: set BRAND and CITY to your workshop, replace the collection with your current pieces, and rewrite the material story around your own metals and stones.
-- A keepsake and memorial jeweler: keep the engraving field and gift message, and rewrite the collection copy around personalization rather than a seasonal collection.
-- A wedding band designer: lean on the ring-size guide and variant controls, and set SHIP_FREE to a threshold that suits higher-value orders.
-- A gift-focused retailer: expand the gift wrapping and gift message options, and point the newsletter interaction at your own mailing list.
+- An independent goldsmith: set BRAND and CITY to your studio, rewrite MATERIAL for your metals and stones, and replace the featured pieces with your own small collection.
+- A keepsake and memorial jeweler: keep the engraving and gift message fields, rewrite the collection story around remembrance, and adjust SHIP_FREE for your delivery costs.
+- A bridal designer: set COLLECTION to your wedding range, use the ring-size guide and variant pickers for band widths, and swap related pieces for matching sets.
+- A small design-led retailer: lower SHIP_FREE to your threshold, replace the six studio photographs with your own art direction, and rewrite policies for your returns and care terms.
 
 ## FAQ
 
-### How does checkout work on the Jewelry Online Store template if there is no backend?
-Checkout on the Jewelry Online Store template runs entirely in the browser through three steps: details, delivery, and review, ending in a confirmation that is explicitly labeled as a mock. It never collects card details, sends an order, or takes payment. To sell for real, you connect the confirmed order to your own payment processor or send it to your fulfillment process.
+### Is there a jewelry store website template I can build with AI?
+Yes. The Jewelry Online Store template on VibeFather is a four-page storefront built from one published prompt: a home page, a collection page with metal and stone filters, a product page with sizing and engraving, and a mock checkout. It is a Pro template, so the brief, stack and variables are public and the full prompt and demo source come with Pro membership.
 
-### Can shoppers add engraving and gift wrapping to a piece in the Jewelry Online Store template?
-Yes. Each product page in the Jewelry Online Store template includes an optional engraving field with a live preview, plus gift wrapping and a gift message. The cart drawer recalculates as these are added, so personalization and gift wrap carry through quantities, shipping, and the order total. The price logic is centralized, so you change the charges in one place.
+### What do I need to change first to make the jewelry template my own brand?
+Start with the five variables: BRAND sets the wordmark, titles and derived email domain; CITY appears in the studio story and footer; COLLECTION names the range; MATERIAL drives the hero, material story and care copy; SHIP_FREE sets the complimentary shipping threshold between 100 and 300. Then rewrite the centralized content file so products, filters, policies and page copy follow your values.
 
-### How do the metal and stone filters and sorting work on the collection page?
-The collection page of the Jewelry Online Store template combines metal and stone filters, shows a live result count, and sorts by price or name. Empty filter combinations return a recovery state rather than a dead end. Because products, variants, and filters all read from the same centralized content, adding a piece or a new metal updates the filter options without touching the layout.
+### How does the checkout work if the jewelry store has no backend?
+The Jewelry Online Store checkout moves through three steps, details, delivery and review, then shows a mock confirmation that is explicitly labeled as a mock. It never collects card details, sends an order or takes payment. The cart itself persists in localStorage, so selections survive a page reload, but nothing leaves the browser and no email is transmitted.
 
-### How do I make the Jewelry Online Store template my own brand?
-Set the five variables: BRAND for the wordmark, titles, footer and storage keys, CITY for the studio story and shipping copy, COLLECTION for the hero and featured pieces, MATERIAL for the material and care copy, and SHIP_FREE for the free shipping threshold. Then rewrite the centralized content file so products, prices, policies and page copy follow your collection.
+### Can I use the jewelry template for client work?
+Commercial and client use of the Jewelry Online Store template requires Pro. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0, but this is a Pro template, so the full prompt and the demo source code come with Pro membership. Check your plan before handing the site to a paying jeweler.
 
-### What should I change first when adapting the Jewelry Online Store template for a real jeweler?
-Start with the variables and the product data in the centralized content file, since the collection grid, filters, product pages, ring sizing, cart and checkout all read from it. Replace the six studio photographs with your own pieces, then adjust the engraving, gift wrap and shipping charges so the cart totals match how you actually sell.
+### How do engraving, gift wrapping and ring sizing work in the cart?
+Each product page offers variant and size controls, an accessible ring-size guide, optional engraving with a live preview, and gift wrapping with a gift message. The cart drawer recalculates engraving, gift wrap per line, quantities, shipping and the order total as you go. Shipping is free above the SHIP_FREE threshold and a flat amount below it.
 
 ### How do I build a jewelry online store with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add jewelry-online-store, replace [BRAND], [CITY], [COLLECTION] and [MATERIAL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

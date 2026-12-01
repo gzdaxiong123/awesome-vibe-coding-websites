@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A policy think tank: set BRAND to your institute, rewrite REPORT_TITLE for your annual findings, and replace the regional adoption series with your own metro data.
-- A strategy consultancy: keep the megatrend cards but swap the five themes for your sector's structural shifts and update HERO_STAT to your flagship figure.
-- A climate-tech founder: use the executive takeaway matrix to compare market opportunities and set SAMPLE_SCOPE to your own survey coverage.
-- A university research group: set LEAD_ANALYST to your principal investigator and rewrite the methodology slide for your sample sizes and model notes.
+- A policy think tank: set BRAND to your institute, swap the clean-mobility series for your transport findings and change SAMPLE_SCOPE to your metro regions and survey size.
+- A climate-tech founder: keep the megatrend cards, replace HERO_STAT with your market adoption figure and rewrite the takeaway matrix around your sector opportunities.
+- A university research group: set LEAD_ANALYST to your principal investigator, adjust REPORT_TITLE for your study and use the methodology slide for your sample and model notes.
+- A strategy consultancy: relabel the regional adoption bars for your client markets and edit the speaker notes drawer with talking points for each slide.
 
 ## FAQ
 
 ### What slides are included in the Market Research Insights Deck template?
-The Market Research Insights Deck template is a 12-slide browser presentation. It opens with a bold cover and single-number hero stat plates, then moves into interactive multi-series SVG line and bar charts with segment toggles and hover tooltips. Later slides cover regional adoption bars, five megatrend cards, an executive takeaway matrix, and a methodology slide documenting sample sizes and illustrative model notes.
+The Market Research Insights Deck template has 12 slides: a bold cover, single-number hero stat plates, interactive multi-series SVG line and bar charts with hover tooltips and segment toggles, regional adoption bars across clean-mobility markets, five megatrend editorial cards, an executive takeaway matrix, and a methodology slide covering sample sizes and illustrative model notes. Every slide is built in the browser presentation, not exported files.
 
-### How do I change the institute name, report title and headline statistic in the deck?
-Set BRAND, REPORT_TITLE, HERO_STAT, SAMPLE_SCOPE and LEAD_ANALYST in the central data file. The Market Research Insights Deck template reads all research datasets, regional series, megatrends, methodology facts and speaker notes from that one file, so changing the institute name, report edition and headline figure updates the cover, stat plates and methodology slide together.
+### How do I publish my own market report with the Market Research Insights Deck?
+Set BRAND, REPORT_TITLE, HERO_STAT, SAMPLE_SCOPE and LEAD_ANALYST in the central research data file, then rewrite the headlines, chart series, megatrend cards and methodology copy to match your findings. The Market Research Insights Deck template keeps datasets, regional adoption series, speaker notes and methodology facts in one place, so the slides update together when you publish your next annual report.
 
-### Can I export the Market Research Insights Deck as a PDF?
-Yes. The Market Research Insights Deck template includes a landscape print stylesheet that hides the toolbar controls and prints all 12 slides one per page, so you can export a clean PDF for distribution. Use the browser print dialog to save as PDF; the deck keeps its editorial serif typography and chart colors on each page.
+### Can I export the Market Research Insights Deck to PDF for distribution?
+Yes. The Market Research Insights Deck template includes a landscape print stylesheet that hides the toolbar controls and prints all 12 slides one per page, so you can export a clean PDF for distribution. Use the F key for fullscreen during a live presentation and the print route when you need a file to send to investors, policy planners or executive teams.
 
-### What keyboard shortcuts and presenter tools come with the deck?
-The Market Research Insights Deck template supports arrow keys, spacebar, Home and End for navigation, a G-key thumbnail overview grid, an N-key speaker notes drawer with a live presentation timer, and an F-key fullscreen mode. Touch swipe and click navigation work on mobile, and a bottom progress track shows where you are across the 12 slides.
+### What keyboard shortcuts and presenter tools come with the Market Research Insights Deck?
+The Market Research Insights Deck template supports arrow keys, spacebar, Home and End for navigation, touch swipe on mobile, a bottom progress track, a G-key thumbnail overview grid, an N-key speaker notes drawer with a live presentation timer, and an F-key fullscreen mode. URL hash tracking keeps each slide addressable, so you can link directly to a specific slide during a review.
 
-### Can I use the Market Research Insights Deck for a client report?
-The Market Research Insights Deck template is a Pro template, so commercial and client use requires Pro. Pro members see the brief, stack and variables publicly and get the full prompt plus the source code of the demos. You can rebrand it for a client's annual market report by editing the variables and the central data file.
+### Who is the Market Research Insights Deck template designed for?
+The Market Research Insights Deck template suits industry research institutes, policy think tanks and strategy analysts publishing annual findings for institutional investors, climate-tech founders and urban planners. Its editorial serif typography, pine and forest teal palette and transparent methodology slide are built for authoritative data journalism rather than a generic startup pitch, so the deck reads like a published report.
 
 ### How do I build a market research insights deck with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add market-research-insights-deck, replace [BRAND], [REPORT_TITLE], [HERO_STAT] and [SAMPLE_SCOPE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

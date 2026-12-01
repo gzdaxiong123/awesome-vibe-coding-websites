@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An interior design studio: set PRACTICE and CITY to your studio, rename TYPOLOGIES to residential, hospitality and workplace, and rewrite the studio story around interiors.
-- A landscape architecture practice: keep the project index but swap the drawn floor plans for site plans and set APPROACH to planting and water strategy.
-- A young two-person practice: trim the people cards to two initials, replace the awards strip with competition shortlists, and keep the twelve-project index as a growing record.
-- A developer-facing studio: keep the facts block and inquiry card, but rewrite the home hero and approach strip to lead with feasibility and delivery experience.
+- An interior design studio: set PRACTICE and CITY to your studio, swap TYPOLOGIES for residential, hospitality, workplace and retail, and replace the project photographs with your own interiors.
+- A landscape architecture practice: keep the index and facts block, change APPROACH to a phrase about planting and terrain, and redraw the SVG plans as site sections with planting labels.
+- A sole practitioner: reduce the twelve projects to the ones you have built, set PEOPLE to a single initials card, and rewrite the studio story in first person.
+- A developer-facing practice: keep the awards strip, add square meters and completion status to every facts block, and point the inquiry block at your project enquiries address.
 
 ## FAQ
 
-### How do I change the practice name, city and approach in the Architecture Firm Portfolio template?
-The Architecture Firm Portfolio template keeps every string in one content file, so you edit the PRACTICE, CITY, APPROACH and TYPOLOGIES variables there and the wordmark, page titles, footer, email address, studio story and project facts all follow. Set the practice name, city and approach phrase first, then rewrite the headlines and paragraphs to match your own practice.
+### What should an architecture firm portfolio website include?
+The Architecture Firm Portfolio template includes four pages: a home page with one hero project and a three-project tease, a project index of twelve works filterable by typology with a live count, project detail pages with large photographs, a facts block (location, area, span, status) and a floor plan drawn in SVG, and a studio page with the practice story, approach in three points, people as initials cards, an awards strip and a contact block. Potential clients see the quality bar immediately and can filter by the typology they build.
 
-### How does the filterable project index work on the Architecture Firm Portfolio template?
-The Architecture Firm Portfolio template lists twelve works and filters them by the four typologies you set in TYPOLOGIES, such as housing, cultural, education and retrofit. A live count updates as visitors narrow the list, and an empty state appears when nothing matches. To adapt the index, change the typology names and the project entries in the content file so each project carries the right tag.
+### How do I change the practice name, city and approach in this template?
+The Architecture Firm Portfolio template keeps every string, project, fact, plan label, person, award and image path in one content file. Set PRACTICE to your practice name, CITY to your city and APPROACH to one lowercase phrase naming your method, then rewrite the copy in the same file. The practice slug, email domain and localStorage keys derive from PRACTICE, so the wordmark, titles, footer and inquiry line follow automatically.
 
-### Where do the floor plans on the project pages come from?
-Each project page in the Architecture Firm Portfolio template carries a floor plan drawn in SVG with room labels, alongside a facts block for location, area, span and status. The plans are drawn per project rather than uploaded as images, so you edit the labels and shapes in the content file. If you would rather show a scanned plan, replace the drawing with an image and keep the facts block.
+### How does the filterable project index work on the Architecture Firm Portfolio?
+The Architecture Firm Portfolio project index lists twelve works and filters them by typology using the TYPOLOGIES variable, which defaults to housing, cultural, education and retrofit. A live count shows how many projects match the current filter. Each project carries a typology tag, and the filter runs in the browser with no backend. To adapt it, keep exactly four typologies and set them in title case so the filter bar and every project tag stay consistent.
 
-### How does the inquiry form work on the Architecture Firm Portfolio template?
-The inquiry block on the Architecture Firm Portfolio template is client-side only: it records the name, email, typology interest and note in the browser and shows a sent state, but nothing is submitted anywhere. To receive real inquiries, connect the form to your own email service or point visitors to the studio email address shown in the footer and contact block.
+### Can I use the Architecture Firm Portfolio template for client work?
+Commercial and client use of the Architecture Firm Portfolio template needs Pro. Pro templates show the brief, stack and variables publicly, and Pro members get the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The template is not free for a paid client site.
 
-### Can I use the Architecture Firm Portfolio template for an interior design or landscape studio?
-The Architecture Firm Portfolio template suits any architecture, interior or landscape practice because the structure is typology-driven, not building-specific. One live demo already applies it to a landscape architecture practice. Change the practice name, city and approach, rename the typologies to your own work, and rewrite the studio story, people cards and awards so every project, plan and fact reads true.
+### What are good architecture office portfolio examples to model a site on?
+The Architecture Firm Portfolio template ships with two live demos you can open: one built for a seven-person architecture practice by GLM-5.3 in ZCode, and one built for a landscape architecture practice by DeepSeek V4.1 Flash in DeepSeek Harness. Both follow the same structure: a hero project, a typology-filtered index, project pages with facts and drawn plans, and a studio page. Use them as working examples of how the prompt translates to a finished site.
 
 ### How do I build an architecture firm portfolio with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add architecture-firm-portfolio, replace [PRACTICE], [CITY], [APPROACH] and [TYPOLOGIES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

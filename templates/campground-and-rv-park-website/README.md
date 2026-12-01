@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A lakeside RV resort: set PARK_TYPE and LOCATION to your shoreline, swap the tent and cabin records for full-hookup pads, and redraw the SVG map around the water.
-- A small cabin rental park: keep the cabin stays, replace the trail section with local walks, and point the reservation request at your own booking inbox.
-- A family-run woodland campground: set BRAND and TAGLINE to your park, keep the campfire and trail photography, and rewrite the park rules for your quiet hours.
-- A campground group with several parks: duplicate the content file per property, adjust each SVG site map, and use CONTACT_EMAIL to route requests to the right host.
+- A lakeside RV resort: set PARK_TYPE to lakeside RV resort, rewrite the twelve site records as full-hookup pads and swap the trail section for a dock and boat launch guide.
+- A family tent campground: keep the Tent filter as the default, rewrite the cabin records as group tent sites and point CONTACT_EMAIL at your camp host inbox.
+- A small cabin rental park: reduce the RV pads to one record, expand the cabin cards with sleeping counts and a wood-stove note, and adjust the blocked date ranges for your season.
+- A rural hospitality team launching a new park: set LOCATION and arrival copy to your real road directions, then rewrite the park rules and amenities to match what is finished on site.
 
 ## FAQ
 
-### How does the campground site map and date availability actually work?
-The Campground and RV Park Website template draws an original inline SVG park diagram rather than loading map tiles or a mapping service. Twelve sites each carry capacity, features, a sample nightly rate and blocked date ranges. Visitors enter arrival and departure dates, filter by accommodation type and features, pick a site on the map or the accessible list, and see an estimated stay total before preparing a request.
+### How does the availability search work on the Campground and RV Park Website template?
+The Campground and RV Park Website template includes a quick-availability panel with native Arrival and Departure date inputs, a Guests select from 1–6, and accommodation filters for All sites, Tent, RV, and Cabin. Submitting the form filters the twelve sample sites on the map and in the accessible list, then scrolls to the map heading and moves keyboard focus there. Availability is sample data only: no site is held and no payment is collected.
 
-### Does the reservation form send bookings or take payment?
-No. The Campground and RV Park Website template builds a reservation request entirely on the visitor's device. The finished request can be copied or downloaded, but nothing is transmitted, no site is held and no payment is collected. Park owners who want live bookings would connect the request to their own booking system or inbox after adapting the template.
+### Is the campground map on this template a real map service?
+The Campground and RV Park Website template draws its park diagram as an original inline SVG with a fixed viewBox, not a mapping service. Every site shape, label and clearing is defined in the content file, so you can move a pad, rename a loop or add a creek without touching the layout. No map tiles, geocoding or real geographic claims are involved, and the same sites appear in an accessible list beside the diagram.
 
-### What can I change with the BRAND, PARK_TYPE and LOCATION variables?
-Setting BRAND, PARK_TYPE, LOCATION, TAGLINE, AUDIENCE and CONTACT_EMAIL rewrites the wordmark, eyebrow, hero headline, introduction, footer and contact copy across the page. The Campground and RV Park Website template keeps all accommodation records, amenities, trails, rules and prices in one content file, so you change the park's details there without touching the layout.
+### What should I change first when adapting the Campground and RV Park Website template?
+Start with the six variables: BRAND, TAGLINE, AUDIENCE, LOCATION, PARK_TYPE and CONTACT_EMAIL. Then open the content file and replace the twelve site records, their capacity, features, sample nightly rates and blocked date ranges, plus the amenities, trails, rules and arrival copy. The layout, colors, type and motion stay as designed, so the fastest path is to rewrite the words for your park and keep the structure.
 
-### Which kinds of parks and stays does the Campground and RV Park Website template suit?
-The Campground and RV Park Website template fits independent campground owners, RV resorts, cabin operators and small rural hospitality teams. Its stay section compares tent sites, RV pads and cabins, and the page also covers amenities, nearby trails, arrival guidance and park rules, so it works for a woodland campground, a lakeside RV resort or a small cabin park.
+### What does a visitor actually get at the end of a reservation request?
+The Campground and RV Park Website template ends with a reservation request the visitor prepares on their own device. They pick dates and a site, review an estimated stay total, then copy or download the finished request. Nothing is transmitted to a server, no site is held and no payment is collected. You would connect the request to your own booking process, mailing list or phone line after the visitor sends it.
 
-### Is the Campground and RV Park Website template free to use?
-The Campground and RV Park Website template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also unlocks the full prompt and the demo source code. The brief, stack and variables are shown publicly on the template page.
+### How do I get the campground website files and run them locally?
+Run npx vibefather add campground-and-rv-park-website to pull the template into your project, or take the prompt from the page and hand it to an AI coding agent such as Claude Code, Codex or Cursor. The Campground and RV Park Website template builds to static files in dist/ with no backend, so you can host it anywhere that serves static files. Source code of the demos comes with Pro.
 
 ### How do I build a campground and RV park website with AI?
 Copy the prompt from this page or run npx vibefather add campground-and-rv-park-website, replace [BRAND], [PARK_TYPE], [LOCATION] and [TAGLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

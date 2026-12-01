@@ -81,27 +81,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A small-batch furniture studio: set BRAND and PRODUCT to your piece, make PRODUCT_KIND a material-led description, and rewrite the four story chapters around joinery, finish and grain.
-- A crowdfunding hardware campaign: keep the preorder panel and editions, set SHIP_WINDOW to your batch date, and replace the press quotes and spec rows with your own prototype numbers.
-- A design studio pitching a product concept to a client: change BRAND to the client, swap PRODUCT_KIND for the concept, and use the room photo and hotspots to show the object in context.
-- A specialty coffee roaster launching a brewing device: set PRODUCT to the device, rewrite the sound chapter as a brew chapter, and swap the spec sheet for dimensions, capacity and materials.
+- A crowdfunding hardware campaign: set BRAND and PRODUCT to your device, PRICE to your base pledge, and point the preorder panel's deposit at your campaign's reservation flow.
+- A design studio pitching a product concept: keep the invented press quotes and spec sheet, swap PRODUCT_KIND and the six photos, and present the page as a concept deck.
+- A small-batch audio brand: set SHIP_WINDOW to your first production run, rewrite the sound chapter for your driver, and adjust the three editions to your finishes.
+- A furniture or lighting maker: change PRODUCT_KIND to your object, replace the room photo hotspots with your own interior shots, and rewrite the materials grid around your wood or glass.
 
 ## FAQ
 
-### How do I use the Liquid Glass Product Page template to sell my own product?
-The Liquid Glass Product Page template is a single-page preorder site. Set BRAND to your studio name, PRODUCT to your product, PRODUCT_KIND to what the object is, PRICE to your starting price and SHIP_WINDOW to your delivery phrase, then replace the six product photos and rewrite the copy in the content file. The layout, glass surfaces, type and motion stay as written.
+### What is the Liquid Glass Product Page template and what does it include?
+The Liquid Glass Product Page template is a single-page preorder site for a physical product, built as a warm off-white stage where every panel, chip and pricing card is liquid glass with a thin iridescent rim. It includes a counting loader, a full-bleed hero with a pointer-following lens, a four-chapter pinned story, a materials grid, tappable room hotspots, a twelve-row spec sheet with a self-drawing line illustration, three editions, a preorder panel with live totals and an FAQ. All copy lives in one content file.
 
-### What sections does the Liquid Glass Product Page template include?
-The Liquid Glass Product Page template runs from a counting loader into a full-bleed hero with a pointer-following lens, a pinned four-chapter story, a materials grid, a room photo with tappable glass hotspots, a twelve-row spec sheet beside a self-drawing line drawing, three editions, a preorder panel with live totals, an FAQ and a footer. Every section is reached by hash anchors on the one page.
+### How do I change the product, brand and price in the Liquid Glass Product Page?
+Set BRAND to your studio name, PRODUCT to the product name, PRODUCT_KIND to what the object is, PRICE to the base edition price and SHIP_WINDOW to your shipping phrase. These five variables drive the wordmark, hero eyebrow, story chapters, spec sheet, edition names, preorder totals and FAQ answers, so rewrite every headline, paragraph and image alt text for your values. Then replace the six product photos with your own. Layout, glass recipe, type and motion stay as written.
 
-### Can I change the glass speaker to a different product, like a cold brew tower?
-Yes. One of the live demos of the Liquid Glass Product Page template sells a cold brew tower instead of the default glass room speaker, which shows how far the copy can move. Change PRODUCT and PRODUCT_KIND, then rewrite the four story chapters, specs, edition names and FAQ answers for your object. Pick something with a visible material story, since the glass panels sit over product photography.
+### Can I use the Liquid Glass Product Page for a client project or a paid product launch?
+Commercial and client use of the Liquid Glass Product Page template needs Pro. The template is a Pro template: the brief, stack and variables are public, the full prompt is available to Pro members, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Every site is in English.
 
-### Do I need Pro to use the Liquid Glass Product Page template for a client project?
-Yes. The Liquid Glass Product Page template is a Pro template, so commercial and client work needs Pro. Pro also shows the full prompt and includes the source code of the demos, while free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The brief, stack and variables are visible publicly either way.
+### How does the glass effect work and what happens in browsers that don't support it?
+The Liquid Glass Product Page builds its surfaces from a shared glass recipe: blurred, slightly refracting panels with a bright rim whose brightest point turns toward your cursor. In Chromium browsers the edges refract through an SVG displacement map generated for each panel's exact size. Other browsers get a clean frosted version of the same surface, so the page still reads as glass everywhere. Reduced-motion settings are handled in the styles.
 
-### What should I change first in the Liquid Glass Product Page template?
-Start with the five variables in the content file: BRAND, PRODUCT, PRODUCT_KIND, PRICE and SHIP_WINDOW. PRICE drives the base edition, and the other two editions and the preorder totals are written relative to it, so recalculate them when it changes. Then swap the six product photos and check that the spec sheet and FAQ still match your product.
+### What should I change first when adapting the Liquid Glass Product Page to my own hardware?
+Start with the five variables: BRAND, PRODUCT, PRODUCT_KIND, PRICE and SHIP_WINDOW. Then swap the six product photos for your own and rewrite the story chapters, materials grid, room hotspots, spec rows and FAQ answers so they describe your object and its material story. The preorder panel uses a refundable deposit and live totals, so check that the edition prices and totals match your PRICE before publishing. Keep the tone quiet and precise.
 
 ### How do I build a liquid glass product page with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add liquid-glass-product-page, replace [BRAND], [PRODUCT], [PRODUCT_KIND] and [PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A freelancer tracking irregular income: set USER_NAME to your name, keep the Expense and Income toggle for client payments, and rename the savings card to a tax set-aside.
-- A couple sharing household costs: set MONTHLY_BUDGET to your combined cap, relabel the category chips to rent, food, utilities and transport, and export the CSV monthly.
-- A student on a tight allowance: lower MONTHLY_BUDGET, swap SAVINGS_GOAL for a term trip, and use the budget sliders to cap dining and leisure spending.
-- A small studio owner: set BRAND to the studio name, use the recurring bills list for software subscriptions, and export the ledger for bookkeeping each month.
+- A freelancer tracking studio cashflow: set BRAND to your studio name, USER_NAME to yours, and swap the seeded salary income for client invoice payments and software subscriptions.
+- A couple managing a shared household budget: set MONTHLY_BUDGET to your combined cap, rename SAVINGS_GOAL to your next trip, and relabel the category chips to rent, groceries and childcare.
+- A student on a tight allowance: lower MONTHLY_BUDGET, set CURRENCY_SYMBOL to your local symbol, and replace the recurring bills with phone plan, transit pass and streaming subscriptions.
+- A small business owner watching expenses: keep the CSV export, rename categories to supplies, travel and software, and use the budget sliders as monthly department limits.
 
 ## FAQ
 
-### How do I change the budget, currency and name in the Personal Expense Tracker App?
-The Personal Expense Tracker App template has five variables you set before generating: BRAND for the app name, USER_NAME for the profile greeting, MONTHLY_BUDGET for the spending cap, CURRENCY_SYMBOL for every amount shown, and SAVINGS_GOAL for the highlighted savings card. Change them in the prompt, then rewrite the default headlines and labels so the copy matches your values instead of the sample ones.
+### Is there a free personal expense tracker app template I can build with AI?
+The Personal Expense Tracker App template on VibeFather is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build your own tracker with an AI coding agent at no cost. Commercial or client work needs a VibeFather Pro license, which also includes the demo source code.
 
-### Does the Personal Expense Tracker App actually save my data between visits?
-Yes. Every transaction, category budget limit, bill paid flag and dark mode choice is written to localStorage in the browser, so the ledger survives a refresh or a closed tab on the same device. Nothing goes to a server. Settings includes a Restore Sample Data button that returns the app to the seeded fictional transactions and bills.
+### How do I change the currency and monthly budget in the Personal Expense Tracker App?
+Set the CURRENCY_SYMBOL variable to your symbol and MONTHLY_BUDGET to your spending cap before running the prompt. The app uses CURRENCY_SYMBOL as the prefix on every amount and compares spending against MONTHLY_BUDGET in the summary ring and the overall budget bar. You can also set BRAND, USER_NAME and SAVINGS_GOAL in the same variable block.
 
-### Can I export my expenses to a spreadsheet from the Personal Expense Tracker App?
-The Personal Expense Tracker App template includes a CSV Export button in Settings that downloads your full ledger as a CSV file directly in the browser. You can open that file in a spreadsheet to review spending, hand it to an accountant, or archive a month before resetting the sample data.
+### Can the Personal Expense Tracker App export my transactions to a spreadsheet?
+Yes. The Settings view has a CSV Export button that downloads the full ledger as a CSV file directly in the browser. The Personal Expense Tracker App stores transactions in localStorage, so the export reflects whatever you have logged, edited or deleted, and a Restore Sample Data button brings back the seeded fictional transactions.
 
-### Is there a free personal expense tracker template I can build with AI?
-The Personal Expense Tracker App template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs a VibeFather Pro license, which also gives you the full prompt and the demo source code. The page lists the live demos built with Gemini 4 Neon in Antigravity and GLM-5.4 in ZCode.
+### How do I add a new expense category or recurring bill to the Personal Expense Tracker App?
+The Personal Expense Tracker App seeds six categories (Dining, Groceries, Transit, Housing, Leisure, Health) and four recurring bills in its seed data file, and the prompt keeps all seeded content in one place. To add your own, edit that seed data and the category chips so the new category appears in the add sheet, the donut chart and the budgets view.
 
-### What should I change first after building the Personal Expense Tracker App?
-Start with the seeded data: replace the fictional transactions, recurring bills and category limits in the seed data file with your own, and set the five variables so the brand name, user name, monthly budget, currency symbol and savings goal read correctly. Then adjust the six category chips if your spending categories differ, and check the bottom tab bar and add-expense sheet on a real phone.
+### What should I change first in the Personal Expense Tracker App template?
+Start with the five variables: BRAND for the app name, USER_NAME for the greeting, CURRENCY_SYMBOL for amounts, MONTHLY_BUDGET for the cap and SAVINGS_GOAL for the savings card. Then replace the seeded fictional transactions and recurring bills with your own or your client's real categories, since every chart, ring and budget bar reads from that seed data.
 
 ### How do I build a personal expense tracker app with AI?
 Copy the prompt from this page or run npx vibefather add personal-expense-tracker-app, replace [BRAND], [USER_NAME], [MONTHLY_BUDGET] and [CURRENCY_SYMBOL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- For a workflow automation vendor: set BRAND and PRODUCT_CATEGORY, then relabel the five architecture nodes to your own pipeline stages and keep the latency and security details accurate.
-- For a cloud security consultancy: swap the ROI inputs for incident response hours and breach exposure, and rewrite the three pricing tiers around assessment, rollout and managed retainer.
-- For a solutions engineer at an ERP integrator: change PROSPECT and the four bottleneck cards to the client's real scoping findings, and update the cost bar chart totals to match.
-- For a founder pitching a mid-market buyer: shorten the deck by editing slide copy in the content file, set ACV_RANGE to your contract value and point CONTACT_EMAIL at your own inbox.
+- A workflow automation vendor: set BRAND and PRODUCT_CATEGORY to your platform, then rewrite the five architecture nodes with your own integration protocols and security controls.
+- An enterprise account executive at a cloud security firm: swap the bottleneck cards for your prospect's audit findings and adjust the ROI sliders to their security operations headcount.
+- A solutions engineer preparing a champion self-review: replace the case metrics slide with anonymized outcomes from your own deployments and link CONTACT_EMAIL to your calendar.
+- A procurement-facing founder: keep the three-tier pricing and SLA comparison, set ACV_RANGE to your deal size, and rewrite the mutual action plan with your signature milestones.
 
 ## FAQ
 
-### How do I change the prospect name and deal numbers in the B2B Sales Proposal Slide Deck?
-The B2B Sales Proposal Slide Deck keeps every slide, metric, architecture node, pricing tier and speaker note in one central content file. Swap BRAND, PROSPECT, PRODUCT_CATEGORY, ACV_RANGE and CONTACT_EMAIL there and the cover dossier, pricing slide and closing slide update together. Rewrite the headlines and pain-point figures for your own opportunity so the numbers match the scoping notes.
+### How do I customize the B2B Sales Proposal Slide Deck for a specific prospect?
+Swap five variables in the central deck content: BRAND, PROSPECT, PRODUCT_CATEGORY, ACV_RANGE and CONTACT_EMAIL. The cover headline, executive dossier card, pricing slide and closing contact all pull from those values. Then rewrite the bottleneck cards, architecture nodes, ROI inputs and case metrics to match what you learned in discovery, keeping the same length and tone. All copy lives in one content file, so the whole deck updates without touching layout.
 
-### How does the live ROI and payback calculator work in this sales deck?
-The B2B Sales Proposal Slide Deck includes a live ROI slide where champions move sliders for team size and blended hourly rate. The readouts update in real time to show annual hours saved, net first-year return and payback months, with smooth number transitions. Because it is a browser deck with no backend, prospects can test assumptions themselves during a review instead of asking you to rebuild a spreadsheet.
+### Is there a free interactive sales proposal template I can build with AI?
+Yes. The B2B Sales Proposal Slide Deck is a free template on VibeFather: its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client use needs Pro. You can add it to a project with npx vibefather add b2b-sales-proposal-slide-deck, or paste the published prompt into an AI coding agent and let it build the deck.
 
-### Can prospects export the B2B sales proposal deck to PDF?
-Yes. The B2B Sales Proposal Slide Deck has a Print PDF button and a landscape print stylesheet that renders one slide per page in a 16:9 container, hiding the navigation bar and presenter drawers. That gives procurement and legal a clean file to circulate after the meeting while the live deck stays the interactive version you present from.
+### What does the interactive ROI calculator in this proposal deck actually calculate?
+The ROI slide gives your champion sliders for team size and blended hourly rate. As they move them, the deck updates annual hours saved, net first-year return and payback months in real time, with smooth number transitions on the readouts. It is a browser-side calculation built into the slide, so no backend or external API is involved. Edit the starting assumptions in the deck content to match your own deal economics.
 
-### What presenter controls does the B2B Sales Proposal Slide Deck include?
-The B2B Sales Proposal Slide Deck supports arrow keys, spacebar, swipe and click navigation, a 12-segment progress bar, G for a thumbnail overview grid, N for a speaker notes drawer with a live elapsed timer, and F for fullscreen. The current slide is kept in the URL hash, so you can reload or share a link that opens on a specific slide.
+### Can I present this deck live and print it as a PDF for procurement?
+The B2B Sales Proposal Slide Deck includes presenter tooling: arrow keys, spacebar, swipe and click navigation, a slide progress bar, a G-key thumbnail overview grid, an N-key notes drawer with an elapsed timer, and F-key fullscreen. A landscape print stylesheet renders one slide per page, so the Print PDF button in the top bar gives procurement a clean 16:9 handout. Notes and navigation chrome are hidden in print.
 
-### Is the B2B Sales Proposal Slide Deck template free to use?
-The B2B Sales Proposal Slide Deck is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, client work and the demo source code require Pro. The page shows the brief, stack and variables publicly, and Pro members get the full prompt.
+### What should I change first in the B2B Sales Proposal Slide Deck before sending it to a buyer?
+Start with the five variables, then the executive dossier on slide one: target scope, proposed investment and projected year-one net value set the frame for everything after. Next replace the four bottleneck cards and the cost-breakdown chart with figures from your own scoping, and adjust the ROI slider defaults. Finally, update the 90-day timeline, pricing tiers and mutual action plan so the closing slides match your real commercial terms.
 
 ### How do I build a B2B sales proposal slide deck with AI?
 Copy the prompt from this page or run npx vibefather add b2b-sales-proposal-slide-deck, replace [BRAND], [PROSPECT], [PRODUCT_CATEGORY] and [ACV_RANGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

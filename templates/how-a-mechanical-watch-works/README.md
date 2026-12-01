@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A design school lecturer: set BRAND to your course name, keep the 8 chapters, and rewrite the gear ratio table as a homework exercise on tooth counts.
-- A watchmaking workshop: set CALIBER_NAME to a movement you service, then use the Keyless Works chapter to teach winding versus hand-setting before students touch a real crown.
-- A science museum kiosk: set BRAND to the exhibit title, keep the Cutaway Section and Exploded View controls, and let visitors wind the Caliber V-08 movement on a touchscreen.
-- An engineering student portfolio: set BRAND to your name, keep the verifiable tooth-count table, and link the finale chapter to a write-up of your own mechanism project.
+- A university engineering course: set BRAND to your department, rename CALIBER_NAME to your teaching movement, and use the escapement chapter as a lab walkthrough.
+- A watchmaking school: keep the gear-ratio table, swap the archival prose for your own curriculum notes, and point students to the exploded view for assembly practice.
+- A museum horology exhibit: set BRAND to the gallery name, use the cutaway section on the balance wheel chapter, and link the finale to your collection page.
+- A science communicator's newsletter: keep the paper palette, replace the caliber specs with your own topic labels, and embed the windable movement as a standalone demo.
 
 ## FAQ
 
-### What can readers actually do with the 3D watch figures on this page?
-The How a Mechanical Watch Works template gives every one of its 8 horology figures the same set of controls: drag to orbit 360 degrees, scrub time and phase, slow motion down to 0.1x, slide an Exploded View from 0 to 100 percent, and toggle a Cutaway Section. Readers can also switch the crown between Wind and Set Hands and click Wind Mainspring to recharge the live power reserve meter.
+### What do the 3D watch figures in this explainer actually let me do?
+The How a Mechanical Watch Works template gives every one of its eight horology chapters a live procedural model you can drag to orbit 360 degrees, scrub through time, slow down to 0.1x, slide into a vertical exploded view, and slice with a cutaway section toggle. The finale movement can be wound with the crown to recharge the power reserve meter.
 
-### How do I change the caliber name, beat rate and power reserve to my own values?
-The How a Mechanical Watch Works template exposes four variables: BRAND for the publication title, CALIBER_NAME for the movement designation, FREQUENCY_LABEL for the beat rate in the telemetry, and POWER_RESERVE for the mainspring specification. Set them in the prompt or content file, then rewrite every headline, paragraph and label that mentions the default Caliber V-08, 28,800 vph and 48-Hour Reserve so the copy matches your invented movement.
+### How do I change the watch brand name and caliber details in this template?
+The How a Mechanical Watch Works template exposes four variables: BRAND for the publication title, CALIBER_NAME for the fictional movement, FREQUENCY_LABEL for the beat rate shown in telemetry, and POWER_RESERVE for the mainspring specification. Set them in the prompt before generating, then rewrite the chapter headlines and prose to match your own values.
 
-### Is this mechanical watch explainer free to use, and can I put it on a client site?
-The How a Mechanical Watch Works template is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client work needs a VibeFather Pro license, which also gives you the source code of the demos. You can run it with npx vibefather add how-a-mechanical-watch-works and host the static build wherever you like.
+### Is the How a Mechanical Watch Works template free to use?
+The How a Mechanical Watch Works template is a free template. Its prompt and the DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work, including the demo source code, needs a VibeFather Pro license.
 
-### Do the gears and springs use downloaded 3D model files?
-No. The How a Mechanical Watch Works template builds all 8 horology assemblies procedurally with Three.js inside one shared renderer, including the toothed brass wheels, coiled mainspring, breathing hairspring, ruby pallet stones, blued screws, date ring and automatic rotor. There are no external model files to load or license, and the single renderer transitions between figures instead of mounting separate WebGL contexts.
+### Can I add my own chapters or change the gear ratio table?
+Yes. The How a Mechanical Watch Works template keeps all eight chapters, the gear-ratio breakdown table and the brand copy in one content file, so you can rewrite the prose, adjust the tooth counts shown, or add a chapter without touching the 3D scene components. The default table lists Barrel 72T, Center 64T/12L, Third 60T/8L, Fourth 60T/8L and Escape 15T/7L.
 
-### Can I turn this into a lesson or museum exhibit about clockmaking instead of a watch?
-Yes. The How a Mechanical Watch Works template is an editorial explainer with 8 chapters and synced 3D figures, so an educator can keep the structure and rewrite the chapters in the content file for pendulum clocks, marine chronometers or a specific classroom syllabus. Change BRAND and CALIBER_NAME, replace the gear ratio table with your own tooth counts, and adjust the callout numbers to match the mechanism you teach.
+### How do I run the How a Mechanical Watch Works template locally?
+Run npx vibefather add how-a-mechanical-watch-works to pull the template into your project, then install dependencies and start the Vite dev server. The build produces static files in dist with no backend or external APIs, so you can host the finished explainer on any static host. The stack is Vite, React, TypeScript, Tailwind CSS and Three.js.
 
 ### How do I build a how a mechanical watch works with AI?
 Copy the prompt from this page or run npx vibefather add how-a-mechanical-watch-works, replace [BRAND], [CALIBER_NAME], [FREQUENCY_LABEL] and [POWER_RESERVE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

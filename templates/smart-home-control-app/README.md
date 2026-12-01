@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A smart-lighting brand: set BRAND to your product line and HOME_NAME to a showroom, then relabel the four rooms to match your fixture zones and keep the brightness and color-temperature sliders.
-- An IoT design studio: use the Smart Home Control App as a client prototype, rename the Scenes to real routines and replace the hourly Energy data with your device telemetry.
-- A property manager for serviced apartments: set HOME_NAME to each unit, swap the resident greeting and use the lock and blinds toggles to demo guest access control.
-- A home-automation installer: change the rooms to the rooms you fit most and set DEFAULT_TEMP and AIR_QUALITY to your typical readings so the dashboard feels like the customer's home.
+- A boutique hotel group: set the brand and residence name per suite, rename the four rooms to your suite types and relabel the scenes as guest presets.
+- An IoT hardware startup: keep the thermostat dial and light sliders, swap the energy chart labels for your own device metrics and use the app as a product demo.
+- A smart-home installer: set the residence name to each client property, adjust the default temperature and air quality badge per install, and walk clients through scenes.
+- An interior design studio: rebrand with your studio name, rename rooms to project spaces and use the lighting sliders to present warm and cool schemes to clients.
 
 ## FAQ
 
-### How do I change the home name, resident greeting and thermostat default in the Smart Home Control App?
-The Smart Home Control App template keeps its editable values in one content file: set BRAND to your connected-home app name, HOME_NAME to the residence shown in the header and climate card, RESIDENT_NAME to the greeting name, DEFAULT_TEMP to the starting thermostat setpoint and AIR_QUALITY to your indoor air badge. If your values differ from the defaults, rewrite the surrounding copy to match.
+### What can I actually control in the Smart Home Control App template?
+The Smart Home Control App template controls lights, climate, smart locks and motorized blinds across four rooms: Living Room, Bedroom, Kitchen and Studio. Light sliders adjust brightness and color temperature with live warm-amber to cool-cyan glow on each card, the circular thermostat dial steps through Eco, Heat and Cool modes, and one-tap Scenes cascade changes across every device at once.
 
-### How do the lighting sliders and thermostat dial work in the Smart Home Control App?
-The Smart Home Control App template gives each room card brightness and color-temperature sliders that shift a live glow from warm amber to cool cyan as you drag. The circular SVG thermostat dial can be dragged or stepped through Eco, Heat and Cool modes with arc feedback, and every light, lock, blind and climate change is saved in localStorage so the state survives a reload.
+### How do I change the home name, resident greeting and thermostat default?
+Edit the content file that holds the template copy: set the brand name, residence name, resident greeting, default thermostat setpoint and air quality badge to your own values, then rewrite the headlines and labels to match. The Smart Home Control App template keeps all copy in one content file so you can swap it without touching the layout or components.
 
-### Can I use the Smart Home Control App template for a client project or a real product prototype?
-The Smart Home Control App template is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the demo source code, while free visitors can read the brief, stack and variables. The demo is a front-end prototype with no backend or external APIs, so connect your own device data before shipping it to a client.
+### Does the Smart Home Control App save my device settings after a refresh?
+Yes. Every light, lock, blind and scene change in the Smart Home Control App template persists in localStorage, so toggles and slider positions survive a page refresh. The template has no backend and no external APIs, which means the saved state lives in that browser only and is not shared between devices or visitors.
 
-### What do the Scenes and Energy views include in the Smart Home Control App?
-The Smart Home Control App template ships with four one-tap Scenes named Morning, Focus, Cinema and Sleep, each cascading coordinated changes across lights, smart locks, motorized blinds and climate at once. The Energy view pairs an interactive SVG area chart of hourly kilowatt draw with a per-room load breakdown, so the dashboard reads like a working home rather than a static mockup.
+### Can I use the Smart Home Control App template for a client project?
+The Smart Home Control App template is a Pro template, so commercial and client work needs Pro. Pro members see the full prompt and get the demo source code. The published brief, stack and variables are visible to everyone, and every DESIGN.md is free for personal, non-commercial use under CC BY-NC 4.0.
 
-### How do I build a smart home control app with AI using this prompt?
-Run the Smart Home Control App prompt in an AI coding agent such as Claude Code, Codex, Cursor or Gemini CLI, or add the template with npx vibefather add smart-home-control-app. The prompt asks for a Vite, React, TypeScript and Tailwind build with four rooms, device state in localStorage and true breakpoint layouts, so the agent produces a working controller instead of a phone mockup.
+### Can I run the Smart Home Control App prompt in Claude Code or Cursor?
+Yes. The Smart Home Control App prompt is plain build instructions, so you can paste it into Claude Code, Codex, Cursor, Windsurf, GitHub Copilot, Gemini CLI or any other coding agent. The two live demos were built by Gemini 4 Neon in Antigravity and GLM-5.4 in ZCode, and you can compare those runs on the site.
 
 ### How do I build a smart home control app with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add smart-home-control-app, replace [BRAND], [HOME_NAME], [RESIDENT_NAME] and [DEFAULT_TEMP] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

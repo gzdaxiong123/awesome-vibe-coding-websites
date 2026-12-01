@@ -81,27 +81,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An animator's personal site: set BRAND to your reel name, OWNER_NAME to yourself and DISCIPLINE to animation, then rewrite the six Work projects around your own loops and title cards.
-- An illustrator's portfolio: keep the desktop frame, set DISCIPLINE to illustration and replace the Work previews with your own SVG drawings so the file browser shows your series and commissions.
-- A small motion studio: set BRAND to the studio name, put a shared CONTACT_EMAIL in the Contact window and use the start menu About entry for your team and the work you take on.
-- A creative developer's site: keep the canvas and easing-curve previews, set DISCIPLINE to creative development and point the Work window at interaction experiments and code-drawn pieces.
+- A freelance animator: set BRAND to your studio, DISCIPLINE to animation and swap the six projects for your reel pieces with looping title cards.
+- An illustrator: keep the Work file browser, replace the CSS, SVG and canvas loops with drawings of your own and point CONTACT_EMAIL at your inbox.
+- A creative developer: keep the start menu and taskbar, restyle the wallpaper switcher with your palette and list interactive experiments as projects.
+- A small motion studio: set OWNER_NAME to the studio, rewrite the About window for a team and use the showreel window to play all your work in turn.
 
 ## FAQ
 
-### How do I change the name, city and email on the Retro Desktop OS Portfolio?
-The Retro Desktop OS Portfolio template exposes five variables: BRAND, OWNER_NAME, DISCIPLINE, CITY and CONTACT_EMAIL. Set BRAND to your studio name, OWNER_NAME to yourself, DISCIPLINE to your practice and CITY to where you work, then rewrite the copy in the single content file so the boot log, About window, start menu banner and Contact window all match the new person. The prompt notes that if your values differ from the defaults, every headline, paragraph and label should be rewritten at the same length and tone.
+### What can visitors actually do on the Retro Desktop OS Portfolio site?
+Visitors land on a short typed boot log, then a teal-gray desktop with pixel icons and a taskbar with a live clock. They can drag windows by their title bars, click one to bring it to the front and dim the others, minimize windows to the taskbar, maximize on a double-click, and open the start menu for About, Work, Showreel, Contact, a wallpaper switcher and a shut-down item. The Work window is a file browser with six projects, each opening its own window with a looping preview drawn in CSS, SVG or canvas.
 
-### Can I replace the looping project previews with my own animations?
-Yes. Each of the six project previews in the Retro Desktop OS Portfolio is its own small component drawn in CSS, SVG or canvas, so you swap one component to change one loop. None of the previews is a video file, which keeps the build small and means every loop can be restyled in code. The showreel window plays all six in turn, so any preview you replace also appears there. Canvas previews cancel their frame loop when they stop playing or unmount.
+### Can I use the Retro Desktop OS Portfolio template for client work?
+The Retro Desktop OS Portfolio template is a Pro template, so commercial and client use requires a Pro membership. Pro members see the full prompt publicly, get the brief, stack and variables, and receive the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The demo builds were made by Claude Opus 5.5, Gemini 4 Carbon, GPT-6 Astra and GLM-5.4 in Cursor, Codex and ZCode.
 
-### What is the start menu and Scraps bin in this template?
-The Retro Desktop OS Portfolio start menu holds About, Work, Showreel, Contact, a wallpaper switcher and a shut-down item that ends on a goodbye screen. The Scraps bin is an extra desktop icon you can empty after a small confirmation dialog. Both are part of the fictional late-nineties operating system framing, so visitors can explore the site before they read it. All the labels and dialog text live in the content file and can be rewritten for your own studio.
+### How do I change the name, discipline and city on the Retro Desktop OS Portfolio?
+Set the five variables first: BRAND becomes your studio or OS name and appears as [BRAND] Shell in the boot log, start menu banner and desktop watermark; OWNER_NAME, DISCIPLINE, CITY and CONTACT_EMAIL drive the About copy, project types and contact window. Then rewrite the boot log lines, the six projects, the scraps and the dialog text in the single content file, keeping the same lengths and structure so the layout and motion stay as designed.
 
-### Who is the Retro Desktop OS Portfolio template made for?
-The Retro Desktop OS Portfolio template suits motion designers, animators, illustrators and creative developers who want a personal site people remember that still reads quickly. It is aimed at studios, agencies and art directors hiring a freelancer, who have a minute to spare and like to explore a site before they read it. The goal is to get a visitor to open at least one project window, watch a loop play and then reach your email from the Contact window or the start menu.
+### How do I replace one of the looping project previews?
+Each project preview is its own small component that takes a playing flag, so you swap one preview by replacing one component rather than editing the whole site. Canvas previews draw with requestAnimationFrame, scale for devicePixelRatio and stop the frame loop when playing is false or the component unmounts. None of the six loops is a video file, so the build stays small and you can restyle every loop in code.
 
-### How do the draggable windows behave on a phone or with reduced motion turned on?
-On phones the Retro Desktop OS Portfolio desktop becomes a stacked list of accordion windows above a fixed taskbar, and dragging is disabled below 768 pixels wide. On larger screens you drag windows by their title bars, clicking a window brings it to the front and dims the others, windows minimize to the taskbar and maximize on a double-click. Visitors who prefer reduced motion skip the typed boot log and see still frames instead of the looping previews.
+### What should I watch out for when adapting the Retro Desktop OS Portfolio?
+Keep the original look: warm bevels, cream window bodies, muted teal-gray wallpaper and one tangerine accent, with Pixelify Sans for titles, Silkscreen for tiny labels and IBM Plex Mono for body text. The template uses no real operating system's logos, palettes or icons, and the copy never imitates real OS messages, so keep your rewritten text in the same playful, deadpan tone. Visitors who prefer reduced motion skip the boot and see still frames, so check that your copy reads well without the animation.
 
 ### How do I build a retro desktop OS portfolio with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add retro-desktop-os-portfolio, replace [BRAND], [OWNER_NAME], [DISCIPLINE] and [CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

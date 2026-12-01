@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A two-crew residential installer: set COMPANY and CITY, keep the bill slider, and replace the six gallery roofs with your own installs and first-year output.
-- A commercial solar contractor: set SEGMENT to warehouses and small businesses, widen the roof select, and rewrite the financing cards for larger loan terms.
-- A solar plus battery installer: keep the calculator, then swap the how-it-works steps to cover battery sizing and rewrite the FAQ to answer backup and outage questions.
-- A regional energy cooperative: set RATE to your published rate, name the CITY service area, and use the assessment form to route members to a callback.
+- A two-crew residential installer: set COMPANY and CITY, enter your local RATE, and swap the six gallery roofs for your own recent installs with real sizes.
+- A commercial solar contractor: set SEGMENT to small businesses and warehouses, rewrite the hero and FAQ for business owners, and adjust the calculator assumptions to larger roof sizes.
+- A solar co-op or nonprofit: keep the calculator and assessment form, rewrite the financing options to explain group buying, and use the trust strip for member warranties.
+- An energy advisor or consultant: set COMPANY to your practice, replace the project gallery with case studies, and point the assessment form at your consultation booking.
 
 ## FAQ
 
-### How does the live savings calculator on the Solar Installer Website work?
-The calculator takes a monthly bill slider and a roof-size select, then computes system size, yearly savings and payback years in the browser. The sample utility rate comes from the RATE variable and every figure carries a sample-data caption with stated assumptions. Nothing is submitted anywhere, so visitors can move the slider freely before booking the free assessment.
+### How does the savings calculator on the Solar Installer Website template work?
+The calculator takes a monthly bill slider and a roof-size select, then computes system size, yearly savings and payback years from the sample utility rate you set in RATE. Every figure carries a sample-data caption with the assumptions stated, and the results count to new values as you move the slider. The math runs in the browser, so nothing is sent anywhere.
+
+### What sections and forms does the Solar Installer Website template include?
+The Solar Installer Website template is one page with a savings calculator, five how-it-works steps, three financing options compared plainly, a six-roof project gallery with sizes and first-year output, a free assessment form asking for address, bill band, roof age and contact, a trust strip of warranties and certified installers, and an FAQ covering winter, hail, moving home and payback honesty. The assessment form confirms client-side.
+
+### Is there a solar installation website template I can build with AI?
+Yes. The Solar Installer Website template on VibeFather is a free single-page template you build by giving its published prompt to an AI coding agent such as Claude Code, Codex, Cursor, Windsurf, Gemini CLI, ZCode or DeepSeek Harness. The prompt sets the stack, sections, colors and copy structure, so the agent produces a working site rather than a blank page. Two live demos were built from it, one for residential and one for commercial solar.
 
 ### How do I change the company name, city and utility rate in the Solar Installer Website template?
-The Solar Installer Website template is driven by four variables: COMPANY, CITY, RATE and SEGMENT. Set COMPANY to your installer name, CITY to where your crew installs, RATE to your sample utility rate in dollars per kWh, and SEGMENT to who you serve. All copy and image paths live in one content file, so you can swap them without touching components.
+The Solar Installer Website template exposes four variables: COMPANY, CITY, RATE and SEGMENT. Set COMPANY to your installer name, CITY to where you install, RATE to your sample utility rate between 0.10 and 0.30 dollars per kWh, and SEGMENT to who you serve, such as homeowners or small businesses and warehouses. Rewrite the copy in the single content file so every headline, step and gallery line matches your values.
 
-### What sections and pages does the Solar Installer Website template include?
-The Solar Installer Website template is a single page with a hero over rooftop photography, the savings calculator, five how-it-works steps, three financing options, a six-roof project gallery with sizes and first-year output, a free assessment form that confirms client-side, a trust strip of warranties and certified installers, and an FAQ covering winter, hail, moving home and payback honesty.
-
-### Can I adapt the Solar Installer Website template for a commercial solar company?
-Yes. The Solar Installer Website template suits any residential solar or energy company, and one of its live demos was built for a commercial installer. Set SEGMENT to small businesses and warehouses, rewrite the hero line, gallery captions and FAQ voice, and adjust the rate and roof assumptions so the calculator math still reads true for larger roofs.
-
-### What should I change first in the Solar Installer Website template?
-Start with the four variables: COMPANY, CITY, RATE and SEGMENT. Then rewrite the hero headline, the five how-it-works steps and the three financing options for your own process, and replace the six gallery projects with your real installs. Every savings figure needs your stated assumptions behind it, so keep the sample-data caption honest.
+### What should I change first to adapt the Solar Installer Website template to my solar business?
+Start with COMPANY, CITY, RATE and SEGMENT, because they drive the wordmark, hero line, footer, gallery neighborhoods and the calculator math. Then rewrite the financing options, the how-it-works steps and the FAQ answers in your own voice, and replace the six gallery roofs with your own projects. Keep the sample-data caption and stated assumptions on every savings figure so the page stays honest.
 
 ### How do I build a solar installer website with AI?
 Copy the prompt from this page or run npx vibefather add solar-installer-website, replace [COMPANY], [CITY], [RATE] and [SEGMENT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

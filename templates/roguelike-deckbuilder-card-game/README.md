@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A solo indie developer shipping a first browser card game: set BRAND and STUDIO_NAME, then rename the 60 cards and 20 relics around your own world before publishing.
-- A tabletop studio testing a physical deckbuilder digitally: keep the energy, block and intent system, and reskin the four suits to match your printed card factions.
-- A game design teacher demonstrating roguelike systems: point HERO_NAME and WORLD_NAME at a class project and use the seeded Daily Climb so every student gets the same run.
-- A streamer building a branded play space: set BRAND to your channel, keep the keyboard shortcuts for 1–5 and E, and link the run summary into your community posts.
+- An indie studio shipping a browser card game: set BRAND and STUDIO_NAME to your project, then rewrite the 60-card catalog around your own suits and relics.
+- A tabletop designer prototyping a deckbuilder: keep the energy, block and intent systems, and swap the nautical enemies for your own setting's creatures.
+- A streamer or community host running daily challenges: rename HERO_NAME and WORLD_NAME, then share the seeded Daily Climb so viewers play the same run.
+- A game design teacher demonstrating roguelike systems: use the branching map, tide-flipping bosses and run summary as a working example for students to modify.
 
 ## FAQ
 
-### What do I get when I open the Roguelike Deckbuilder Card Game template?
-The Roguelike Deckbuilder Card Game template opens directly into an active turn-based battle, not a menu. You see Keeper Mira with HP, Block, Energy and Relics facing storm-born enemies with Intent badges and live damage previews, plus five fanned hand cards. Behind that first screen sit 60 original code-illustrated cards with upgraded (+) versions, 20 relics, three acts of branching node maps, shops, rest anchorages, storm events and tide-flipping bosses.
+### What do I get in the Roguelike Deckbuilder Card Game template?
+The Roguelike Deckbuilder Card Game template is a complete browser-playable game on one page. It opens straight into a turn-based battle with energy, block, status effects, enemy intent badges and live damage previews. It includes 60 code-illustrated cards with upgraded versions, 20 relics, three acts on a branching node map, tide-flipping act bosses, a deck viewer, card rewards, a run summary and a seeded Daily Climb saved in localStorage.
 
-### How do the tide-shifting bosses and status effects work in the Roguelike Deckbuilder Card Game?
-The Roguelike Deckbuilder Card Game template gives every card one of four suits: Lamp, Tide, Hull or Storm. Act bosses flip the High and Low Tide rules mid-fight, inverting which suit gets the bonus, so a hand that was strong a turn ago may need rethinking. Damage previews account for Flare (Strength), Fogged (Weak), Soaked (Vulnerable), Burn, Ward and Block, so the number on an enemy is exact before you commit.
+### How do I change the game title, hero and world name in this deckbuilder template?
+Set the four variables: BRAND for the game title, HERO_NAME for the lighthouse keeper, WORLD_NAME for the floating island chain and STUDIO_NAME for the studio credit. The prompt asks you to rewrite every headline, paragraph, label and image for your values while keeping the layout, colors, type and motion. Keep the copy in one content file so you can swap it later without touching components.
 
-### Can I change the game title, hero and world in the Roguelike Deckbuilder Card Game template?
-Yes. The Roguelike Deckbuilder Card Game template is driven by four variables: BRAND for the game title, HERO_NAME for the playable lighthouse keeper, WORLD_NAME for the floating island chain and STUDIO_NAME for the studio imprint. Set them to your own names and the prompt asks the AI agent to rewrite every headline, paragraph, label and image reference to match, keeping the same layout, colors, type and motion.
+### Can I use the Roguelike Deckbuilder Card Game template for a commercial game?
+Commercial and client use of the Roguelike Deckbuilder Card Game template needs Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
-### Where is my run saved in the Roguelike Deckbuilder Card Game template, and is there a daily run?
-The Roguelike Deckbuilder Card Game template persists your run in the browser's localStorage, so closing the tab and returning keeps your act, deck, relics and map position. It also includes a seeded Daily Climb, which generates the same map and card rewards for a given seed so two players can compare runs. There is no backend, server code or external API in the build.
+### How do I add my own cards and relics to the AI-built deckbuilder?
+The Roguelike Deckbuilder Card Game template keeps its catalog of 60 cards and 20 relics in one game catalog file, each card with base and upgraded stats, a suit (Lamp, Tide, Hull or Storm), rarity, cost and an SVG emblem. To add your own, write new entries in the same shape and draw matching emblems in the nautical art component. The combat engine reads the catalog, so new cards work in battles, rewards and the deck viewer.
 
-### Can I use the Roguelike Deckbuilder Card Game template for a commercial game or client project?
-Commercial and client use of the Roguelike Deckbuilder Card Game template requires Pro, and Pro is also what unlocks the full prompt and the source code of the demos. The published brief, stack and variables are visible to everyone, and every DESIGN.md is free for personal, non-commercial use under CC BY-NC 4.0. The demos were built by Gemini 4 Neon in Antigravity and GPT-6.2 Sol in Codex.
+### How does the seeded Daily Climb and run saving work in this card game template?
+The Roguelike Deckbuilder Card Game template uses a deterministic seeded random generator to build the map, rewards and encounters, so the Daily Climb gives every player the same run for that seed. The full run state is saved in localStorage, which means a player can close the tab and pick the run back up later. No backend or external API is involved; the build outputs static files.
 
 ### How do I build a roguelike deckbuilder card game with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add roguelike-deckbuilder-card-game, replace [BRAND], [HERO_NAME], [WORLD_NAME] and [STUDIO_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

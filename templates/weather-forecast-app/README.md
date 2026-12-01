@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A travel planning site: set BRAND to your agency, make DEFAULT_CITY your most-booked destination, and use the 10-day bars to show typical conditions for each trip.
-- A commuter utility for one city: set DEFAULT_CITY to your city, keep the 24-hour strip and AQI gauge, and swap the radar legend labels for your local districts.
-- A school science project: keep the seven preview sky scenes and wind compass, rename BRAND to the class name, and let students compare conditions across the six seeded cities.
-- A developer starter kit: keep the weatherAdapter.ts interface, replace the seeded cities with your own API responses, and use the radar timeline as a pattern for any animated data map.
+- A regional tourism board: set BRAND to your destination, seed DEFAULT_CITY with local towns, and replace the radar map with your coastline and mountain areas.
+- A sailing or outdoor club: keep the wind compass and UV gauge, set DEFAULT_CITY to your harbor, and trim the 10-day list to the days members sail.
+- A university weather lab: use the weatherAdapter.ts file to plug in your own station feed and keep the seven Canvas scenes as a teaching visual.
+- A travel app starter: set BRAND and TAGLINE for your product, seed the six cities with your destinations, and link saved cities to your booking flow.
 
 ## FAQ
 
-### Is the Weather Forecast App template free to use?
-The Weather Forecast App template is free for personal, non-commercial use, including its prompt and DESIGN.md under CC BY-NC 4.0. Commercial use, client work and the demo source code require Pro. The page shows the brief, stack and variables publicly, and the full prompt is available to Pro members.
+### Is the Weather Forecast App template free?
+The Weather Forecast App template is free to use for personal, non-commercial projects. Its prompt and DESIGN.md are published under CC BY-NC 4.0, so you can build and learn with it at no cost. Commercial or client work, and access to the full prompt plus demo source code, requires a Pro membership on VibeFather.
 
 ### How do I connect the Weather Forecast App to a real weather API?
-All six seeded cities, the 24-hour series, 10-day forecasts and radar storm cells sit behind one weatherAdapter.ts file with a clean WeatherAdapter interface. Replace the seeded data inside that adapter with calls to your chosen weather service, keeping the same shape, and every card, bar and dial updates without touching the interface components.
+The Weather Forecast App template keeps all six seeded cities, 24-hour series, 10-day forecasts and radar tracks in one weatherAdapter.ts file behind a clean WeatherAdapter interface. To use live data, replace the seeded calls in that file with requests to your chosen weather API and keep the same shape. The rest of the interface, including the Canvas sky scenes and gauges, reads from the adapter and needs no changes.
 
-### What does the animated sky scene in the Weather Forecast App actually show?
-The Weather Forecast App draws a full-viewport HTML5 Canvas sky that changes palette and particle motion across seven conditions: Sunny, Cloudy, Rain, Snow, Fog, Thunderstorm, and Clear Night with Stars. Expect drifting clouds, slanted rain, snowflakes, mist bands, lightning flashes, sun rays and twinkling stars, with a static scene when reduced motion is preferred.
+### Can I change the default city and the six seeded cities in the Weather Forecast App?
+Yes. Set DEFAULT_CITY to the city you want loaded on first visit, and edit the seeded city list inside weatherAdapter.ts to match your region. Each city carries its own hourly and 10-day data plus radar tracks, so update those alongside the name. Saved cities and the °C/°F preference persist in localStorage, so returning visitors keep their selection.
 
-### Can I change the default city and brand name in the Weather Forecast App?
-Yes. The Weather Forecast App exposes four variables: BRAND for the app name, TAGLINE for the Saved Cities header, DEFAULT_CITY for the city loaded on first visit, and ADAPTER_LABEL for the footer badge naming the data adapter. Set them in the prompt before you generate, or edit the single content file afterward.
+### What weather conditions and visual effects does the Weather Forecast App template include?
+The Weather Forecast App template draws seven animated Canvas sky scenes: Sunny, Cloudy, Rain, Snow, Fog, Thunderstorm and Clear Night with Stars. Each shifts palette and particle motion, with drifting clouds, slanted rain, snowflakes, mist bands, lightning and twinkling stars. A preview bar lets visitors switch all seven scenes, and the layout respects prefers-reduced-motion by showing a static scene.
 
-### How do saved cities and the °C/°F toggle work in the Weather Forecast App?
-The Weather Forecast App keeps saved cities and your Celsius or Fahrenheit preference in localStorage. The Saved Cities view lists each city as a card with its sky gradient, temperature, condition and high/low, lets you pin one as default or remove it, and offers a shelf of the six seeded cities to add back.
+### What should I change first in the Weather Forecast App template to make it mine?
+Start with the four variables: set BRAND and TAGLINE in the top bar and Saved Cities header, choose DEFAULT_CITY, and update ADAPTER_LABEL in the footer to describe your data source. Then rewrite the copy in the content file for your audience and adjust the seeded cities and radar region. The Canvas sky engine and telemetry gauges keep working as they are.
 
 ### How do I build a weather forecast app with AI?
 Copy the prompt from this page or run npx vibefather add weather-forecast-app, replace [BRAND], [TAGLINE], [DEFAULT_CITY] and [ADAPTER_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

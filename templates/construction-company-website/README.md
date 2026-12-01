@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A commercial contractor: set COMPANY and CITY to your firm, swap the four trades for your build categories and rewrite the gallery projects as commercial sites.
-- A kitchen and bath remodeler: set TRADE to kitchen and bath remodeling, keep the four service cards but lead with kitchens and baths, and price the gallery around room sizes.
-- A roofing and exteriors specialist: set TRADE to exteriors, replace the service list with roofing, siding and windows, and use the before-and-after gallery to show storm damage and repairs.
-- A solo general contractor: set COMPANY to your own name, keep the five-step process as your personal promise and use the crew section to introduce yourself by name.
+- A commercial contractor: set COMPANY and CITY, rewrite the four trade cards for fit-out and groundworks, and relabel the gallery categories to match your project types.
+- A kitchen and bath remodeler: keep the gallery filter and before/after notes, narrow the service cards to remodeling, and adjust the budget bands to your usual project sizes.
+- A roofing or exteriors firm: set TRADE to roofing, swap the project photos for roof and siding work, and turn the five-step process into inspection, estimate, scheduling, install and cleanup.
+- A solo builder starting out: set YEARS to your real count, replace the crew portrait with your own, and keep the safety strip to prove insurance and licensing.
 
 ## FAQ
 
 ### What sections does the Construction Company Website template include?
-The Construction Company Website template is a single page with five anchored sections: services, work, safety, process and quote. Services lists four trades with from-pricing, work is a six-project gallery filterable by category with before-and-after notes, safety holds the license and insurance credentials, process runs five steps from walkthrough to final clean, and quote is a request form with project-type chips, budget band, timeline and contact fields.
+The Construction Company Website template is one page with a hero and quote call to action, four trade cards with from-pricing, a six-project gallery you can filter by category, a safety and credentials strip, a five-step process from walkthrough to final clean, and a quote form with project type, budget band and timeline. Everything runs in the browser and the form confirms client-side.
 
-### How do I change the company name, city, trade and years in business?
-The Construction Company Website template drives those through four variables: COMPANY, CITY, TRADE and YEARS. Set them to your firm's details, then rewrite every headline, service card, project note and footer line in the single content file so the copy matches the new values instead of the default family firm. The email address and saved form data follow the company name automatically.
+### Is there a free construction company website template I can build with AI?
+Yes. The Construction Company Website template on VibeFather is free, and its prompt is free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client work needs Pro, which also covers the source code of the demos. You can add it with the VibeFather command line and build it with any AI coding agent.
 
-### Does the quote form on the Construction Company Website actually send requests anywhere?
-No. The quote form on the Construction Company Website template confirms in the browser only and stores the entry locally, so nothing is submitted to a server or inbox. To receive real requests, connect the form to your own form service or email endpoint, or keep it as a front-end demo until you wire up a backend.
+### How do I change the company name, city and trade in this template?
+Set COMPANY, CITY, TRADE and YEARS in the variables, then rewrite the headlines, service cards, project descriptions and footer copy to match. The template keeps every string, image path and link in one content file, so you swap the invented family firm for your own details without touching the layout, colors or motion.
 
-### Can I filter the project gallery to show only kitchens, additions or exteriors?
-Yes. The Construction Company Website template's gallery holds six projects and filters by category through chips above the grid, with a live count that updates as you narrow the list. Cards animate in and out as you switch categories, and an empty state appears if a combination has no projects, so you can add more projects later without breaking the layout.
+### How does the project gallery filtering work on the construction template?
+The gallery shows six projects, each tagged with a category, and the filter chips narrow the list to the work a visitor cares about, such as kitchens and baths or exteriors. Cards shuffle with a short glide and the live count crossfades. If a combination has nothing yet, the gallery says no projects are in that combination yet.
 
-### What should I change first when adapting the Construction Company Website for my own firm?
-Start with the four variables (COMPANY, CITY, TRADE, YEARS), then replace the six gallery projects and their before-and-after notes with your own finished work. Rewrite the four service cards and their from-prices, update the safety and credentials strip with your real license and insurance lines, and adjust the five process steps to match how your firm actually runs a job.
+### Where does the quote request form send the information?
+The quote form on the Construction Company Website template confirms in the browser and does not submit anywhere. It collects project type, budget band, timeline, name, phone, email and a note, saving progress in local storage under the company name. To receive real requests, connect the form to your own email service or form endpoint.
 
 ### How do I build a construction company website with AI?
 Copy the prompt from this page or run npx vibefather add construction-company-website, replace [COMPANY], [CITY], [TRADE] and [YEARS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A plant-care reminder app: set [BRAND] to your app, write [APP_PURPOSE] around watering schedules, and swap [HABIT_EXAMPLES] for misting, repotting and feeding.
-- A study timer for students: set [AUDIENCE] to exam-season students, rewrite the in-phone screens as focus sessions, and change [HABIT_EXAMPLES] to daily review blocks.
-- An indie founder's first launch: keep the pastel palette, set [PLUS_PRICE] to your paid tier, and rewrite the testimonials with roles from your beta testers.
-- A wellness coach's companion app: set [AUDIENCE] to clients building routines, change [HABIT_EXAMPLES] to sleep, movement and journaling, and point download buttons at your app.
+- A plant-care reminder app: set BRAND to your app name, APP_PURPOSE to watering and repotting reminders, and swap the four HABIT_EXAMPLES for your plant tasks.
+- A study timer for students: set AUDIENCE to exam-season students, rewrite the testimonials with their roles, and change the streak demo habits to reading, revision and breaks.
+- An indie maker launching a wellness app: keep the pastel palette, set PLUS_PRICE to your paid plan, and rewrite the FAQ around the questions your beta users ask.
+- A team building a family routine app: set BRAND and APP_PURPOSE, then replace the habit chips and reminder feed with chores, bedtime and screen-free evenings.
 
 ## FAQ
 
-### How does the CSS phone in the Habit Tracker App Landing Page change screens while scrolling?
-The Habit Tracker App Landing Page pins a phone drawn entirely in CSS beside the features copy, and its screen cross-fades between four in-app views as each feature scrolls past: today's check-ins, a forgiving streak, a weekly chart and a reminder feed. On mobile the pinned layout stacks, with a smaller phone above each step. When a visitor prefers reduced motion, the screens swap instantly instead of fading.
+### How does the scrolling phone mockup work on the Habit Tracker App Landing Page?
+The Habit Tracker App Landing Page draws its phone entirely in CSS, with a frame, camera pill, status bar and home indicator and no device artwork. In the features section the phone stays pinned beside the copy and its screen cross-fades between four in-app views as each feature scrolls past: today's check-ins, a forgiving streak, a weekly chart and a reminder feed. On phones the pinned layout becomes stacked, with a smaller phone above each step.
 
-### Can visitors try the habit tracker before downloading it on this landing page?
-Yes. The Habit Tracker App Landing Page includes a working streak calendar. Visitors pick one of three habits, tap days to mark them done, and the current streak, longest streak and completion ring update live, with a small burst of confetti dots at milestones. That gives people a feel for the app before they install anything, and every primary button leads to the download card.
+### Can visitors try the streak calendar before downloading the app?
+Yes. The Habit Tracker App Landing Page includes a working streak calendar. Visitors pick one of three habits, tap days to mark them done, and watch the current streak, longest streak and completion ring update, with a small burst of confetti dots at milestones. It is a live demo built into the page, so people can feel how the app works before they install anything.
 
-### What do I change to make this app landing page fit a different app?
-The Habit Tracker App Landing Page is driven by five variables: BRAND, APP_PURPOSE, AUDIENCE, HABIT_EXAMPLES and PLUS_PRICE. Change the app name, the one-line description of what the app does, who it is for, the four example habits and the paid plan price, then rewrite the headlines, feature copy, testimonials, FAQ and reminders to match. The layout, pastel palette and motion stay as they are.
+### What can I change to make this landing page fit my own app?
+The Habit Tracker App Landing Page is written around five variables: BRAND, AUDIENCE, PLUS_PRICE, APP_PURPOSE and HABIT_EXAMPLES. Change the brand name, what the app does, who it is for, the four example habits and the Plus price. The layout, palette and motion stay the same, so a plant-care app or a study timer fits as well as a habit tracker.
 
-### Does the Habit Tracker App Landing Page need image licenses or store badges?
-No. Everything in the Habit Tracker App Landing Page is drawn in code or comes from Lucide, including the phone frame, camera pill, status bar, testimonial initial avatars and the download pills, which are plain buttons rather than store badges. That means no image licenses to track, and the page stays consistent if you change the brand colors.
+### Does the Habit Tracker App Landing Page need any images or stock photos?
+No. Everything on the Habit Tracker App Landing Page is code-drawn or comes from Lucide, including the phone frame, the download pills and the testimonial avatars, which are drawn initials rather than photos or company logos. That means no image licenses to track, and the page stays light because there are no large image files to load.
 
-### What do I get with the Habit Tracker App Landing Page template, and can I use it for a client?
-The Habit Tracker App Landing Page is a Pro template. Pro members see the full prompt and get the source code of the demo, which builds a single page on React, Tailwind CSS and Motion. Personal, non-commercial use of free prompts and every DESIGN.md is covered by CC BY-NC 4.0, while commercial and client work needs Pro.
+### Can I use the Habit Tracker App Landing Page for a client app launch?
+The Habit Tracker App Landing Page is a Pro template. The brief, stack and variables are public, the full prompt is available to Pro members, and the source code of the demos comes with Pro, which covers commercial and client work. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use only.
 
 ### How do I build a habit tracker app landing page with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add habit-tracker-app-landing-page, replace [BRAND], [APP_PURPOSE], [AUDIENCE] and [HABIT_EXAMPLES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

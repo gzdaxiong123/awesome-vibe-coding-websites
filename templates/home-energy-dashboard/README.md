@@ -69,27 +69,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A bakery owner: set BRAND and SITE_NAME to your shop, rename the devices to ovens, fridges and proofers, and rewrite the activity feed to match a kitchen shift.
-- A facilities manager: point FOCUS at an office floor, swap rooms for meeting areas, and use the tariff strip to show peak-hour running costs.
-- A greenhouse grower: rename devices to heaters, fans and grow lights, then adjust the room shares to cover each growing bay.
-- A smart-home product team: keep the layout, replace the data file with your own sensor series, and set CURRENCY_SYMBOL to your market.
+- A bakery owner: set BRAND and FOCUS to the shop, then rename devices to ovens, proofers and fridges and keep the tariff strip for your opening hours.
+- A small office manager: point OPERATOR_NAME at your company, swap rooms to meeting rooms and desks, and use the hour breakdown to spot after-hours load.
+- A greenhouse grower: change FOCUS to growing rooms, rename devices to heaters, fans and lights, and set CURRENCY_SYMBOL for your local cost figures.
+- An IoT product team: keep the layout, replace the data sets with your pilot readings and use the device list as the starting screen for a building-management app.
 
 ## FAQ
 
-### How do I change the device names, rooms and activity feed in the Home Energy Dashboard?
-The Home Energy Dashboard template keeps every string in one content file and the device list, room shares, tariff bands and activity items in a single data file. Edit the device names, rooms, tips and activity entries there, then adjust the BRAND, FOCUS, SITE_NAME, OPERATOR_NAME and CURRENCY_SYMBOL variables. The layout, counts and number formats stay the same, so a bakery kitchen, a small office or a greenhouse fits without visual changes.
+### What can I change on the Home Energy Dashboard template without touching the charts?
+The Home Energy Dashboard template is driven by five variables: BRAND, FOCUS, SITE_NAME, OPERATOR_NAME and CURRENCY_SYMBOL. Set those, then rewrite the device names, rooms, tips and activity items in the content file. Because every chart is hand-written SVG and all numbers come from one data file, the layout and animation stay intact while the copy and figures become yours.
 
-### What do the five variables in the Home Energy Dashboard template actually control?
-The Home Energy Dashboard template uses five variables: BRAND sets the product name in the sidebar and page title, FOCUS names what is being monitored, SITE_NAME is the location shown in the top bar, OPERATOR_NAME is who runs the site, and CURRENCY_SYMBOL formats every cost figure. When you change them, rewrite the greeting, device names, rooms, tips and activity items so the copy matches the new site.
+### How do the device toggles and the live load gauge work together?
+In the Home Energy Dashboard template, each device has a rated wattage and an on or off state. The live load is a 90 W base load plus the rated watts of every device that is on, with a small repeating jitter every 2000 ms. Flipping a switch updates the gauge, the live pill and the sidebar badge at once, and the gauge turns amber when load passes the peak limit.
 
-### How do the charts and toggles animate in the Home Energy Dashboard?
-Every chart in the Home Energy Dashboard template is hand-written SVG, so no chart library limits you. Changing the Day, Week, Month or Year range morphs the consumption-versus-solar line into its new shape, counts the four KPI tiles to new totals and grows the breakdown bars back in sequence. Flipping a device switch updates the live gauge, the live pill and the sidebar badge together, and the gauge turns amber when load passes the peak limit. All motion stops when reduced motion is on.
+### Is there a home assistant energy dashboard template I can build with an AI agent?
+The Home Energy Dashboard template is a free, single-page dashboard for home energy monitoring, built with React, TypeScript and Tailwind CSS. It gives you KPI tiles, a consumption-versus-solar chart, a live load gauge, a room and hour breakdown, device toggles and a tariff strip. It does not connect to Home Assistant or any API; all figures come from one fixed data file you edit.
 
-### Can I reuse the Home Energy Dashboard charts for a different kind of data screen?
-The Home Energy Dashboard template works as a starting point for any live metrics screen. Its line chart, gauge, bar breakdown, KPI tiles and activity feed read from one data file with four fixed data sets, so you can replace the energy values with your own series and keep the same animations. Because every chart is hand-written SVG, you can change a curve, color or animation without working around a chart library.
+### How do I add a home assistant energy dashboard template sensor of my own?
+You do not add a sensor integration to the Home Energy Dashboard template. The screen is static and deterministic: the data file holds four fixed sets for Day, Week, Month and Year, and nothing reads the system clock or random values. To show your own readings, replace the arrays and device entries in that file, or wire the same structure to a real data source yourself.
 
-### How do I run the Home Energy Dashboard template locally and deploy it?
-Add the Home Energy Dashboard template with npx vibefather add home-energy-dashboard, then install dependencies and start the dev server. The build produces static files in a dist folder with no backend, server code or external APIs, so you can host the output on any static host. The page is a single app shell that scales from a wide desktop down to a 390px phone.
+### What does the Day, Week, Month and Year switcher actually change?
+In the Home Energy Dashboard template, one range state swaps every view. The line chart morphs into its new shape, the four KPI values count to their new totals, the breakdown bars grow back in one after another, and the tariff and activity feed follow the same range. All motion stops when reduced motion is turned on.
 
 ### How do I build a home energy dashboard with AI?
 Copy the prompt from this page or run npx vibefather add home-energy-dashboard, replace [BRAND], [SITE_NAME], [OPERATOR_NAME] and [CURRENCY_SYMBOL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

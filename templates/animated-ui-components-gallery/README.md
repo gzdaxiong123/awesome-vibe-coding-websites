@@ -54,27 +54,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A design-system team: set BRAND to your library name, keep DEFAULT_ACCENT on your brand hex, and trim the catalog to the micro-interactions your product actually ships.
-- A freelance design engineer: use the gallery as a public portfolio, replacing TAGLINE with your positioning and linking each copied snippet to a live client example.
-- A developer tools startup: point the 30 cards at your own component docs and rewrite the category filters around your product surfaces like onboarding and billing.
-- A coding bootcamp or course creator: set BRAND to your curriculum name and use Copy as Prompt so students rebuild each animation from a written spec.
+- A design system team: set BRAND to your library name, DEFAULT_ACCENT to your brand color, and use the gallery to document your own motion tokens.
+- An indie SaaS founder: keep the magnetic button, spotlight card and number ticker, and paste their snippets into your landing page hero.
+- A developer tool startup: rename the categories to match your product areas and link each Copy as Prompt button to your onboarding docs.
+- A freelance frontend developer: keep the Workbench sliders as a client-facing demo and swap the tagline for your studio name.
 
 ## FAQ
 
-### How do I add one of these animated components to my own landing page?
-Open any card in the Animated UI Components Gallery, tune Speed, Intensity and Accent Color in the Workbench, then copy the clean React and Tailwind CSS snippet from the code tab. The snippet is production-ready and drops into a Vite, Next.js or any React project. If you would rather have an AI agent rebuild it, use the one-click Copy as Prompt button instead.
+### What animated UI components does the Animated UI Components Gallery template include?
+The Animated UI Components Gallery template includes 30 working animated components, among them magnetic buttons, spotlight cards, text scramble, split-letter reveal, animated icon beams, an infinite logo marquee, conic gradient borders, a magnifying dock, number tickers, 3D tilt cards, cursor trails, ripple and confetti buttons, scroll-stacking cards, animated tabs, an aurora background, a glowing grid, a morphing pill toast, a typewriter terminal, an image comparison slider, a flip-clock countdown, a radial command wheel and a holographic foil chip.
 
-### Can I change the accent color and animation speed of the gallery itself?
-Yes. The Animated UI Components Gallery ships with an electric violet accent (#7C5CFF) set through DEFAULT_ACCENT, and visitors can pick swatches or a custom color from the sticky header. The featured Workbench exposes Speed from 0.5× to 2.5× and Intensity from 20% to 100%, and every one of the 30 live previews responds to those settings immediately.
+### How do I change the accent color and animation speed in the gallery?
+The Animated UI Components Gallery template lets visitors change the accent color from swatches in the sticky header or a custom picker, and the featured Workbench adds Speed from 0.5x to 2.5x and Intensity from 20% to 100%. To set your own starting color, change DEFAULT_ACCENT in the variables. Every one of the 30 live previews responds to the accent, speed, intensity and Light/Dark surface settings.
 
-### What is the ⌘K command palette in this gallery and how does it work?
-The Animated UI Components Gallery includes a keyboard-accessible command palette that opens with ⌘K. It lets you jump straight to any of the 30 components without scrolling the grid, and it sits alongside the search bar and 6 category filters. It is built for the way developers actually browse a component library: type a name, hit enter, land on the live demo.
+### Can I copy the React and Tailwind code for a component and use it in my own project?
+The Animated UI Components Gallery template gives each component a copyable React and Tailwind snippet tab, so you can paste the code into your own project. Pro members also get the source code of the demo. The free prompt and DESIGN.md files are for personal, non-commercial use only; commercial and client work needs Pro.
 
-### Can I use the Animated UI Components Gallery for client work or a commercial product?
-Commercial and client use of the Animated UI Components Gallery needs Pro. The template is a Pro template: the brief, stack and variables are public, the full prompt and the demo source code come with Pro membership. Free prompts and every DESIGN.md on VibeFather are licensed for personal, non-commercial use only.
+### What are the BRAND, TAGLINE and DEFAULT_ACCENT variables for?
+BRAND sets the gallery name shown in the header and hero, TAGLINE sets the subheadline beneath it, and DEFAULT_ACCENT sets the initial accent color, defaulting to #7C5CFF. The Animated UI Components Gallery template is written for KineticKit, so when your values differ, rewrite every headline, paragraph and label to match while keeping the layout, type and motion as described.
 
-### How do I install the Animated UI Components Gallery and what do I edit first?
-Run npx vibefather add animated-ui-components-gallery to pull it into your project, then set BRAND, TAGLINE and DEFAULT_ACCENT to your own values. The default brand is KineticKit with the tagline about 30 animated React and Tailwind components. After that, rewrite the hero copy and category labels, and keep the copy in one content file so it stays easy to swap.
+### How do I add a new animated component to the gallery?
+To add a component to the Animated UI Components Gallery template, add its metadata, category, React and Tailwind snippet and Copy as Prompt spec to the components catalog data, then build its live preview so it reads the accent, speed, intensity and surface theme props. The gallery grid, search bar, category filters and the command palette pick it up from that catalog.
 
 ### How do I build an animated UI components gallery with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add animated-ui-components-gallery, replace [BRAND], [TAGLINE] and [DEFAULT_ACCENT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

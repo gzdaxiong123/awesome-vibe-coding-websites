@@ -59,27 +59,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A finance educator: set BRAND to your course name, OPENING_CASH to the exercise budget, and use the order ticket for a lesson on market versus pending orders.
-- A developer prototyping a data-heavy product: keep the market adapter but swap its simulated feed for your own data source while the chart, book and blotter stay as they are.
-- A trading club: set PRIMARY_ISSUER and PRIMARY_SYMBOL to a fictional company your members follow, and rename the desk in BRAND to the club's name.
-- A design portfolio piece: keep the dark terminal styling, change BRAND to your studio, and rewrite the workspace copy to describe the interface decisions you made.
+- A finance instructor: set BRAND to your course desk, OPENING_CASH to a small practice balance, and use the order ticket for a lesson on market versus pending orders.
+- A developer prototyping a data-heavy product: keep the market adapter but swap its simulated feed for your own data source, leaving the chart, book and blotter intact.
+- A trading club: set PRIMARY_ISSUER and PRIMARY_SYMBOL to a fictional company your members follow, and rename the watchlist rows to match your own imaginary universe.
+- A fintech design team: set BRAND to your product name and use the portfolio view and blotter to present account layouts before connecting real data.
 
 ## FAQ
 
-### How do I change the companies and starting cash in the Stock Trading Dashboard?
-The Stock Trading Dashboard template keeps its content in a small configuration module. Set BRAND to your desk name, PRIMARY_ISSUER and PRIMARY_SYMBOL to the featured company and ticker, and OPENING_CASH to the starting balance in USD. The default market watches six imaginary companies, so rewriting the content means updating each headline, label and paragraph to match your new values.
+### How do I change the companies on the watchlist and set my starting cash?
+The Stock Trading Dashboard template keeps its issuer universe and account setup in a small content configuration. Set BRAND to your desk name, OPENING_CASH to the starting balance in USD, and PRIMARY_ISSUER and PRIMARY_SYMBOL to the featured company and ticker. The watchlist tracks six imaginary companies, so changing the universe means editing that configuration rather than the chart or order ticket.
 
-### Can I use the Stock Trading Dashboard to teach a class about order types?
-Yes. The Stock Trading Dashboard template is built for a trading exercise: students inspect a price move, place a market or pending order, watch it fill or trigger, and cancel it before it executes. Every panel reads from the same simulated market, so the chart, order ticket and account blotter stay consistent. The workspace keeps the notice “Simulated, not financial advice” in place.
+### Can I use the Stock Trading Dashboard for a classroom trading exercise?
+The Stock Trading Dashboard template is built for exactly that. Students can inspect a price move, try market and pending orders, cancel an instruction and watch open positions change as the simulated feed advances. The workspace keeps the notice "Simulated, not financial advice" visible, and no brokerage account or external API is needed, so an educator can run an exercise from a local build.
 
-### Does the Stock Trading Dashboard connect to a real brokerage or live market data?
-No. The Stock Trading Dashboard template runs entirely on a local simulated feed with no backend, server code or external APIs. The issuer universe, feed ticks and execution rules sit in one replaceable market adapter, so the interface stays intact when you swap in a different model. The market, prices and account are all fictional.
+### Does the paper trading account and my open orders survive a page refresh?
+Yes. The Stock Trading Dashboard template saves a versioned account and feed snapshot in the browser, including pending orders, fills, the selected symbol and chart settings. Refreshing the page brings back the account, open instructions and saved chart preferences. It seeds only on first use and recovers from malformed storage, so a broken save does not leave the workspace empty.
 
-### What happens to my orders and chart settings if I refresh the Stock Trading Dashboard page?
-The Stock Trading Dashboard template saves a versioned account and feed snapshot in your browser, including pending orders, fills, the selected symbol and chart settings. Refreshing brings back the account, open instructions and saved chart preferences. It seeds only on first use and recovers if the stored data is malformed.
+### How does the order ticket fill orders in this simulated market?
+The order ticket connects to the same synthetic market as the chart. Market orders fill at the quoted side, and a pending order shows its trigger, remaining buying power and a cancel action. Execution rules live in one replaceable adapter alongside the simulated feed, so the interface stays intact if you change how the market behaves underneath.
 
-### How do I run the Stock Trading Dashboard template on my own machine?
-Install the Stock Trading Dashboard template with the command npx vibefather add stock-trading-dashboard, then build it with npm run build, which outputs static files to dist. The stack is Vite, React, TypeScript and Vanilla CSS, with all graphics drawn locally in SVG or CSS. There is no backend to deploy, so the built files can be hosted anywhere static.
+### What do I need to change first to make the desk look like my own firm?
+Start with the four variables: BRAND for the desk name, OPENING_CASH for the account balance, and PRIMARY_ISSUER and PRIMARY_SYMBOL for the featured company and ticker. Then rewrite the headlines, labels and feedback copy to match those values, keeping the same length and tone. The dark canvas, candle colors, moving average and volatility bands stay as described.
 
 ### How do I build a stock trading dashboard with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add stock-trading-dashboard, replace [BRAND], [PRIMARY_ISSUER], [PRIMARY_SYMBOL] and [OPENING_CASH] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

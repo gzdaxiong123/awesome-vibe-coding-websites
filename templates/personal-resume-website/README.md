@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A product designer job hunting: set ROLE to Product Designer and FIELD to design systems, then swap the backend projects for case-study lines with what, why and outcome.
-- A recent graduate with little work history: keep the timeline short, expand the education and certification rows, and use the three project slots for coursework and side work.
-- A freelance consultant: set BASE to your city, rewrite the summary around client engagements, and point the contact row at a calendar link instead of an email.
-- A developer moving into management: set ROLE to Engineering Manager, rewrite the achievement bullets around team and delivery numbers, and keep the leveled skills groups.
+- A product designer: set NAME, ROLE and FIELD to your discipline, swap the engineer projects for case studies with before and after outcomes, and keep the leveled skills in plain words.
+- A recent graduate: shorten the experience timeline to internships and coursework, move education and certifications above projects, and set BASE to the city you want to work in.
+- A freelance consultant: set FIELD to your niche, turn the projects into client engagements with results, and use the availability footer to state your current booking window.
+- A career changer: keep the editorial layout, rewrite the summary around transferable work, and group skills by what you can do rather than by tools you have used.
 
 ## FAQ
 
-### How does the Download PDF button work on the Personal Resume Website?
-The Download PDF button on the Personal Resume Website calls the browser's print dialog directly. A dedicated print stylesheet reflows the page to one A4 page with real margins, expands links as visible URLs, removes motion and places the portrait in the header. Saving as PDF from that dialog produces a designed document rather than a screenshot, and the button disappears on the print sheet itself.
+### Is there a free personal CV website template I can build with AI?
+Yes. The Personal Resume Website template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You get the full brief, the one-page layout with masthead, summary, experience timeline, leveled skills, projects and education, plus a print stylesheet that turns the page into a designed A4 PDF. Commercial or client use needs Pro.
 
-### What do I need to change to turn the Personal Resume Website into my own resume?
-Set the four variables NAME, ROLE, FIELD and BASE, then rewrite the copy in the single content file. The template ships with an invented staff backend engineer in Berlin, but changing the name, role, field and base city lets the masthead, summary, experience bullets, skills groups and projects read true for any profession. The portrait placeholder is swapped for your own photo.
+### How does the Download PDF button work on the Personal Resume Website template?
+The Download PDF button calls the browser's print dialog, and a dedicated print stylesheet does the rest. It sets the page to one A4 sheet with real margins, expands links as full URLs, removes motion, reflows sections and places the portrait in the header. There is no PDF library and no file server — whatever the print dialog previews is the PDF you save.
 
-### Is the Personal Resume Website free to use for my own job search?
-Yes. The Personal Resume Website is a free template, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. That covers a resume site for your own job search. Commercial or client work needs Pro, which also unlocks the full prompt and the source code of the demos.
+### What do I need to change to make this resume template my own?
+Set the four variables — NAME, ROLE, FIELD and BASE — then rewrite the copy in the single content file. That covers the masthead, the summary, the experience timeline with two achievement bullets per role, the leveled skill groups, three projects with what, why and why-it-mattered lines, education and certification rows, and the contact links. Replace the placeholder portrait with your own photo.
 
-### How are skills shown on the Personal Resume Website instead of logo walls?
-The Personal Resume Website groups skills into panels and gives each one a level word and a row of five dots that fill in when the group enters view. That replaces logo walls with plain language a recruiter can read in seconds. The most specific group follows the FIELD variable, so a designer and an engineer get different skill groupings from the same layout.
+### Can I use this resume website as a personal CV website example for a non-technical profession?
+Yes. The default content follows an invented staff backend engineer in Berlin, but the layout suits any profession. Change NAME, ROLE, FIELD and BASE — for instance a product designer in Lisbon or a marketing manager in Toronto — and rewrite every line in the content file. The experience timeline, leveled skills in plain words and project cards work the same for any field.
 
-### Can I host the Personal Resume Website for free and share one link with recruiters?
-The Personal Resume Website builds to static files with no backend, no server code and no external APIs, so it can be hosted on any static host and shared as a single link. The whole site is one page with sections for experience, skills, projects and education, and the print stylesheet means the same link also produces the PDF recruiters forward.
+### How do I build a personal resume website like this with an AI coding agent?
+Paste the Personal Resume Website prompt into an AI coding agent such as Claude Code, Codex, Cursor, Windsurf or Gemini CLI, or run npx vibefather add personal-resume-website. The agent scaffolds a Vite, React and Tailwind CSS site with Motion scroll reveals, a cobalt accent and the print stylesheet. Two live demos were built from this prompt, by GLM-5.3 in ZCode and DeepSeek V4.1 Flash in DeepSeek Harness.
 
 ### How do I build a personal resume website with AI?
 Copy the prompt from this page or run npx vibefather add personal-resume-website, replace [NAME], [ROLE], [FIELD] and [BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

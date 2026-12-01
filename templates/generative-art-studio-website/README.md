@@ -81,27 +81,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A creative coder selling plotter drawings: set BRAND and ARTIST to your studio, make PRACTICE pen-plotted line work, and swap the shop PRODUCT for a signed plotter sheet.
-- A map artist: keep the terrain case, set PRODUCT to a framed contour map, and replace the gallery titles and prices with your own imaginary places.
-- A design studio portfolio: set BRAND to the studio, drop the cart link from the top bar, and use the gallery pieces as case study covers.
-- A print shop for a single series: set PRODUCT to one print size, edit the content file to list only that series, and point the cart at your mailing list.
+- A plotter artist selling originals: set BRAND and ARTIST to your studio, PRACTICE to pen-plotted drawings, and PRODUCT to a single original sheet in the shop.
+- A mapmaker selling imaginary terrain: use the second case, set PRODUCT to a terrain map print, and keep the seed dock so buyers can share the exact map they chose.
+- A creative coding teacher: set PRACTICE to generative studies, rewrite the gallery piece titles as exercises, and link each seed view to your course notes.
+- A small print shop for architects: set CITY and BRAND to your studio, swap the six palettes for your house colors, and keep the wall and frame selectors as the configurator.
 
 ## FAQ
 
-### How does the seed work on the Generative Art Studio Website and can I share a specific artwork?
-The Generative Art Studio Website draws every section background from one global seed, a single number you can type into the seed dock or replace with the regenerate button. The same seed always returns the same picture, and it travels in the URL hash, so copying the link gives someone the exact artwork you were looking at. Pressing R regenerates the seed when focus is not inside an input.
+### How does the seeded generative background work on a Generative Art Studio Website?
+Every section background on the Generative Art Studio Website is drawn live in the browser from a single number. A visitor types a seed or presses regenerate, and flow fields, circle packing, noise contours and recursive subdivision redraw across the site. The same seed always returns the same picture, and it travels in the URL, so a link to a page is also a link to an artwork.
 
-### Can I sell prints directly from the Generative Art Studio Website without a server or payment backend?
-The Generative Art Studio Website includes a print shop that draws the chosen seed inside CSS frames on a code-drawn wall, with size, frame and wall color selectors and live prices. The cart is stored in the browser under a key derived from the brand name, so no server is involved. Orders are not processed by the template itself; you connect the cart to your own checkout or email.
+### What algorithms and palettes can the generative art studio site draw with?
+The Generative Art Studio Website draws with four algorithms: flow fields, circle packing, noise contours and recursive subdivision. Color comes from six committed palettes that rotate by seed and section, including ink violet with coral and acid yellow, ultramarine, deep reef teal and a full coral ground. You can add an algorithm by writing one more module with the same render interface, or replace the palette list.
 
-### What can I change first in the Generative Art Studio Website template to make it my own studio?
-Start with the five variables: set BRAND to your studio name, ARTIST to your name, CITY to your city, PRACTICE to what you make and PRODUCT to what the shop sells. Then edit the single content file for piece titles, prices and FAQ answers. The layout, palettes and canvas effects stay as they are, and the brand slug updates the email address, cart storage key and PNG file names.
+### How do I sell prints from a generative art studio site with a cart?
+The Print Shop on the Generative Art Studio Website draws the chosen seed inside CSS frames on a code-drawn wall, with size, frame and wall color selectors, live prices and a cart stored in the browser. The cart is mirrored to local storage, and the page keeps working when storage throws. Nothing needs a server, and no stored artwork ships with the build.
 
-### Is the Generative Art Studio Website template free, and what does Pro include?
-The Generative Art Studio Website is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also gives Pro members the full prompt for Pro templates and the source code of the demos. You can add it with the command npx vibefather add generative-art-studio-website.
+### How do I change the artist, brand and product in the Generative Art Studio Website template?
+Change the brand, artist, city, practice and product variables, then edit one content file for piece titles, prices and FAQ answers. The Generative Art Studio Website keeps all copy, image paths and links in that content file, keyed by section, so you can swap the content without touching components. When the variable values differ from the defaults, rewrite every headline, paragraph and label to fit the new brand, artist and product.
 
-### Which AI coding tools built the Generative Art Studio Website demos and can I rebuild it in another model?
-The live demos of the Generative Art Studio Website were built by Claude Opus 5.5 in Claude Code, Claude Sonnet 5.5 and Gemini 4 Carbon in Cursor, GPT-6 Astra in Codex, and GLM-5.4 in ZCode. The published prompt and DESIGN.md are written so any capable AI coding agent can follow them. The comparison pages on VibeFather show the demos side by side.
+### Do visitors who prefer reduced motion still see the generative art?
+Yes. Strokes on the Generative Art Studio Website draw progressively on regenerate and on scroll, and visitors who prefer reduced motion get the finished frame instead. Thin technical panels in a mono face sit over the art with solid backing, so text stays readable on any output. A polite live region announces the new seed when it changes.
 
 ### How do I build a generative art studio website with AI?
 Copy the prompt from this page or run npx vibefather add generative-art-studio-website, replace [BRAND], [ARTIST], [CITY] and [PRACTICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

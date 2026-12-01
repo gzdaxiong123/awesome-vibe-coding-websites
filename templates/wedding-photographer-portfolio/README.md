@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An elopement photographer: set REGION to your mountain or coastal area, cut the wedding list to three intimate stories and rewrite the packages around half-day coverage and travel.
-- A portrait and family photographer: keep the story structure, relabel the four weddings as sessions, and swap the packages for family, newborn and milestone shoots with delivered frame counts.
-- A two-person studio: set BRAND to the studio name, add the second shooter to every package and split the statement between both photographers.
-- A destination wedding photographer: widen REGION to the places you travel, add travel terms to each package and note passport and permit details in the FAQ answers.
+- A two-person wedding studio: set BRAND to both names, keep YEARLY modest, and split the four story pages between your two shooting styles so couples see both.
+- An elopement photographer: set REGION to your mountain or coastal area, rewrite the packages around half-day coverage, and replace the Hudson Valley weddings with your own elopement stories.
+- A portrait photographer adding weddings: keep the gallery index and lightbox, swap the wedding stories for family and portrait sessions, and rewrite the packages with session hours and delivered frames.
+- A photographer working a new region: set REGION and FOUNDED to your own, replace the invented venues and towns in the stories, and adjust the travel copy in the packages and FAQ.
 
 ## FAQ
 
-### How do I turn the Wedding Photographer Portfolio into my own site with my name, region and wedding count?
-The Wedding Photographer Portfolio template reads four variables: BRAND, REGION, FOUNDED and YEARLY. Set BRAND to your name, REGION to where you shoot, FOUNDED to your first paid wedding year and YEARLY to your weddings per year between 10 and 24. The wordmark, page titles, email address, statement line and footer all follow those values, and the rest of the copy lives in one content file you rewrite to match.
+### How do I build a wedding photography portfolio with AI?
+Start with the Wedding Photographer Portfolio prompt on VibeFather and paste it into an AI coding agent such as Claude Code, Codex or Cursor. The prompt asks the agent to build four pages (home, gallery, story and info) with a cinematic home, story galleries, a full-screen lightbox, packages and an inquiry form. Replace the variables BRAND, REGION, FOUNDED and YEARLY with your own details before you run it.
 
-### How does the inquiry form check a couple's wedding date against your booked dates?
-The inquiry form on the Wedding Photographer Portfolio compares the date a couple picks against an invented booked list stored in the content file, then ends in a client-side confirmation. Nothing is submitted anywhere and no backend is involved, so the date check is a demonstration rather than a live calendar. To use it for real, edit the booked dates in the content file and connect the form to your own email or booking service.
+### What should a wedding photography portfolio include, and what does this template cover?
+The Wedding Photographer Portfolio template covers a cinematic home with the photographer's statement and featured weddings, a gallery index of four full weddings, one story page per wedding with captioned frames, and an info page with three packages, testimonials and an inquiry flow. It also includes a full-screen lightbox with keyboard navigation. The default content follows an invented Hudson Valley photographer, but the structure suits any photographer or two-person studio.
 
-### Can I use the Wedding Photographer Portfolio template for client work or a two-person studio?
-The Wedding Photographer Portfolio is a Pro template, so commercial and client use is covered by Pro access, which also includes the full prompt and the demo source code. A two-person studio can use it as-is: change BRAND, REGION, FOUNDED and YEARLY, add the second shooter to the packages copy, and rewrite the statement and testimonials in the content file so both photographers are represented.
+### How do I change the photographer's name, region and yearly wedding count?
+Change the variables BRAND, REGION, FOUNDED and YEARLY in the Wedding Photographer Portfolio template. BRAND sets the wordmark, page titles and email address, REGION drives the hero line, story place names and travel copy, FOUNDED sets the statement and footer line, and YEARLY sets the scarcity line. The default copy is written for Nora Vale in the Hudson Valley, so rewrite every headline and paragraph in the content file to match your values.
 
-### What should I change first in the Wedding Photographer Portfolio template?
-Start with the four variables, then replace the sample weddings. The Wedding Photographer Portfolio ships with four invented Hudson Valley weddings, each with its own story page, frames and captions, plus three packages, testimonials and a booked-dates list. Swap the image files and captions for your own weddings, rewrite the packages with your real hours, delivered frames, second shooter and travel terms, and update the photographer statement to your own voice.
+### Is there a wedding portfolio sample I can look at before building?
+The Wedding Photographer Portfolio page shows two live demos built from the same prompt: one for a Hudson Valley wedding photographer built with GLM-5.3 in ZCode, and one for a Pacific Northwest photographer built with DeepSeek V4.1 Flash in DeepSeek Harness. Both are public demos you can open and click through, so you can see the home, gallery, story and info pages before you run the prompt yourself.
 
-### How do the story pages and lightbox work in the Wedding Photographer Portfolio?
-The Wedding Photographer Portfolio gives each wedding its own story page, opened by a query in the address, and shows the first wedding when opened without one. Each story page runs a film-like sequence of full-bleed and half-bleed frames with quiet captions, and a full-screen lightbox with keyboard navigation and slow crossfades opens over them. All four pages are static, so you can host the built files on any static host.
+### How does the inquiry form and date check work on this photographer portfolio?
+The Wedding Photographer Portfolio inquiry form collects names, email, date, venue and a note, then checks the chosen date against an invented booked list and ends in a client-side confirmation. Nothing is submitted anywhere and there is no backend. To make it useful, replace the invented booked dates and testimonials in the content file with your own, or connect the form to your own email or booking service after the build.
 
 ### How do I build a wedding photographer portfolio with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add wedding-photographer-portfolio, replace [BRAND], [REGION], [FOUNDED] and [YEARLY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

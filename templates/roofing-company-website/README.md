@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A siding contractor: keep the estimator layout but replace material rates and pitch profiles with siding types and wall area, and rewrite the materials table for vinyl, fiber cement and wood.
-- A window replacement company: set BRAND and CITY, swap the before-and-after photos for window installs, and change the checklist items to drafts, condensation and frame condition.
-- A solar installer: re-point the estimator to panel counts and roof pitch, replace the materials table with panel and inverter options, and keep the storm checklist for roof condition checks.
-- A storm restoration specialist: set FOUNDER and PHONE, reword the hero around emergency response, and tune the storm damage checklist weights and tiers to match insurance claim language.
+- A siding and window contractor: keep the estimator layout, rename the pitch profiles to wall and opening types, and replace the material rates with your own per-square figures.
+- A solar installer: set BRAND, CITY and PHONE, swap the materials table for panel and inverter tiers, and reword the storm checklist as a roof-readiness check.
+- A storm restoration specialist: rewrite the checklist tiers around hail and wind damage, and point the inspection form at your emergency intake line.
+- A multi-town roofer: update the service map towns and drive times, then set CITY and EXPERIENCE so the hero and proof bar match your coverage.
 
 ## FAQ
 
 ### How does the roof cost estimator on the Roofing Company Website template work?
-The estimator turns home footprint, roof pitch, material and tear-off into a price range and a days-on-site figure, with the rate math shown on screen. Squares come from footprint times a pitch area factor, then asphalt, metal or tile rates per square apply, with steep surcharges and tear-off added per square. Both price bounds round to the nearest $100, and the chosen inputs persist in the browser.
+The estimator takes your home footprint, roof pitch, material and whether you want tear-off, then returns a price range and a days-on-site figure with the rate math shown on screen. Squares come from footprint times a pitch area factor, multiplied by per-square rates for asphalt, metal or tile, with steep and tear-off surcharges added. Both price bounds round to the nearest $100, and every input persists in the browser.
 
-### Is there a free roofing contractor website template I can build with AI?
-Yes. The Roofing Company Website template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client use needs Pro, which also includes the full prompt and the demo source code. The page is a single landing page built with Vite, React, TypeScript and Tailwind CSS.
+### Is there a roofing contractor website template I can build with AI?
+Yes. The Roofing Company Website template on VibeFather is a free single-page roofing contractor site built from one published prompt, with live demos made by GLM-5.3, GLM-5.4 and Kimi K3.1 Pro. It includes a hero, a before-and-after reroof slider, a materials comparison table, a storm damage checklist, a service-area map and an inspection request form. You can add it with the command npx vibefather add roofing-company-website.
 
-### What sections come with the Roofing Company Website template?
-The Roofing Company Website template includes a golden-hour hero, a draggable before-and-after reroof slider, a materials comparison table with sample per-square rates, the cost estimator, a storm damage checklist that grades what a homeowner saw, a license and warranty block, a service-area map drawn in code, a financing note and an inspection request form that completes inline and stays in the browser.
+### What can I change on the Roofing Company Website template without touching the layout?
+Five variables cover the basics: BRAND, CITY, FOUNDER, PHONE and EXPERIENCE. Set those and the hero, service map, towns list, warranty copy and footer address follow. Everything else — rates, towns, drive times, reviews, checklist weights and the financing note — sits in one content file, so you can replace the sample numbers with your real ones while the layout, colors and motion stay as designed.
 
-### How do I change the brand, city and phone number in the roofing template?
-The Roofing Company Website template exposes five variables: CITY, BRAND, PHONE, FOUNDER and EXPERIENCE. Set them in the prompt or in the content file, then rewrite the dependent copy so the hero eyebrow, service map, towns list, footer address, tel link and warranty wording all match. Every rate, town and review is sample data in one content file ready to replace with real numbers.
+### Can I adapt the Roofing Company Website template for siding, windows or solar work?
+Yes. The template is built for any trades business that quotes jobs, not only roofers. The estimator's rate table, pitch profiles and material rows are the parts to re-point: swap asphalt, metal and tile for your own product tiers and per-square or per-unit rates, then rewrite the materials table and the storm checklist items to match what your crews actually inspect. The service map, license block and inspection form carry over unchanged.
 
-### Can I adapt the roofing template for siding, windows or solar work?
-Yes. The Roofing Company Website template suits any trades contractor that quotes jobs, including siding, window and solar installers. Re-point the estimator's rate table, pitch profiles and tear-off rates to your trade, swap the materials table rows and the storm checklist wording, and keep the license, warranty, service-area map and inspection form sections as they are.
+### Where does the inspection request form send the lead on the Roofing Company Website template?
+The inspection request form completes inline and saves to the browser's local storage under a key built from the brand name, so nothing is sent to a server. The template has no backend and no external APIs. To collect real leads you point the form at your own endpoint, email service or CRM, and you can keep the same fields, validation and inline confirmation the template already uses.
 
 ### How do I build a roofing company website with AI?
 Copy the prompt from this page or run npx vibefather add roofing-company-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

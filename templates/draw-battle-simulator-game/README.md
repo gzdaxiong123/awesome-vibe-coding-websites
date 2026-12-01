@@ -11,7 +11,7 @@ A playful cartoon battle sandbox set on a bright meadow. Pick from 10 original u
 | | |
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
-| Site type | [Interactive Toy](../../types/interactive-toy.md), [Browser Game](../../types/game.md) |
+| Site type | [Interactive Toy](../../types/toy.md), [Browser Game](../../types/game.md) |
 | Style | [Playful](../../styles/playful.md), Cartoon, [Colorful](../../styles/colorful.md) |
 | Effects | Canvas Simulation, Flocking, Confetti |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + lucide-react |
@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A classroom history teacher: set [BRAND] to your lesson name, rename [RED_TEAM] and [BLUE_TEAM] to the two sides being compared, and paint the map to match the terrain you are teaching.
-- A birthday party game page: set [BRAND] to the party title, name the armies after the birthday child and guests, and share the battle link so everyone opens the same setup.
-- A game studio's browser demo: set [MAP_NAME] to your world name, rename both armies to your factions, and use the Share URL button to hand press and players a replayable skirmish.
-- A tabletop club's tactics trainer: keep the 12 coin-budget puzzles, rename [RED_TEAM] and [BLUE_TEAM] to club warbands, and paint rivers and hills to mirror your regular table layouts.
+- A classroom history teacher: set [BRAND] to your lesson name, rename [RED_TEAM] and [BLUE_TEAM] to the two sides being compared, and use the 12 coin puzzles as warm-up exercises.
+- A party or event host: set [MAP_NAME] to your venue, rename the armies after guests or teams, and share the battle URL so people can replay the same fight on their phones.
+- A game studio prototyping combat: keep the 10 units and terrain brushes, change [BRAND] and army names to your project, and use the share hash to pass exact setups between designers.
+- A tabletop club: set [BRAND] to your club name, rename [RED_TEAM] and [BLUE_TEAM] after your factions, and use the coin-budget puzzles as quick tactical scenarios between matches.
 
 ## FAQ
 
-### How do I draw armies and place soldiers in the Draw Battle Simulator Game template?
-You drag a line across the left half of the meadow to deploy [RED_TEAM] units and across the right half for [BLUE_TEAM] units, with a live sketch trail previewing exactly where soldiers will land. Pick any of the 10 units from the bottom toybox dock first, then stroke to spawn a row. Selecting a terrain brush switches the same drag gesture to painting River, Forest, Hill or Grass Eraser onto [MAP_NAME].
+### What units and terrain can I use in the Draw Battle Simulator Game?
+The Draw Battle Simulator Game template includes 10 code-drawn units with distinct roles and counters: Pikemen, Archers, Shield Walls, Goat Cavalry, Splitting Slimes, Horn Drummers, Orb Wizards, Balloon Bombers, Catapults and Giant Snowmen. Four terrain brushes let you paint Rivers that slow units, Forests that slow and give cover, Hills that add range, and a Grass Eraser to clear paint. Each unit has a coin cost shown in the bottom toybox dock.
 
-### What are the 12 coin-budget Challenge Puzzles in this battle simulator?
-The Draw Battle Simulator Game template includes 12 handcrafted tactical puzzles, each with a fixed [BLUE_TEAM] defense and a strict coin budget on the [RED_TEAM] side, such as Shield Breaker at 32 coins, Goat Charge at 40 coins, River Crossing at 48 coins and Snowman Siege at 70 coins. You open them from the Puzzles drawer, solve each one, and completion stars are saved in your browser.
+### How does the 12-puzzle challenge mode work and does it save my progress?
+The Draw Battle Simulator Game template ships with 12 coin-budget Challenge Puzzles, such as Shield Breaker at 32 coins or Snowman Siege at 70 coins. Loading one places a fixed Blue defense and gives you a strict coin budget on the Red side. Solving a puzzle triggers a confetti victory banner, and your completion stars are saved in the browser's local storage so they persist when you come back.
 
-### How do slow motion, follow camera and replay work in the Draw Battle Simulator Game?
-The top command bar of the Draw Battle Simulator Game template has a Slow-Mo toggle that drops the battle to 0.35x speed, a Follow Cam toggle that smoothly zooms and pans toward the densest front-line clash, and a Replay button that reruns your drawn formations. Fight and Pause control the live simulation, and Clear wipes the field so you can redraw both armies.
+### Can I share a battle I drew with someone else?
+Yes. The Draw Battle Simulator Game template has a Share URL button that serializes your drawn units and painted terrain into a compact hash parameter, so anyone who opens the link sees the exact same battle setup. The copy action confirms with a short toast. Because the site is a static build with no backend, the battle lives entirely in the link itself.
 
-### Can I share a battle I set up in the Draw Battle Simulator Game with a friend?
-Yes. The Share URL button in the Draw Battle Simulator Game template serializes your drawn units and painted terrain into a compact hash parameter, so anyone opening that link sees the exact same battle recreated on [MAP_NAME]. The template has no backend, so the whole setup travels inside the URL itself and needs no account or server to load.
+### What can I change first to make the battle game my own?
+Start with the four variables in the Draw Battle Simulator Game template: BRAND sets the game title, MAP_NAME names the meadow arena, and RED_TEAM and BLUE_TEAM rename the two armies. The default build uses Meadow Clash, Buttercup Field, Crimson Brigade and Cobalt Banner. If you change them, rewrite the headlines, labels and copy in the content file to match, keeping the same length and tone.
 
 ### Is the Draw Battle Simulator Game template free to use?
-The Draw Battle Simulator Game template is a free template: its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also gives Pro members the full prompt and the source code of the demos. You can install it with the VibeFather command npx vibefather add draw-battle-simulator-game.
+The Draw Battle Simulator Game template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build and play with it yourself. Commercial or client use needs Pro, and Pro is also what gives you the full source code of the demos. You can run npx vibefather add draw-battle-simulator-game to pull the template into a project.
 
 ### How do I build a draw battle simulator game with AI?
 Copy the prompt from this page or run npx vibefather add draw-battle-simulator-game, replace [BRAND], [RED_TEAM], [BLUE_TEAM] and [MAP_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

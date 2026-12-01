@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A freelance brand strategist: set AGENCY to your name, CITY to where you work, and cut the five service tiles down to the three you actually sell, keeping the proposal form.
-- A performance marketing consultancy: set SPECIALTY to paid media, rewrite the case study metrics around spend and return, and relabel the service chips to match your channels.
-- A content studio: use the brand content demo as a starting point, set MANIFESTO_WORD to taste, and replace the case study charts with editorial and campaign work.
-- A small in-house growth team pitching itself internally: set AGENCY to the team name, keep the four-step process, and point the proposal form at an internal request inbox.
+- A freelance brand strategist: set AGENCY to your own name and CITY to where you work, cut the team section to one card and keep the case studies as your three strongest projects.
+- A performance marketing shop: set SPECIALTY to paid media, rewrite the five service tiles around channels and let the case study counters show your sample return figures.
+- A content studio: set MANIFESTO_WORD to taste, swap the service grid for editorial and social offers, and replace the process steps with your commissioning workflow.
+- A small in-house growth team: set AGENCY to the company name, point the proposal form at an internal brief and relabel the budget bands as project sizes.
 
 ## FAQ
 
-### What sections and content does the Digital Marketing Agency Website template include?
-The Digital Marketing Agency Website template is a single page with a declaration hero and scrolling client ticker, five service tiles, three case studies with sample figures that count up on scroll, a four-step process from audit to reporting, five team cards shown as initials, a three-line manifesto and a proposal request form with budget bands and service chips. The form confirms in the browser and submits nothing.
+### Is there a free digital marketing agency website template I can build with AI?
+Yes. The Digital Marketing Agency Website template on VibeFather is a free template: its published prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You paste the prompt into an AI coding agent and it builds the single page. Commercial or client work needs Pro, and the source code of the live demos comes with Pro.
 
-### How do I change the agency name, city and specialty in this template?
-The Digital Marketing Agency Website template is driven by four variables: AGENCY, CITY, SPECIALTY and MANIFESTO_WORD. Set them in the content file, then rewrite every headline, case line and caption that referenced the defaults so the copy still reads true. The agency name also feeds the wordmark, page title, footer and email address, so changing it updates those in one place.
+### What sections does the Digital Marketing Agency Website template include?
+The Digital Marketing Agency Website template is one page with five sections: services, work, process, team and proposal. It opens with a declaration hero and a scrolling ticker of invented client names, then five service tiles, three case studies with sample figures that count up, a four-step process, five team cards as initials blocks, a three-line manifesto and a proposal form that confirms in the browser.
 
-### Where does the proposal form send submissions, and can I connect it to my inbox?
-The proposal form on the Digital Marketing Agency Website template confirms client-side only; nothing is submitted or stored on a server. To receive real enquiries, connect the form to a form-handling service or your own endpoint. The budget band, service chips and contact fields are already built, so you only need to wire the submit action to your chosen destination.
+### How do I change the agency name, city and specialty in the template?
+Set four variables in the prompt before you build: AGENCY, CITY, SPECIALTY and MANIFESTO_WORD. The Digital Marketing Agency Website template writes every headline, service, case study and footer line from these values, so changing the agency name, city and discipline rewrites the page. After the build, all strings live in one content file you can edit without touching the layout.
 
-### Are the client names and case study numbers in the template real?
-No. The client names in the scrolling ticker are invented, and the three case study result figures are sample data, each card labeled as such once. Replace them with your own client names and verified results before publishing. The counters animate whatever figure you enter, so your real numbers will count up the same way.
+### Does the proposal form on the Digital Marketing Agency Website actually send anything?
+No. The proposal form on the Digital Marketing Agency Website confirms client-side only. It collects a budget band, service chips, name, email and a note, then shows a sent panel, and it stores the draft in the browser so a visitor can return to it. Nothing is submitted anywhere and there is no backend, so connect it to your own form handler or inbox if you need real enquiries.
 
-### What should I edit first to make this agency template my own?
-Start with the four variables: AGENCY, CITY, SPECIALTY and MANIFESTO_WORD. Then rewrite the hero declaration, the five service tiles and the three case studies in the content file, since those carry the most persuasion. After that, swap the team initials and manifesto lines, and check the proposal form labels match the services you actually offer.
+### Can I get the Digital Marketing Agency Website template as HTML or from GitHub?
+The Digital Marketing Agency Website template is built with Vite, React, TypeScript and Tailwind CSS, and the build produces static HTML, CSS, JavaScript and fonts in a dist folder that you can host anywhere. The prompt is published on VibeFather and the demo source code comes with Pro; there is no separate GitHub repository for the template.
 
 ### How do I build a digital marketing agency website with AI?
 Copy the prompt from this page or run npx vibefather add digital-marketing-agency-website, replace [AGENCY], [CITY], [SPECIALTY] and [MANIFESTO_WORD] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A remote-first design studio: set BRAND to your studio, WELCOME_TITLE to your welcome line, and swap the org directory filters for your real departments and who-to-ask contacts.
-- A distributed engineering guild: replace the four operating principles with your engineering values and rewrite the weekly rituals slide for your standup, review and demo cadence.
-- A people operations team at a growing startup: keep the 30/60/90 milestones and first-week checklist, then edit the benefits and time-off slide to match your actual policies.
-- A founder welcoming a first hire: set BUDDY_NAME to yourself, shorten the org directory to a few roles, and point the closing helpful links slide at your internal docs and coffee chat calendar.
+- A design studio hiring its first remote teammates: set [BRAND] and [BUDDY_NAME], then rewrite the four operating principles around how your team actually works.
+- A distributed engineering guild: relabel the who-to-ask filters to platform, mobile and data, and replace the weekly rituals with your standup and review rhythm.
+- A people operations lead at a small startup: keep the 30/60/90 milestones but swap the benefits snapshot for your stipends, holiday allowance and feedback cadence.
+- A founder welcoming a single contractor: trim the org directory to the few people they will work with and point the coffee chats slide at real intro meetings.
 
 ## FAQ
 
-### What slides are included in the Team Onboarding Handbook Deck?
-The Team Onboarding Handbook Deck is an 11-slide 16:9 browser presentation. It covers a welcome cover with a 30/60/90 readiness overview, mission, four operating principles, a filterable org and who-to-ask directory, the toolstack and async norms, weekly rituals, 30/60/90 milestones, an interactive first-week checklist, benefits and time off, feedback and growth reviews, and a closing helpful links slide.
+### How do I change the studio name and welcome headline in the Team Onboarding Handbook Deck?
+The Team Onboarding Handbook Deck keeps all copy in one content file, so you set [BRAND] to your studio name, [WELCOME_TITLE] to your cover headline, [BUDDY_NAME] to the onboarding host, [STUDIO_LOCATION] to your remote footprint and [CORE_VALUE] to your culture principle in that single place. The prompt asks you to rewrite every headline, paragraph and label that referenced the defaults, keeping the same length, tone and structure.
 
-### How does the persistent First-Week Checklist work for new hires?
-The Team Onboarding Handbook Deck's first-week checklist is eight clickable tasks on slide eight. Check-off progress saves in the browser's localStorage, so a new hire can close the deck and return to the same checked items. A live completion bar shows how far through the checklist they are, and the checks use the sage green accent.
+### What does the First-Week Checklist do and does my progress survive a page reload?
+Slide 08 of the Team Onboarding Handbook Deck is an interactive First-Week Checklist with eight clickable tasks and a live completion bar. Checked items are saved in the browser's localStorage, so a new hire's progress survives reloads and they can work through the list across their first days. In the prompt you can swap the eight tasks for your own onboarding steps while keeping the progress bar and saved state.
 
-### What keyboard shortcuts and presenter tools does the onboarding deck include?
-The Team Onboarding Handbook Deck supports arrow keys, Spacebar, Home and End for navigation, plus touch swipe on mobile. Press G for a thumbnail overview grid, N for presenter notes with a live session timer, and F for fullscreen. Print styling exports the slides as a landscape PDF, and on screens under 768px the shortcut hints are replaced with a swipe instruction.
+### Can I present the onboarding deck fullscreen and export it as a PDF?
+The Team Onboarding Handbook Deck is built for presenting in a browser. Arrow keys and the Spacebar move between slides, F opens fullscreen, G shows a thumbnail overview grid and N opens presenter notes with a live session timer. A print stylesheet lays the slides out in landscape, so you can save the deck as a PDF from the browser's print dialog for new hires who prefer to read it offline.
 
-### How do I change the studio name, buddy and welcome headline in this deck?
-Edit the variables in the deck's content file: set BRAND to your studio name, WELCOME_TITLE to your cover headline, BUDDY_NAME to the onboarding host, STUDIO_LOCATION to your remote footprint, and CORE_VALUE to your culture principle. The default copy is written for the sample studio, so rewrite each headline, paragraph and label to match your values while keeping the same length and tone.
+### How do I edit the org directory and the 30/60/90-day milestones for my team?
+Slide 04 of the Team Onboarding Handbook Deck is a filterable who-to-ask directory with department filters for Product, Design, Engineering and Ops, and Slide 07 is a 30/60/90-day milestone view with an interactive phase selector. Both are driven by the content file, so you replace the departments, names and milestones there and the filters, cards and progression arc update to match your team.
 
-### Can I customize the org directory and weekly rituals for my own team?
-Yes. The Team Onboarding Handbook Deck's who-to-ask directory has department filters for Product, Design, Engineering and Ops, and the weekly rituals slide lists a Monday kickoff, Tuesday crit, Thursday demo and Friday quiet focus. Swap the people, departments and ritual names for your own team's structure and meeting rhythm in the content file, keeping the card layout and tags.
+### Is the Team Onboarding Handbook Deck free to use and can I run it for my own studio?
+The Team Onboarding Handbook Deck prompt and its DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, including onboarding decks for a company or a client, needs a VibeFather Pro license, which also includes the source code of the demos. You can install the template with npx vibefather add team-onboarding-handbook-deck and edit the content file for your studio.
 
 ### How do I build a team onboarding handbook deck with AI?
 Copy the prompt from this page or run npx vibefather add team-onboarding-handbook-deck, replace [BRAND], [WELCOME_TITLE], [BUDDY_NAME] and [STUDIO_LOCATION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

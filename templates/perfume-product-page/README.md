@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie perfume house launching one signature scent: set BRAND and PERFUME to your label, rewrite the top, heart and base layers with your real notes, and swap the six photographs for your own bottle on silk.
-- A scented-candle studio: rename the fragrance to your candle, replace the scent pyramid bands with your wax, wick and burn notes, and update PRICE_MID and SET_PRICE for your sizes and sampler.
-- A body-care brand selling a single oil or balm: keep the blush-and-amber palette, rewrite the how-to-wear note for skin application, and turn the discovery-set card into a travel-size trio offer.
-- A beauty creator's product launch page: set BRAND to your studio name, use the mood strip captions for your campaign lines, and link the buy section to your own store instead of the demo note.
+- An indie perfume house launching its first fragrance: set BRAND and PERFUME, replace the sample notes with your real top, heart and base, and point the discovery-set card at your own sample offer.
+- A scented-candle studio: keep the unfolding pyramid as a scent-layer reveal, swap the bottle hero for a lit candle still life and rename the sizes to vessel weights.
+- A body-care brand with one hero oil: use the mood strip for texture close-ups, rewrite the how-to-wear note for skin application, and set PRICE_MID to your single bottle price.
+- A florist or botanical studio selling a signature scent: change the iris accents to your own ingredient, replace the reviews with quiet client lines and link the buy section to your order form.
 
 ## FAQ
 
-### How does the scent pyramid on the Perfume Product Page actually work?
-The Perfume Product Page draws its scent pyramid in SVG as three bands: top, heart and base. As you scroll and each band crosses 40% of the viewport, it unfolds from the center, top first, then heart, then base, and its ingredient chips slide in beside it connected by amber leader lines. Under prefers-reduced-motion the pyramid renders fully unfolded and static.
+### Is there a free perfume shop website template I can build with AI?
+The Perfume Product Page on VibeFather is a free template: its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build and adapt it for yourself at no cost. Commercial or client work needs Pro. The page sells one fragrance through a macro bottle hero, an unfolding scent pyramid, a size picker and a discovery-set upsell.
 
-### How do I change the perfume name, house and prices in this template?
-Set BRAND, PERFUME, PRICE_MID and SET_PRICE, then edit the single content file that holds every user-facing string: house, fragrance, tagline, mood captions, note layers, sizes and prices, discovery-set copy, reviews and how-to-wear lines. BRAND and PERFUME drive the wordmark and page title, PRICE_MID sets the 50 ml default in the size picker, and SET_PRICE sets the discovery-set upsell card.
+### How does the animated scent pyramid work and can I change the notes?
+The scent pyramid is drawn in SVG as three bands, top, heart and base, and each band unfolds from the center as it crosses 40% of the viewport, with its ingredient chips sliding in beside it and leader lines drawing out. The note names and the one poetic line per layer live in the content file, so you swap the ingredients and lines there without touching the layout.
 
-### Can I turn the Perfume Product Page into a candle or body-care product page?
-Yes. The second live demo of the Perfume Product Page, built by DeepSeek V4.1 Flash in DeepSeek Harness, turns the same page into a scented-candle product. You keep the layout, palette and unfolding pyramid and rewrite the content file: swap the fragrance name for the candle name, replace the top, heart and base notes with your scent layers, and update sizes, prices and the discovery-set offer.
+### Can I turn this perfume page into a candle or skincare product page?
+Yes. The template ships a second demo that turns the same page into a scented-candle product, and the content file holds every string: house name, fragrance name, tagline, mood captions, note layers, sizes, prices, set copy, reviews and how-to-wear lines. Change those values and the hero, pyramid, buy section and reviews follow. The blush-and-amber palette and slow motion stay as designed unless you edit the design.
 
-### Do the buy buttons on the Perfume Product Page take real orders?
-No. The Perfume Product Page demo buy buttons show an inline note instead of a checkout, and nothing is for sale. Every note, price and review is invented sample copy. To sell, connect the size picker and discovery-set card to your own store or checkout, and replace the sample reviews and prices with real ones before publishing.
+### What should I change first in the Perfume Product Page template?
+Start with the four variables: set BRAND to your house name, PERFUME to your fragrance, PRICE_MID to your 50 ml price and SET_PRICE to your discovery-set price. Then rewrite the sample copy in the content file, since every note, price and review is invented, and replace the six studio photographs in public/images with your own bottle and mood shots in the same warm blush-and-amber grade.
 
-### What should I change first when adapting the Perfume Product Page for my own brand?
-Start with the content file: set BRAND, PERFUME, PRICE_MID and SET_PRICE, then rewrite the hero descriptor, the top, heart and base note layers with their poetic lines, the how-to-wear note and the three review lines. Next replace the six generated photographs in public/images with your own bottle and mood shots in the same blush-and-amber grade, keeping labels blank and text-free.
+### Does the Perfume Product Page sell anything or connect to a checkout?
+No. The demo buy buttons show an inline note instead of a checkout, and every note, price and review is sample copy. The size picker updates the price live and the discovery-set card shows its own price, but nothing is for sale until you connect your own store. The page is a static single-page site built with React and Tailwind CSS, so you add checkout through your own commerce setup.
 
 ### How do I build a perfume product page with AI?
 Copy the prompt from this page or run npx vibefather add perfume-product-page, replace [BRAND], [PERFUME], [PRICE_MID] and [SET_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

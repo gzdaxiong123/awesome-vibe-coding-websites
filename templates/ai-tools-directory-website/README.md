@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie maker launching a niche resource library: set BRAND and DIRECTORY_FOCUS to your topic, then replace the 64 seeded tools with your own entries and collections.
-- A small editorial team publishing a curated design resource: point AUDIENCE at designers, rename the collections and keep the comparison table for font and layout tools.
-- A founder testing a paid listing business: set FEATURED_PRICE, adjust the featured-placement copy and route the submission flow to your own review queue.
-- A community newsletter owner: set NEWSLETTER_NAME to your publication, link the signup to your mailing list and use saved picks to drive repeat visits.
+- An indie maker launching a niche AI tools list: set BRAND to your publication, DIRECTORY_FOCUS to your niche and replace the 64 sample records with your own catalog.
+- A small editorial team running a design resource library: point DIRECTORY_FOCUS at design tools, rename the collections and rewrite the tool descriptions in your house tone.
+- A startup founder building a lead-generation directory: set AUDIENCE to your buyer, rename NEWSLETTER_NAME and connect the newsletter adapter to your mailing list.
+- A community curator selling featured placements: set FEATURED_PRICE to your rate and swap the placement preview copy for your own terms while keeping the editorial picks unmarked.
 
 ## FAQ
 
-### What is included in the AI Tools Directory Website template?
-The AI Tools Directory Website template includes 8 pages built on Vite, React, TypeScript and Tailwind CSS, with a catalog of 64 fictional tools across eight categories. Each tool has a detail page with features, pricing, strengths, limitations and a small working product preview. The template also includes live search and filters, a saved shortlist, comparison of up to three tools, curated collections, a three-step submission flow and featured-placement previews, all running as a static site with choices stored in the browser.
+### What do I get in the AI Tools Directory Website template?
+The AI Tools Directory Website template is a complete static directory built with Vite, React, TypeScript and Tailwind CSS. It ships with 64 fictional tools across eight categories, each with its own detail page, features, pricing, strengths and limitations. Visitors can search, filter by pricing and platform, save a shortlist, compare up to three tools, browse curated collections and submit a new entry through a three-step form. Eight pages are included.
+
+### How do I change the 64 sample tools into my own directory listings?
+Every seeded tool record lives in the template's content file, where each entry carries a name, tagline, description, category, pricing model, platforms, use cases, features, pros, cons and preview data. Replace those records with your own listings and keep the same fields so search, filters, comparison tables and detail pages keep working. The brand, audience, directory focus, newsletter name and featured price are separate variables you set first.
 
 ### Is the AI Tools Directory Website template free to use?
-The AI Tools Directory Website template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, client work and the source code of the demos require Pro. The live demos and the public brief, stack and variables are visible to everyone, so you can judge the catalog layout and interactions before deciding.
+The AI Tools Directory Website template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work requires Pro, which also gives you the full prompt and the source code of the demos. The template itself is a static site, so no backend or paid service is needed to run it.
 
-### How do I change the directory to cover a different topic or industry?
-Set DIRECTORY_FOCUS and AUDIENCE in the variables to change what the catalog covers and who it speaks to. BRAND renames the directory, NEWSLETTER_NAME renames the signup and FEATURED_PRICE sets the placement figure. The template keeps its content in one place, so different values rewrite tool purposes, sample previews, collection names and audience copy while the layout and the 64-tool structure stay the same.
+### How do saved tools, votes and submissions work without a backend?
+Saved picks, votes, comparison choices, submissions, newsletter preferences and featured-placement requests are stored in the browser under a key derived from your brand name. The template includes local adapters for submitTool, subscribeNewsletter, requestPlacement and product preview actions that return success without calling any server. If storage is blocked, the site keeps changes in memory for the visit and shows a short notice. A developer can replace those adapters with real endpoints later.
 
-### Can visitors save tools and compare them without an account?
-Yes. Visitors to the AI Tools Directory Website template can save tools to a shortlist, vote on them and compare up to three side by side without signing in. Choices are stored in the browser under a key derived from the brand name, so they persist between visits on the same device. If storage is blocked, the site keeps changes in memory for the visit and shows a short notice.
-
-### How does the submission and featured-placement flow work in this directory template?
-The AI Tools Directory Website template includes a three-step submission flow that previews the new card as it is written, validates the fields and adds the finished entry to the browser's directory. Featured-placement plans show a local confirmation state and use FEATURED_PRICE for the figure. Both flows run through a replaceable adapter that returns local success results without fetching, so a developer can later connect real submissions and payments.
+### Can I run the AI Tools Directory Website template as a static site on any host?
+Yes. The AI Tools Directory Website template builds to static files in a dist folder and uses hash-based routing, so it can be deployed under any URL subdirectory on a static host. There is no server code and no external API. Filter and search state lives inside the URL hash, so shared links keep their query, category, pricing, platform and sort selections.
 
 ### How do I build an AI tools directory website with AI?
 Copy the prompt from this page or run npx vibefather add ai-tools-directory-website, replace [BRAND], [DIRECTORY_FOCUS], [AUDIENCE] and [NEWSLETTER_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

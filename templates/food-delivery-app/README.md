@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A meal-kit startup: set BRAND and DELIVERY_AREA to your service zone, swap the restaurant cards for weekly boxes and rewrite the minimum-order bar as a box-size threshold.
-- A restaurant group with several kitchens: replace the invented restaurants with your own locations, keep the cuisine filters and let each menu carry that kitchen's dishes and fees.
-- A food-product founder testing a checkout flow: keep the basket and itemized checkout, change OCCASION and AUDIENCE, and replace dishes with your packaged goods and shipping tiers.
-- A designer building a portfolio prototype: set ACCENT and CURRENCY to match the client brand, then keep the sample basket and tracking order as the inspectable demo.
+- A restaurant group with several kitchens: list each kitchen as a restaurant card with its own menu, fees and minimum order, and set DELIVERY_AREA to your real service zone.
+- A meal-kit or food-product founder: keep the discovery and basket flow, swap restaurant covers for product photography, and rewrite OCCASION around weekly box ordering.
+- An indie hacker testing a delivery concept: set BRAND and ACCENT to your working name, replace the five invented restaurants with your own test kitchens, and use the sample order to demo the full journey.
+- A designer building a portfolio piece: keep the parchment palette and Bricolage Grotesque headings, change AUDIENCE and OCCASION to a specific neighborhood story, and replay the courier tracking for walkthroughs.
 
 ## FAQ
 
-### How do I change the restaurants, menus and fees in the Food Delivery App template?
-The Food Delivery App template keeps restaurant records, menu items, cuisine filters, address presets, fees and sample order stages in one content file. Replace the invented restaurants and dishes with your own, rewrite the copy for your brand, and the discovery page, menu, basket minimum and checkout totals update from that data. Prices use integer minor units, so set new values explicitly rather than assuming a currency conversion.
+### Is there a free food delivery app template I can build with AI?
+Yes. Food Delivery App is a free template on VibeFather: its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. It covers address selection, cuisine filters, restaurant menus, a minimum-order basket, itemized checkout and a simulated courier tracker, all running client-side with no backend. Commercial or client work needs Pro.
 
-### Does the Food Delivery App take real orders or payments?
-No. The Food Delivery App template is fully client-side and every transaction is simulated locally. There are no accounts, card fields, real payments, geolocation requests, map services or dispatch integrations. A sample basket and a sample tracking order are stored in the browser so every screen can be inspected on direct load, and both can be cleared or replayed. It is a product-flow prototype, not a live ordering system.
+### Can I use this food ordering app template with React Native or Flutter?
+No. The Food Delivery App template is built for the web with Vite, React, TypeScript and Tailwind CSS, and the prompt specifies a static site with hash routes and localStorage. It is not a React Native or Flutter project, so a native mobile app would need a different build. The web version does adapt to small screens with mobile headers and safe-area padding.
 
-### Which variables should I set first when adapting the Food Delivery App template?
-Start with BRAND, AUDIENCE, OCCASION and DELIVERY_AREA, because the hero copy, service text, empty states and map labels are derived from them. Then set ACCENT for primary buttons and route highlights and CURRENCY for price formatting. Changing a variable means rewriting the copy that depends on it in the content file, keeping the same length, tone and structure as the defaults.
+### How do I customize the brand, currency and delivery area in the Food Delivery App template?
+Change BRAND, ACCENT, AUDIENCE, CURRENCY, OCCASION and DELIVERY_AREA in the single content file, then rewrite the copy those variables drive, including the wordmark, hero, empty states, checkout labels and map labels. CURRENCY changes formatting only through Intl.NumberFormat, so rewrite price values explicitly rather than expecting conversion. Restaurant records, menu items and fees sit in the same file.
 
-### How does the order tracking work in the Food Delivery App template?
-The Food Delivery App template shows a code-drawn neighborhood map with a small bicycle marker moving along a route, plus preparation stages and order details that stay synchronized. The courier position is drawn with SVG geometry rather than third-party map tiles, and timers pause while the document is hidden. Visitors who prefer reduced motion get manual Next demo step and Replay controls instead of autonomous movement.
+### Does the Food Delivery App template take real orders or payments?
+No. Every transaction and delivery event in the Food Delivery App template is simulated and stored locally in the browser. There are no accounts, card fields, real payments, geolocation requests, map services or dispatch integrations. The checkout shows an itemized sample total and blocks submission below the restaurant minimum, then a sample order flows into the tracking view with preparation stages and an animated courier route.
 
-### Can I host the Food Delivery App template as a static site?
-Yes. The Food Delivery App template builds to static files with no backend, server code or external APIs, so it can be hosted anywhere that serves static files. Routes use hash paths for the restaurant, checkout and tracking views, which means direct links work without server rewrites. Set the build base to relative paths so the site loads correctly from a subfolder.
+### What can I change first to make the food delivery app example fit my restaurant group?
+Start with the restaurant and menu records in the content file: replace the invented kitchens, cuisines, ratings, fees and dishes with your own, then set BRAND, ACCENT and DELIVERY_AREA to match. The sample basket and tracking order are prefilled so every screen is inspectable on direct load, and both can be cleared or replayed. Keep the demo disclosures visible while it stays a prototype.
 
 ### How do I build a food delivery app with AI?
 Copy the prompt from this page or run npx vibefather add food-delivery-app, replace [BRAND], [OCCASION], [AUDIENCE] and [DELIVERY_AREA] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

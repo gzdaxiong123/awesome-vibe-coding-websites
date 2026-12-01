@@ -54,27 +54,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A university algorithms course: set BRAND to your module name, SUBTITLE to graph search, and rewrite the explainer copy to match your lecture order and pseudocode.
-- A game development studio: use the maze and hex grid views as a tuning sandbox, and rename BRAND to your engine tools label so designers can test weighted terrain costs.
-- A coding bootcamp: set CITY_NAME to your campus city and use the road map view as a lesson on weighted routing before students implement Dijkstra themselves.
-- A computer science club or open day demo: keep the pre-solved A* opening frame, set SUBTITLE to a plain-language question, and let visitors paint walls and drag pins.
+- A university algorithms course: set [BRAND] to your module name, [SUBTITLE] to the topic, and rewrite the sandbox explainer text to match your lecture notes on BFS and A*.
+- A game development studio: keep the hex grid sandbox and maze generator, set [BRAND] to your studio, and use the weighted terrain brushes to show how your NPC navigation handles mud and water costs.
+- A coding bootcamp: set [BRAND] to the cohort name and [SUBTITLE] to the week's topic, then use the heuristics view to walk students through Manhattan versus Euclidean distance tradeoffs.
+- A logistics demo: set [CITY_NAME] to your fictional depot town, rename the city tab to fleet routing, and use the congestion toggle to show how bridge delays change A* versus Dijkstra routes.
 
 ## FAQ
 
-### Is there a free pathfinding visualizer template I can build with AI?
-Yes. The Pathfinding Algorithms Visualizer template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can add it with the command npx vibefather add pathfinding-algorithms-visualizer, then have an AI coding agent build the four views: the grid and hex sandbox, the heuristics comparison, the maze generator and the city road map.
+### What can I change first in the Pathfinding Algorithms Visualizer template to make it my own?
+Start with the three variables: set [BRAND] to your lab or course name, [SUBTITLE] to the line under the header, and [CITY_NAME] to the fictional city used on the road map tab. All copy sits in one content file keyed by section, so you can rewrite the sandbox, heuristics, maze and city text without touching the components.
 
-### Which algorithms can students compare in the Pathfinding Algorithms Visualizer template?
-The Pathfinding Algorithms Visualizer template runs BFS, Dijkstra, Greedy Best-First and A* on both a Square Grid and an Offset Hex Grid. Students can run one algorithm or use Side-by-Side Comparison mode to watch two run in lockstep on the same map, with live Nodes Explored, Frontier Size and Path Cost counters and line-highlighted pseudocode beside the grid.
+### How does the Pathfinding Algorithms Visualizer compare BFS, Dijkstra, Greedy Best-First and A* side by side?
+The sandbox view has a Side-by-Side Comparison mode that runs two algorithms in lockstep on the exact same map. You paint walls, Mud at cost 3 and Water at cost 6, drag the Start and Goal pins, then step or play both runs while the live Nodes Explored, Frontier Size and Path Cost counters and the line-highlighted pseudocode update together.
 
-### How do I turn the Pathfinding Algorithms Visualizer into a teaching site for my own course?
-Set BRAND to your course or lab name and SUBTITLE to the topic you teach, then rewrite the explanatory copy in the content file so the sandbox, heuristics, maze and city views match your syllabus. The pseudocode explainer, weighted terrain brushes and maze generators stay as they are, so students can still paint mud and water, drag pins and step through each algorithm.
+### Is there a free interactive tool for teaching pathfinding algorithms like A* and Dijkstra?
+The Pathfinding Algorithms Visualizer on VibeFather is a free template you can build with an AI coding agent. It includes the grid and hex sandbox, a heuristics comparison view for Manhattan, Euclidean and Chebyshev distance, a recursive maze generator and a code-drawn city road map. Free prompts and DESIGN.md files are licensed for personal, non-commercial use.
 
-### What does the city road map view in the Pathfinding Algorithms Visualizer show?
-The city view draws a procedural SVG road network for the fictional city set in CITY_NAME, with river bridges, avenues and clickable intersections. You pick a start and destination, toggle bridge congestion to add a 3x travel weight, and watch Weighted A* against Dijkstra compute the fastest route with explored intersection markers and turn-by-turn edge distance totals.
+### How do I add my own city map to the weighted routing view?
+Set [CITY_NAME] to the fictional city you want, then redraw the procedural SVG road network in the city view so its intersections, avenues and bridges match your layout. The city tab keeps clickable intersections, a bridge congestion toggle at 3x travel weight and live A* versus Dijkstra route totals, so the new map plugs straight into the same routing logic.
 
-### How do I change the brand name and city in the Pathfinding Algorithms Visualizer template?
-The Pathfinding Algorithms Visualizer template exposes three variables: BRAND for the lab name, SUBTITLE for the short header line and CITY_NAME for the code-drawn city road network. Replace them in the prompt before you build, then update the matching headlines and labels in the single content file so every view reads consistently for your own lab or classroom.
+### Can I use the Pathfinding Algorithms Visualizer template in a classroom or a course?
+Yes, for personal, non-commercial teaching you can use the free prompt as it is. The template is written for computer science students, game developers and algorithm educators, with a sandbox, heuristic explorer, maze generator and city routing view. Commercial or client use, such as a paid course platform, needs a VibeFather Pro license.
 
 ### How do I build a pathfinding algorithms visualizer with AI?
 Copy the prompt from this page or run npx vibefather add pathfinding-algorithms-visualizer, replace [BRAND], [SUBTITLE] and [CITY_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

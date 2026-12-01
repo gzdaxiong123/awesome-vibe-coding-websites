@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A solo tax-focused advisor: set FOCUS to tax-aware investing, rewrite the first service card around year-end planning and keep the calculator labeled as sample math.
-- A small-business planning practice: set FOCUS to business owners, swap the second and third service cards for cash-flow and exit planning, and point the booking form at your calendar.
-- A newly independent fee-only planner: set ADVISOR and CITY, replace the invented designations with your real ones, and rewrite the fee table around your flat planning fee.
-- An advice practice in another city: change CITY in the title, hero line and footer, then adjust the credentials strip to the licenses and designations your region uses.
+- A solo tax-focused advisor: set FOCUS to tax-aware investing, rewrite the first service card and the fee table rows, and keep the calculator labeled as sample math.
+- A small-business financial consultant: change FOCUS to cash-flow planning for owners, swap the third service card for your offer and adjust HOURLY to your session rate.
+- A newly independent planner in a new city: set ADVISOR and CITY to your own, replace the portrait with your photo and rewrite the credentials strip with your real designations.
+- A retirement planning practice with a mailing list: keep the day chips and booking form but point the confirmation at your own scheduling or list signup instead of a local save.
 
 ## FAQ
 
-### How does the retirement calculator on the Financial Advisor Website template work?
-The calculator takes three inputs: your age, your monthly contribution and an expected annual return. It projects a year-by-year balance to age 85 using monthly compounding and draws an illustrative growth chart in the browser. Every figure carries an 'illustrative, not financial advice' note. The projection logic is a pure function with its assumptions exported for display, so you can adjust the starting balance or the age cap and the chart follows.
+### What does the Financial Advisor Website template include besides the hero?
+The Financial Advisor Website template is a single page with a retirement savings calculator, a plain-words fee table, three service cards, a credentials strip and an intro-call booking form. The calculator takes age, monthly contribution and expected return and draws an illustrative growth chart. Every figure carries an illustrative, not financial advice note. The booking form confirms in the browser and saves the day, name and email to the visitor's own device.
 
-### Can I use the Financial Advisor Website template for a real advisory practice and its clients?
-The Financial Advisor Website template is a Pro template, and Pro covers commercial and client use, so you can publish it for a real advisory practice. You get the full prompt plus the demo source code. Before going live, replace the invented advisor name, the invented credentials and the sample fee lines with your own, and keep the 'illustrative, not financial advice' note beside every figure.
+### How do I change the advisor name, city and hourly rate in this template?
+The Financial Advisor Website template drives the advisor name, city, focus and hourly rate from four variables: ADVISOR, CITY, FOCUS and HOURLY. Set them to your own values and rewrite the copy in the single content file the template uses for every string, rate, service and credential. The fee table's first row follows HOURLY, and the page title and footer follow ADVISOR and CITY.
 
-### What do I need to change first to make the Financial Advisor Website template mine?
-Start with the four variables: ADVISOR, CITY, FOCUS and HOURLY. Setting ADVISOR also drives the email address and the localStorage keys, and HOURLY drives the first fee-table row and the transparency copy. Then rewrite the hero promise, the three service cards, the credentials strip and the FAQ in the single content file so the tone matches your practice. The layout, colors and motion stay as they are.
+### Is the retirement calculator on the Financial Advisor Website template real financial advice?
+No. The retirement calculator on the Financial Advisor Website template is sample math only: it projects a balance year by year to age 85 from age, monthly contribution and expected return, and every figure carries an illustrative, not financial advice note. It runs entirely in the browser with nothing submitted anywhere. Keep the disclaimer visible if you adapt the page for a real practice.
 
-### How does the intro-call booking work on the Financial Advisor Website template?
-The booking section shows day chips plus name and email fields. When a visitor picks a day and submits, the form confirms client-side and stores the selection in the browser's localStorage under a key prefixed with the advisor slug. Nothing is submitted anywhere, so there is no backend and no external API. To receive real requests, connect the form to your own scheduling or email service.
+### How do I add a wine club signup to a winery website built with AI?
+The Financial Advisor Website template is not a winery site, so it has no wine club form. Its booking form, day chips and client-side confirmation are the closest pattern to reuse: point that form at your mailing list instead of an intro call. For a winery, start from a template built for food and drink and keep the same habit of one clear action per page.
 
-### Where does the Financial Advisor Website template show its fees and credentials?
-The Financial Advisor Website template has a fee-transparency table written in plain English, with the hourly planning-session rate as its first row, and a credentials strip of drawn badges carrying invented designations. Both sit on the single page alongside the calculator, the three service cards and the booking form. Swap the fee lines and designations for your real ones and the structure still reads true.
+### Can I use the Financial Advisor Website template for client work?
+Commercial and client use of the Financial Advisor Website template needs Pro. The template is a Pro template: its brief, stack and variables are public, the full prompt is available to Pro members, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
 ### How do I build a financial advisor website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add financial-advisor-website, replace [ADVISOR], [CITY], [FOCUS] and [HOURLY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

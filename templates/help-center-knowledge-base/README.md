@@ -53,27 +53,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A developer-tools startup: set [BRAND] and [PRODUCT] to your API platform, rewrite the six categories around authentication, webhooks and rate limits, and point the contact panel at your support inbox.
-- A small clinic scheduling product: keep the default [PRODUCT] wording, swap the booking articles for patient-facing setup guides and add a category for account and billing questions.
-- An internal IT desk: set [BRAND] to your company name and [PRODUCT] to your staff tools, then rewrite the article sections as numbered fixes for common login and device issues.
-- A nonprofit volunteer portal: set [BRAND] to the organization, rewrite categories around signup, shifts and donations, and keep the voting widget to see which guides need clearer steps.
+- A small clinic booking tool: set BRAND and PRODUCT to your service, then rewrite the six categories around appointments, reminders, billing and staff accounts.
+- A developer tool docs site: keep the search-first home and TOC rails, but replace the scheduling articles with install, API keys and troubleshooting sections.
+- A startup founder launching self-serve support: edit the popular-articles strip to your three most-asked questions and point the contact panel note at your real support address.
+- An invoicing or accounting product: follow the DeepSeek V4.1 Flash demo and rewrite categories for invoices, payments and tax, keeping the helpfulness vote on every article.
 
 ## FAQ
 
-### How does the instant search on the Help Center Knowledge Base home page work?
-The Help Center Knowledge Base template puts one large search card at the top of the home page and focuses it on load. As a visitor types, up to seven ranked rows appear below the input, each showing the article title, the matched section heading and a category chip. Arrow keys move between rows, Enter opens an article, and Escape clears the query. Search runs entirely in the browser across article titles, summaries and section headings.
+### Is there a free help desk knowledge base template I can build with AI?
+The Help Center Knowledge Base template on VibeFather is free to use for personal, non-commercial projects. Its prompt and DESIGN.md are published under CC BY-NC 4.0, so you can generate the site with an AI coding agent at no cost. Commercial or client work needs a Pro membership, which also unlocks the full prompt and the demo source code.
 
-### What happens when someone votes on whether an article was helpful or submits the contact form?
-Voting and the contact form in the Help Center Knowledge Base template are both local to the browser. A helpful vote swaps the widget to a thank-you line and is remembered per article in that browser. The contact form validates name, email and message inline, then crossfades to a confirmation that says the message was saved locally and that a real help center would email the support address built from your brand name. Nothing is sent over a network.
+### What do the help desk software examples in the demos actually show?
+The Help Center Knowledge Base page includes two live demos built from the same prompt: a scheduling tool help center by GLM-5.3 in ZCode and an invoicing tool help center by DeepSeek V4.1 Flash in DeepSeek Harness. Both show the search-first home, category listing and article pages with table-of-contents rails, helpfulness voting and the contact panel.
 
-### How do I rewrite the Help Center Knowledge Base for my own product?
-The Help Center Knowledge Base template keeps all copy in one typed content file and exposes two variables, BRAND and PRODUCT. Setting BRAND changes the wordmark, page titles, footer, support email and local storage keys; setting PRODUCT rewrites the home intro, category blurbs and article examples. The default answers questions for an invented scheduling tool, so replace the six categories and their articles with your own support topics while keeping the same structure.
+### How does the instant search work, and what happens when nothing matches?
+The Help Center Knowledge Base search runs entirely in the browser. As a visitor types, it scores article titles, summaries and section headings and shows up to seven ranked rows with the matched heading and category chip. Arrow keys move the active row, Enter opens the article and Escape clears the field. With no match it reads: Nothing matched — try fewer words, or write to us below.
 
-### How many categories and articles does the Help Center Knowledge Base template include?
-The Help Center Knowledge Base template ships with six category cards and sixteen articles written out in full, spread across three pages: a search-first home, a category page and an article page. Each category card shows its article count, and the home page adds a popular-articles strip below the grid. Category and article pages are reached with a query parameter and fall back to the first category or first article when opened without one.
+### Can I change the invented scheduling product to my own SaaS brand?
+Yes. The Help Center Knowledge Base template keeps every string in one typed content file, so swapping the BRAND and PRODUCT variables rewrites the wordmark, page titles, support email, category blurbs and article examples. You then edit the sixteen articles in that same file to describe your own product, keeping the same sections, related links and tone.
 
-### Can I add a live search backend or a real support inbox to the Help Center Knowledge Base?
-The Help Center Knowledge Base template is built as static files with no backend, so search, voting and the contact form all run in the browser and the form only stores a message locally. To connect a real inbox or a hosted search index, you would wire the contact panel and the search function to your own service. The template's honest client-side-only note tells visitors exactly that, so replace it once a real endpoint exists.
+### Where do the contact form and helpfulness votes send their data?
+Nowhere. The Help Center Knowledge Base template has no backend: the was-this-helpful vote and the contact form both save to the visitor's browser storage under keys prefixed with your brand slug. The form shows a success line noting that a real help center would email your support address, which is built from the brand name.
 
 ### How do I build a help center knowledge base with AI?
 Copy the prompt from this page or run npx vibefather add help-center-knowledge-base, replace [BRAND] and [PRODUCT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A solo fine-line tattooist: set BRAND to your name, narrow STUDIO_FOCUS to one style, and cut the artist roster to a single profile page.
-- A piercing and body-jewellery studio: keep the dark editorial layout, swap flash designs for jewellery pieces, and rewrite aftercare for piercing healing.
-- A small tattoo collective: keep all three artist pages, give each artist distinct style tags, and point the consultation form at a shared booking inbox.
-- A permanent-makeup artist: set AUDIENCE to clients seeking brow and lip work, replace flash with treatment examples, and adjust the deposit policy.
+- A solo tattooist: set BRAND to your name, narrow STUDIO_FOCUS to your one style, and replace the three artist pages with a single about page and your own flash sheet.
+- A small tattoo collective: keep the artist pages, set each portrait and style tag to a resident, and point the consultation form at your shared booking inbox.
+- A cosmetic tattoo studio: set STUDIO_FOCUS to brows and lips, rewrite the aftercare page for cosmetic healing, and adjust BOOKING_DEPOSIT to your consultation fee.
+- A piercing and body art shop: change AUDIENCE to first-time clients, swap the flash library for a jewellery and placement guide, and keep the deposit and rescheduling copy.
 
 ## FAQ
 
+### Is there a free tattoo artist website template I can build with AI?
+The Tattoo Studio Website template on VibeFather is free to use. Its prompt and the DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and you can run the prompt in an AI coding agent like Claude Code, Codex or Cursor to produce your own site. Commercial use, client work and the demo source code need Pro.
+
 ### How do I add a wine club signup to a winery website built with AI?
-The Tattoo Studio Website template does not include a wine club signup, so a winery version would need a new section rather than a renamed one. The template's consultation form collects artist preference, custom or flash work, placement, size, color, budget and availability, and saves a draft locally without sending requests. For a winery, replace that form with a mailing-list field and keep the deposit and aftercare pages as policy content.
+That question belongs to a winery template, not the Tattoo Studio Website. The Tattoo Studio Website template is built for appointment-led tattoo practices, with a consultation form that collects artist preference, custom or flash work, placement, size, color, budget and availability. For a winery, start from a winery template instead.
 
-### What can I change with the five variables in the Tattoo Studio Website template?
-The Tattoo Studio Website template exposes five variables: CITY, BRAND, AUDIENCE, STUDIO_FOCUS and BOOKING_DEPOSIT. Changing them rewrites the studio name, city and address, the client group the copy welcomes, the style tags and flash categories, and the deposit amount used in consultation, policy and FAQ copy. Layout, colors, type and motion stay as designed, so the site still reads as a dark editorial studio.
+### What does the consultation form on the Tattoo Studio Website template actually ask for?
+The consultation form on the Tattoo Studio Website template collects artist preference, custom or flash work, placement, approximate size, color, budget, availability and contact details. It validates each step, saves a draft locally in the browser, and states plainly that the static demo does not transmit requests, so you need to connect it to your own inbox or form service.
 
-### How does the consultation form on the Tattoo Studio Website template handle requests?
-The consultation form on the Tattoo Studio Website template validates each step, saves a draft in the browser and clearly states that the static demo does not transmit requests. It collects artist preference, custom or flash work, placement, approximate size, color, budget, availability and contact information. To receive real enquiries you connect the form to your own form service or email endpoint, since the template ships with no backend or external APIs.
+### How do I change the studio name, city and booking deposit in the Tattoo Studio Website template?
+The Tattoo Studio Website template uses five variables: BRAND, CITY, STUDIO_FOCUS, AUDIENCE and BOOKING_DEPOSIT. Set BRAND to your studio name, CITY to your location, and BOOKING_DEPOSIT to your deposit amount, then rewrite artist bios, flash titles, prices, address details and calls to action to match. All copy lives in one content file so the layout stays intact.
 
-### Where do I edit the artists, flash designs and prices in the Tattoo Studio Website template?
-All business copy, artist records, flash designs, prices, policies and FAQ entries in the Tattoo Studio Website template live in one content file, so you edit text and sample data there rather than inside page components. Artist pages read an id from the URL and fall back to the first artist when it is missing or unknown. Flash artwork is original black-line SVG drawn in code, so new designs are added as SVG paths.
-
-### What should I change first when adapting the Tattoo Studio Website template to my own studio?
-Start with the five variables, then rewrite the artist bios, style tags, flash titles, prices, address details and calls to action to match. The Tattoo Studio Website template keeps the default studio name, city and deposit consistent across the header, footer, consultation confirmation, deposit and rescheduling pages and FAQ, so those strings need to agree after the change. Replace the six documentary photographs and the flash SVGs with your own work.
+### How does the flash library work on the Tattoo Studio Website template?
+The flash library on the Tattoo Studio Website template is a filterable grid of original SVG drawings rather than copied tattoo imagery. Each design shows size, placement and pricing, and links into the consultation form. The demo includes nine motifs across three sheets with consistent 2 px strokes, and you can replace them with your own line artwork.
 
 ### How do I build a tattoo studio website with AI?
 Copy the prompt from this page or run npx vibefather add tattoo-studio-website, replace [BRAND], [CITY], [STUDIO_FOCUS] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

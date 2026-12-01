@@ -54,27 +54,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A photography club: set BRAND and CITY, rename the six categories to gear, critique, shoots and meet-ups, and reseed the forty threads with your members' posts.
-- A board game group: keep the polls for scheduling game nights, change the events sidebar to your next meet-ups and swap the astronomy threads for rules questions.
-- A local makerspace: use the moderation queue for tool-safety reports, rename categories to workshops and build logs, and pin a welcome thread with shop rules.
-- A book club: replace observing reports with reading logs, keep trust badges for long-standing members and point the featured thread at your current pick.
+- A local board game group: set BRAND to your club, rewrite the six categories for rules, painting and meet-ups, and reseed the threads with your own game nights.
+- A photography society: keep the categories but rename them for gear, shoots and editing, and set FEATURED_THREAD to a welcome post explaining how members post images.
+- A neighbourhood association: set CITY to your area, swap the astronomy threads for street updates and events, and use the report queue for flagged posts.
+- A university society committee: set BRAND to the society name, reseed threads with freshers' questions, and point the events sidebar at your term calendar.
 
 ## FAQ
 
-### Is the Discussion Forum Website template free to use?
-The Discussion Forum Website template is free. Its prompt and DESIGN.md are published under CC BY-NC 4.0, which covers personal, non-commercial use. For commercial or client work you need Pro, which also gives you the full prompt and the demo source code. The page shows the brief, stack and variables publicly, so you can judge the fit before you commit.
+### Is there a free discussion forum website template I can build with AI?
+Yes. The Discussion Forum Website template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You get six pages, 40 seeded threads, polls, profiles, notifications and moderation tools, built with Vite, React, TypeScript and Tailwind CSS. Commercial or client work needs Pro.
 
-### How do I change the club name and city in the forum?
-Set BRAND to your community name and CITY to your town in the content file, then rewrite the welcome thread title through FEATURED_THREAD. The Discussion Forum Website template keeps all interface copy, categories, threads, members and badges in one content file, so the header line, footer and seeded posts follow your values without touching the layout or palette.
+### How do I change the club name, city and welcome thread in the forum template?
+Three variables control the identity of the Discussion Forum Website: BRAND sets the community name, CITY sets the town in the header headline, and FEATURED_THREAD sets the title of the pinned welcome thread. They default to Northfield Astronomical Society, Northfield and a start-here thread. Change them before you generate, and rewrite the copy that mentions them.
 
-### Can I use this forum template for a hobby club that isn't about astronomy?
-Yes. The Discussion Forum Website template is built for any hobby community; astronomy is just the seeded example. Reseed the threads in the data file with your own topics, rename the six categories and their colours, and swap the welcome thread. The thread list, nested replies, polls, profiles, notifications and moderation queue all keep working with your content.
+### Can I use the Discussion Forum Website template for a hobby club that isn't about astronomy?
+Yes. The Discussion Forum Website template is seeded with 40 astronomy threads, but the categories, threads, members, badges and report reasons all live in one content file, so you can reseed them for any hobby club. Keep the layout, palette and motion as they are, and write threads in the club's own tone so the forum reads as lived-in.
 
-### Does the forum save replies and votes for other visitors?
-No. The Discussion Forum Website template has no backend, so replies, reactions, poll votes, notifications and moderation decisions are stored in the visitor's own browser. Each person sees their own changes on their device. To share activity between members you would connect the forum to a database or hosted backend, which is outside what the template ships with.
+### Does the Discussion Forum Website template save replies and votes between visits?
+The Discussion Forum Website template keeps the visitor's own replies, poll votes, notifications and moderation decisions in the browser using localStorage, under a key built from your community name. There is no backend and no external API, so nothing is shared between visitors or devices. Each person sees the seeded threads plus their own changes.
 
-### What can moderators do in the Discussion Forum Website template?
-Moderators can pin and lock threads, and a report queue lists flagged posts with reasons and actions such as hiding a post, warning a member or dismissing the report. The Discussion Forum Website template signs the visitor in as a moderator by default, so you can try every action from the first load. The interface shows lock and pin icons on affected threads.
+### What moderation and forum features come with the Discussion Forum Website template?
+The Discussion Forum Website template includes six colour-coded categories, a thread list sorted by latest, top and unanswered, nested replies with quotes and icon reactions, working polls, member profiles with trust badges, a notifications page, and a Markdown composer with a preview tab. Moderation is built in: pin and lock threads, and work a report queue with reasons and actions.
 
 ### How do I build a discussion forum website with AI?
 Copy the prompt from this page or run npx vibefather add discussion-forum-website, replace [BRAND], [CITY] and [FEATURED_THREAD] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

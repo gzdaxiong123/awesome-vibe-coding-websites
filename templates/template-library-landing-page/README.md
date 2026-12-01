@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A solo developer selling a prompt pack: set BRAND to your store name, swap the twelve mini-site recipes for your prompt categories and point CONTACT_EMAIL at your support inbox.
-- A design studio launching a component catalog: keep the browse-by-type list, replace the trending grid with your component sets and rewrite the Pick/Copy/Ship steps for your download flow.
-- An indie maker running a Pro waitlist: set SPOTS_TOTAL and SPOTS_CLAIMED to your real numbers and rewrite the early-access block around your own launch offer.
-- A developer tool team showing integrations: keep the code panel and rewrite the CLI, MCP and Skill tabs with your own commands and BRAND_SLUG.
+- A prompt marketplace for indie makers: set BRAND to your shop, rewrite the twelve mini-site recipes as your prompt categories and link the primary CTA to your catalog.
+- A component and icon store: keep the marquee wall, swap each invented card for a preview of your own component set and replace the browse-by-type counts with your real library counts.
+- A developer tool launch page: set BRAND_SLUG to your package, rewrite the CLI, MCP and Skill snippets for your own install command and use the spots meter for beta signups.
+- A design resource newsletter: set CONTACT_EMAIL to your signup address, replace the trending grid with recent issues and rewrite the FAQ around what subscribers receive.
 
 ## FAQ
 
-### What sections does the Template Library Landing Page template include?
-The Template Library Landing Page is a single page with hash anchors for each block: a hero with a wall of auto-scrolling browser-frame cards, a Pick/Copy/Ship explainer, a trending grid with type filters and copy-prompt buttons, a browse-by-type list with counts and hover thumbnails, a code panel with CLI, MCP and Skill tabs, a Pro early-access block with a spots meter, an FAQ accordion and a dense footer. Every visual is drawn in CSS and SVG, so there are no screenshots to replace.
+### Is there a free vibe coding prompt library landing page I can build with AI?
+Yes. The Template Library Landing Page is a free, single-page template for a library of vibe-coding templates, prompts or developer resources. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and you can run the prompt in Claude Code, Codex, Cursor or another agent to rebuild it. Commercial or client use needs Pro.
 
-### How do I change the mini-websites in the scrolling wall?
-The scrolling wall in the Template Library Landing Page is built from twelve mini-site recipes drawn in CSS and SVG, such as a ceramics shop, a fintech dashboard and a docs site. Swap those recipes for your own product categories and keep the browser-frame card shape and the alternating row directions. Each row holds its card list twice so the marquee loops without a gap, and hovering a row pauses it.
+### How do I turn this landing page into a library for my own prompts or UI kits?
+Set BRAND and BRAND_SLUG, then replace the twelve mini-site recipes in the demo wall with your own categories, such as prompt packs, UI kits or component sets. Rewrite the trending grid entries and the browse-by-type list with your own counts, and swap the CLI, MCP and Skill snippets so they reference your own package.
 
-### Which variables do I set before publishing the Template Library Landing Page?
-Set five variables in the Template Library Landing Page: BRAND for the wordmark, title and footer, BRAND_SLUG for the CLI and package snippets, CONTACT_EMAIL for the Pro mailto button and footer link, and SPOTS_TOTAL and SPOTS_CLAIMED for the early-access meter fill. The default spot numbers are invented placeholders, so replace them with your own figures or reword the block.
+### How do the auto-scrolling browser-frame demo cards on the hero work?
+The hero wall has four rows of browser-frame cards that scroll sideways on a loop, with rows A and C moving left and rows B and D moving right at different durations. Hovering a row pauses it. Each card is a small invented website drawn in CSS and SVG, so there are no screenshots and the build stays sharp at any size.
 
-### Can the Template Library Landing Page promote a prompt library or UI kit store instead of templates?
-Yes. The Template Library Landing Page suits any product with many visual examples, including prompt libraries, UI kit stores and component catalogs. Change the hero headline, the trending grid entries and the browse-by-type rows to your own categories, then rewrite the Pick/Copy/Ship explainer and the FAQ so they describe how people get and use your files. The code panel tabs can show your own install commands.
+### What do I need to change before publishing the Pro early-access block?
+Set SPOTS_TOTAL, SPOTS_CLAIMED and CONTACT_EMAIL. The meter fills to SPOTS_CLAIMED divided by SPOTS_TOTAL, and the default numbers are invented placeholders, so replace them with your own. The mailto button opens an email to CONTACT_EMAIL, so point it at an address you actually monitor for early-access requests.
 
-### Is the Template Library Landing Page template free to use?
-The Template Library Landing Page is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial work and client projects need Pro, which also gives you the full prompt for Pro templates and the source code of the demos. The page shows the brief, stack and variables publicly either way.
+### Can I host this template library page anywhere as a static site?
+Yes. The Template Library Landing Page builds with Vite, React and Tailwind into a static folder you can host on any static host. There is no backend, no server code and no external APIs, so the whole page is one HTML entry with hashed assets and self-hosted fonts, and the sections are reached by hash anchors.
 
 ### How do I build a template library landing page with AI?
 Copy the prompt from this page or run npx vibefather add template-library-landing-page, replace [BRAND], [BRAND_SLUG], [CONTACT_EMAIL] and [SPOTS_TOTAL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

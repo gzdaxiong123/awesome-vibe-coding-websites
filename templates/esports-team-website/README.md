@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A local tournament organizer: set BRAND to your event series, rewrite the match page for brackets and fixtures, and replace the shop with entry passes and event merchandise.
-- A creator gaming squad: use TEAM_CODE for your collective's tag, swap the roster for your streamers with their roles, and turn the news page into stream recaps and announcements.
-- A university esports club: set HOME_CITY to your campus, list student players in the roster, and replace sponsors with your society partners and supporters.
-- A fighting game community team: change DISCIPLINE to your scene, trim the roster to your fighters, and rewrite the match results around your weekly local brackets.
+- A creator squad: set BRAND to your collective, TEAM_CODE to your tag, and rewrite the roster and news stories around your members and their streaming schedules.
+- A community tournament organizer: keep the matches page for brackets and results, change SEASON_NAME to your event series, and swap the shop for entry passes.
+- A gaming collective in another discipline: set DISCIPLINE and HOME_CITY, then replace the tactical-arena fixtures, opponents and sponsor marks with your own scene.
+- A team launching a first merch drop: keep the shop filters and local cart, replace the six products with your apparel illustrations, and label the checkout as a preorder form.
 
 ## FAQ
 
-### How do I change the team name, city and season on the Esports Team Website?
-Set BRAND, TEAM_CODE, DISCIPLINE, HOME_CITY and SEASON_NAME in the variable block, then rewrite the whole content set so the roster, opponents, sponsors, products and stories stay coherent with the new organization. The template keeps copy and sample data in one content file, so a name change should read as a new team rather than a renamed header.
+### Is there a free esports team website template I can build with AI?
+Yes. The Esports Team Website template on VibeFather is free to use for personal, non-commercial projects, and its prompt and DESIGN.md are published openly. You can run the prompt with an AI coding agent, or add the template with npx vibefather add esports-team-website. Commercial or client work, and the demo source code, need Pro.
 
-### Does the Esports Team Website template include a working shop and cart?
-The Esports Team Website template includes a shop with category filters, size and quantity controls, a persistent local cart and product quick views. Checkout is explicitly labeled as a mock, so orders are not processed. Products are drawn as original black-and-volt SVG illustrations, and you can rewrite the six sample products in the content file for your own merchandise.
+### What do I need to change first after adding the Esports Team Website template?
+Start with the five variables: BRAND, TEAM_CODE, DISCIPLINE, HOME_CITY and SEASON_NAME. The template keeps all copy and sample data in one content file, so after changing the variables you rewrite the roster, opponents, sponsors, products, headlines and stories as a coherent set for your own organization instead of only swapping the header name.
 
-### How do player stats and match results work in this esports template?
-The roster page has role filters and expandable player statistics, with a detail drawer that opens when you select a player. The match page switches between upcoming fixtures and results, and completed series show map-level scores. All players, opponents and match records are invented sample data held in the content file, so you replace them with your own team's schedule and numbers.
+### How do the player roster stats and match results work on this esports site?
+The roster page has role filters and expandable player statistics, and selecting a player opens a detail drawer. The matches page switches between upcoming fixtures and results, with map-level scores for completed series. All players, opponents and scores are invented sample data, so you replace them with your own team records in the content file.
 
-### What do I need to change first after downloading the Esports Team Website?
-Start with the five variables: team name, three-letter team code, discipline, home city and season name. Then replace the roster, opponents, sponsors, products and news stories as one coherent set, and swap the six generated photographs for your own arena shot and player portraits. The design, typography and motion stay as built, so the content is where the work happens.
+### Can the Esports Team Website template sell merch?
+The template includes a shop with category filters, size and quantity controls, a persistent local cart and product quick views, plus an explicitly labeled mock checkout. It runs as a static build with no backend, so real payments need to be connected to a store or payment service yourself. Product artwork is drawn in code and is easy to swap.
 
-### Is the Esports Team Website template free to use?
-The Esports Team Website template is free. Its prompt and DESIGN.md are available for personal, non-commercial use under CC BY-NC 4.0. Commercial use, client projects and the source code of the demos require Pro. Pro members see the full prompt, and the brief, stack and variables are shown publicly on the template page.
+### Which AI tools can build the Esports Team Website from the prompt?
+The published prompt works with AI coding agents such as Claude Code, Codex, Cursor, Windsurf, Gemini CLI and GitHub Copilot. The two live demos on the page were built by Kimi K3.1 Pro in Kimi Code and DeepSeek V4.1 Flash in DeepSeek Harness. The template uses React, Tailwind CSS and Motion, and builds to static files.
 
 ### How do I build an esports team website with AI?
 Copy the prompt from this page or run npx vibefather add esports-team-website, replace [BRAND], [TEAM_CODE], [DISCIPLINE] and [HOME_CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

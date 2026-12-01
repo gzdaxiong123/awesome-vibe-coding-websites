@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A mold-making shop: set BRAND and CITY, then rewrite the capability cards around tool steel and mold bases and swap the equipment table for your press and EDM capacity.
-- A metal printing house: keep the RFQ and estimator, change the process base days to your print and finishing steps, and replace case-study parts with printed brackets and housings.
-- A fabrication and welding contractor: lead with the fabrication process in the estimator, retitle the equipment table for press brakes and weld cells, and show structural steel case studies.
-- A precision turning supplier: drop CNC milling from the estimator options, feature turned parts in the case studies, and set the equipment table to your lathes and bar feeders.
+- A metal fabricator: set BRAND and CITY to your shop, rewrite the capability cards for welding and forming, and swap the equipment table rows for your press brakes and shears.
+- A plastic injection molder: keep the RFQ flow, change the material multipliers to your resin grades, and replace the case studies with mold and tooling jobs.
+- A commercial printing house: rename the process options to offset and digital, adjust the quantity tiers to print runs, and use the estimator for paper stock and finish choices.
+- A small job shop owner: set FOUNDER and EXPERIENCE to your own details, trim the careers block to current shift openings, and point PHONE at your quote desk line.
 
 ## FAQ
 
-### How does the RFQ lead-time estimator work on the Industrial Manufacturing Company Website template?
-The estimator adds working days from three visible rules: a process base (CNC milling 3, CNC turning 2, fabrication 4, finishing only 1), a quantity tier (1 pc adds 0, 1,000 adds 14), and a finish add (bead blast 2, passivate 3, anodize 4). It shows every rule it used and a ±15% planning price band, with a firm-quote disclaimer.
+### How does the lead-time estimator work on the Industrial Manufacturing Company Website template?
+The Industrial Manufacturing Company Website template computes working days from the process base, the quantity tier and the finish: CNC milling starts at 3 days, CNC turning at 2, fabrication at 4 and finishing only at 1, with quantity tiers adding up to 14 days and finishes adding up to 4. It also shows a planning price band from base unit price by quantity times the material multiplier, rounded to whole dollars, lists every rule used and carries a firm-quote disclaimer.
 
-### Can I use the Industrial Manufacturing Company Website template for a client's machine shop?
-Commercial and client work on the Industrial Manufacturing Company Website template needs Pro, which also gives you the full prompt and the demo source code. Free use covers the published brief, stack and variables for personal, non-commercial projects, and every DESIGN.md is free to read. The estimator math, equipment table and RFQ flow all come with the Pro template.
+### Can I use the Industrial Manufacturing Company Website template for client work at a machine shop?
+The Industrial Manufacturing Company Website template is a Pro template. Its brief, stack and variables are public, and Pro members get the full prompt and the demo source code. Commercial and client use of the prompt and the built site needs Pro, while free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use. The machines, parts, clients and prices in the template are invented sample data, so replace them with your shop's real figures.
 
-### What do I change first to make the Industrial Manufacturing Company Website template my own shop?
-Set the five variables first: BRAND for the shop name, CITY for the floor location, FOUNDER for the owner named in the hero and quality copy, PHONE for the quote desk line, and EXPERIENCE for the years in the stats. Then replace the invented machines, case-study parts, tolerances and estimator prices in the content file with your real data.
+### What do I need to change first in the Industrial Manufacturing Company Website template?
+Start with the five variables: BRAND for the shop name, CITY for the town, FOUNDER for the owner, PHONE for the quote desk line and EXPERIENCE for the years of contract work. Then replace the invented sample data in the capabilities, equipment table, case studies, quality items, careers block and estimator config. The estimator's base days, tier days, finish add-days and material multipliers live in the content file, so update them to match how your shop actually quotes.
 
-### Does the Industrial Manufacturing Company Website template actually upload drawings?
-No. The drawing upload on the Industrial Manufacturing Company Website template is honestly simulated: clicking the dashed drop-chip attaches a fixed sample file labeled bracket-rev3.step · 2.4 MB with an X to remove it, and a small note says nothing uploads. There is no backend, so pair it with your own quote inbox or form service before going live.
+### Does the RFQ form upload drawings on the Industrial Manufacturing Company Website template?
+No. The RFQ form on the Industrial Manufacturing Company Website template uses a simulated upload chip: clicking it attaches a fixed sample chip reading bracket-rev3.step · 2.4 MB with an X to remove it, and a note says the attachment is a demo and nothing uploads. The form records part details, material and finish selects, quantity tiers and the estimator output to localStorage under the brand slug, but no file input sends data anywhere.
 
-### What sections come with the Industrial Manufacturing Company Website template?
-The single page carries capabilities with tolerances, surface finishes and materials; an equipment table with travel and spindle columns; industries served; an inspection-led quality section covering CMM, first-article and material certs; case studies with part photos; the RFQ form with quantity tiers; the lead-time and price-band estimator; and a careers block with shift details.
+### Which businesses can use the Industrial Manufacturing Company Website template?
+The Industrial Manufacturing Company Website template suits machine shops, fabricators, molders and printing houses, and any B2B business that quotes by drawing. It is written for design engineers, procurement buyers and shop managers who skim for tolerances, materials and capacity before calling. The page presents capabilities with tolerances such as ±0.0005 in, surface finishes, an equipment table with travel and spindle columns, case studies with part photos and inspection-led quality items.
 
 ### How do I build an industrial manufacturing company website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add industrial-manufacturing-company-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A community developer summit: set BRAND and EVENT_TOPIC to your summit, then replace the speaker grid and session tracks with your talks and workshops.
-- An independent food systems gathering: point CITY and EVENT_DATES at your venue, and swap the ticket tiers for day passes and a sold-out state.
-- A small design meetup series: set AUDIENCE to local designers, shorten the schedule to one day and trim the FAQ to logistics questions.
-- A festival or arts event: change EVENT_TOPIC to your programme, edit the marquee facts and rewrite the venue map labels for your site.
+- An independent design meetup: set BRAND to your event, EVENT_TOPIC to your theme and EVENT_DATES to your two days, then swap the speaker grid and session list for your own line-up.
+- A developer summit: point AUDIENCE at your attendees and rewrite the about statement and ticket tiers to match your tracks, keeping the day tabs and filter chips for the schedule.
+- A community festival: set CITY to your location and replace the venue map labels and ticket tiers with your site details and price bands, leaving the poster headline and marquee as the visual voice.
+- A small creative conference for a client: change BRAND, EVENT_TOPIC and EVENT_DATES, then edit the FAQ accordion and sold-out tier to reflect their real ticket policy.
 
 ## FAQ
 
-### How do I change the conference name, city and dates in the Design Conference Website template?
-The Design Conference Website template keeps five variables: BRAND (the event name used as the giant poster headline), EVENT_TOPIC, CITY, EVENT_DATES and AUDIENCE. Set them in the prompt before you generate, or edit the single content file afterwards. One-word brand names of five to ten letters work best for the per-letter headline effect, and you should adjust the weekday labels on the schedule tabs to match your dates.
+### Is there a free conference website template I can build with an AI coding agent?
+The Design Conference Website template on VibeFather is free to use: its prompt and DESIGN.md are available for personal, non-commercial use under CC BY-NC 4.0. You paste the published prompt into an AI coding agent such as Cursor or Claude Code, replace the brand, topic, city, dates and audience variables, and the agent builds the two-page site as static files.
 
-### What does the cursor-reactive headline actually do on the Design Conference Website?
-The Design Conference Website template sets the event name in a variable font, with each letter as its own element. On desktop, letters grow heavier and wider as the pointer gets close and ease back to a light, narrow rest state when it leaves. On touch screens a slow virtual pointer sweeps across the word instead. Visitors who prefer reduced motion see a static headline with no tracking.
+### What sections does the Design Conference Website template include?
+The Design Conference Website template has a home page and a schedule page. The home page includes a cursor-reactive poster headline, a marquee of event facts, an about statement, a speaker grid with generated geometric portraits, a venue section with a hand-drawn SVG map, three ticket tiers with a sold-out state, and a single-open FAQ accordion. The schedule page has day tabs, track filter chips, an empty state and a live session count.
 
-### How does the schedule page work for attendees checking it on their phones?
-The Design Conference Website template's schedule page lists every session with day tabs and track filter chips that filter the list entirely in the browser, with no reload and no backend. It shows a live session count and an empty state when a filter matches nothing. Session times switch to the mono typeface on small screens so they stay readable on a phone during the event.
+### How do I change the conference name, city, dates and topic in the template?
+The Design Conference Website template keeps all event details in one content file. Set BRAND to your event name, EVENT_TOPIC to what the conference covers, CITY to the host city, EVENT_DATES to your two days and AUDIENCE to who attends. The poster headline, nav, marquee, speakers, sessions, ticket tiers and FAQ all read from that file, so a different event means editing data, not components.
 
-### Do I need speaker photos to use the Design Conference Website template?
-No. The Design Conference Website template draws abstract geometric portraits in SVG, generated from each speaker's name, so there are no photos to source or license. Each portrait sits on a shade background and reveals the speaker's bio on hover. To change speakers you edit names, roles and bios in the content file and the portraits follow the names.
+### How does the filterable two-day schedule work for attendees?
+The schedule page of the Design Conference Website template has day tabs for Day 1 and Day 2 plus track filter chips that filter the session list in the browser. A live count shows how many sessions match the current filters, and an empty state appears when nothing does. No backend is needed, so attendees can check the schedule on their phone during the event.
 
-### What can I change first to make the Design Conference Website fit my own event?
-Start with the content file, which holds all copy, speakers, sessions, ticket tiers, FAQ items, nav links and marquee facts. Rewrite the hero, about statement and ticket tiers for your event, then replace the sessions and day tabs. The layout, colors, type and motion stay as they are, so a different event means editing data rather than components.
+### What should I watch out for when adapting the poster headline to my event name?
+The Design Conference Website template sets the event name as a giant variable-font headline whose letters grow heavier and wider near the pointer. One word of five to ten letters works best for the per-letter effect, and the headline is sized to fit the container without wrapping. If your brand is longer or has several words, expect to adjust the copy and check the fit on mobile.
 
 ### How do I build a design conference website with AI?
 Copy the prompt from this page or run npx vibefather add design-conference-website, replace [BRAND], [EVENT_TOPIC], [CITY] and [EVENT_DATES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

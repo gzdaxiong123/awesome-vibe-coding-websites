@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A grappling academy: keep the belt path but rename the ranks to stripes and belts, and re-point the Kids, Teens and Adults programs to gi and no-gi classes.
-- A taekwondo school for families: set [BRAND] and [CITY], then rewrite the family pricing section around your household rates and sibling discounts.
-- A karate club run by one instructor: set [FOUNDER] and [EXPERIENCE] in the hero, drop the second bio card and keep the anti-bullying section for parents.
-- A kids' confidence program: lead with the anti-bullying points, shorten the schedule to after-school slots and make the free trial form the first call to action.
+- A karate school in a small town: set BRAND, CITY and FOUNDER, keep the kids and adults tracks, and rewrite the belt months to match your grading cycle.
+- A grappling academy: rename the three program tracks to gi, no-gi and competition classes, and adjust the schedule rows and levels to your mat times.
+- A taekwondo club run by two instructors: use FOUNDER for the lead and add the second bio card, then set family pricing to your household rates.
+- A youth confidence program: lead with the anti-bullying section for parents, keep the free trial form short, and point the phone chip at your school line.
 
 ## FAQ
 
-### How do I change the belt ranks and timings on the Martial Arts Dojo Website?
-The Martial Arts Dojo Website ships with six ranks on the belt path — white, yellow, green, blue, brown and black — each with a typical time range and a short requirement line, all held in the content file. Open that file and rewrite the rank names, months and requirements for your art; the scroll fill and card reveals follow automatically. The template describes these as typical times, not promises.
+### What does the Martial Arts Dojo Website template include for parents choosing a school?
+The Martial Arts Dojo Website template is a single-page site with three program tracks for kids, teens and adults, an anti-bullying section written for parents, instructor bios, family membership pricing with the household math, and a free trial booking form that completes inline. A belt progression path shows six ranks with typical months and requirements, and a schedule table filters by day and program so a parent can check whether classes fit the family week.
 
-### Can I make the class schedule filter by day and program for my own school?
-Yes. The schedule on the Martial Arts Dojo Website is a data-driven table with time slots as rows and Monday to Saturday as columns, plus day chips and program chips (All, Kids, Teens, Adults, Family). Edit the schedule entries in the content file to match your real classes, and the filters, crimson highlights and dimmed cells update without touching the layout.
+### How do I change the belt ranks and program times in the Martial Arts Dojo Website template?
+The Martial Arts Dojo Website template keeps its ranks, schedule and prices as sample data in one content file. Change the six belt names, their typical months and requirements there, and edit the schedule rows for day, time, program and level. The belt path and schedule table read from that data, so the page updates without touching the layout. All rank times, prices and reviews are invented sample data, so replace them with your school's own.
 
-### What do I need to change first after downloading the Martial Arts Dojo Website?
-Set the five variables first: [BRAND] for the school name, [CITY] for the town, [FOUNDER] for the head instructor, [PHONE] for the school line and [EXPERIENCE] for years teaching. Then replace the sample rank timings, family prices and reviews, which are invented, with your own. The trial booking form, schedule filters and footer all derive from those values.
+### Is there a martial arts school website template I can build with AI?
+Yes. The Martial Arts Dojo Website template on VibeFather is a free single-page template for karate, taekwondo and grappling schools, built from one published prompt. It uses a black, crimson and rice-paper palette with brush strokes drawn in code, an animating belt path, a day-filterable schedule, instructor bios, family pricing and a free trial form. You can add it with the VibeFather command or hand the prompt to an AI coding agent.
 
-### Is the Martial Arts Dojo Website free, and what do I get with Pro?
-The Martial Arts Dojo Website is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client work needs Pro, which also gives you the full prompt where a template shows only the brief, plus the source code of the demos. Two live demos built by GLM-5.3 in ZCode and Kimi K3.1 Pro in Kimi Code show the result.
+### Can I add a free trial booking form and keep the visitor's choice after they reload?
+The Martial Arts Dojo Website template already has a free trial booking that completes inline, with success feedback on the page. The template saves the trial booking and the schedule filter choice in the browser, namespaced to the school name, and recovers silently if the saved data is malformed. There is no backend, so the booking stays in the visitor's browser; connect the form to your own list or booking tool if you need to receive it.
 
-### How does the free trial booking work on the Martial Arts Dojo Website?
-The free trial section is the shortest step on the page: a short form that completes inline with a success check that pops as confirmation. The booking is saved to browser storage under a key derived from the school name, so a returning visitor sees their entry restored. There is no backend, so connect the form to your own booking system or inbox before going live.
+### What should I change first when adapting the Martial Arts Dojo Website template to my school?
+Start with the five variables: school name, city, head instructor, phone and years teaching. The Martial Arts Dojo Website template rewrites the dependent hero, schedule, instructor and footer copy from those values, so set them before anything else. Then replace the invented belt timings, family prices and reviews with your own, and swap the training-hall photos for shots of your students in plain uniforms seen from behind.
 
 ### How do I build a martial arts dojo website with AI?
 Copy the prompt from this page or run npx vibefather add martial-arts-dojo-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A family fun center: set BRAND to your venue, swap the four candy zones for arcade, mini-golf, laser tag and party rooms, and replace the ticket comparison with your day-pass and party packages.
-- A seasonal fair or carnival: keep the illustrated map and filterable ride dots, rename the zones after your grounds, and use the hours-and-shows strip for your parade and stage times.
-- A water park: follow the second demo, turn Candy Canyon and the others into splash zones, swap the coaster glyphs for slide and flume icons, and keep the height filter for little swimmers.
-- A zoo or aquarium: set BRAND and CITY, turn the ride dots into animal and exhibit markers, keep the plan-your-day checklist so families can order their route, and label all times as sample data.
+- A family fun center: set BRAND to your venue, swap the coaster and wheel rides for go-karts, mini golf and arcade, and keep the height filter for younger guests.
+- A seasonal fair or carnival: use the four zones as grounds, set the hours strip to your gate and show times, and point the day pass at your gate price.
+- A water park: rename the zones to splash areas, replace ride icons with slides and pools, and rewrite the thrill levels for wave pool and drop slides.
+- A resort with attractions: add your hotel and dining to the shows strip, set TICKET_DAY to a resort day pass, and keep the saved itinerary as a guest planner.
 
 ## FAQ
 
-### How do I change the park name, town, ticket price and ride count on the Theme Park Website template?
-The Theme Park Website template keeps every user-facing string and data set in one content file. Swap BRAND for your park name, CITY for your town, TICKET_DAY for the day-pass price and RIDES for the ride count, and the wordmark, hero line, page title, footer, hero stat row and ticket comparison all update from those values. The map shows fourteen of the rides, so keep that in mind when you set RIDES.
+### Is there a free theme park website template I can build with AI?
+Yes. The Theme Park Website on VibeFather is a free template, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. It builds a single-page park site with an illustrated SVG map, filterable ride dots, ticket comparison, a shows strip and a saved plan-your-day checklist. Commercial or client work needs Pro.
 
-### Can I turn the Theme Park Website into a water park instead of a theme park?
-Yes. The Theme Park Website template ships with a second live demo that turns the park into a water park with splash zones, built by DeepSeek V4.1 Flash in DeepSeek Harness. You rewrite the zone names, ride names and blurbs in the content file, keep the same four colored map districts, and swap the flat-vector landmarks and ride glyphs for slide and splash shapes. The filters for thrill level and height requirement carry over unchanged.
+### How do I change the park name, town, ticket price and ride count on this theme park site?
+Set BRAND to your park name, CITY to your town, TICKET_DAY to your day-pass price and RIDES to your total ride count in the single content file. The wordmark, hero headline, page title, footer, hero stat row and tickets comparison all read from those values, so one edit updates the whole page.
 
-### Does the Theme Park Website template connect to a real ticketing system?
-No. The Theme Park Website template compares a day pass, a season pass flagged as the pick, and a family four, but the buy buttons are demo buttons that say plainly that no ticketing is connected. Every height requirement, hour and show time is labeled sample data, and the plan-your-day checklist saves to local storage only. You would wire real checkout and park data yourself.
+### Can I turn this theme park template into a water park website?
+Yes. The second live demo shows the same template built as a water park by DeepSeek V4.1 Flash in DeepSeek Harness, with splash zones in place of the four ride districts. You keep the map, filters, ticket comparison and plan-your-day checklist, and rewrite the zone names, ride names, blurbs and ticket copy in the content file to match.
 
-### What can visitors do with the illustrated map and the plan-your-day checklist?
-Visitors filter the illustrated SVG map by thrill level or height requirement, which re-lights the fourteen ride dots and the matching ride list together. Clicking a dot opens a ride card with its zone, thrill meter, height chip and an add-to-my-day button. Tapped rides and shows become a saved, reorderable itinerary that persists in local storage, with one small confetti burst per add.
+### How does the filterable park map and plan-your-day checklist work?
+The map is one illustrated SVG with four colored zones and fourteen ride dots. Thrill level and height requirement filters dim non-matching dots and ride cards together, and tapping a dot opens a ride card with its zone, thrill meter, height chip and add-to-my-day button. Added rides and shows become a reorderable itinerary saved in local storage, with a confetti pop per add.
 
-### Is the Theme Park Website template free, and can I use it for a real park?
-The Theme Park Website template is a free template: its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, including a real park or a client, needs Pro, which gives you the full prompt and the demo source code. The page itself is a single landing page built with Vite, React, TypeScript, Tailwind CSS and Motion.
+### Are the ride heights, show times and ticket buttons real on this theme park website?
+No. Every height requirement, hour and show time is labeled sample data, and the ticket buttons are demo buttons that say plainly no ticketing is connected. The plan-your-day checklist saves only to local storage in the visitor's browser. Replace the sample values in the content file with your real ones before the page goes in front of guests.
 
 ### How do I build a theme park website with AI?
 Copy the prompt from this page or run npx vibefather add theme-park-website, replace [BRAND], [CITY], [TICKET_DAY] and [RIDES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

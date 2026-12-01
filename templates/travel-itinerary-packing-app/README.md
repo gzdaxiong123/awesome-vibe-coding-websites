@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique hotel concierge: set BRAND to the property, DESTINATION to the local area, and rewrite the Day 1 to Day 5 stops as suggested guest outings with booking references guests can expand.
-- A honeymoon planner: set TRAVELERS to the couple's names, TRIP_BUDGET to their cap, and replace the sunset sail with their booked experiences so they check off packing and spending in one place.
-- A solo travel creator: set TRAVELERS to your handle, DESTINATION to your route, and turn the saved places with tags and notes into a shareable shortlist of coastal stops and cafes.
-- A group trip organizer: set TRAVELERS to the group name, keep the multi-currency converter for shared spending, and rework the packing categories into shared gear and personal items.
+- A honeymoon planner: set DESTINATION to the couple's coast, TRAVELERS to their names, and rewrite the Day 1 to Day 5 stops for flights, check-in, dinners and a sunset sail.
+- A solo digital nomad: set TRAVELERS to one name, lower TRIP_BUDGET, and swap the packing categories for laptop gear, adapters and workday items.
+- A group trip organizer: widen TRAVELERS to the whole party, add shared expense lines to the budget tab, and tag saved places as must-see or backup.
+- A boutique travel agency: set BRAND to the agency name, replace the mock converter copy with your booking notes, and link confirmation details to your own references.
 
 ## FAQ
 
-### How do I change the trip name, travelers and budget in the Travel Itinerary & Packing App?
-The Travel Itinerary & Packing App template keeps its copy and seed data in one content file, and the brief exposes BRAND, TRAVELERS, DESTINATION, TRIP_BUDGET and TRIP_DURATION as variables. Set BRAND to your app name, TRAVELERS to the people on the trip, DESTINATION to the place, and TRIP_BUDGET to the cap in USD. Then rewrite every headline and label that mentions the old values so the trip header, budget screen and packing summary stay consistent.
+### How do I change the destination and travelers in the Travel Itinerary & Packing App?
+The Travel Itinerary & Packing App keeps its copy in one content file, so you set BRAND, DESTINATION, TRAVELERS, TRIP_BUDGET and TRIP_DURATION there and the trip header, map labels and budget target update together. You also rewrite the seeded Day 1 to Day 5 stops, expenses, packing items and saved places for your own trip, then ask your AI agent to adjust the six coastal photographs to match.
 
-### Can travelers add their own stops and reorder the schedule in this trip app?
-Yes. The Travel Itinerary & Packing App template lets travelers add new stops, edit existing schedule blocks and reorder them, and it opens expandable booking details for confirmation references. Every change is saved in localStorage, so the itinerary survives a page reload without a backend. The demo ships with a fictional 5-day coastal itinerary covering flights, a cliffside check-in, seaside dining, coastal hikes and a sunset sail as the starting schedule.
+### Can the Travel Itinerary & Packing App track spending in more than one currency?
+The Travel Itinerary & Packing App includes a live multi-currency mock converter covering USD, EUR, JPY and GBP, and trip spending is tracked against the TRIP_BUDGET cap you set. The rates are mock values, not a live feed, because the template has no backend or external APIs. If you need real exchange rates, ask your AI coding agent to connect a rates service and keep the same budget panel layout.
 
-### How does the packing list and progress bar work in the Travel Itinerary & Packing App?
-The Travel Itinerary & Packing App template ships categorized packing items that travelers check off, and a live progress bar and readiness summary update as items are ticked. The packing tab is one of the four bottom tabs on mobile and sits in the desktop sidebar. To adapt it, replace the seeded categories and items in the content file with what your own trip or audience actually packs, and the readiness summary follows automatically.
+### Does the packing list in the Travel Itinerary & Packing App save my check-offs?
+Yes. The Travel Itinerary & Packing App stores every packing check-off, new itinerary stop, expense and saved place in localStorage, so your progress survives a page reload on the same device. The packing tab groups items by category and shows a live readiness bar. Because storage is local to the browser, a different device or a cleared cache starts from the seeded trip again unless you add a backend.
 
-### Is there a travel itinerary app template I can use for client work?
-The Travel Itinerary & Packing App template is a Pro template on VibeFather. Pro unlocks the full prompt, the source code of the demos and commercial and client use, while free templates' prompts and every DESIGN.md are for personal, non-commercial use only. If you plan to hand the app to a paying travel client or run it under their brand, you need Pro. The brief, stack and variables are visible publicly before you decide.
+### Can I use the Travel Itinerary & Packing App for a client travel project?
+Commercial and client use of the Travel Itinerary & Packing App needs Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only under CC BY-NC 4.0, so a paid client trip app needs the Pro route.
 
-### How do I turn the Cala Sol demo into an app for a real destination?
-Set DESTINATION to the real place, swap the six seeded coastal photographs in the images folder for photos of that destination, and rewrite the Day 1 through Day 5 stops so flights, check-in, dining, hikes and sails match the trip. Then set BRAND, TRAVELERS, TRIP_DURATION and TRIP_BUDGET in the content file. The route map, timeline, budget converter and packing list keep working with the new content because the layout is driven by the seed data.
+### How do I add a new stop or reorder days in the Travel Itinerary & Packing App?
+The Travel Itinerary & Packing App lets travelers add new stops and edit or reorder existing schedule blocks directly in the itinerary timeline, then open expandable booking details for confirmation references. Each stop sits under its Day 1 to Day 5 heading, so reordering means moving blocks between days. All changes persist in localStorage. To change the seeded trip itself, edit the trip data your AI agent generated and rebuild.
 
 ### How do I build a travel itinerary & packing app with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add travel-itinerary-packing-app, replace [BRAND], [DESTINATION], [TRAVELERS] and [TRIP_BUDGET] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

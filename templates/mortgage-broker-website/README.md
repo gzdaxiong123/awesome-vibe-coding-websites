@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A solo mortgage broker: set BRAND and BROKER to your name, LOCATION to your service area, and replace the generated portrait with your own photo.
-- A brokerage serving self-employed buyers: set AUDIENCE to self-employed buyers and rewrite the loan-type cards and FAQs around income documentation.
-- A first-time buyer education site: keep the four pre-approval steps, shorten the rate table, and point the application starter at your own contact page.
-- A regional lender's landing page: set HOME_PRICE to your local example, swap the loan-type explainers for your products, and keep the disclosures beside every figure.
+- A self-employed buyer specialist: set AUDIENCE to self-employed buyers, rewrite the loan-type cards around income documentation and keep the same calculator and disclosures.
+- A first-time buyer adviser in a new city: set LOCATION and BROKER, replace the portrait, and update the pre-approval steps with your own document checklist.
+- A refinance-focused broker: keep the layout but rewrite the hero promise, loan types and FAQs around remortgaging, and set HOME_PRICE to a typical local value.
+- A small brokerage team: set BRAND to the firm, use the broker section for the lead adviser, and link the application draft to your own follow-up process.
 
 ## FAQ
 
-### How does the mortgage payment calculator on this template actually work?
-The Mortgage Broker Website template runs a fixed-rate payment calculator in the hero that updates from one shared state: home price, down payment, sample note rate and term. Changing any control recalculates the monthly payment, the sample rate comparison, the principal-versus-interest amortization chart and the yearly schedule together. All figures are illustrative examples, not offers, and no credit check or account is involved.
+### Is there a mortgage broker website template I can build with AI?
+Yes. The Mortgage Broker Website template on VibeFather is a free one-page site built from a published prompt. It gives an independent broker a working payment calculator, sample rate comparison, amortization chart, loan-type explainers, pre-approval steps, a broker profile and a local application starter. You run the prompt in an AI coding agent and replace five variables: BRAND, BROKER, AUDIENCE, LOCATION and HOME_PRICE.
 
-### What do I need to change first to make this broker site my own?
-Start with the five variables: BRAND, BROKER, AUDIENCE, LOCATION and HOME_PRICE. The Mortgage Broker Website template keeps every headline, paragraph, sample rate, loan-type card, process step, FAQ and disclosure in one content file, so you edit copy there rather than in components. Replace the generated portrait and two editorial photos if you want your own setting, and keep the example-not-offer disclosures wherever figures appear.
+### How does the mortgage payment calculator on this template work?
+The Mortgage Broker Website template's hero calculator starts from HOME_PRICE and updates a single shared state for price, down payment percentage, sample note rate and term. That state drives the monthly payment, the sample rate comparison, the principal-and-interest amortization chart and the yearly schedule. Visitors can move price, down payment, rate and term with paired range and numeric inputs, and every figure is marked illustrative rather than an offer.
 
-### Does the application form on this mortgage site send client data anywhere?
-No. The three-step application starter in the Mortgage Broker Website template validates locally and saves a draft in the visitor's browser, and it states plainly that nothing is sent. It never asks for sensitive identity or banking data. The finished site builds to static files with no backend, external APIs or analytics, so there is no server receiving submissions.
+### Can I use the Mortgage Broker Website template for a commercial loan broker site?
+The Mortgage Broker Website template is written for residential mortgage guidance, so a commercial loan broker site needs the loan-type cards, process steps, FAQs and broker bio rewritten for commercial lending. The calculator is a fixed-rate principal-and-interest model, which does not cover commercial structures. You can change the copy in one content file and keep the layout, chart and application starter, but the financial explanations must match the products you actually discuss.
 
-### Can I adapt this template for self-employed buyers or a different audience?
-Yes. The Mortgage Broker Website template ships an alternate case that shifts the content to self-employed buyers while keeping the layout and calculations. Set AUDIENCE to your audience phrase, then rewrite the hero, process examples, broker bio and FAQs in the content file to match. The live demo built with DeepSeek V4.1 Flash shows that self-employed version, while the Kimi K3.1 Pro demo shows the first-time buyer version.
+### What should I change first in the Mortgage Broker Website template?
+Start with the five variables: set BRAND to your brokerage, BROKER to the named adviser, LOCATION to your service area, AUDIENCE to the buyers you serve and HOME_PRICE to a realistic example. Then replace the three generated images, including the broker portrait, and review the sample rates, loan-type explainers and disclosures so every figure reads as an example, not an offer.
 
-### Is the mortgage calculator accessible and does it work with reduced motion?
-The Mortgage Broker Website template includes keyboard-visible focus states, a table equivalent for the amortization chart and reduced-motion behavior as part of the design. Amounts and rates use tabular figures so they stay aligned. The amortization chart is hand-drawn responsive SVG, and the yearly schedule gives the same data in table form for anyone who prefers reading numbers.
+### Does the application form on the Mortgage Broker Website template send data anywhere?
+No. The three-step application starter on the Mortgage Broker Website template validates locally and saves a draft in the visitor's browser, and it states on the page that nothing is sent. It never asks for sensitive identity or banking data. There is no backend, no external API and no analytics, so connecting the form to a real intake system is work you add yourself after the build.
 
 ### How do I build a mortgage broker website with AI?
 Copy the prompt from this page or run npx vibefather add mortgage-broker-website, replace [BRAND], [BROKER], [LOCATION] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

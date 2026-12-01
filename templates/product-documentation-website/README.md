@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- For an internal platform team: set BRAND to your platform name, replace the API Reference group with your service endpoints, and keep the Try It panel pointed at your mock payloads.
-- For a startup shipping its first SDK: set PKG_NAME to your npm package, rewrite the Quickstart steps for your install command, and use the changelog timeline for release notes.
-- For a technical writer documenting a public API: keep the three-column shell, swap the seeded Markdown pages for your endpoint guides, and set API_BASE to your real base URL.
-- For a developer-experience lead teaching an event system: keep the architecture diagram and callouts, rename the Core Concepts group to your own topics, and adjust the parameter tables.
+- For a payments API team: set BRAND and API_BASE to your platform, rewrite the parameter tables for your charge and refund endpoints, and keep the v2 notice for your legacy version.
+- For a startup shipping its first SDK: use PKG_NAME as your npm package, trim the sidebar to install, authenticate and publish guides, and point the edit link at your repository.
+- For a technical writer maintaining release notes: keep the changelog page and helpfulness votes, and rewrite the Markdown guide groups around your own product areas and error codes.
+- For an internal platform team: set the Try it panel to your staging API, swap the architecture diagram labels for your services, and use the Cmd+K search across your private guides.
 
 ## FAQ
 
-### How do I change the SDK brand, package name, and API URL in the Product Documentation Website template?
-The Product Documentation Website template swaps through four variables: BRAND for the SDK name, PKG_NAME for the lowercase package slug, API_BASE for the endpoint shown in cURL and Try It panels, and TAGLINE for the one-line summary. The default values are RelayMesh, relaymesh, https://api.relaymesh.dev, and a short event-routing summary. Set them once, then rewrite every headline and code sample that references them so the docs stay consistent.
+### How do I write and add my own documentation pages to this template?
+Product Documentation Website stores its content in local Markdown files that are bundled into the static build, so you add a page by writing a Markdown file with front matter and dropping it into the docs content folder. The template parses headings, callouts, numbered steps, parameter tables and synced code-tab groups, so you do not edit React components to publish a new guide. The left sidebar groups are defined in the same content layer, so new pages appear once you add them to a group.
 
-### How does the v2 and v3 version switcher work in this documentation template?
-The Product Documentation Website template ships a version dropdown that genuinely swaps page prose, code examples, endpoint paths, and parameter tables between v3 (Latest) and v2 (Legacy). Selecting v2 shows an Amber deprecation notice banner and changes the publish endpoint from /v3/events to /v2/dispatch. The active version persists in local storage, so a returning reader lands on the same version they last used.
+### How does the v2 and v3 version switcher actually change the documentation?
+The version switcher in the top bar swaps the prose, code examples, endpoint paths and parameter tables between v3 and v2. Selecting v2 changes endpoints such as the publish route to the legacy dispatch path and shows an amber deprecation notice banner, while the reader's choice is saved in the browser. The template ships with both versions written, so you replace the sample content with your own current and legacy API details.
 
-### Can I add my own documentation pages and guides to the Product Documentation Website template?
-Yes. The Product Documentation Website template stores 18+ documentation pages as local Markdown files, organized into five guide groups: Getting Started, Core Concepts, SDK Guides, API Reference, and Operations. Adding or editing a page means writing Markdown, not touching React components. The parser handles front matter, headings, callout blocks, numbered steps, parameter tables, and synced code-tab groups, so new pages inherit the same layout.
+### Can I make the Try it request panel call my real API instead of returning a mocked response?
+The Try it panel in Product Documentation Website returns realistic mocked JSON payloads with a 202 status badge and a simulated latency readout, with no backend and no external calls. To connect a real endpoint you would replace the mock handler with a fetch request to your API, set the API_BASE variable to your base URL, and keep the editable payload fields for topic, region and idempotency key. The rest of the request and response layout stays as built.
 
-### What does the Try it request panel do on the Product Documentation Website template?
-The Try it panel is an interactive request runner inside the Quickstart and API reference pages. Readers edit JSON payload fields such as topic, region, and idempotencyKey, pick an HTTP method and endpoint, then click Send mock request to receive a realistic mocked JSON response with an HTTP 202 status badge and a simulated latency readout. It runs entirely in the browser with no backend or external API calls, so it is safe to host as a static site.
+### What should I change first to turn this into documentation for my own SDK?
+Start with the four variables: set BRAND to your product name, PKG_NAME to your package slug, API_BASE to your endpoint URL and TAGLINE to your one-line technical summary. Then rewrite the Quickstart steps, install commands and code samples in the Markdown files for your language tabs, and replace the seeded sidebar groups with your own guide structure. The colors, three-column layout and motion stay as described.
 
-### How do the synchronized code tabs and Cmd+K search work in this developer docs template?
-The Product Documentation Website template keeps JavaScript, Python, and cURL examples in sync across the whole page: clicking Python switches every multi-language code block at once, and the choice persists in local storage. Each block has a one-click copy button. The Cmd+K search palette indexes every document heading with full keyboard navigation, so readers can jump straight to a section without scrolling the sidebar.
+### Is there a technical documentation website example I can look at before building?
+Product Documentation Website has two live demos built from the same prompt: an event routing SDK and a background job queue SDK. One was built with Gemini 4 Neon in Antigravity and the other with GPT-6.2 Sol in Codex. Both show the three-column shell, synced JavaScript, Python and cURL tabs, version switcher, Cmd+K search and the interactive Try it panel, so you can compare how the same brief reads for two different SDK products.
 
 ### How do I build a product documentation website with AI?
 Copy the prompt from this page or run npx vibefather add product-documentation-website, replace [BRAND], [PKG_NAME], [API_BASE] and [TAGLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

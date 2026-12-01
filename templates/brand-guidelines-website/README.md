@@ -54,27 +54,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A design studio publishing its own identity: set BRAND to the studio name, rewrite the voice pairs for your tone and replace the mark path with your logo so the downloads page exports your files.
-- A software company with a growing design system: keep the colour and component pages, swap the swatches for your product palette and point the component previews at your button, input and alert styles.
-- A marketing team at a clinic or agency: set TAGLINE to your service line, rewrite the imagery principles for your photography and use the tone slider to show writers how formal or casual copy should read.
-- A freelance brand designer delivering to a client: set VERSION to the handover label, fill the templates page with the client's stationery sizes and hand over the JSON tokens and CSS variables from the downloads page.
+- A design studio publishing its own identity: set BRAND and TAGLINE to the studio, replace the mark path, and rewrite the voice pairs for how the studio talks to clients.
+- A product team documenting a design system: keep the colour and type pages, edit the component previews to your buttons and inputs, and point downloads at your tokens.
+- A marketing team onboarding agencies: fill the logo page with your lockups and misuse examples, and use the tone slider to show approved and rejected phrasing.
+- A developer tools company: keep the Swiss layout and dark mode, set VERSION to your release label, and rewrite the iconography grid rules for your icon set.
 
 ## FAQ
 
-### What does the Brand Guidelines Website template include besides the logo page?
-The Brand Guidelines Website template spreads a brand book across 11 pages: an overview, logo, colour, type, icons, imagery, motion, voice, components, templates and downloads. Each page holds a working tool rather than a static image. Colour swatches copy their hex values and calculate contrast ratings live, type specimens accept your own sample text, easing curves play, and component previews show buttons, inputs, badges and alerts with their code.
-
-### How do I put my own logo and brand name into the brand guidelines site?
-Set BRAND, TAGLINE and VERSION in the content file, then replace the mark with your own SVG path. The Brand Guidelines Website template draws the logo in code, so the lockups, clear space, minimum sizes and six misuse examples all update from that one path. The wordmark uses the display face, and every download file name picks up your brand through its slug.
-
-### Can the brand guidelines site export real logo and colour files for my team?
-Yes. The downloads page of the Brand Guidelines Website template produces files in the browser: the logo as SVG and PNG, colour tokens as JSON and the type scale as CSS variables. Nothing is sent to a server. Designers can hand engineers a token file, and marketers can grab a PNG without opening a design tool or asking for a rebuild.
-
-### How does search work in the Brand Guidelines Website template?
-The Brand Guidelines Website template builds a search index from the content file, covering every section and subsection with its title, keywords and route. Typing a rule such as clear space, contrast or easing jumps straight to that subsection and flashes it. A sidebar lists every section, so readers can also browse. Both the index and the sidebar read from the same content, so adding a rule keeps them in sync.
-
 ### Can I use the Brand Guidelines Website template for a client's brand book?
-Commercial and client work needs Pro, and the Brand Guidelines Website template is a Pro template. Pro members see the full prompt and get the source code of the demos. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only. Once you have Pro access, you can publish a client's brand book with their name, tagline and mark.
+The Brand Guidelines Website template is a Pro template, and Pro covers commercial and client work. Pro members see the full prompt, the stack and the variables publicly, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use only, so a client brand book needs Pro.
+
+### How do I put my own logo and brand name into the brand book?
+Set BRAND, TAGLINE and VERSION in the content file, then replace the inline SVG path that draws the mark with your own. The wordmark is set in the display face, so it follows your name automatically. The logo page then shows your lockups, clear space, minimum sizes and misuse examples, and downloads produce files named from your brand.
+
+### What files can visitors actually download from the downloads page?
+The downloads page produces real files in the browser: the logo as SVG and PNG, colour tokens as JSON and the type scale as CSS variables. Nothing is generated on a server. Each file name is built from your brand, so a team can drop the tokens straight into a project or hand the SVG to a printer.
+
+### How does the contrast checker and the copyable colour system work?
+Every swatch in the colour system has a copy button, and the contrast ratings are calculated live from the hex values using the WCAG formula. Change a hex and the rating updates. That makes the colour page a working check rather than a static page of chips, and the search jumps straight to the contrast rule when someone types it.
+
+### What can I change first to make the brand book feel like my own company?
+Start with BRAND, TAGLINE and VERSION in the content file, then swap the mark path and rewrite the copy under each section for your company, keeping the same length, tone and structure. The layout, palette and motion stay as described, so the deep blue and electric yellow theme and the playable easing curves keep working.
 
 ### How do I build a brand guidelines website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add brand-guidelines-website, replace [BRAND], [TAGLINE] and [VERSION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

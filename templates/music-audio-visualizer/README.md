@@ -54,27 +54,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An electronic music producer: set [BRAND] to your artist name, [TRACK_TITLE] to your latest release, and use the PNG capture to export stills for social posts.
-- A VJ or live visual performer: keep the Frequency Band Mixer open, set [DEFAULT_THEME] to match the venue lighting, and run microphone input from the room feed.
-- A creative coding portfolio: set [BRAND] to your studio, describe the five scenes in the top status line, and link the dock credit area to your project write-up.
-- A club night or listening party: set [BRAND] to the event name and [TRACK_TITLE] to the headline set, then leave Auto-Drop on so scenes change with the music.
+- An electronic musician: set BRAND to your artist name, TRACK_TITLE to your latest single, and DEFAULT_THEME to Solar Flare for a warmer stage look.
+- A VJ or live visuals performer: keep all five scenes, enable Auto-Drop, and use the microphone input to react to the room during a set.
+- A creative coding teacher: use the Frequency Band Mixer and beat meters to demonstrate how FFT data maps to 3D geometry in class.
+- A producer showcasing a release: set TRACK_TITLE to the track name, capture PNG stills for social posts, and link the footer credit to your own site.
 
 ## FAQ
 
-### How do I add my own music to the Music Audio Visualizer instead of the built-in synth track?
-The Music Audio Visualizer template ships with a procedural 124 BPM Web Audio synth track and a live microphone input, and it deliberately loads no external audio files. To play your own track, the audio engine needs a new source connected into the same Web Audio analyser that drives the five Three.js scenes. Change the audio source in the engine, keep the FFT band split, and the Neon Tunnel, Particle Galaxy and other scenes react to your music unchanged.
+### How does the Music Audio Visualizer react to sound without an audio file?
+The Music Audio Visualizer template generates its own music in the browser with the Web Audio API. A procedural synth sequencer plays the built-in track, and an AnalyserNode reads the frequency data to drive FFT bass, mid and high bands plus beat and onset detection. You can also switch to live microphone input, and the five Three.js scenes respond to either source.
 
-### What are the five 3D scenes in the Music Audio Visualizer template?
-The Music Audio Visualizer renders five audio-reactive Three.js scenes: Neon Tunnel, Wireframe Terrain, Particle Galaxy, Pulsing Rings and Liquid Chrome Sphere. Each scene responds to Bass, Mid and High frequency bands from real FFT analysis, and you switch between them with the bottom dock or the number keys 1 to 5. Auto Scene-Switch on energy drops can move between scenes for you when Auto-Drop is enabled.
+### Can I change the built-in demo track title and brand name in the Music Audio Visualizer?
+Yes. The Music Audio Visualizer template exposes BRAND, TRACK_TITLE and DEFAULT_THEME as variables. Set BRAND to your artist or project name, TRACK_TITLE to the label of your demo track, and DEFAULT_THEME to one of the four palettes: Midnight Neon, Solar Flare, Emerald Cyber or Liquid Gold. The prompt asks you to rewrite the surrounding copy to match your values.
 
-### Can I change the colors and brand name on the Music Audio Visualizer?
-The Music Audio Visualizer uses three variables: BRAND sets the wordmark and deck title, TRACK_TITLE labels the built-in synth track, and DEFAULT_THEME picks the starting palette from Midnight Neon, Solar Flare, Emerald Cyber or Liquid Gold. The theme switcher in the top bar lets viewers cycle all four at runtime. The default Midnight palette pairs a deep violet-midnight stage with Electric Magenta and Laser Cyan.
+### What are the five scenes and the keyboard shortcuts in the Music Audio Visualizer?
+The Music Audio Visualizer template includes five reactive Three.js scenes: Neon Tunnel, Wireframe Terrain, Particle Galaxy, Pulsing Rings and Liquid Chrome Sphere. A keyboard shortcut sheet lists Space for play/pause, 1 to 5 for scenes, A for Auto-Drop, T for theme, S for screenshot, F for fullscreen and ? for the shortcut sheet. A bottom dock also switches scenes with one click.
 
-### Does the Music Audio Visualizer need a microphone or can it run without one?
-The Music Audio Visualizer runs fully without a microphone. The Play Demo Track button starts the built-in procedural Web Audio synth track, which drives every scene through the analyser. Microphone input is optional and requested only when a visitor chooses it, with graceful permission handling if access is denied. Audio only starts after a click, so browsers never block playback and nothing plays on page load.
+### Can I capture a still image or go fullscreen during a Music Audio Visualizer session?
+The Music Audio Visualizer template includes a one-click PNG screenshot download and a fullscreen toggle in the top control bar. The Three.js renderer keeps the drawing buffer so the captured PNG matches the current frame, and the page is built to fill the viewport with no scrollbars on desktop or mobile.
 
-### Can I save a still image from the Music Audio Visualizer?
-Yes. The Music Audio Visualizer includes a one-click PNG Screenshot button in the top bar, and the Three.js renderer keeps its drawing buffer so the captured frame matches what is on screen. The S key triggers the same capture. The Keyboard Shortcut Sheet, opened with the question mark key, lists Space for play and pause, 1 to 5 for scenes, A for Auto-Drop, T for theme, S for screenshot and F for fullscreen.
+### Is there a free music visualizer template I can build with an AI coding agent?
+The Music Audio Visualizer template on VibeFather is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs a Pro license, which also gives access to the source code of the live demos. You can add it to a project with the VibeFather CLI or copy the prompt into Claude Code, Codex, Cursor or another agent.
 
 ### How do I build a music audio visualizer with AI?
 Copy the prompt from this page or run npx vibefather add music-audio-visualizer, replace [BRAND], [TRACK_TITLE] and [DEFAULT_THEME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

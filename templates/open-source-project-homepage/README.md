@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A solo maintainer shipping a small npm utility: set BRAND and PKG to your package, rewrite WHAT for its category, and replace the validation sample with your library's core call.
-- A developer tooling team launching an internal library: point the docs card table of contents at your real sections and rewrite the three changelog entries in your release style.
-- An indie hacker publishing a cron scheduler: reuse the second live demo's framing, set STARS to your count, and swap the sponsor tiers for your funding options.
-- A maintainer reviving an older package: keep the terminal look, replace the contributor initials with your current humans strip and rewrite the feature grid around what still works.
+- A CLI tool maintainer: set BRAND and PKG to your binary, rewrite the code sample to show one real command, and swap the features for install, config and flag handling.
+- A design-system library: point WHAT at your component package, put the import and one component call in the tabbed sample, and list components in the docs card.
+- An indie hacker shipping a paid plugin: keep the free homepage, change the sponsor tiers to licence levels and link the changelog to your release notes.
+- A developer-tools team: set STARS to your real figure, replace the initials avatars with your maintainers and rewrite the three changelog entries as semver releases.
 
 ## FAQ
 
-### How do I change the install command and package name on the Open Source Project Homepage template?
-The Open Source Project Homepage template reads the install line from the PKG variable, so setting PKG to your published package name updates the copyable command (npm i [PKG]) and the import lines in both code samples at once. Keep the package name one word and matching the project name in BRAND, then rewrite the surrounding copy in the content file so the pitch still describes what the package does.
+### What sections are included in the Open Source Project Homepage template?
+The Open Source Project Homepage template is one page with a sticky header chip, a hero with a copyable install command, a tabbed JavaScript and TypeScript code sample with window chrome, a six-card feature grid, a counters row for stars and downloads, a contributors strip with initials avatars, a docs card with a table-of-contents mock, a sponsor card with drawn tiers and a three-entry changelog teaser.
 
-### Can I use the Open Source Project Homepage template for a library that isn't about validation?
-Yes. The Open Source Project Homepage template ships with sample content for an invented zero-dependency validation library, but every section reads from one content file. Change WHAT to a lowercase phrase describing your package's category, then rewrite the six feature cards, both code samples, the docs table-of-contents mock and the three changelog entries so they describe your library's real API and release history.
+### How do I change the project name, package name and star count?
+Four variables drive the whole page: set BRAND to your project name, PKG to the lowercase package name used in the install command and import lines, WHAT to a lowercase phrase describing the library, and STARS to a sample star figure like 8.4k. Every section reads from the content file, so the code samples, features and changelog follow the same values.
 
-### What should I edit first on the Open Source Project Homepage template?
-Start with the four variables on the Open Source Project Homepage template: BRAND for the project name, PKG for the package name, WHAT for the one-line category and STARS for the sample star figure. Then replace the six feature cards, both JavaScript and TypeScript code samples and the changelog teaser. The counters, contributor avatars and sponsor tiers are clearly labelled as samples, so swap them before publishing.
+### Can I use the Open Source Project Homepage template for free?
+The Open Source Project Homepage template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, client work and the source code of the demos need Pro. You can add it to a project with the command npx vibefather add open-source-project-homepage.
 
-### Are the stars, downloads and sponsor tiers on the Open Source Project Homepage template real?
-No. The Open Source Project Homepage template draws its counters, contributor initials and sponsor tiers from sample content in the content file, and the star figure is captioned as a sample near the counters row and the header chip. Replace STARS with your project's figure, add your real contributors as initials avatars, and rewrite the sponsor tiers to match what your project actually offers.
+### Are the star counts and contributors on the page real?
+No. The stars, downloads and contributors are sample content drawn in code, and the template asks you to keep the sample caption near the counters. Contributor avatars are initials circles, and the community glyphs are generic drawings rather than real platform marks. Replace them with your own figures and people, or link the counters to your repository.
 
-### Is the Open Source Project Homepage template free to use for my own open-source project?
-The Open Source Project Homepage template is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client use needs Pro, which also gives you the full prompt and the source code of the demos. You can add it to a project with npx vibefather add open-source-project-homepage and fill in the variables.
+### How do I adapt this homepage for my own open-source library?
+Rewrite the copy in the single content file: the hero pitch, the six feature lines, both code samples with their highlighted tokens, the docs table-of-contents mock, the sponsor tiers and the three changelog entries. Keep the terminal-warm palette and JetBrains Mono type, then replace every placeholder link with your repository, docs and sponsor pages.
 
 ### How do I build an open source project homepage with AI?
 Copy the prompt from this page or run npx vibefather add open-source-project-homepage, replace [BRAND], [PKG], [WHAT] and [STARS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -66,27 +66,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An automation integrator: set BRAND to your firm, keep the tabbed spec sheets but list the arms you resell, and point the demo form at your intake process.
-- A palletizing hardware startup: set PRIMARY_USE to palletizing, rewrite the three industry proof lines for warehouses and 3PLs, and set LABOR_RATE to your region's rate.
-- A lab automation maker: swap the arms for liquid-handling units, rewrite case studies for pharma and research labs, and adjust the calculator's shifts default.
-- A machine-tending reseller: change AUDIENCE to job shops, relabel the industry cards for CNC and injection molding, and keep the install band photo for the weekend install pitch.
+- An automation integrator: set BRAND to your firm, change PRIMARY_USE to the lines you integrate, and swap the arm tabs for the models you resell with your own reach and payload samples.
+- A lab equipment maker: set AUDIENCE to lab directors, change PRIMARY_USE to sample handling, and rewrite the industry cards and case studies for pharma, biotech and research facilities.
+- A hardware startup founder: keep the spec sheets, set LABOR_RATE to your target market's rate, and use the ROI calculator to show payback for your first machine before you have case studies.
+- A packaging machinery brand: change PRIMARY_USE to case packing, replace the three arms with your models, and relabel the industry cards for food, beverage and e-commerce fulfillment.
 
 ## FAQ
 
-### How does the ROI calculator on the Industrial Robotics Company Website template work?
-The Industrial Robotics Company Website template ships with two sliders, operators per shift and shifts per day, that recompute annual labor replaced, payback in months and three-year net from the selected arm's sample price and the labeled labor rate. All math runs locally in the browser, assumption chips sit under the numbers, and the full model is written into the prompt so every build computes the same way.
+### What is included in the Industrial Robotics Company Website template?
+The Industrial Robotics Company Website template is a one-page React site with a full-bleed factory-bay hero and mono spec chips, a four-stat band, tabbed spec sheets for three arms (TL-120, TL-190, TL-260) each paired with an original SVG side-profile arm, four industry cards with proof lines, an install band photo, an ROI calculator with operators and shifts sliders, three case studies and a client-side demo-request form. Specs, prices and ROI outputs are labeled invented samples.
 
-### How do I change the labor rate and robot prices in the ROI calculator?
-Set the LABOR_RATE variable to your fully loaded hourly rate, digits after a currency symbol, and the calculator uses it as the default. Arm prices live in the spec sheet content for the three arms, so editing those sample prices updates the payback and three-year net figures. Every number stays labeled as a sample you can replace with your own.
+### How does the ROI calculator work on the Industrial Robotics Company Website template?
+The ROI calculator on the Industrial Robotics Company Website template takes two sliders, operators per shift and shifts per day, and recomputes annual labor replaced, payback in months and three-year net from the selected arm's sample price and the default labor rate. All math runs locally in the browser from a single pure function, so every build computes identically. The assumptions sit as mono chips under the numbers, and the full model is spelled out in the prompt.
+
+### How do I change the brand, audience and labor rate in the Industrial Robotics Company Website template?
+The Industrial Robotics Company Website template uses four variables: BRAND, AUDIENCE, LABOR_RATE and PRIMARY_USE. Set BRAND to your company name, AUDIENCE to who buys your equipment, LABOR_RATE to your sample hourly rate and PRIMARY_USE to what the arms do all day. The arms, industries, cases and calculator constants rewrite from those values, and all copy sits in one content file so you can swap it without touching components.
+
+### Can I adapt the Industrial Robotics Company Website template for a different kind of machine?
+Yes. The Industrial Robotics Company Website template is built for any spec-driven capital equipment that pays for itself. Change PRIMARY_USE to welding, dispensing or lab handling, rewrite the proof lines to match, and replace the three arm spec sheets with your own models, reach, payload and cycle time. The drawn arm geometry is original SVG, so it stays unlike any real maker's silhouette while you keep the same layout and motion.
 
 ### Is the Industrial Robotics Company Website template free to use?
-The Industrial Robotics Company Website template is free. Its prompt and the DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and the live demos are free to browse. Commercial use, client work and the demo source code need Pro membership, which also unlocks the full prompt and the brief, stack and variables shown publicly.
-
-### What sections does the Industrial Robotics Company Website template include?
-The Industrial Robotics Company Website template is a one-page site with a full-bleed factory-bay hero and mono spec chips, a four-stat band, tabbed spec sheets for three arms paired with original code-drawn SVG side profiles, four industry cards with proof lines, an install band photo, the ROI calculator, three case studies and a client-side demo-request form.
-
-### How do I adapt the Industrial Robotics Company Website template for a different kind of machine?
-Change BRAND, AUDIENCE, PRIMARY_USE and LABOR_RATE, then rewrite the arm specs, industry proof lines, case studies and calculator constants to match. The template is built for any spec-driven capital equipment, so a welding cell, dispensing system or lab handling arm can reuse the tabbed spec sheets, proof cards and payback calculator with the same layout and tone.
+The Industrial Robotics Company Website template is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client work needs Pro, which also gives you the full prompt and the source code of the demos. The demo itself is a static React site with no backend, so you can host it anywhere that serves static files.
 
 ### How do I build an industrial robotics company website with AI?
 Copy the prompt from this page or run npx vibefather add industrial-robotics-company-website, replace [BRAND], [AUDIENCE], [PRIMARY_USE] and [LABOR_RATE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A software training team: set [TITLE] and [TOPIC] to your product session, swap the outcome cards for the tasks attendees will learn and link the form to your signup tool.
-- A university or course provider: point [BRAND] at the department, rewrite the agenda as lecture segments and change the speaker cards to instructors with their subjects.
-- A creator running a paid live class: keep the countdown and time-zone selector, rewrite the FAQ for refunds and replays, and connect the registration form to your checkout.
-- A community or meetup host: set [DATE] to the next session, replace the three speakers with organizers and trim the agenda to a shorter evening format.
+- A B2B training team: set the brand and title to your live class, rewrite the four outcome cards as skills attendees leave with, and swap the speaker portraits for your trainers.
+- A product marketing crew: use the topic phrase for a launch walkthrough, keep the timed agenda as a feature rundown, and link the form to your marketing list.
+- A community or course creator: point the date at your next open session, rewrite the FAQ for replay and refund questions, and connect the form to your newsletter.
+- An internal enablement lead: set the brand to your department, replace speaker cards with team leads, and keep the calendar download so staff block the hour.
 
 ## FAQ
 
-### How does the countdown and time-zone conversion work on the Webinar Registration Page template?
-The Webinar Registration Page template runs a live number-flip countdown from the [DATE] variable, ticking every second in the browser. The registration section has a native time-zone selector that converts the 11:00 ET start time live using the browser's built-in Intl formatting, with no network call. Add-to-calendar buttons build a 90-minute .ics file in the browser, so visitors get the session in their own calendar.
+### Is there a webinar registration landing page template I can build with AI?
+The Webinar Registration Page on VibeFather is a free single-page template built for exactly that: a hero with a live countdown, four outcome cards, a timed agenda, three speaker cards, a registration form with time-zone conversion and add-to-calendar buttons that build .ics files in the browser. You copy the published prompt into an AI coding agent such as Claude Code, Codex or Cursor and it builds the page.
 
-### What should I change first after adding the Webinar Registration Page template?
-Set the four variables first: [BRAND] to the host team, [TITLE] to the session name, [DATE] to the future session date and [TOPIC] to the phrase the session teaches. Then rewrite the four outcome cards, the agenda slots and the three speaker cards to match. All copy sits in one content file, so swapping those strings rewrites the hero, agenda, speakers and FAQ together.
+### How does the time zone selector work on this webinar page?
+The registration section includes a native dropdown listing eight zones, including America/New_York, Europe/London, Europe/Berlin, Asia/Singapore, Asia/Tokyo, Australia/Sydney, America/Los_Angeles and UTC. Picking one rewrites the line under the form to show the start time in that zone, converted in the browser with Intl, so no network call is made and no visitor data leaves the page.
 
-### Does the Webinar Registration Page actually collect registrations or send emails?
-The Webinar Registration Page template does not submit anything anywhere. The form saves name, email and time zone to the visitor's own browser storage and shows a success state, and the add-to-calendar buttons download a .ics file locally. To collect real signups you connect the form to your own mailing list or registration service after generating the site.
+### What happens when someone clicks add to calendar on the webinar page?
+Both buttons create a calendar file in the browser. The primary Add to calendar button and the secondary Download .ics button each generate a single 90-minute event with the session title, the host brand as organizer and the start time taken from the date variable, then trigger a download. Nothing is sent to a server, and the form itself does not submit anywhere, so you connect it to your own mailing list or registration tool.
 
-### Can I use the Webinar Registration Page for a workshop or live class instead of a webinar?
-The Webinar Registration Page template suits any single live session: a workshop, a live class, a product training or a community call. The structure is one hero, four learning outcomes, a timed agenda, three speakers and a registration form. Change [TITLE] and [TOPIC], rewrite the outcome cards for what attendees will leave with, and adjust the agenda times and tags to your run of show.
+### How do I create a Zoom webinar registration page from this template?
+The template does not connect to any webinar platform. Build the page from the prompt, then point the registration form at your own signup destination, such as your email list or a registration link you paste into the form area, and keep the countdown and agenda as they are. The copy, date, brand, title and topic all sit in one content file, so you can rewrite the page for your session without touching layout.
 
-### Is the Webinar Registration Page template free, and what do I get with Pro?
-The Webinar Registration Page template is free. Its prompt and the DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client work needs Pro, which also gives Pro members the full prompt and the source code of the demos. The page shows the brief, stack and variables publicly either way.
+### What should I change first in the Webinar Registration Page template?
+Set the four variables first: the brand name, the session title, the topic phrase and the future session date, which drives the countdown, the time-zone line and the calendar file. Then replace the four outcome cards, the agenda slots, the three speaker cards and the FAQ rows with your own session details, and swap the AI-generated portraits for real speaker photos.
 
 ### How do I build a webinar registration page with AI?
 Copy the prompt from this page or run npx vibefather add webinar-registration-page, replace [BRAND], [TITLE], [DATE] and [TOPIC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

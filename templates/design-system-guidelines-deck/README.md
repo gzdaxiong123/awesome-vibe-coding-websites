@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A fintech design system team: set BRAND to your system name, TOKEN_PREFIX to your variable prefix, and replace the sample color tokens with your real palette and contrast pairs.
-- An agency presenting brand guidelines to a client: set LEAD_AUTHOR to the lead designer, MANIFESTO to the client's principle, and swap the component states for their live UI kit.
-- A developer tools company onboarding engineers: keep the type scale and spacing rulers, and rewrite the Do versus Don't slides around your component usage rules.
-- A university design course: set BRAND to the course or studio name, LEAD_AUTHOR to the instructor, and use the motion curves and type scale slides as live teaching specimens.
+- A product design team at a software company: set BRAND to your system name, TOKEN_PREFIX to your CSS prefix, and replace the sample component states with your own buttons, inputs and alerts.
+- A freelance brand designer delivering guidelines to a client: write the MANIFESTO as the client's principle, set LEAD_AUTHOR to your name, and print the deck to landscape PDF as the handoff document.
+- A frontend platform team running a design review: keep the Do versus Don't slides, swap the motion curves for your easing set, and use the speaker notes drawer to script each critique.
+- An industrial hardware brand: point the color tokens at your paint and material palette, replace the type scale with your label faces, and rewrite the spacing rulers for physical dimensions.
 
 ## FAQ
 
-### What interactive specimens are inside the Design System Guidelines Deck slides?
-The Design System Guidelines Deck embeds live UI specimens directly in the 12 slides. You can click color token swatches to copy hex values and read WCAG AA/AAA contrast ratios, toggle weights and tracking on an interactive type scale, inspect spacing and border-radius rulers, test button, input, badge and alert states, scrub SVG cubic-bezier motion curves, and compare Do versus Don't layout rules side by side.
+### What can people actually click or interact with inside the Design System Guidelines Deck slides?
+The Design System Guidelines Deck embeds live specimens instead of screenshots. Viewers click a color token swatch to copy its hex value and read its WCAG AA/AAA contrast ratios, toggle weights and tracking on the type scale, inspect the spacing and radius ruler grid, test button, input, badge and alert states, scrub animated SVG cubic-bezier motion curves, and compare Do versus Don't layout rules.
 
 ### How do I present the Design System Guidelines Deck to a room or over a screen share?
-The Design System Guidelines Deck includes full presentation chrome. Use the arrow keys, Spacebar, or Home and End to move between slides, swipe on touch devices, press G for a thumbnail overview grid, press N for speaker notes with a live session timer, and press F for fullscreen. The print stylesheet exports the deck as a landscape PDF for handouts.
+The Design System Guidelines Deck includes full presentation chrome. Move between the 12 slides with the arrow keys, Spacebar, Home and End, or swipe on touch screens. Press G for the thumbnail overview grid, N for speaker notes with a live session timer, and F for fullscreen. Print styling exports the deck as a landscape PDF.
 
-### What do I change first when adapting the Design System Guidelines Deck to my company's design system?
-Start in the content file and set BRAND to your design system name, SYSTEM_VERSION to your release badge, LEAD_AUTHOR to the presenter, MANIFESTO to your guiding principle, and TOKEN_PREFIX to your CSS variable prefix. Then replace the sample color tokens, type scale, spacing values and component states with your own so the live specimens match your real system.
+### Can I change the design system name, version and author on the deck?
+Yes. The Design System Guidelines Deck exposes five variables in one content file: BRAND for the system name, SYSTEM_VERSION for the spec badge on the cover, LEAD_AUTHOR for the presenter credit, MANIFESTO for the guiding principle, and TOKEN_PREFIX for the CSS variable prefix shown on token cards. The prompt asks you to rewrite every headline and label to match your values.
 
-### Can I use the Design System Guidelines Deck for a client design system presentation?
-Commercial and client use of the Design System Guidelines Deck requires Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0.
+### Is the Design System Guidelines Deck good for teaching a design system to engineers?
+The Design System Guidelines Deck suits design and frontend teams walking through UI foundations together. Because component states, type scale, spacing rulers and motion curves respond live, an audience can inspect the exact behavior being described rather than trusting a static image. The N-key speaker notes drawer and live session timer help a presenter keep a review or workshop on track.
 
-### Which AI coding agents built the Design System Guidelines Deck live demos?
-Two live demos of the Design System Guidelines Deck were built from the same published prompt: a Swiss UI design system handbook made with Gemini 4 Neon in Antigravity, and an industrial hardware brand guidelines version made with GLM-5.4 in ZCode. You can open both demos on the page and compare how each agent interpreted the brief.
+### What do I need before I can use the Design System Guidelines Deck prompt?
+The Design System Guidelines Deck is a Pro template. Pro members see the full prompt and get the source code of the demos, then run the prompt in an AI coding agent such as Claude Code, Codex, Cursor, Windsurf or Gemini CLI. You also need your own tokens, type scale and component rules ready to drop into the BRAND, MANIFESTO, LEAD_AUTHOR, TOKEN_PREFIX and SYSTEM_VERSION variables.
 
 ### How do I build a design system guidelines deck with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add design-system-guidelines-deck, replace [BRAND], [SYSTEM_VERSION], [LEAD_AUTHOR] and [MANIFESTO] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

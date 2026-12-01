@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A solo mobile vet: set BRAND to your practice name, trim the six services to home visits and vaccinations, and point the emergency band at your direct mobile line.
-- A cat-only clinic: keep the two-page structure, rewrite the services and care tips for feline care, and replace the three vet portraits with your own team photos.
-- An animal rescue or shelter: swap the new-patient form labels for an adoption enquiry, and use the care tips section for preparing a home for a new pet.
-- A rural mixed practice: set CITY to your district, add large-animal services alongside the small-animal ones, and extend the out-of-hours guidance with your on-call rota.
+- A cat-only clinic: set BRAND and CITY, replace the six services with feline medicine, dental and senior-cat care, and swap the photography for cats and quiet clinic rooms.
+- An emergency animal hospital: keep the coral emergency band but make the out-of-hours line the main number, and rewrite the hours card to show round-the-clock coverage.
+- A mobile vet service: change the drawn mini-map label to your service area, replace the visit address with booking instructions, and rewrite the hours as appointment windows.
+- A first-time adopter's local practice: add a new-patient chip to the hero, rewrite the care tips for puppies and kittens, and link the form confirmation to your welcome email.
 
 ## FAQ
 
-### How do I change the clinic name, city, phone number and founding year on the Veterinary Clinic Website template?
-The Veterinary Clinic Website template reads everything from one content file. Set BRAND to your clinic name, CITY to your town, PHONE to your main line and FOUNDED to your opening year, then rewrite the headlines and paragraphs that mention them so the copy stays true. The wordmark, page titles, footer, email address and saved form data all follow the brand value automatically.
+### How do I add a new-patient signup form to a veterinary clinic website built with AI?
+The Veterinary Clinic Website template already includes a new-patient form on its visit page, with fields for pet name, species, age, reason for the visit, owner name and owner phone. To adapt it, change the form labels and the species options in the content file, then point the confirmation message at your own reception process. The form confirms in the browser and saves the draft in local storage, so nothing is emailed or submitted to a server.
 
-### What does the new-patient form on the Veterinary Clinic Website template actually do with the details?
-The new-patient form collects pet name, species, age, reason for the visit, owner name and owner phone, then confirms in the browser and saves the draft locally. Nothing is submitted anywhere, so the Veterinary Clinic Website template has no inbox and no booking system behind it. To receive real requests, connect the form to your own email service or practice management tool.
+### Is there a free veterinary clinic website template I can build with AI?
+Yes. The Veterinary Clinic Website template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can run the prompt in an AI coding agent and get the two-page site with the emergency band, services, vet profiles, care tips, hours and new-patient form. Commercial or client use needs Pro.
 
-### How does the open-now indicator and the emergency band work on the Veterinary Clinic Website template?
-The open-now indicator compares your hours table against the visitor's clock and shows whether the clinic is open. The emergency band sits on the home page with a coral outline, a pulse dot and your main phone number as a tel: link, and the visit page adds out-of-hours guidance with a second number. Both numbers come from the content file, so set them to your real lines.
+### What should I change first after generating the vet clinic site?
+Start with the four variables: set BRAND to your clinic name, CITY to your town, PHONE to your real main line and FOUNDED to your opening year. Then replace the three AI-generated vet portraits with photos of your own staff, rewrite the six services and four care tips in the content file, and check that the out-of-hours number and hours table match your actual schedule.
 
-### Can I replace the AI-generated vet portraits with photos of my own team?
-Yes. The three vet profiles use AI-generated working portraits of fictional people, and the Veterinary Clinic Website template expects you to swap them for photos of your own staff. Replace the image files and update each vet's name, specialty and quote in the content file. The layout keeps the same circular avatar and card, so any portrait with a similar crop will fit.
+### How does the open-now indicator and emergency band work on the vet clinic site?
+The open-now indicator reads your hours table against the visitor's clock and shows whether the clinic is open. The emergency band sits high on the home page with a calm coral outline, your main phone number and a pulse dot, so a worried pet owner sees the number within seconds. To adapt it, edit the hours and the emergency copy in the content file; the band never flashes or fills with color.
 
-### Is the Veterinary Clinic Website template free, and what do I get with Pro?
-The Veterinary Clinic Website template is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also unlocks the full prompt and the source code of the demos. The page shows the brief, stack and variables publicly either way.
+### Can I use this veterinary clinic template for a cat-only or exotic pet practice?
+The Veterinary Clinic Website template is written for a small-animal practice, but the structure suits any clinic type. Change the services list to your specialties, adjust the species options in the new-patient form, rewrite the care tips for your patients and swap the animal photography. The hero, emergency band, vet profiles and visit page all read from the same content file, so one pass updates every section.
 
 ### How do I build a veterinary clinic website with AI?
 Copy the prompt from this page or run npx vibefather add veterinary-clinic-website, replace [BRAND], [CITY], [PHONE] and [FOUNDED] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A mezcal and listening bar: set SPIRITS to mezcal, tequila and rum, rewrite the menu one-liners around agave, and swap the event nights for record-listening sessions.
-- A neighbourhood wine bar: set SPIRITS to the wine styles you pour, replace the cocktail rows with bottles and by-the-glass prices, and keep the room strip and booking flow.
-- A private event venue: keep the visit page's private hire enquiry, raise the capacity field to your room size, and lead the home page with the three room photographs.
-- A members-style jazz bar: use NEIGHBORHOOD for the district, rename the four event nights after your weekly sets, and point the book CTA at your table booking flow.
+- A neighborhood wine bar: set [SPIRITS] to the grapes or regions you pour, rewrite each menu line as a tasting note, and point the hire form at private tastings.
+- A mezcal and agave bar: make [SPIRITS] agave-led, rename the four event nights to tasting flights and DJ evenings, and swap the room photos for your back bar.
+- A jazz listening bar: keep the dark amber look, rewrite the event nights around your weekly sets, and use the hire form for full-room buyouts.
+- A cocktail bar opening in a new city: set [BAR], [CITY] and [NEIGHBORHOOD], publish real hours, and replace the bartender photo with your own staff at work.
 
 ## FAQ
 
-### What does the Cocktail Bar Website template include on each of its two pages?
-The Cocktail Bar Website template has two pages. The home page opens on an amber-candle hero with the bar's promise and a book-a-table button, then a drinks menu grouped by spirit with prices, a bartender-at-work photo, the room in three photographs, four recurring event nights and a trust strip. The visit page holds hours with an open-now indicator, a private hire enquiry and a table booking flow.
+### Is there a wine bar website template I can build with AI?
+The Cocktail Bar Website template on VibeFather suits a wine bar as well as a cocktail bar. Its description notes the structure suits any dark drinking or listening bar, wine included. You change the bar name, city and house spirits, then rewrite the drink lines and the menu still reads true. The prompt is free for personal, non-commercial use, and Pro covers commercial and client work.
 
-### How do I change the bar name, city and spirits in the Cocktail Bar Website template?
-The Cocktail Bar Website template is driven by four variables: BAR, CITY, SPIRITS and NEIGHBORHOOD. Set them in the prompt before you build, or edit the single content file afterward. BAR feeds the wordmark, page titles, footer, contact email and saved booking state; SPIRITS drives the three spirit groups on the menu plus the zero-proof group, so keep exactly three.
+### What sections and pages come with the Cocktail Bar Website template?
+The Cocktail Bar Website template has two pages. The home page opens on an amber-lit hero with a book-a-table CTA, then a drinks menu grouped by spirit with prices, a bartender-at-work photograph, the room in three photographs, four recurring event nights and a trust strip. The visit page holds hours with an open-now indicator, a private hire enquiry and a table booking flow, both confirming in the browser.
 
-### Do the table booking and private hire forms actually send anything?
-No. Both forms in the Cocktail Bar Website template are client-side only. The table booking flow takes party size, day chips and a seating-area preference; the private hire enquiry takes capacity and occasion. Both write to the same saved request and show a confirmation card, and nothing is submitted to a server. To take real bookings you connect them to your own booking system or inbox.
+### What do the BAR, CITY, SPIRITS and NEIGHBORHOOD variables actually change?
+In the Cocktail Bar Website template, BAR sets the wordmark, page titles, footer and the email address, CITY and NEIGHBORHOOD appear in the title, hero eyebrow, directions and events copy, and SPIRITS drives the three spirit menu groups plus the zero-proof group, the hero line and one event night. Keep exactly three spirits. All copy lives in one content file, so you swap values without touching layout.
 
-### Can the Cocktail Bar Website template work for a wine bar or a mezcal bar instead of a cocktail bar?
-Yes. The Cocktail Bar Website template suits any dark drinking or listening bar. One live demo already renders it as a mezcal listening bar. Change BAR, CITY, NEIGHBORHOOD and SPIRITS, then rewrite the drink one-liners, the room captions and the four event nights in the content file. The structure holds as long as you keep three spirits and a zero-proof group.
+### How does the table booking and private hire enquiry work without a backend?
+Both forms in the Cocktail Bar Website template run entirely in the browser and nothing is submitted anywhere. The table flow takes party size, day chips and a seating-area preference; the hire form takes capacity and occasion. They write to the same local store that keeps the request on the device, and a shared confirmation card reads it back. You connect a real inbox or booking service yourself.
 
-### What should I change first in the Cocktail Bar Website template before publishing?
-Start with the four variables, then the contact details. Set BAR, CITY, NEIGHBORHOOD and SPIRITS so the wordmark, titles, hero line and menu groups match your venue, and check that the email address built from the bar name is one you actually read. Next rewrite the drinks with real prices and honest one-liners, then the hours table, which drives the open-now indicator.
+### What should I change first to make the Cocktail Bar Website my own bar?
+Start with the four variables in the Cocktail Bar Website template: set BAR, CITY, NEIGHBORHOOD and your three SPIRITS, then rewrite every headline and drink line in the content file so the menu names your pours and prices. Replace the photography with your own room, glassware and staff shots, keeping faces out, and update the hours so the open-now indicator is accurate.
 
 ### How do I build a cocktail bar website with AI?
 Copy the prompt from this page or run npx vibefather add cocktail-bar-website, replace [BAR], [CITY], [NEIGHBORHOOD] and [SPIRITS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

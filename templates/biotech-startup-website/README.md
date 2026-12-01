@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A soil-microbiome startup: set BRAND to your company, PLATFORM to your consortium platform, FOCUS to nitrogen-fixing soil consortia and swap the protein programs for field-trial codes.
-- A materials science lab spinout: keep the pipeline table but relabel the stages to discovery, bench validation, pilot line and partner trials, and rewrite the mechanism line for your process.
-- A biotech recruiting page: keep the hero and team row, expand the three careers roles into full descriptions and point both CTAs at your hiring inbox.
-- An early-stage investor one-pager: trim the publications list, keep the count-up metrics band and pipeline table, and set HQ_LINE to your registered office city.
+- A protein-design startup: set BRAND and PLATFORM to your names, set FOCUS to your target molecules, and replace the sample program codes with your own pipeline prefix.
+- A soil-microbiome company: set FOCUS to nitrogen-fixing soil consortia, rewrite the three approach steps around field trials, and keep the stage table for trial phases.
+- A materials or deep-tech lab: set BRAND to your lab name, swap the publications list for your own papers, and point the careers strip at your open engineering roles.
+- A biotech recruiting page: keep the team monogram row and careers strip, set HQ_LINE to your city, and make the partner mailto link your hiring inbox.
 
 ## FAQ
 
-### How do I change the molecule, pipeline stages and program codes in the Biotech Startup Website template?
-The Biotech Startup Website template keeps every string in one content file and the molecule's atom and bond data in a separate data file. Set BRAND, PLATFORM, FOCUS, HQ_LINE and PROGRAM_PREFIX in your prompt, then rewrite the hero, approach steps, pipeline rows, metrics, publications, team and roles to match. Program codes are built from PROGRAM_PREFIX, so VN-241 becomes your prefix plus the same numbers. The molecule's 18-atom model is fixed geometry; to show a different compound you edit the atom and bond data, not the canvas code.
+### Is there a free biotech company website template I can build with AI?
+Biotech Startup Website is a free template on VibeFather. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also unlocks the full prompt and the demo source code. The template builds a single-page site with a canvas molecule, platform explainer, pipeline table, metrics band, publications, team and careers sections.
 
-### What sections does the Biotech Startup Website template include?
-The Biotech Startup Website template is a single page with a hero anchored by a code-drawn rotating molecule over a dot grid, a three-part platform explainer (problem, three-step approach, mechanism diagram), a full-width pipeline table with Discovery, Preclinical, Phase I and Phase II columns, a count-up metrics band, a publications list, a team row of monogram tiles and a careers strip with three roles. The footer carries the headquarters line and both CTAs are mailto links.
+### What can I change in the Biotech Startup Website template without breaking the layout?
+The Biotech Startup Website template exposes five variables: BRAND, PLATFORM, FOCUS, HQ_LINE and PROGRAM_PREFIX. Changing them rewrites the wordmark, page title, mailto links, hero copy, approach steps, pipeline codes and footer address. The prompt asks the agent to rewrite every headline, paragraph and label to match the new values while keeping the same lengths, structure and calm tone, so the layout holds.
 
-### Can I use the Biotech Startup Website template for an ag-biotech or materials company instead of protein design?
-Yes. The Biotech Startup Website template ships two demo cases: a protein-design company and a soil-microbiome startup. The soil-microbiome demo shows brand, platform, focus and program codes swapping while the layout holds. For an ag-biotech or materials company, set BRAND, PLATFORM and FOCUS to your science, rewrite the approach steps and mechanism line to your method, and replace the pipeline programs with your own stages. Keep the copy at platform-science level with no medical or efficacy claims.
+### How does the pipeline table work in the Biotech Startup Website template?
+The pipeline table in the Biotech Startup Website template spans Discovery, Preclinical, Phase I and Phase II columns. Program codes use the mono face and are built from PROGRAM_PREFIX, and each stage column's header underline draws in when it scrolls into view while its status chips pop in with a short stagger. Past columns stay lit when you scroll back up, so the table reads as a sequence rather than a flat grid.
 
-### Is the Biotech Startup Website template free, and what do I get with Pro?
-The Biotech Startup Website template is free. Its prompt and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client work needs Pro, which also gives you the full prompt and the source code of the demos. The brief, stack and variables are shown publicly either way.
+### Can the Biotech Startup Website template be used for an ag-biotech or soil startup?
+Yes. The Biotech Startup Website template includes an alternate demo built as a soil-microbiome startup, which shows how BRAND, PLATFORM, FOCUS and PROGRAM_PREFIX swap while the layout stays the same. The default case is a protein-design company. The structure suits biotech, ag-biotech, materials and deep-tech startups that need to look scientifically credible to partners, investors and candidates.
 
-### How do I replace the invented publications and team members in the Biotech Startup Website template?
-The Biotech Startup Website template keeps publications, team tiles and roles in the same content file as the rest of the copy. Swap the invented paper titles and generic journal descriptors for your own, replace the monogram tiles with your team's initials and names, and edit the three careers roles to your open positions. The location shown on team and role cards comes from the city segment of HQ_LINE, so set that first. The layout and hover motion stay as they are.
+### Does the Biotech Startup Website template include photos or image files?
+The Biotech Startup Website template uses no photographs. Every visual is drawn in code: the hero molecule is an eighteen-atom ball-and-stick model on canvas, the two drifting cell shapes are SVG, the mechanism panel has a drawn circuit diagram, and the dot grid is a CSS gradient. That keeps the build small and the page crisp, and it means you do not need to source or license imagery to launch.
 
 ### How do I build a biotech startup website with AI?
 Copy the prompt from this page or run npx vibefather add biotech-startup-website, replace [BRAND], [PLATFORM], [FOCUS] and [HQ_LINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

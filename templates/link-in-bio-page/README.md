@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A streamer: set CREATOR to your handle, TAGLINE to your schedule line, and point the four link buttons at your stream, clips, merch and Discord.
-- A home baker: set NICHE to sourdough and cakes, rename the product minis to your bakes with prices, and swap the video card for your latest bake reel.
-- A session musician: set CREATOR to your name, TAGLINE to your instrument and city, and use the link buttons for bookings, latest release and lessons.
-- A ceramics teacher: keep the studio tone, set NICHE to wheel-throwing classes, and turn the email capture pitch into a waitlist for your next course.
+- A streamer: set CREATOR to your handle, TAGLINE to your schedule, and point the four link buttons at your latest VOD, Discord, merch drop and tip page.
+- A home baker: set NICHE to sourdough and cakes, rename the product minis to your boxes with real prices, and swap the video card for your latest bake reel.
+- A musician: use the video card for your newest single, turn the two product minis into vinyl and ticket links, and rewrite the email pitch as a tour mailing list.
+- A coach: set TAGLINE to what you help with, make the link buttons booking, free guide and testimonials, and keep the socials row for the platforms you actually post on.
 
 ## FAQ
 
-### What do I need to change to make the Link in Bio Page my own?
-The Link in Bio Page template is driven by three variables: CREATOR, TAGLINE and NICHE. Set CREATOR to your handle or brand, TAGLINE to your one-line bio, and NICHE to the phrase your content is about, then rewrite the copy in the single content file so the link titles, video card, product minis and email pitch match your voice. The layout, colors and motion stay as they are.
+### Is there a link in bio website template I can build with an AI coding agent?
+Yes. The Link in Bio Page template on VibeFather is a free, single-page link hub you can hand to an AI coding agent as a published prompt. It builds a 420px phone column with a ringed avatar, one-line bio, four large link buttons, a video card, two product minis, a socials row and a local email capture. The default content follows an invented ceramicist, and you swap the creator, tagline and niche to make it yours.
 
-### Can I use the Link in Bio Page without a photo of myself?
-Yes. The Link in Bio Page template uses an illustrated monogram circle built from your creator name rather than a portrait, so no face is needed anywhere. The avatar sits inside a coral ring with a presence dot, and the monogram also acts as the loading fallback if you later add an image, so the page reads complete from the first second.
+### What should I change first when I turn this link in bio page into my own?
+Change the three variables first: CREATOR, TAGLINE and NICHE. CREATOR sets the name, monogram, page title, email address and browser storage keys; TAGLINE is the single bio line under the name; NICHE drives the video title, product names and two link subtitles. Then rewrite the link titles, product names and prices and the email pitch in the single content file so every block reads in your voice.
 
-### How does the email capture on the Link in Bio Page work?
-The Link in Bio Page email capture validates the address inline, shakes the field once with a short hint if it is malformed, and on success swaps the form for a Coral Mist panel with a drawn tick and a line to use a different address. Nothing is submitted anywhere: the address is saved in the visitor's browser only, and the page says so.
+### Can I use a photo of myself instead of the drawn monogram avatar?
+The Link in Bio Page template is built so no face is needed anywhere: the avatar is a coral-ringed circle with a monogram fallback. To use a portrait, point the avatar at your own image and keep the ring, the presence dot and the 'shipping week — studio open' caption. The rest of the layout does not depend on the avatar, so a photo or a logo mark both fit the same 88px circle.
 
-### Are the social icons on the Link in Bio Page real platform logos?
-No. The Link in Bio Page template draws generic glyphs for the social row instead of using real platform marks, so you avoid brand assets entirely. Each glyph is a button with an accessible label, lifts and rotates slightly on hover, and you point the labels and links at whichever profiles you actually run.
+### Where do the email signups from the link in bio page go?
+Email signups on the Link in Bio Page template save only in the visitor's browser, and the page says so. The form validates inline, shows a hint if the address is missing a dot, and swaps to a success panel that can be reset with 'Use a different address'. Nothing is submitted to a server, so to collect real addresses you connect the form to your own mailing list provider.
 
-### Is the Link in Bio Page free to use, and how do I get the source code?
-The Link in Bio Page is a free template: its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, and Pro members also get the full prompt for Pro templates and the source code of the demos. You can also add the template to a project with the command npx vibefather add link-in-bio-page.
+### What does a good link in bio page example include for a creator?
+A good link in bio page puts the newest video, the shop and the newsletter within thumb reach. The Link in Bio Page template shows that shape: a ringed avatar and bio, four tall link buttons with verb-led titles, a video card with a drawn play badge, two product minis with prices, generic social glyphs and an email capture. Every tap target is at least 52px tall and the whole page fits one 420px column.
 
 ### How do I build a link in bio page with AI?
 Copy the prompt from this page or run npx vibefather add link-in-bio-page, replace [CREATOR], [TAGLINE], [NICHE] and [SHOP_HINT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

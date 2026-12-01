@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A mobile mechanic: set SHOP to your service name and SPECIALTY to mobile diagnostics, then rewrite the services list for on-site visits and add your travel radius to the booking form's story field.
-- A family-run garage: keep the three-bay structure, set CITY and PHONE to your own, and replace the invented reviews with ones that name your regulars' cars and the jobs you did.
-- A brake and tire specialist: set SPECIALTY to brakes and tires, trim the services list to those two groups with your own price ranges, and adjust the noise FAQ to cover squeal and grind.
-- A classic car workshop: keep the warranty strip but rewrite the service rows for restoration and tuning, and change the hero photo to one of your own bays with de-badged cars.
+- A mobile mechanic: set SHOP and CITY to your service area, rewrite services as on-site jobs with call-out ranges, and make the booking form ask for the address.
+- A family-run three-bay garage: keep the default structure, set SPECIALTY to your strongest work, and replace the invented reviews with your own jobs and cars.
+- A tire and alignment shop: reframe the services around tires, balancing and alignment with honest ranges, and point the noise FAQ at tire and suspension sounds.
+- A classic-car specialist: set SPECIALTY to restoration and servicing, swap the workshop photos for your own bays, and rewrite the warranty line for older vehicles.
 
 ## FAQ
 
-### What sections and pages come with the Auto Repair Shop Website template?
-The Auto Repair Shop Website template has two pages: a home page and a booking page. The home page includes a hero with the shop's phone number, a services list grouped with price ranges and typical durations, a 24-month warranty strip, reviews that name the car and the job, and a noise-diagnosis FAQ. The booking page has a form that captures contact details, vehicle make, model, year and plate, the service, a preferred day and the noise in the driver's own words, confirming client-side.
+### Is there a free auto repair shop website template I can build with AI?
+Yes. The Auto Repair Shop Website template on VibeFather is free, and its prompt and the DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can run the prompt in an AI coding agent and get a working two-page site. Commercial or client work needs Pro, which also gives you the full prompt and the demo source code.
 
-### How do I change the shop name, city and phone number in the Auto Repair Shop Website template?
-The Auto Repair Shop Website template uses four variables: SHOP, CITY, PHONE and SPECIALTY. Set SHOP to your garage name, CITY to your location, PHONE to your shop line and SPECIALTY to a short phrase describing what you are known for, such as brakes, diagnostics and honest advice. The variables drive the wordmark, page titles, hero, reviews, footer and the tel: link, so changing them updates the site without touching components.
+### What does the car repair service website template include on each page?
+The Auto Repair Shop Website template has two pages. The home page carries the shop promise over a workshop bay, services with price ranges and typical durations, a 24-month warranty strip, reviews that name the car and the job, and a what's-that-noise FAQ. The booking page has a form for contact, vehicle make, model, year and plate, the service, a preferred day and the noise in the driver's own words.
 
-### How does the booking form on the Auto Repair Shop Website template work?
-The booking form on the Auto Repair Shop Website template captures name, phone, vehicle make, model, year and plate, the service, a preferred day and a description of the noise in the driver's own words. It confirms client-side and stores the draft in the browser's local storage, so nothing is submitted to a server. You can connect the form to your own booking or email system if you need submissions delivered to the shop.
+### How do I change the shop name, city and phone number in the auto repair template?
+Set SHOP, CITY, PHONE and SPECIALTY to your own values. The Auto Repair Shop Website template also builds the shop email and the booking storage key from the shop name, so changing SHOP updates those too. Then rewrite the headlines, service ranges, warranty line and FAQ answers in the single content file so every sentence still reads true for your shop.
 
-### What can I change first to make the Auto Repair Shop Website template fit my garage?
-Start with the four variables in the content file: SHOP, CITY, PHONE and SPECIALTY. Then rewrite the service list with your own price ranges and durations, update the warranty line to match what you actually offer, and replace the invented reviews with real ones that name the car and the job. The noise FAQ answers should reflect the sounds your customers actually describe.
+### Does the booking form actually send appointments to my shop?
+No. The booking form on the Auto Repair Shop Website template confirms client-side and saves the draft in the browser; nothing is submitted anywhere. To take real bookings you connect the form to your own email service, booking tool or form handler. The vehicle fields and the story field are already there, so you map those to your provider.
 
-### Is the Auto Repair Shop Website template free to use?
-The Auto Repair Shop Website template is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client use requires Pro, which also gives access to the full prompt and the source code of the demos. The live demos show what the prompt produces, so you can see the result before deciding.
+### Can the auto repair template work for a mobile mechanic instead of a fixed garage?
+Yes. One live demo of the Auto Repair Shop Website template is already a mobile mechanic service. Set SHOP, CITY, PHONE and SPECIALTY to the mobile business, then rewrite the services and price ranges for work done at the customer's address and adjust the warranty and FAQ copy. The booking form's vehicle fields and story field suit call-outs without changes.
 
 ### How do I build an auto repair shop website with AI?
 Copy the prompt from this page or run npx vibefather add auto-repair-shop-website, replace [SHOP], [CITY], [PHONE] and [SPECIALTY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

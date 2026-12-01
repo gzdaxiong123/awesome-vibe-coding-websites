@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An RV and boat storage yard: set BRAND and CITY, then replace the nine units with covered and open bays, keeping the size guide for length-based fits.
-- A mailbox and package shop: re-point the unit table to mailbox sizes and rental terms, and swap the supplies teaser for packing and shipping supplies.
-- A small-business stock room renter: set FOUNDER as the manager, use the garage and business stock preset, and show pallet and shelving units in the grid.
-- A family-run facility in a new town: set CITY, PHONE and EXPERIENCE, rewrite the directions to your own landmarks, and replace the sample reviews with real ones.
+- An RV and boat storage yard: set BRAND and CITY, then rewrite the size-guide presets to show trailer and boat footprints and re-point the nine units to open-air and covered bays.
+- A mailbox and package shop: keep the reservation flow but swap the unit grid for mailbox sizes and terms, and change the supplies teaser to packing and shipping supplies.
+- A multi-site storage operator: use BRAND and CITY for one location, duplicate the page per town, and keep the drawn map landmarks local to each facility.
+- A small-business stock room: set FOUNDER to your manager and rewrite the garage and business-stock preset to show pallets, shelving and workbench space for commercial renters.
 
 ## FAQ
 
-### How does the size guide on the Self Storage Facility Website work?
-The size guide on the Self Storage Facility Website asks what you are storing: a studio, a one-bedroom home, a two-bedroom home, a garage or business stock. An SVG unit then draws itself to scale with furniture and box outlines inside, shows the recommended size badge and a plain fit verdict such as room to spare. A link filters the unit grid to that size.
+### How does the size guide work on the Self Storage Facility Website template?
+The size guide asks what you are storing: a studio, a 1-bedroom home, a 2-bedroom home, a garage or business stock. It then draws an SVG unit to a single 22 px per foot scale, with furniture and box outlines inside, and shows a recommended size badge plus a plain fit verdict such as 'room to spare'. A link below filters the unit grid to that size.
 
 ### Can visitors reserve a storage unit without paying on this template?
-Yes. The Self Storage Facility Website runs a three-step reservation flow: the chosen unit and monthly total, move-in timing chips from as soon as possible to just pricing for now, then name, phone and email with inline validation. Success shows a held-reservation code and states the unit is held for 48 hours with no payment taken in the demo.
+Yes. The Self Storage Facility Website template runs a three-step reservation flow: pick a unit, choose move-in timing from 'As soon as possible' to 'Just pricing for now', then enter name, phone and email. The confirmation shows a held-reservation code and says the manager calls to confirm, with no payment taken. The reservation is stored in the visitor's browser only.
 
-### What can I change with the five variables in the Self Storage Facility Website template?
-The five variables are CITY, BRAND, PHONE, FOUNDER and EXPERIENCE. They swap the facility name, town, manager, phone number and years open across the hero, map labels, directions, reservation copy and reviews. Every unit, price and review is invented sample data, so rewrite those in the content file to match your real facility.
+### What should I change first in the Self Storage Facility Website template?
+Start with the five variables: BRAND for your facility name, CITY for the town, FOUNDER for the manager, PHONE for the office line and EXPERIENCE for years open. Then replace the nine sample units, their monthly prices and the reviews with your real inventory, since every unit, price and review in the template is invented sample data.
 
-### Can the Self Storage Facility Website template be adapted for RV and boat storage or a mailbox shop?
-Yes. The Self Storage Facility Website template is built so the unit table can be re-pointed for RV and boat storage or a mailbox shop. That means replacing the nine sample units, their dimensions, monthly prices and climate or drive-up tags with your own inventory, and adjusting the size-guide presets so the drawn outlines match what you actually rent.
+### Is there a free self storage website template I can build with AI?
+The Self Storage Facility Website template on VibeFather is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client use, and the source code of the demos, need Pro. You can add it to a project with the command npx vibefather add self-storage-facility-website.
 
-### Which AI tools built the live demos of the Self Storage Facility Website template?
-The two live demos of the Self Storage Facility Website template were built by GLM-5.3 in ZCode and Kimi K3.1 Pro in Kimi Code. The published prompt, the stack and the variables are shown on the page, and the full prompt plus demo source code come with Pro. Free prompts and every DESIGN.md are for personal, non-commercial use.
+### Can the Self Storage Facility Website template be adapted for RV, boat or mailbox storage?
+Yes. The template re-points its unit table to other storage types, so RV and boat storage or a mailbox shop can reuse the layout. Change the unit sizes, dimensions, monthly prices and availability in the unit grid, and adjust the size-guide presets so the drawn units match what you actually rent.
 
 ### How do I build a self storage facility website with AI?
 Copy the prompt from this page or run npx vibefather add self-storage-facility-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

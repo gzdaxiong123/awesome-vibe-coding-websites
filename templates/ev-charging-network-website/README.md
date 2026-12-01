@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A regional charging network: set BRAND to your name, CITY to your metro, RATE to your daytime price and STATIONS to your live count, then replace the sample stations with your own locations.
-- An e-bike share operator: keep the map and filters, rename stations to docks, swap speed and connector chips for battery level, and rewrite the fleet section around depot planning.
-- A commercial property owner hosting chargers: point the host form at your own enquiry inbox and rewrite the fleet cards to describe tenant and visitor charging on your sites.
-- An energy startup launching a tariff product: keep the day/night rate bar and three-tier tariff table, set RATE to your launch price and rewrite the hero sub to name your city.
+- A regional charging network: set BRAND and CITY to your territory, replace the fourteen sample stations with your live locations and rewrite the tariff table around your per-kWh rates.
+- An e-bike share operator: keep the map and filters, change the station readouts to docks and bikes, switch RATE to a per-minute price and rename the fleet section for depot swaps.
+- A fleet charging installer: use the fleet section for depot chargers and corridor planning, collect property type and spot count in the host form, and add your contact email to the content file.
+- An energy startup launching a charging product: set BRAND and RATE, keep the battery ring and phone mockup as the app preview, and rewrite the stats strip with your own network numbers.
 
 ## FAQ
 
 ### What is included in the EV Charging Network Website template?
-The EV Charging Network Website template is a single-page site with a hero map of an invented city, filter chips for speed, connector and availability, a mono stats strip, per-kilowatt pricing with a day/night rate bar and a three-tier tariff table, a CSS phone mockup with a battery ring that fills to 68 percent, a fleet section and a host-a-charger form that saves to local storage. All visuals are drawn in SVG and CSS, with no photography.
+The EV Charging Network Website template is a single-page site with a live SVG city map, fourteen sample charging stations and filter chips for speed, connector and availability. Below the map sit a mono stats strip, per-kilowatt pricing with a day/night rate bar and tariff table, a CSS phone mockup with a battery ring that fills to 68 percent, a fleet section and a host-a-charger form that saves to local storage. Everything is drawn in code, with no photography.
 
-### How do I change the city, rate and station count on the EV Charging Network Website?
-The EV Charging Network Website template keeps its copy and sample data in one content file. Set CITY to your metro, RATE to your headline price per kilowatt-hour, BRAND to your network name and STATIONS to your network-wide count. The map itself always shows fourteen sample dots, so rewrite the headlines and labels around your values while keeping the same length and tone.
+### Is there an EV charging station website template I can build with AI?
+Yes. The EV Charging Network Website template on VibeFather is a free prompt and live demo for an EV charging station site, built from one published prompt. It gives you a dark technical layout with a filterable station map, per-kWh pricing and a host form, so you can start from a tested structure instead of a blank chat. The prompt and DESIGN.md are free for personal, non-commercial use.
 
-### Is the station map on the EV Charging Network Website connected to real charger data?
-No. The map on the EV Charging Network Website template runs on invented sample data, and the page labels it as such. The fourteen stations, their speeds, connectors and states are fixed entries in the content file, and the filter chips re-light those dots in the browser. There is no backend or external API, so connecting live charger data would be your own addition.
+### How do I change the city, rate and station count in the EV Charging Network Website template?
+The EV Charging Network Website template keeps every user-facing string and all sample data in one content file, with four variables: CITY, RATE, BRAND and STATIONS. Set CITY to your metro, RATE to your headline per-kilowatt price, BRAND to your network name and STATIONS to your network-wide count. The map itself always shows the fourteen sample dots, so swap the station array if you need different names, speeds or states.
 
-### Can I turn the EV Charging Network Website into an e-bike or scooter sharing site?
-Yes. One of the live demos of the EV Charging Network Website template is an e-bike share network built from the same layout. Swap the station names and connector labels for docks and battery levels, change RATE to a per-minute or per-ride price, and rewrite the fleet section for depot or corridor planning. The map, filter chips and battery ring carry over unchanged.
+### Can I use the EV Charging Network Website template for an e-bike share or other mobility business?
+Yes. A second live demo of the EV Charging Network Website template turns the same layout into an e-bike share network, built by DeepSeek V4.1 Flash in DeepSeek Harness. The map, filter chips, pricing block and phone mockup carry over; you rewrite the station readouts, rate unit and fleet copy for bikes. The first demo was built by GLM-5.3 in ZCode.
 
-### How does the host-a-charger form work on the EV Charging Network Website?
-The host-a-charger form on the EV Charging Network Website template collects property type and spot count, then saves the entry to the browser's local storage only. The page states this plainly, so nothing leaves the visitor's device. To receive real host enquiries you would need to connect the form to your own mailing list or form service, which the template does not include.
+### What should I change first in the EV Charging Network Website template?
+Start with the content file: set BRAND, CITY, RATE and STATIONS, then replace the fourteen sample stations with your own names, speeds and states so the map filters show real options. Next, rewrite the pricing tariff table and fleet cards for your product, and point the host-a-charger form at your own intake process. The host form saves to local storage only and says so, so connect it before launch.
 
 ### How do I build an EV charging network website with AI?
 Copy the prompt from this page or run npx vibefather add ev-charging-network-website, replace [BRAND], [CITY], [RATE] and [STATIONS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

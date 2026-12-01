@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A knitwear studio in Edinburgh: set BRAND and CITY, change MATERIAL to wool and cashmere, and replace the product lines and care facts with your own garment tags.
-- A menswear label: keep the quiet layout, rewrite the about story for your workshop and swap the collection filters to your fits, sizes and colorways.
-- A slow-fashion newsletter shop: set SHIP_FREE to your threshold, link the newsletter block to your list and use the editorial band for a fabric story.
-- A jewellery maker: keep the gallery and variant picker, change MATERIAL to silver and gold, and replace the size guide table with ring and chain measurements.
+- A slow-fashion knitwear label: set MATERIAL to wool and cashmere, list your knits with color and size variants, and rewrite the care facts for hand washing.
+- A menswear studio in Copenhagen: set BRAND and CITY, trim the collection to shirts and trousers, and shorten the about story to a workshop note.
+- A jewelry maker selling online: keep the filterable shop grid, swap garment sizes for ring and chain lengths, and adjust the size guide table.
+- A creator's capsule merch drop: use the campaign home and new arrivals band for one small run, and point the newsletter form at your list.
 
 ## FAQ
 
-### How do I change the brand name, city and materials in the Fashion Online Store template?
-The Fashion Online Store template is driven by four variables: BRAND, CITY, MATERIAL and SHIP_FREE. Set BRAND to your label name, CITY to your studio city, MATERIAL to exactly two fabrics in title case and SHIP_FREE to a threshold between 100 and 300. The wordmark, page titles, announcement bar, footer, email address, localStorage keys, materials strip, fabric lines and the free-shipping bar all read from these values, so every page updates together.
+### How do I change the brand name, city, materials and free-shipping threshold in the Fashion Online Store?
+The Fashion Online Store template drives its wordmark, page titles, announcement bar, footer email and cart storage keys from four variables: BRAND, CITY, MATERIAL and SHIP_FREE. Set them once and rewrite the copy in the single content file, and the announcement bar, cart drawer progress bar, product fabric lines, about story and checkout review all follow. Keep exactly two materials and a shipping threshold between 100 and 300.
 
-### Does the Fashion Online Store template take real payments or send orders anywhere?
-No. The Fashion Online Store template's checkout is a mock that runs shipping form, review and order placed entirely in the browser, and it says so. Nothing is submitted, stored on a server or charged. The cart is saved in localStorage under a key prefixed with your brand, so it survives reloads and page changes on the same device. To sell for real you would connect the review step to a payment provider.
+### How does the cart and mock checkout work in the Fashion Online Store template?
+The Fashion Online Store template keeps cart lines in the browser, keyed by product, color and size, so the drawer and its free-shipping progress bar survive page changes and reloads. Checkout runs shipping form, then review, then order placed entirely in the browser. Nothing is submitted or charged, and the flow says so. To take real orders you would connect the form and cart to a payment or order service yourself.
 
 ### Can I use the Fashion Online Store template for a client's clothing brand?
-Client work needs a Pro membership, because the Fashion Online Store template is a Pro template. Pro shows the brief, stack and variables publicly and gives members the full prompt plus the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. Once you have Pro access, set BRAND, CITY, MATERIAL and SHIP_FREE to the client's details and rewrite the copy in the single content file.
+Client and commercial work on the Fashion Online Store template needs Pro, which also gives you the full prompt and the source code of the demos. The published brief, stack and variables are visible to anyone. Free use of prompts and DESIGN.md files covers personal, non-commercial projects only. With Pro, set the four variables to the client's label, city, materials and shipping threshold, then rewrite the content file.
 
-### What should I change first after building the Fashion Online Store template?
-Start with the four variables, then rewrite the content file. The Fashion Online Store template keeps every string, product, variant, color, size, filter, policy, material line and image path in one typed content file, so replacing the invented linen-and-merino label with your own garments is a single pass. After that, check the shop filters and sorting against your real categories, sizes and colors, and set the free-shipping threshold so the cart progress bar reads correctly.
+### How do I add a wine club signup to a winery website built with AI?
+That question is about a winery site, not this template. The Fashion Online Store template does include a newsletter signup block that you can point at a mailing list, plus a contact block on the about page. A winery build would need its own prompt and content. Start from the template closest to the business you are building for and change the copy and variables.
 
-### How do the product variants, size guide and cart drawer work in the Fashion Online Store template?
-Product pages in the Fashion Online Store template show a gallery, color swatches, a size picker, a quantity stepper and a size guide accordion with a drawn table. Each cart line is keyed by product, color and size, so the same garment in two sizes stays separate. The slide-over cart drawer shows a free-shipping progress bar based on SHIP_FREE, and the header cart button carries a count badge on every page. The product page reads a query parameter and falls back to the first product.
+### What should I change first in the Fashion Online Store template?
+Start with the four variables: BRAND, CITY, MATERIAL and SHIP_FREE. Then replace the invented Lisbon linen-and-merino products with your own garments, colors, sizes and prices, and check that the shop filters, sort options and size guide still make sense for what you sell. Finally rewrite the about story and care facts, and confirm the announcement bar matches your shipping rule.
 
 ### How do I build a fashion online store with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add fashion-online-store, replace [BRAND], [CITY], [MATERIAL] and [SHIP_FREE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

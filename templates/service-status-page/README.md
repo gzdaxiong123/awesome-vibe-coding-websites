@@ -61,27 +61,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A developer API platform: set BRAND to your API name, SERVICE to your API, and rewrite the six components as endpoints, authentication and dashboard availability.
-- An online learning platform: set AUDIENCE to students and instructors, and rewrite incident updates around video playback, quizzes and login issues.
-- An indie SaaS founder: point SUPPORT_EMAIL at your own inbox and replace the sample incidents with your real resolved outages and maintenance windows.
-- A cloud hosting provider: set SERVICE to cloud hosting, relabel components as compute, storage and networking, and keep the 90-day bars as your uptime record.
+- A developer tools startup: set BRAND to your platform, name the six components after your API, dashboard and build runners, and rewrite incidents in your own postmortem language.
+- An online learning platform: point SERVICE at course delivery, rename components to video, quizzes and sign-in, and set SUPPORT_EMAIL to your student support inbox.
+- An internal platform team: use the template as a private reliability page for staff, rewriting AUDIENCE and incident notes for colleagues rather than public customers.
+- An indie SaaS founder: keep the calm layout, swap in your own component history and link the subscribe panel to your mailing list once you have real alerting.
 
 ## FAQ
 
-### What comes in the Service Status Page template besides the prompt?
-The Service Status Page template includes the published prompt, a DESIGN.md covering colors, typography, spacing and motion, and the variable list. As a free template, the prompt and DESIGN.md are available for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work, plus the demo source code, requires Pro membership.
+### What does a service status page example like this one actually show visitors?
+The Service Status Page template shows an overall state headline, a 90-day aggregate health chart with daily bars and inspection tooltips, six component rows with uptime strips and sample percentages, and an incident section with expandable timestamped updates. A subscription panel lets visitors choose incident and maintenance preferences. Everything is fixed sample data held in one content file, so the page reads as an operational record rather than a marketing page.
 
-### How do I change the components and incidents in the Service Status Page template?
-All component records, 90-day daily status values and incident narratives live in the template's content file. To adapt the Service Status Page, rewrite each component name and description for your product, replace the daily status arrays with your own history, and edit the four incident entries with your own timestamped updates. The layout, record counts and expandable timelines stay the same.
+### How do I change the brand, service and support email on the status page template?
+Set BRAND, SERVICE, AUDIENCE and SUPPORT_EMAIL in the template's variables, then rewrite the matching copy in the content file. BRAND appears in the header wordmark, hero sentence, subscribe panel and footer; SERVICE and AUDIENCE shape the hero line and component descriptions; SUPPORT_EMAIL is the contact address. Component records, daily status values and incident narratives also live in that file, so update them in the same pass to keep the page coherent.
 
-### Does the Service Status Page subscription form actually send emails?
-No. The Service Status Page subscription form includes email validation and incident and maintenance preference toggles, but the confirmation is a local-only success state built for a static demo. It does not connect to a mailing list or send notifications. To make it real, you would connect the form to your own email service after generating the site.
+### Can the subscription form on the status page send real incident emails?
+No. The Service Status Page template's subscribe form validates the email address and lets visitors pick incident and maintenance preferences, then shows a local-only confirmation that says no real subscription occurred. It has no backend, server code or external API. To send real notifications you would connect the form to your own mailing list or alerting service outside the template, and adjust the confirmation copy to match what actually happens.
 
-### Can the Service Status Page be used for an internal product rather than a public SaaS?
-The Service Status Page template suits internal products as well as public services. Set the BRAND, SERVICE and AUDIENCE variables to your internal platform and team, and rewrite the component descriptions and incident language for that audience. The page has no backend or external API, so it can be hosted on any static host inside your network.
+### Is there a free system status page example I can build with an AI coding agent?
+Yes. The Service Status Page is a free single-page template on VibeFather with a published prompt, a DESIGN.md and two live demos built by Kimi K3.1 Pro in Kimi Code and DeepSeek V4.1 Flash in DeepSeek Harness. You can add it with the command npx vibefather add service-status-page and run the prompt in an agent such as Claude Code, Codex, Cursor or Windsurf. Free prompts and DESIGN.md files are licensed for personal, non-commercial use.
 
-### Which variables do I set first when adapting the Service Status Page?
-Start with BRAND, SERVICE, AUDIENCE and SUPPORT_EMAIL. The Service Status Page uses BRAND in the header, hero, subscribe panel, footer and document title; SERVICE names what is being reported; AUDIENCE shapes the component and incident copy; and SUPPORT_EMAIL gives visitors a contact address. After that, rewrite the component records and incident narratives in the content file.
+### What should I edit first to make the status page fit my own product?
+Start with the content file: replace the six component names and descriptions with your real services, then rewrite the four incident entries so the timeline language matches how your team writes updates. Change the four variables next, and check that the uptime percentages and daily bars still tell one consistent story. Leave the layout, record counts and interaction model as they are, since the page is designed around six components and four incidents.
 
 ### How do I build a service status page with AI?
 Copy the prompt from this page or run npx vibefather add service-status-page, replace [BRAND], [SERVICE], [AUDIENCE] and [SUPPORT_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

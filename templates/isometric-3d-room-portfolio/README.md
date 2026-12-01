@@ -67,27 +67,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie game developer: set ROLE to game developer, swap the four project cards for your released titles and link the desk monitor to your itch page.
-- A creative technologist at a studio: set BRAND and FOCUS to your practice, rewrite the About bio around client work and point Contact at your studio email.
-- A designer who codes: keep the room and palette, replace the project thumbnails with your interface work and use the guitar panel for your type or sound experiments.
-- A freelance front-end developer: set LOCATION to your city, rewrite the four projects as client case studies and make the mailbox email the one you want enquiries sent to.
+- An indie game developer: set BRAND to your studio name, FOCUS to the genres you build, and swap the four project cards for your released titles and prototypes.
+- A creative technologist at a studio: change ROLE and LOCATION, rewrite the bio around client work, and point the Contact rows at your studio email and code profile.
+- A designer who codes: keep the guitar panel but relabel MUSIC_ALIAS as a listening playlist, and use the project cards for interactive experiments.
+- A front-end developer job hunting: set FOCUS to the stack you want hired for, and make the Projects panel lead with the four pieces recruiters should open first.
 
 ## FAQ
 
-### What do I change first to make the Isometric 3D Room Portfolio my own?
-Start with the five variables: set BRAND to your name, ROLE to your job title, LOCATION to your city, FOCUS to the phrase that completes "I build ...", and MUSIC_ALIAS to your side music project. The name chip, title, intro line, bio, contact rows and storage keys all follow from these. Then rewrite the project cards and tracks in the content file to match.
+### How do I make a 3D portfolio website with an AI coding agent?
+The Isometric 3D Room Portfolio template gives an AI coding agent a complete brief for a single-page portfolio staged as a cozy isometric room. You paste the prompt into Claude Code, Cursor or another agent, set your name, role, city, focus and music alias, and the agent builds the room, the four object-linked panels and the day and night switch. The three live demos were built this way, with no 3D model files to source.
 
-### Do I need 3D model files or licensed assets to use the Isometric 3D Room Portfolio?
-No. Every object in the Isometric 3D Room Portfolio scene, from the bookshelf and desk monitor to the guitar and wall mailbox, is modeled from code primitives with flat toy-like materials. There are no model files to buy, license or replace. The template does download two images into the public images folder before the first build, and the build itself never fetches anything.
+### What objects in the 3D room open which sections?
+In the Isometric 3D Room Portfolio, the bookshelf opens About, the desk monitor opens Projects, the guitar opens Music and the wall mailbox opens Contact. Hovering an object lifts and brightens it with a small floating label, and clicking it glides the camera in while a side panel slides open. A plain HTML navigation mirrors the same four sections for keyboard and screen-reader visitors.
 
-### How does the day and night switch work in the Isometric 3D Room Portfolio?
-The desk lamp doubles as a light switch. Click the lamp, or the sun and moon toggle in the corner, and the Isometric 3D Room Portfolio crossfades to a deep blue night: the lamp throws warm light, the monitor glows and a strand of fairy lights twinkles along the wall. Colors and light intensities are defined as day and night pairs, so you can retune the palette.
+### How does the day and night mode work in this 3D portfolio template?
+The Isometric 3D Room Portfolio turns the desk lamp into a light switch. Clicking the lamp, or the sun and moon toggle in the corner, crossfades the room to a deep blue night where the lamp throws warm light, the monitor glows and fairy lights twinkle along the wall. Colors lerp between the day and night palettes, and the panels switch to their night surfaces.
 
-### Is the Isometric 3D Room Portfolio accessible and keyboard friendly?
-Yes. A plain HTML navigation mirrors the four room objects, so keyboard and screen-reader users can reach About, Projects, Music and Contact without the 3D scene. Escape always returns to the room, and reduced-motion mode swaps every camera move for an instant cut. On touch devices hover effects are skipped and a tap focuses an object directly.
+### What content does the Isometric 3D Room Portfolio template include beyond the room?
+The panels hold real content: a portrait with a short bio plus stack and now lists, four project cards with code-drawn thumbnails that expand into details, a playlist with a working silent player for your side music project, and contact rows that copy to the clipboard. All copy lives in one content file, so you can swap the text without touching the scene.
 
-### Can I turn the Music panel into something other than a music project?
-The Music panel in the Isometric 3D Room Portfolio holds a playlist with a silent player and track list, opened by the guitar. If you have no music hobby, keep it as a "what I listen to while coding" playlist of invented tracks. You can also rewrite the tracks and MUSIC_ALIAS for another side project and keep the same player layout.
+### Is there a 3D website template for a portfolio that I can use for free?
+The Isometric 3D Room Portfolio is a free template on VibeFather. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, client work and the source code of the demos need Pro. You can add it to a project with the VibeFather command line and run it as a static site.
 
 ### How do I build an isometric 3D room portfolio with AI?
 Copy the prompt from this page or run npx vibefather add isometric-3d-room-portfolio, replace [BRAND], [ROLE], [LOCATION] and [FOCUS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A working journalist launching a personal dispatch: set BRAND and AUTHOR to your own name, TOPIC to your beat, and swap the three issue previews for recent stories you have filed.
-- A small studio founder writing about design process: set TOPIC to how you work, rewrite the quotes from client feedback, and point the archive at past project notes.
-- A teacher or researcher sharing a field notebook: set CADENCE to term time, replace the issue previews with lesson or reading notes, and keep the inbox section listing what readers receive.
-- A rail travel writer: set BRAND and TOPIC to routes and journeys, rewrite the envelope card as the latest dispatch, and swap the archive for past trip letters.
+- A food writer launching a Sunday recipe letter: set BRAND to the letter's name, TOPIC to home cooking, CADENCE to Sundays, and swap the issue previews for three recent recipes.
+- A solo consultant building a personal-brand newsletter: set AUTHOR to your name, rewrite the about section around your practice, and replace the archive with past client-facing essays.
+- A local bike shop running a route-and-repair letter: set TOPIC to gravel routes and maintenance, change the quotes to customer notes, and point the subscribe form at the shop's mailing list.
+- A photographer sending a monthly field journal: set CADENCE to the first of the month, rewrite the inbox section around photo sets, and change SUBS to a sample reader figure.
 
 ## FAQ
 
-### How do I change the newsletter name, author and topic on the Newsletter Landing Page template?
-The Newsletter Landing Page template keeps every string in one content file, so you set BRAND to your newsletter name, AUTHOR to your name, TOPIC to your one-line subject and CADENCE to when the letter lands, then rewrite the headlines, promise line, issue previews and quotes to match. The masthead, title, footer, email address and browser storage keys all read from those variables, so one edit updates the whole page.
+### Is there a free newsletter landing page template I can build with AI?
+The Newsletter Landing Page is a free VibeFather template: its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can run the prompt in an AI coding agent and get the single-page sign-up site with issue previews, reader quotes, an archive and a sticky subscribe form. Commercial or client use needs Pro.
 
-### Does the subscribe form on the Newsletter Landing Page actually send emails or store addresses?
-The subscribe form on the Newsletter Landing Page validates the address inline, shows a small welcome card and remembers the reader in the browser, but nothing is submitted anywhere. There is no backend and no external API. To collect real addresses you connect the form to your own mailing list service, and until then the page works as a faithful preview of the sign-up flow.
+### What should I change first in the Newsletter Landing Page template?
+Start with the five variables in the content file: set BRAND to your newsletter name, AUTHOR to your name, TOPIC to the one phrase your letter is about, CADENCE to the day and time you send, and SUBS to a sample subscriber figure. Then rewrite the three issue previews, four reader quotes and ten-issue archive so they match your writing.
 
-### What sections does the Newsletter Landing Page include besides the sign-up form?
-The Newsletter Landing Page is one page with a two-column hero carrying the name, promise, subscribe form and three proof points, then three issue previews as readable cards, a subscriber figure labeled as sample data, four reader quotes, a ten-issue archive list, a what-lands-in-your-inbox section and an unsubscribe promise. A sticky subscribe bar follows once the hero form scrolls away and hides once the reader subscribes.
+### How does the subscribe form work if there is no backend?
+The subscribe form on the Newsletter Landing Page validates the email inline, shows a small welcome card and remembers the reader in the browser through localStorage. Nothing is submitted anywhere, so to collect real addresses you connect the form to your own mailing list provider or form endpoint after generating the site.
 
-### Can I use the Newsletter Landing Page template for a real newsletter and is it free?
-The Newsletter Landing Page template is free for personal, non-commercial use under CC BY-NC 4.0, which covers a writer's own letter. Commercial or client work needs Pro, and Pro also unlocks the full prompt and the demo source code. The default content is an invented letter about small software teams by an invented author, so replace the variables and copy before publishing.
+### Can I adapt the Newsletter Landing Page for a travel or industry newsletter instead of software writing?
+Yes. The default content follows an invented letter about the craft of small software teams, but every section reads from one content file. Change BRAND, AUTHOR, TOPIC, CADENCE and SUBS, then rewrite the issue previews, quotes and archive for your subject. The live demos include a rail travel newsletter built from the same prompt.
 
-### How do I edit the issue previews, reader quotes and archive on the Newsletter Landing Page?
-Issue previews, reader quotes and the ten-issue archive on the Newsletter Landing Page all read from the same content file as the rest of the copy. You rewrite each issue title and body, each quote with its reader context, and each archive entry with its number and category, and every section updates without touching the layout. Keep the copy in the letter's warm, precise voice so the page still reads as one publication.
+### Which AI coding tools can build the Newsletter Landing Page template?
+The published demos were built by GLM-5.3 in ZCode and DeepSeek V4.1 Flash in DeepSeek Harness. The prompt is written for any AI coding agent that can scaffold a Vite and React project, including Claude Code, Codex, Cursor, GitHub Copilot, Windsurf and Gemini CLI. You can also add the template with npx vibefather add newsletter-landing-page.
 
 ### How do I build a newsletter landing page with AI?
 Copy the prompt from this page or run npx vibefather add newsletter-landing-page, replace [BRAND], [AUTHOR], [TOPIC] and [CADENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

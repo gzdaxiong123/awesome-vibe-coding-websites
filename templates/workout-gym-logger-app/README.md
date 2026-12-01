@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A personal trainer: set BRAND to your coaching name, ATHLETE_NAME to each client and WEEKLY_GOAL to their target, then assign PROGRAM_NAME per client split.
-- A kettlebell or bodyweight coach: rewrite the seeded push, pull, legs split into kettlebell and bodyweight movements and adjust UNIT_LABEL for the loads you use.
-- A strength gym or lifting club: set BRAND to the gym, seed the exercise library with your equipment and use the PR toasts to make member milestones visible.
-- An indie fitness creator: publish the logger under your own BRAND, set PROGRAM_NAME to your signature program and point the Progress view at your audience's weekly goal.
+- A personal trainer: set BRAND to your coaching studio, ATHLETE_NAME to each client and PROGRAM_NAME to their split, then swap the seeded history for their logged sessions.
+- A kettlebell or calisthenics coach: keep the set tracking and rest timer, replace the push/pull/legs seed with bodyweight movements and adjust UNIT_LABEL for the loads you program.
+- A strength gym community: use BRAND as the gym name, set WEEKLY_GOAL to your attendance target and link the Progress heatmap to your members' training streaks.
+- An indie fitness creator: publish the PWA under your own name, set ATHLETE_NAME to yourself and rewrite the Today copy around your own program and PR milestones.
 
 ## FAQ
 
-### How do I change the weight unit, athlete name and weekly goal in the workout logger?
-The Workout & Gym Logger App template uses five variables: BRAND, ATHLETE_NAME, PROGRAM_NAME, UNIT_LABEL and WEEKLY_GOAL. Set UNIT_LABEL to lbs or kg, ATHLETE_NAME to the lifter's name, PROGRAM_NAME to your split title and WEEKLY_GOAL to your consistency target. The seeded copy is written for the defaults, so rewrite the headlines and labels that mention them to match your values.
+### How does the rest timer work in the Workout & Gym Logger App?
+In the Workout & Gym Logger App, checking off a set triggers a floating rest timer with 60s, 90s and 120s presets. When the countdown reaches zero it can play an optional completion beep synthesized with the Web Audio API, so no audio files are needed. Lifters can adjust weight and reps inline during an active session, and the timer follows them across the Today, Programs, Exercises and Progress views.
 
-### Does the gym logger save workouts between sessions, and where is the data stored?
-The Workout & Gym Logger App stores your active session, custom sets, PR records and completed workouts in localStorage, so a reload keeps your place. It launches pre-seeded with a four-day push, pull, legs and upper-body split plus three weeks of completed history. There is no backend or external API, so data lives only in that browser on that device.
+### How does the app detect a personal record and show a PR toast?
+The Workout & Gym Logger App compares each completed set against the athlete's historical best estimated 1RM stored in localStorage. When a set beats that number, an instant Personal Record toast alert appears on screen. The seeded three weeks of completed workout history gives the app a baseline to compare against, and new PR records are persisted so later sessions keep the correct benchmark.
 
-### What happens when I check off a set in the workout logger?
-Checking off a set in the Workout & Gym Logger App starts a floating rest timer with 60s, 90s and 120s presets and an optional Web Audio completion beep. If that set beats your historical best estimated 1RM, a Personal Record toast appears instantly. Weight and reps are editable inline during the session, so you can adjust load without leaving the active workout.
+### What is pre-loaded in the Workout & Gym Logger App when I first open it?
+The Workout & Gym Logger App launches with a realistic four-day push, pull, legs and upper-body split plus three weeks of completed workout history, all stored in localStorage. The exercise library is pre-seeded and searchable by muscle group, with code-drawn SVG form cues. You can rename the split through the PROGRAM_NAME variable and the athlete through ATHLETE_NAME.
 
-### Can I use the Workout & Gym Logger App template for personal training clients?
-Commercial and client use of the Workout & Gym Logger App template needs Pro, which also gives you the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are licensed CC BY-NC 4.0 for personal, non-commercial use only. A trainer building a branded logger for clients should set BRAND and ATHLETE_NAME per client and use it under Pro.
+### Can I use the Workout & Gym Logger App for personal training clients?
+Commercial and client use of the Workout & Gym Logger App requires Pro, which also includes the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0. For a trainer, set BRAND to your coaching business, ATHLETE_NAME to the client and PROGRAM_NAME to their split, then rewrite the seeded history to match their logs.
 
-### What does the Progress view show in the workout logger?
-The Progress view in the Workout & Gym Logger App tracks weekly lifting volume and a 28-day training-streak calendar heatmap, with WEEKLY_GOAL shown in both the Progress and Today views. The exercise library is searchable, filters by muscle group and shows code-drawn SVG form cues. On tablets and desktops the layout expands into a left rail with live volume telemetry beside the active session.
+### How do I change the weight unit and weekly goal in the Workout & Gym Logger App?
+Set UNIT_LABEL to lbs or kg and WEEKLY_GOAL to your consistency target, such as 4 Sessions / Week. Both variables appear in the Today and Progress views of the Workout & Gym Logger App. Because the seeded copy is written for the default values, rewrite every headline, label and paragraph that references them so the app stays consistent, keeping the same length, tone and structure.
 
 ### How do I build a workout & gym logger app with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add workout-gym-logger-app, replace [BRAND], [ATHLETE_NAME], [PROGRAM_NAME] and [UNIT_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

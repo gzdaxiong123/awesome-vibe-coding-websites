@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A fintech payments team: set BRAND and HEADLINE_ARR to your processed volume, relabel the waterfall segments for net revenue and swap the OKR departments for Risk, Compliance and Partnerships.
-- A startup COO preparing a board pack: keep the KPI scoreboard, replace the wins gallery with fundraising milestones and use the risk matrix for hiring and runway decisions.
-- A revenue operations lead: point TEAM_SCOPE at your GTM organization, rewrite the pipeline velocity slide for your segments and filter the OKR board by Sales and Customer Success only.
-- A marketing leadership review: set LEAD_PRESENTER to the CMO, replace the product delivery slide with campaign performance and use the regional mix slide for channel attribution.
+- A SaaS COO running the quarterly board review: set BRAND to your company, QUARTER_LABEL to the review period, and replace the KPI baseline with your ARR, NRR and churn figures.
+- A fintech payments leadership team: keep the KPI scoreboard and waterfall, then swap the OKR departments for Risk, Compliance, Engineering and Revenue Operations.
+- A startup founder preparing an investor update: set HEADLINE_ARR and LEAD_PRESENTER, trim the wins gallery to your milestones, and print the deck to PDF for the mailing.
+- A revenue operations lead: edit the pipeline slide's segment bookings and funnel metrics, and point the risk matrix at the deals and dependencies your leadership tracks.
 
 ## FAQ
 
 ### What slides are included in the Quarterly Business Review Deck template?
-The Quarterly Business Review Deck template has 12 slides: a cover with an executive snapshot, a four-metric KPI scoreboard, an SVG ARR revenue waterfall, a department-filterable OKR board, go-to-market and pipeline velocity, product delivery and reliability, a key wins gallery, a risk and mitigation matrix, headcount and burn runway, regional pipeline mix, next-quarter priorities, and a closing slide. Every slide lives on one page with hash-based navigation.
+The Quarterly Business Review Deck template has 12 slides: a cover and executive snapshot, a KPI scoreboard for ARR, Net Revenue Retention, Gross Logo Churn and CAC Payback, an SVG ARR revenue waterfall, a department-filterable OKR board, go-to-market pipeline velocity, product delivery and platform reliability, a key wins gallery, a risk and mitigation matrix, headcount and burn runway, regional pipeline mix, and a next-quarter priorities roadmap. Each slide prints one per landscape page.
 
-### How do I change the company name, quarter and ARR figures in the QBR deck?
-The Quarterly Business Review Deck template centralizes its content in one structured data module. Set BRAND to your company name, QUARTER_LABEL to the review period, HEADLINE_ARR to your ending ARR, TEAM_SCOPE to your operating scope and LEAD_PRESENTER to the presenter's name and title. All slide copy, waterfall segments, OKRs, risks and speaker notes are edited in the same place, so nothing needs touching in the slide components.
+### How do I update the numbers and company name in the QBR deck?
+Edit the structured data module that holds the deck's metrics. Change BRAND, QUARTER_LABEL, HEADLINE_ARR, TEAM_SCOPE and LEAD_PRESENTER in the variables, then replace the waterfall segments, OKR cards, risks and speaker notes with your own figures. The prompt keeps all copy in one content file so you can swap values without touching layout, colors or motion.
 
-### Can I print the Quarterly Business Review Deck to PDF for the board?
-Yes. The Quarterly Business Review Deck template includes print CSS with a landscape page size and one slide per page, and the top header has a Print PDF button that hides the toolbar and navigation chrome before printing. The result is a clean PDF of all 12 slides for board packs or email distribution, while the live version keeps the interactive waterfall, OKR filters and speaker notes available during the meeting.
+### Does the deck work for presenting live and as a PDF handout?
+The Quarterly Business Review Deck template works both ways. In the browser you present with arrow keys, spacebar or swipe, a bottom progress bar, a G-key thumbnail grid, an N-key speaker notes drawer with elapsed timer, and F-key fullscreen. A Print PDF button uses print CSS to output all 12 slides as landscape pages for distribution.
 
-### How do the speaker notes and presentation controls work in the QBR deck?
-The Quarterly Business Review Deck template supports arrow keys, spacebar and swipe to move between slides, plus a 12-segment progress bar and a fullscreen mode. Press G for a thumbnail overview grid and N for a speaker notes drawer with talking points per slide and a start, pause and reset timer, so you can rehearse timing before the executive review. All controls sit in the bottom presentation bar.
+### Can I filter the OKR board by department during a live review?
+Yes. Slide 04 of the Quarterly Business Review Deck template has filter pills for All, Product, Sales, Marketing and Customer Success, each showing count and average attainment. Clicking a department filters the objective cards live and updates the top attainment summary bar, with emerald, amber and rose traffic-light badges for on-track, at-risk and off-track results.
 
-### Is the Quarterly Business Review Deck prompt free to use?
-The Quarterly Business Review Deck template is a free template. Its prompt and the DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, client work and the demo source code require Pro, and Pro members also see the full prompt for Pro templates. You can add the template to a project with the command npx vibefather add quarterly-business-review-deck.
+### How do I make the revenue waterfall chart show my own ARR bridge?
+The waterfall on Slide 03 of the Quarterly Business Review Deck template is drawn in SVG from data you supply: beginning ARR, new logo ARR, expansion, contraction, churn and ending ARR. Replace those segment values and labels in the data module, and the bars, colors and hover callouts follow. Hovering or clicking a bar shows deal count, top segment and variance versus forecast.
 
 ### How do I build a quarterly business review deck with AI?
 Copy the prompt from this page or run npx vibefather add quarterly-business-review-deck, replace [BRAND], [QUARTER_LABEL], [HEADLINE_ARR] and [TEAM_SCOPE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

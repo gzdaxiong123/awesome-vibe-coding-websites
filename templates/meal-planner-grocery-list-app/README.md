@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A personal meal-prep coach: set BRAND to your service name and HOUSEHOLD_NAME to each client, then swap the six seeded recipes for your own prep menus and servings.
-- A Mediterranean family kitchen: use the GLM-5.4 demo direction, rewrite WEEK_LABEL and MARKET_NOTE for your table, and replace the recipe library with family dishes.
-- A small recipe blog or creator: keep the Recipes gallery, replace the six dish photos and copy with your published recipes, and let readers scale servings before cooking.
-- A shared household planner: set HOUSEHOLD_NAME to the flat or family, adjust DEFAULT_SERVINGS, and seed the Pantry tab with the staples that household actually keeps.
+- A personal meal-prep coach: set BRAND to your coaching name, HOUSEHOLD_NAME to your client's kitchen, and swap the six seeded recipes for your own prep-friendly dishes.
+- A small recipe blog: replace the seeded recipe library and photographs with your published dishes, keep the 1x-6x scaler and cook-mode checklist as the reading experience.
+- A family household: set DEFAULT_SERVINGS to your table size, rename WEEK_LABEL to your own planner heading, and edit the pantry staples list to match what you keep.
+- A health-focused food creator: adjust MARKET_NOTE to your shopping tip, rework the recipe copy for your diet angle, and keep the aisle-grouped grocery list as the shareable feature.
 
 ## FAQ
 
 ### How does the meal planner turn a week of meals into a grocery list?
-The Meal Planner & Grocery List App template includes a Send Week to Grocery List action. It collects the ingredients from every meal planned Monday through Sunday and sorts them into Produce, Dairy, Pantry and Bakery aisles. On desktop the list appears in the live grocery rail beside the calendar; on mobile it fills the Groceries tab. Check-offs and custom items are saved in localStorage.
+The Meal Planner & Grocery List App aggregates every ingredient from the planned Breakfast, Lunch and Dinner slots and sorts them into Produce, Dairy, Pantry and Bakery aisles. The Send Week to Grocery List action fills the live aisle rail on desktop and the Groceries tab on mobile, where items get strikethrough check-offs, a remaining item counter and an Add Custom Item bar. Everything is saved in the browser with localStorage.
 
-### Can the recipe quantities adjust when I cook for more people?
-Yes. Opening any of the six recipes in the Meal Planner & Grocery List App template shows a servings stepper from 1x to 6x, and every ingredient quantity scales live as you change it. The same sheet has a checkable step-by-step Cook Mode. Set the starting multiplier with the DEFAULT_SERVINGS variable, which defaults to 2 Servings.
+### How do the serving scaler and cook mode work in the recipe detail sheet?
+Opening any of the six seeded recipes launches a detail sheet with a servings stepper from 1x to 6x. Changing the multiplier rescales every ingredient quantity live, and the step-by-step cook-mode checklist lets you tick off each instruction as you work. The default multiplier comes from the DEFAULT_SERVINGS variable, so a household that usually cooks for two starts at that setting.
 
-### What can I customize in the Meal Planner & Grocery List App template?
-The Meal Planner & Grocery List App template keeps its editable copy in one content file. Set BRAND for the app name, HOUSEHOLD_NAME for the greeting in the header, DEFAULT_SERVINGS for the starting recipe multiplier, WEEK_LABEL for the calendar heading and MARKET_NOTE for the grocery list subtitle. The six recipes, seven-day plan and pantry staples are seeded data you can replace with your own.
+### What can I change in the content file to make this meal planner my own?
+The Meal Planner & Grocery List App keeps its copy in one content file. Set BRAND to your app name, HOUSEHOLD_NAME to the greeting in the header, DEFAULT_SERVINGS to your usual portion count, WEEK_LABEL to the planner heading and MARKET_NOTE to the grocery list subtitle. The seeded recipes, week plan, aisle groceries and pantry staples live in the data file, so swap those for your own dishes and staples.
 
-### Is the Meal Planner & Grocery List App template free to download and use?
-The Meal Planner & Grocery List App is a free template on VibeFather. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial work, client projects and the demo source code need Pro. The brief, stack and variables are public, and the full prompt is available to Pro members.
+### Is the Meal Planner & Grocery List App free to use and can I sell it to a client?
+The Meal Planner & Grocery List App is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, client work and the demo source code need Pro, which shows the brief, stack and variables publicly and the full prompt to Pro members. You can install it with npx vibefather add meal-planner-grocery-list-app.
 
-### How do I run the Meal Planner & Grocery List App template on my own computer?
-Add the Meal Planner & Grocery List App template to a project with the VibeFather CLI command npx vibefather add meal-planner-grocery-list-app, then install and start it with your usual Vite commands. It builds to static files in dist/ with no backend, server code or external APIs, so the planner, grocery list and pantry toggles all run in the browser and persist in localStorage.
+### Does the meal planner need a backend or grocery store API?
+No. The Meal Planner & Grocery List App builds to static files with Vite and React, with no backend, server code or external APIs. The week plan, scaled recipes, aisle groceries and pantry toggles persist in localStorage in the visitor's browser. That keeps hosting simple and means each household's plan stays on their own device rather than in a shared account.
 
 ### How do I build a meal planner & grocery list app with AI?
 Copy the prompt from this page or run npx vibefather add meal-planner-grocery-list-app, replace [BRAND], [HOUSEHOLD_NAME], [DEFAULT_SERVINGS] and [WEEK_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

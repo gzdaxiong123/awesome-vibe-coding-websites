@@ -11,7 +11,7 @@ An interactive astrophysics explainer opening immediately on a real-time GLSL ra
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Interactive Explainer](../../types/explainer.md), [Landing](../../types/landing.md) |
+| Site type | [Interactive Explainer](../../types/explainer.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Dark](../../styles/dark.md), [Editorial](../../styles/editorial.md) |
 | Effects | Scroll Animation, 3D / WebGL |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + three + lucide-react |
@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A university physics department: set OBSERVATORY_NAME to your lab, OBJECT_NAME to a studied black hole, and rewrite the six chapters as course reading for students.
-- A planetarium or science museum: keep the ray-marched hero on a kiosk screen, use the preset camera angles for guided tours and swap the VLBI chapter for your own radio array.
-- An astronomy YouTube channel or newsletter: set the specimen and mass to the episode subject, then link the cosmic size comparator from the video description as a companion explainer.
-- A high-school physics teacher: simplify the copy in each chapter to plain language, keep the dual clocks and tidal stretching labs as classroom demonstrations, and add your own guided questions.
+- A university astronomy department: set OBSERVATORY_NAME to your observatory, OBJECT_NAME to a real catalog black hole and MASS_LABEL to its measured mass, then rewrite the six chapter intros for your course level.
+- A science museum kiosk: keep the drag-to-orbit hero, set OBJECT_NAME to your exhibit's featured object, and use the VLBI dish toggles as a guided demo for school groups.
+- A physics teacher's lesson page: set DISTANCE_LABEL to your example object and use the Dual Clocks and Spaghettification labs as in-class exercises with the simplified-model badge kept visible.
+- A space and astronomy newsletter: set OBSERVATORY_NAME to your publication, swap OBJECT_NAME and MASS_LABEL for the issue's subject, and link the cosmic scale comparator from your article.
 
 ## FAQ
 
 ### What can visitors actually do in the Black Hole Interactive Explainer?
-The Black Hole Interactive Explainer opens on a real-time ray-marched black hole you can drag to orbit 360 degrees, with preset views, a Doppler beaming toggle, a disk glow slider and auto-orbit. Below the hero, six chapters let visitors probe escape velocity at the event horizon, bend light at the photon sphere, compare dual clocks under time dilation, test tidal stretching, toggle seven radio dishes in a VLBI telescope simulator and compare stellar and supermassive scales.
+Visitors land on a real-time ray-marched black hole and can drag to orbit it 360 degrees, switch between Lensed Overlook, Edge-On Disk and Polar View presets, toggle Doppler beaming and adjust disk glow. Scrolling opens six chapters: an Event Horizon escape-velocity probe, a Photon Sphere impact-parameter lab, Time-Dilation Dual Clocks, a Tidal Spaghettification simulator, an Earth-sized VLBI Virtual Telescope with seven dishes, and a Stellar-to-Supermassive size comparator.
 
-### How does the time dilation dual clocks chapter work?
-The Time Dilation Dual Clocks chapter in the Black Hole Interactive Explainer shows two live ticking clocks side by side: one for a distant observer and one for an infalling traveler. A slider moves the radius toward the event horizon, and both clocks update in real time from the gravitational time dilation relationship, so visitors see the traveler's clock slow as the radius approaches the horizon. The chapter is labelled as a simplified educational model.
+### How do I change the black hole name, mass and distance shown in the hero?
+The Black Hole Interactive Explainer template uses four variables: OBSERVATORY_NAME for the publication name, OBJECT_NAME for the featured specimen, MASS_LABEL for the mass readout and DISTANCE_LABEL for the distance readout. Set them in the content file, then rewrite every headline, paragraph and telemetry label that references the default values so the copy stays consistent with the new specimen.
 
-### Is the Black Hole Interactive Explainer free to use?
-The Black Hole Interactive Explainer is a free template. Its published prompt and the DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work, and the source code of the demos, need a VibeFather Pro license. The prompt, stack and variables are shown publicly on the page.
+### Are the physics in the Black Hole Interactive Explainer accurate enough for a classroom?
+The Black Hole Interactive Explainer template labels its models as simplified educational physics throughout, including a badge on the hero. The chapters are built around real concepts such as escape velocity crossing the speed of light at the event horizon, light-ray bending near the photon sphere, gravitational time dilation from the square root of one minus rs over r, tidal stretching and Earth-scale interferometry, presented as intuition builders rather than research-grade simulations.
 
-### How do I adapt the black hole explainer for my own observatory or science publication?
-Change four variables: OBSERVATORY_NAME sets the publication name, OBJECT_NAME sets the featured specimen, MASS_LABEL sets the mass readout and DISTANCE_LABEL sets the distance. The copy is written for the defaults, so rewrite every headline, paragraph and label to match your values at the same length and tone. Keep all text in one content file so it can be swapped later without touching components.
+### Can I use the Black Hole Interactive Explainer template for free?
+The Black Hole Interactive Explainer template is free. Its prompt and DESIGN.md are available for personal, non-commercial use under CC BY-NC 4.0. Commercial use, client work and the source code of the demos require a VibeFather Pro license. The page shows the brief, stack and variables publicly, and the full prompt is visible to Pro members.
 
-### Can I add my own physics chapters to the black hole explainer?
-Yes. The Black Hole Interactive Explainer keeps all six relativity chapters and their data in one data file, with the interactive lab widgets in a separate component file, so a new chapter follows the same pattern as the existing ones. Keep the simplified educational physics label on anything you add, and keep calendar dates and four-digit years off the frontend as the prompt requires.
+### How do I run the Black Hole Interactive Explainer locally and publish it?
+Add the template with npx vibefather add black-hole-interactive-explainer, then run the Vite build to produce static files in dist. The Black Hole Interactive Explainer template has no backend, no server code and no external APIs, and it never fetches external images or CDN fonts, so the output can be hosted on any static host. The black hole, starfield and lab instruments are all drawn procedurally.
 
 ### How do I build a black hole interactive explainer with AI?
 Copy the prompt from this page or run npx vibefather add black-hole-interactive-explainer, replace [OBSERVATORY_NAME], [OBJECT_NAME], [MASS_LABEL] and [DISTANCE_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

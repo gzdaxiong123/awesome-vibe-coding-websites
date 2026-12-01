@@ -58,27 +58,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A custom keyboard builder: set BRAND to your workshop, BOARD to your flagship layout and swap the catalog for your plates, switches and keycap sets.
-- A keycap artisan shop: keep the 3D workbench, replace COLORWAY with your latest sculpted set and point the comparison sheet at two of your own colorways.
-- A product design studio portfolio: use the geometry and finish controls to show how one set of parts reads across layouts, and link the order flow to a contact form.
-- A keyboard retail store: fill the pricing table with your real component prices and let the shared build link double as a wishlist customers send to friends.
+- A custom keyboard studio: set BRAND to your workshop, BOARD to your flagship layout and COLORWAY to your signature keycap set, then load your own switch and plate options.
+- A keycap artisan shop: keep the 3D board but replace the catalog with your keycap sets, so the swatches and price differences describe your own materials and finishes.
+- A product design team: use the geometry and finish controls to explore how one small set of parts reads in different combinations before committing to a build.
+- A keyboard retailer: link the itemized local order to your real checkout, and use the comparison sheet to help customers choose between two boards and their differing parts.
 
 ## FAQ
 
-### How does the switch sound preview work in the Mechanical Keyboard Configurator template?
-The Mechanical Keyboard Configurator template includes a typing test that plays short synthesized sound envelopes for linear, tactile and clicky switches. Visitors type into a text field, hear the switch they selected and see the words and errors counted from what they actually entered. The sound is generated locally in the browser, so no audio files or external services are needed.
+### How does the switch sound test work in the Mechanical Keyboard Configurator?
+The typing test plays short synthesized envelopes to approximate a linear, tactile or clicky switch as you type. It counts the words and errors in the text you actually enter, so the result reflects your own typing on the selected switch. The sound is generated locally in the browser, not sampled from a recording, and follows whichever switch you pick in the parts inspector.
 
 ### Can visitors save a keyboard build and share it with someone else?
-Yes. In the Mechanical Keyboard Configurator template a build can be saved on the visitor's device or packed into a shareable link. Opening that link reconstructs the same layout, finish, plate, switch and keycap choices for the next visitor. A comparison sheet then places two boards, their prices and their differing parts side by side, and an itemized local order closes the flow.
+Yes. A build can be saved on the device, or shared as a link that reconstructs the same choices for whoever opens it. The comparison sheet then puts two boards, their prices and their differing parts side by side. Everything runs in the browser with no backend, so saved builds live locally and shared links carry the configuration rather than an account.
 
-### What can I customize in the Mechanical Keyboard Configurator template for my own keyboard brand?
-The Mechanical Keyboard Configurator template is driven by one catalog. Set BRAND, BOARD and COLORWAY to your studio name, board family and default keycap set, then edit the catalog, material definitions and pricing table in one place to match your real parts. Every swatch, section, render and cart snapshot reads from that catalog, so a change to a finish or switch appears throughout the experience.
+### How do I change the keyboard catalog, materials and prices to match my own products?
+The catalog, material definitions and pricing table are kept in one place, so a keyboard maker can adapt them without touching the rest of the site. Set the BRAND, BOARD and COLORWAY variables to your studio, board family and default keycap set, then rewrite the labels and sample content for your parts, finishes and prices.
 
-### Can I use the Mechanical Keyboard Configurator for client work or a commercial keyboard shop?
-Commercial and client use of the Mechanical Keyboard Configurator template needs Pro. Pro members see the full prompt and get the source code of the demos. The published brief, stack and variables are visible to everyone, and every DESIGN.md is free for personal, non-commercial use under CC BY-NC 4.0. The template ships as one page built with React, Vite, Vanilla CSS and Three.js.
+### What can I change first to make the Mechanical Keyboard Configurator fit my brand?
+Start with the three variables: BRAND for your studio name, BOARD for the board family shown in the first view, and COLORWAY for the default keycap set. Then update the swatches, plate and switch options in the catalog, and rewrite the headings and labels so they describe your own layouts, materials and prices instead of the default Relay Capworks set.
 
-### Which parts of the Mechanical Keyboard Configurator should I change first?
-Start with the catalog: replace the default board family, keycap set and switch options with the parts you actually sell, and align the pricing table so each swatch shows the right difference. Then rewrite the headlines and labels for your brand and check the side view, typing test and comparison sheet with your own combinations. Keep the studio lighting and the single orange escape key as the visual reference point.
+### Can I use the Mechanical Keyboard Configurator for client work or a commercial keyboard store?
+Commercial and client use needs Pro. The Mechanical Keyboard Configurator template shows its brief, stack and variables publicly, and Pro members get the full prompt plus the source code of the demos. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a shop selling boards to customers falls under Pro.
 
 ### How do I build a mechanical keyboard configurator with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add mechanical-keyboard-configurator, replace [BRAND], [BOARD] and [COLORWAY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

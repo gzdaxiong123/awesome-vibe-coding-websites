@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A mobile detailer with no fixed bay: set BRAND, CITY and PHONE, keep the size selector, and lead with the Interior Detail and Machine Polish rows instead of the tunnel packages.
-- A fleet-wash operator: point FOUNDER and EXPERIENCE at your depot, keep the fleet form and its vehicle slider, and reword the membership band around monthly invoicing for company cars.
-- A hand-wash studio in a small town: set CITY and the years at the corner, trim the menu to two packages and one membership tier, and keep the paint-correction slider as your proof.
-- A ceramic coating specialist: keep the dark gloss styling, drop the Express wash from the price table, and make the Ceramic Coating row and the before/after slider the first things visitors see.
+- A mobile detailer: set BRAND and CITY to your service area, keep the detailing menu but replace the tunnel packages with your on-site wash and interior tiers.
+- A hand-wash studio: use the size selector for compact, sedan and SUV, and reprice the three membership tiers around your own visit limits.
+- A fleet-wash operator: point the fleet account form at your depot, widen the vehicle slider range in the copy and lead with the monthly invoice note.
+- A new owner taking over a wash: set FOUNDER and EXPERIENCE to your own story, and swap the sample reviews and before/after photos for real local work.
 
 ## FAQ
 
 ### How does the vehicle-size selector change prices on the Car Wash and Detailing Website?
-The Car Wash and Detailing Website template has three size chips near the top of the pricing section: sedan, SUV and van, and truck and oversize. Choosing one reprices every wash package, membership tier and detailing service on the page from a single price table, with a short tween on each number. The choice is saved in the browser under a brand-named key, so a returning visitor sees their size again.
+The Car Wash and Detailing Website template keeps one visible price table for packages, memberships and detailing services, each with a sedan, SUV and truck column. Three size chips near the top of the pricing section swap every displayed price with a short tween, and the choice is remembered in the browser. The membership break-even line recalculates at the same time, so a visitor sees what a tier costs for their own vehicle.
 
-### How does the unlimited membership break-even calculation work on this car wash template?
-The Car Wash and Detailing Website template divides each membership's monthly price by the single-wash price of the tier it includes at the current vehicle size. It shows the result to one decimal, for example roughly 1.7 Deluxe washes and it is paid for. The figure recalculates live when a visitor switches size or tier, so the math stays honest across sedan, SUV and truck pricing.
+### What does the membership picker on the Car Wash and Detailing Website actually calculate?
+The Car Wash and Detailing Website template shows three monthly tiers with a live line such as roughly 1.7 Deluxe washes and the membership has paid for itself. The math divides the tier's monthly price by the single price of the wash included at the currently selected vehicle size. Changing the size chips updates the break-even figure, so the comparison stays honest for sedans, SUVs and trucks.
 
-### Can I book a detail slot directly on the Car Wash and Detailing Website template?
-Yes. The Car Wash and Detailing Website template includes an inline booking form where a visitor picks any wash package or detailing service, a relative day window such as Today, Tomorrow or This weekend, one of three sample time slots per window, plus name, phone and vehicle size. It validates inline, shows a success state with a slot code, and stores the submission in the browser. No calendar dates are tied to the real clock.
+### Is there a free car wash website template I can build with an AI coding agent?
+The Car Wash and Detailing Website template is free on VibeFather, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can hand the prompt to an AI coding agent such as Claude Code, Codex or Cursor and get the single-page site. Commercial or client work needs Pro, which also unlocks the full prompt and the demo source code.
 
-### What does the paint-correction slider show and how do visitors use it?
-The before/after slider on the Car Wash and Detailing Website template sits over one 4:3 panel showing dull, swirled paint under corrected gloss, clipped by a candy-blue handle. Visitors can drag the handle with a pointer, click anywhere on the panel to jump the split, or focus the handle and move it with arrow keys. It is built as a real slider control and settles with a short spring on release.
+### Can the Car Wash and Detailing Website template show before-and-after paint correction?
+The Car Wash and Detailing Website template includes a paint-correction slider that reveals corrected gloss over dull, swirled paint in the same panel. Visitors drag a candy-blue handle, click to reposition it or use arrow keys when it has focus. It is a proof-of-work element for a detailing studio, so swap the two photos for your own corrected and uncorrected shots of the same car.
 
-### Which parts of the Car Wash and Detailing Website template are sample data I need to replace?
-All prices, time slots and reviews in the Car Wash and Detailing Website template are invented sample data, so replace them with your own menu before publishing. The five variables are brand, city, owner, phone and years at the corner. The template keeps copy and the single price table in one content file, so you rewrite the dependent headlines and menu there and the size selector, membership math and booking options follow.
+### How do I turn the Car Wash and Detailing Website into a site for my own wash or detailing studio?
+The Car Wash and Detailing Website template has five variables: brand, city, owner, phone and years at the corner. Set those first, then rewrite the prices in the single table for your own packages, memberships and detailing menu, and replace the sample reviews and booking slots. The page covers packages, a membership picker, a detailing menu, slot booking, gift cards and a fleet account form, so most of the structure stays as it is.
 
 ### How do I build a car wash and detailing website with AI?
 Copy the prompt from this page or run npx vibefather add car-wash-and-detailing-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

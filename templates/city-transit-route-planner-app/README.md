@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A university shuttle service: set BRAND to the campus transport name, CITY_NAME to the campus, and relabel the three lines after your routes and stops.
-- A ferry and tram network: keep the map and itinerary console, set SINGLE_FARE to your ticket label, and rename the lines after your water and rail routes.
-- A civic wayfinding prototype: use CITY_NAME for your district, set HOME_STATION and WORK_STATION to two landmarks, and show the map to stakeholders on a tablet.
-- A visitor transit companion: set BRAND for tourists, point HOME_STATION at the main station, and rewrite the Nearby tab for hotel and attraction stops.
+- A university shuttle service: set BRAND to the campus transport name, CITY_NAME to the campus, and replace the 18 coastal stations with your halls, library and park-and-ride stops.
+- A regional bus operator: keep the Nearby and Saved tabs, relabel the three lines to your routes, and update SINGLE_FARE to your ticket price and the advisory ticker to your real service notices.
+- A tourist ferry and tram network: rename the lines after your waterfront routes, set HOME_STATION to the main terminal, and rewrite the itinerary copy for visitors rather than daily commuters.
+- A civic wayfinding prototype: swap CITY_NAME and the station list for a proposed line, then use the Fastest and Fewest Transfers views to show planners how trips would compare.
 
 ## FAQ
 
+### Is there a free transit app template I can build with AI?
+The City Transit & Route Planner App on VibeFather is a free template. Its prompt is free for personal, non-commercial use under CC BY-NC 4.0, and you can add it to a project with the VibeFather command line, then hand the prompt to an AI coding agent. Commercial or client work needs a Pro license, and the source code of the live demos comes with Pro.
+
 ### How does the route planner work out the fastest trip between two stations?
-The City Transit & Route Planner App runs a client-side shortest-path routing engine across 18 fictional coastal stations linked by three color-coded metro lines. You pick an origin and destination, then sort results by Fastest Time or Fewest Transfers. Each result shows a step-by-step itinerary with line badges, boarding stations, stop counts, transfer platform cues, estimated duration and the fare label set in SINGLE_FARE.
+The City Transit & Route Planner App runs a real client-side shortest-path routing engine over 18 fictional coastal stations linked by three metro lines. You pick an origin and destination, then sort results by Fastest Time or Fewest Transfers. Each result shows a line badge, boarding station, stop count, platform transfer cue, estimated duration and the single fare label.
 
-### Can I change the city name and the Home and Work stations for my own transit network?
-Yes. The City Transit & Route Planner App exposes five variables: BRAND, CITY_NAME, SINGLE_FARE, HOME_STATION and WORK_STATION. Set CITY_NAME to your own city, BRAND to your app name, and HOME_STATION and WORK_STATION to the two stops your commuters use most. The copy across the header, map legend and Saved tab is written for the defaults, so rewrite those lines to match your values.
+### Can I change the city, brand and saved commute stops in the transit app?
+Yes. The City Transit & Route Planner App collects its editable values in one content file: BRAND for the app name, CITY_NAME for the city shown in the header and map legend, SINGLE_FARE for the fare on route cards, and HOME_STATION and WORK_STATION for the one-tap commute chips. Change those and rewrite the headlines and labels to match your own network.
 
-### Is there a free transit app template I can build with an AI coding agent?
-The City Transit & Route Planner App is free to access on VibeFather. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and you can run the prompt in an AI coding agent such as Claude Code, Codex, Cursor, Windsurf or Gemini CLI. Commercial or client work needs a VibeFather Pro license, which also includes the demo source code.
+### Does the transit app save my favourite trips between visits?
+The City Transit & Route Planner App keeps saved trips and the Home and Work commute shortcuts in the browser's localStorage, so they survive a page reload on the same device. The Saved tab holds one-tap Home and Work launchers plus any route you add with the Save Trip toggle. Nothing is sent to a server, since the template has no backend.
 
-### How do I add saved trips and live departure countdowns to a commute app?
-The City Transit & Route Planner App already includes both. The Saved tab holds one-tap Home and Work commute cards plus pinned routes persisted in localStorage, so trips survive a reload. Tapping any station on the interactive SVG map opens a drawer with live countdown departures, and the Nearby tab lists the closest metro and bus stops with ticking arrival minutes.
-
-### What should I change first in the City Transit & Route Planner App template?
-Start with the content file that holds the copy for every section. Set BRAND and CITY_NAME first, then SINGLE_FARE, HOME_STATION and WORK_STATION, and rewrite the headlines and labels that mention the default values. After that, review the three line names and station list so the network matches your own service, then check the mobile bottom tab bar and the desktop split map layout.
+### What do I need to change before using this route planner for a real bus network?
+Start with the transit graph: the City Transit & Route Planner App ships with 18 fictional coastal stations and three lines, so replace those stations, interchanges and line colors with your own network before anything else. Then set BRAND, CITY_NAME, SINGLE_FARE, HOME_STATION and WORK_STATION, and rewrite the service advisory ticker and line names to match your operators.
 
 ### How do I build a city transit & route planner app with AI?
 Copy the prompt from this page or run npx vibefather add city-transit-route-planner-app, replace [BRAND], [CITY_NAME], [HOME_STATION] and [WORK_STATION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

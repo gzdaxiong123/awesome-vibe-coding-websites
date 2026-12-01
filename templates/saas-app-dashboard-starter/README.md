@@ -64,27 +64,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A developer tools startup: set BRAND and WORKSPACE to your product, point FOCUS at API usage and error rates, and rename the seeded accounts to your early customers.
-- A subscription commerce team: change AUDIENCE to ecommerce operators and FOCUS to repeat purchases, then rewrite the account records and chart copy around storefront metrics.
-- An agency building a client portal: set OWNER to the client contact, rename the workspace to their company, and adjust members, invitations and plan labels to match the engagement.
-- A solo founder testing an idea: keep the default layout, set BRAND to the working title and FOCUS to activation, and use the onboarding flow to walk through the signup experience.
+- A developer tools startup: set BRAND to your platform, FOCUS to API usage and error rates, and rewrite the account table columns around keys and environments.
+- A subscription commerce team: point WORKSPACE at your store, set FOCUS to retention and expansion, and swap the sample accounts for customer records with plan and health fields.
+- An agency building dashboards for clients: keep the shell, set OWNER to the client contact, and replace the billing screens with the plan tiers you actually sell.
+- A product analytics side project: set AUDIENCE to indie founders, FOCUS to activation and churn, and trim the account directory to the fields you can seed yourself.
 
 ## FAQ
 
-### Can I use the SaaS App Dashboard Starter for a client project?
-Commercial and client use of the SaaS App Dashboard Starter needs a Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0, but this is a Pro template: the brief, stack and variables are public, the full prompt is for Pro members, and the demo source code comes with Pro.
+### What screens does the SaaS App Dashboard Starter include after someone signs in?
+The SaaS App Dashboard Starter covers the logged-in product in 11 pages: a populated overview with comparison charts, an account directory with search, filters, selectable columns, pagination, bulk actions and a detail drawer, integrations, settings for profile, member roles, pending invitations, demo API keys, plan selection, usage and invoice downloads, plus sign-in, sign-up, password reset and a four-step onboarding flow.
 
-### How do I rebrand the dashboard for my own analytics product?
-Change the five variables in the prompt: BRAND becomes your product name, WORKSPACE the primary workspace, AUDIENCE who the app serves, FOCUS what is measured, and OWNER the demo owner. The prompt asks the agent to rewrite every matching headline, record, plan label and insight so the sample data stays coherent with the new brand.
+### How do I change the brand, workspace and audience in this dashboard template?
+The SaaS App Dashboard Starter is driven by five variables: BRAND, WORKSPACE, AUDIENCE, FOCUS and OWNER. Set BRAND to your product name, WORKSPACE to your organization, AUDIENCE to who you serve, FOCUS to what you measure and OWNER to the demo account. Every headline, sample record, metric label and .test email rewrites to match, and the second workspace, Fable Quarry Lab, updates too.
 
-### Does the dashboard connect to Stripe or a real authentication service?
-No. The SaaS App Dashboard Starter simulates sign-in, sign-up, password reset, invitations, API keys, plan changes and invoice downloads through one local adapter file. Browser storage keeps your changes, with an in-memory fallback and a Session only indicator when storage is blocked. No real email, payment or authentication call is made, so you replace that single adapter with your own services.
+### Does the SaaS App Dashboard Starter connect to a real backend, payment or email service?
+No. The SaaS App Dashboard Starter runs entirely in the browser. Every simulated external operation, including sign-in, invitations, API keys, plan changes and invoice downloads, passes through one local adapter, and browser storage preserves changes with an in-memory fallback. No real email, payment or authentication service is called, so you can explore the full flow and then replace that adapter with your own services.
 
-### What screens come with the dashboard starter?
-The SaaS App Dashboard Starter has 11 pages: a populated overview with comparison charts, an account directory with filters, selectable columns and a detail drawer, integrations, team settings with roles and invitations, API keys, billing with plan selection and invoices, plus sign-in, sign-up, password reset and a four-step onboarding flow. A workspace switcher swaps the underlying sample data between workspaces.
+### Can I use the SaaS App Dashboard Starter for a client project or a commercial product?
+Commercial and client use of the SaaS App Dashboard Starter requires Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### How do I turn this dashboard into a dashboard for a different industry?
-Set AUDIENCE and FOCUS to the new sector and measurement, then rewrite the seeded accounts, chart categories, metric names and insight copy in the content file so they describe that business. The SaaS App Dashboard Starter keeps layout, colors and motion fixed while the brand, workspace, owner and sample records change together, and both light and dark themes stay consistent.
+### How do I run the SaaS App Dashboard Starter locally and start editing it?
+Add the SaaS App Dashboard Starter to a project with npx vibefather add saas-app-dashboard-starter, then run the dev and build commands the prompt specifies. All copy, seed records, chart arrays, plan definitions and integration definitions live in one content file, so you change brand, workspace and sample data there. The single adapter file is the only place to swap in real services.
 
 ### How do I build a SaaS app dashboard starter with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add saas-app-dashboard-starter, replace [BRAND], [WORKSPACE], [AUDIENCE] and [FOCUS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

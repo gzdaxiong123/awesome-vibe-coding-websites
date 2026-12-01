@@ -54,27 +54,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A brand voice consultant: keep the tone-of-voice playground, set SPECIALTY to brand voice and messaging, and swap the samples for voice guidelines before and after.
-- A UX writer: set SPECIALTY to product and interface copy, then replace the samples with button, onboarding and error-message pairs grouped under product pages.
-- An email marketing freelancer: set SPECIALTY to email and lifecycle copy, and rebuild the sample list around welcome, win-back and launch emails with briefs.
-- A content strategist: keep the long-form samples, set BRAND and CITY to your studio, and rewrite the packages around audits, editorial calendars and article writing.
+- A brand voice consultant: set [SPECIALTY] to messaging and tone work, and rewrite the playground notes to describe the voices you build for clients.
+- A UX writer moving into freelance: keep the samples filter and swap the website and product-page pairs for onboarding flows and error messages.
+- A content strategist selling retainers: replace the three packages with your monthly tiers, and use the long-form sample for a strategy memo.
+- A technical writer with a plain style: set [BRAND] and [CITY], then rewrite the after lines in your own register and drop the wry margin notes.
 
 ## FAQ
 
-### How do I swap in my own writing samples and before and after pairs?
-The Copywriter Portfolio Website template keeps every sample in one content file as typed objects, so you replace the brief, the before line, the after line and the result chips for each entry without touching the layout. The samples are grouped by type: websites, product pages, email, taglines and long-form. Keep the before and after pairs short and specific, and label results as sample numbers rather than claiming real outcomes.
+### What is the Copywriter Portfolio Website template and what does it include?
+The Copywriter Portfolio Website template is a one-page portfolio where typography carries the design. It includes a hero with a code-drawn copy-deck card, a filterable list of writing samples grouped by type, a tone-of-voice playground, three service packages with prices and turnaround, client quotes, a newsletter sign-up and a contact form. There are no photographs; the page uses cream, ink and a single highlighter green.
 
-### What does the tone-of-voice playground actually do?
-The tone-of-voice playground on the Copywriter Portfolio Website template lets a visitor pick a personality, warm, wry, direct, playful, premium or plain, and watch one sentence rewrite itself in that voice. Each voice carries a short note on what it does, and a button copies the result. The sentences and notes live in the content file, so you can point the playground at your own example line.
+### How do I swap in my own before-and-after writing samples?
+All samples, briefs, before and after lines, results chips, voices, packages and quotes live in one content file, so you replace the default pairs there and the layout stays as it is. Each sample needs a brief, a before line, an after line and its results, and the filter chips read from the type you assign. Keep the after lines short so the card holds its shape on mobile.
 
-### Is there a free copywriter portfolio website template I can build with AI?
-Yes. The Copywriter Portfolio Website template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client work needs Pro, and Pro members also get the source code of the demos. The page is a single home page with samples, the tone playground, services, client quotes, a newsletter sign-up and a contact form.
+### How does the tone-of-voice playground work and can I change the personalities?
+The tone-of-voice playground lets a visitor pick a personality, such as warm, wry, direct, playful, premium or plain, and watch the same sentence change in place, with a note on what each voice does and a button to copy the result. The voices and the sentence live in the content file, so you can rename them, rewrite the notes or swap the base sentence for one from your own work.
 
-### What should I change first to make this portfolio my own?
-Set BRAND, CITY and SPECIALTY in the content file first, since the wordmark, the hero eyebrow and the intro paragraph all read from them. Then replace the client names with brands you have actually worked with and rewrite the samples around your own briefs. The layout, the cream and ink palette, the highlighter green and the motion stay as they are.
+### Is the Copywriter Portfolio Website template free to use?
+The Copywriter Portfolio Website template is free. Its prompt and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial work and client projects need Pro, which also gives you the full prompt and the source code of the demos. The template shows the brief, stack and variables publicly for anyone to read before deciding.
 
-### How do the services packages and turnaround work on this template?
-The Copywriter Portfolio Website template shows services as three plain packages with prices and turnaround, written as sample content in the content file. You edit the package names, the included work and the turnaround to match what you actually offer. The packages sit after the samples and before the client quotes, and the header button and hero buttons lead visitors down to the contact form.
+### What should I change first in the Copywriter Portfolio Website template?
+Set BRAND, CITY and SPECIALTY in the content file first, since the wordmark, eyebrow and hero paragraph all read from them. Then replace the six default samples with your own briefs and before-and-after pairs, rewrite the three service packages with your prices and turnaround, and point the newsletter sign-up and contact form at your own addresses.
 
 ### How do I build a copywriter portfolio website with AI?
 Copy the prompt from this page or run npx vibefather add copywriter-portfolio-website, replace [BRAND], [CITY] and [SPECIALTY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

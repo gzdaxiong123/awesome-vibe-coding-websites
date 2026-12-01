@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A smoothie bowl bar: set BRAND and CITY, swap the twelve flavors for your bowls and toppings, and rename the scoop builder to a bowl builder with your base, fruit and crunch options.
-- A neighborhood froyo shop: keep the flavor wall and dietary chips, set SCOOPS to your cup limit and PRICE_CUP to your starting price, and rewrite the churned-slow strip around your daily rotation.
-- A bakery that sells ice cream by the pint: use the flavor wall for your pint lineup, link the catering request builder to your events inbox, and replace the two shop panels with your counter address and hours.
-- A designer pitching a dessert brand: keep the pastel palette and drippy SVG dividers, set BRAND to the client's name, and rework the honest allergen note in latte text before showing the build-a-cup demo.
+- A neighborhood froyo shop: set [BRAND] and [CITY], replace the twelve gelato flavors with your rotating yogurt flavors and swap the toppings list for your fruit and candy bar.
+- A small-batch ice cream maker selling at markets: keep the flavor wall as your seasonal board, set [PRICE_CUP] to your pint or cup price, and point the catering summary at your market stall email.
+- A dessert caterer: rewrite the two shop panels as event venues or service areas, and adjust the catering request copy to ask for guest count, date and delivery address.
+- A smoothie bowl bar: rename the sizes, turn the scoop chips into base and topping choices, and replace the churned-slow photographs with your own bowl still-lifes on pastel backdrops.
 
 ## FAQ
 
-### How does the build-a-cup configurator on the Gelato Shop Website template work?
-The build-a-cup section lets a visitor pick a size, stack scoops up to the SCOOPS limit by clicking flavor chips, and add toppings. A live SVG cup fills with the chosen colors and starts to drip once two or more scoops are stacked, and a save button stores the creation in the browser. There is no ordering system and no payment to connect.
+### Is there a free ice cream shop website template I can build with AI?
+The Gelato Shop Website is a free VibeFather template: its published prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can hand the prompt to an AI coding agent and get a single-page gelato site with a flavor wall, dietary filters and a build-a-cup configurator. Commercial or client work needs Pro, which also unlocks the full prompt and demo source code.
 
-### Can I filter the flavor wall by vegan, dairy-free or nut-free on this template?
-Yes. The Gelato Shop Website template draws its flavor wall as a grid of pastel swatch cards, each carrying dietary tags for vegan, dairy-free and nut-free. Filter chips recolor the wall instantly, dimming and greyscaling every swatch that does not match the selected tag while matching cards keep their full pastel color.
+### How does the build-a-cup configurator work and does it need a backend?
+The build-a-cup section lets a visitor pick a size, stack up to [SCOOPS] scoops by clicking flavor chips and add toppings, while a live SVG cup fills with their colors and starts to drip. A save button stores the creation in the browser only. There is no ordering system, no payment and no external API, so the Gelato Shop Website runs as static files with nothing to hook up.
 
-### What is free and what needs Pro on the Gelato Shop Website template?
-The Gelato Shop Website template is a free template, so its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, and Pro members also get the source code of the demos. The live demos, the brief, the stack and the variables are visible to everyone.
+### How do I change the flavors, dietary tags and prices in the Gelato Shop Website?
+Every user-facing string lives in one content file: the brand, city, sizes, the twelve flavors with their name, color and dietary tags, the toppings, shops, facts and catering copy. Set [BRAND], [CITY], [SCOOPS] and [PRICE_CUP] there and the header, hero, flavor wall, cup builder and catering summary update together. Rewrite the default copy to match your values, keeping the same tone and structure.
 
-### How do I change the shop name, city, scoop limit and cup price in the Gelato Shop Website template?
-Every value lives in one content file: set BRAND to your shop name, CITY to your town, SCOOPS to the maximum scoops per cup and PRICE_CUP to your starting cup price. The header, hero, cup builder, shops, catering copy and page title all read from that file, so the swap happens in one place.
+### What does the flavor wall's dietary filter actually do?
+The flavor wall is a grid of pastel swatch cards, one per flavor, each tagged vegan, dairy-free or nut-free. Filter chips recolor the wall instantly: matching swatches stay full color while the rest animate to low opacity, grayscale and a slight shrink. The Gelato Shop Website keeps the allergen note in latte secondary text, so visitors can see what is and is not covered.
 
-### Is the Gelato Shop Website template only for gelato, or can it fit other dessert shops?
-The Gelato Shop Website template suits any small dessert shop that sells by the scoop or the bowl. One of its two live demos, built by DeepSeek V4.1 Flash in DeepSeek Harness, turns the same layout into a smoothie bowl bar, which shows how far the flavor wall, cup builder and catering sections stretch beyond gelato.
+### Can I turn the Gelato Shop Website into a smoothie bowl bar or another dessert shop?
+Yes. The second live demo of the Gelato Shop Website already turns the same layout into a smoothie bowl bar, built by DeepSeek V4.1 Flash in DeepSeek Harness. Swap the twelve flavors for your bowls and toppings, change the dietary tags, rename the sizes and edit the two shop panels and catering copy. The pastel palette, drippy SVG shapes and cup builder stay as they are.
 
 ### How do I build a gelato shop website with AI?
 Copy the prompt from this page or run npx vibefather add gelato-shop-website, replace [BRAND], [CITY], [SCOOPS] and [PRICE_CUP] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

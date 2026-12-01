@@ -53,27 +53,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A ceramics studio running a seasonal seconds sale: set BRAND and SALE_NAME, swap the nine deal cards for your mugs and bowls, and rewrite the tier examples in mono.
-- A candle and home fragrance shop: keep the bundle builder, replace the twelve bundle products with your scents and gift sets, and point the gift guide at your recipients and budgets.
-- A small furniture and textile brand: use the deal cards for throws, cushions and lamps, set the stock bars to your real claimed percentages, and edit the shipping FAQ.
-- A marketer running a client's end-of-season promotion: change BRAND and SALE_NAME per client, replace the product photographs from one shoot, and edit the coupon code and tier thresholds.
+- A candle maker's seasonal sale: set BRAND to your studio, swap the nine deal cards for your scents and link the gift guide to recipient and budget filters.
+- A small homeware shop: keep the bundle builder but replace the twelve products with your best sellers and adjust the tier amounts to match your margins.
+- A marketer running a product launch: change SALE_NAME to the launch, rewrite the hero headline and point the coupon reveal at your launch code.
+- A ceramicist selling seconds: use the stock bars for limited pieces, set the tier discounts by spend and edit the FAQ on shipping cut-offs.
 
 ## FAQ
 
 ### How does the evergreen countdown on the Flash Sale Landing Page work?
-The Flash Sale Landing Page counts three days from a visitor's first visit, stores that deadline in the browser and says so in the small print, so the copy never names a holiday or calendar date. When the countdown runs out the hero panel reads that the sale has ended, and a new deadline is set on the next visit. You can reuse the same page for every seasonal sale by changing the sale name.
+The Flash Sale Landing Page counts three days from a visitor's first visit and says so in the small print. The deadline is stored in the browser under the brand's sale key, so it does not reset on every reload. When it passes, the page shows a sale-ended panel with a line about signing up for the next one, and a new deadline is set on the next visit.
 
-### How do the tiered discounts and the bundle builder calculate savings?
-The Flash Sale Landing Page applies 10% off from $60, 15% from $120 and 20% from $200 of subtotal. In the bundle builder you tick products from a list of twelve, and the sticky panel shows the subtotal, the tier reached, the amount saved and how much more is needed for the next tier before you add the bundle to the basket. The basket drawer keeps the tier progress and applies the coupon.
+### How do the tiered discounts and the bundle builder work together?
+The Flash Sale Landing Page gives 10% off from $60, 15% from $120 and 20% from $200, and the bundle builder applies that tier as the subtotal climbs. A sticky panel shows the chosen items, the subtotal, the tier reached, the amount saved and the total, plus a progress bar with the line telling you how much more is needed for the next tier. You then add the whole bundle to the basket.
 
-### What can I change on the Flash Sale Landing Page without touching the layout?
-The Flash Sale Landing Page keeps all copy, products, discounts, recipients, FAQ, coupon code and form labels in one content file, with the brand and sale name as the two variables. You edit the brand name, the sale name, the nine deal cards, the twelve bundle products, the tier thresholds and the coupon code, and the layout, plum and gold palette and motion stay as described.
+### Can I reuse this sale page for a different seasonal sale or brand?
+Yes. The Flash Sale Landing Page is built to be reused: change BRAND and SALE_NAME in the content file, then edit the products, discounts and coupon code. All copy sits in one content file, so headlines, labels and small print can be swapped without touching the layout. The palette, type and motion stay as described, and the copy names no holiday or calendar date, so it fits any seasonal sale.
 
-### Is the Flash Sale Landing Page template free to use?
-The Flash Sale Landing Page template is free. Its prompt and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and commercial or client use needs Pro. The demo source code comes with Pro, and the brief, stack and variables are shown publicly on the template page.
+### How do the coupon reveal and the gift guide work on the sale page?
+The Flash Sale Landing Page reveals a coupon with one click, flips it over and lets a visitor copy the code cleanly. The gift guide filters the products by recipient and budget, so shoppers can narrow the nine deal cards and the bundle products to a person and a spend. The basket drawer keeps tier progress, applies the coupon and ends in a sample checkout.
 
-### How do I add a coupon reveal and a gift guide to a sale page built with AI?
-The Flash Sale Landing Page includes a coupon that flips over on one click and copies cleanly, and a gift guide that filters the products by recipient and budget. Both are described in the published prompt, so an AI coding agent can build them from the same brief. To change them, edit the coupon code and the recipient and budget options in the content file rather than the components.
+### What do I need to change first after adding the Flash Sale Landing Page?
+Set BRAND and SALE_NAME in the content file first, then replace the sample products, prices, stock bars, tier examples, recipients, FAQ and coupon code with your own. The product photographs come from one shoot in plum, rust and gold tones, so swap in your own images from a single shoot to keep the look consistent. The mono note under the deal grid reminds visitors that stock, discounts and the countdown are sample content.
 
 ### How do I build a flash sale landing page with AI?
 Copy the prompt from this page or run npx vibefather add flash-sale-landing-page, replace [BRAND] and [SALE_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -54,27 +54,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A freelance web designer: set BRAND to your name, CITY to your base, drop the packages to two and point the discovery-call form at your own calendar.
-- A branding and web studio: keep the before and after sliders, swap the browser-window projects for identity launches and rewrite the process timeline around brand strategy.
-- A small development shop selling starter sites: change the shop section to list your own starter templates and set LAUNCH_PRICE to the entry build price.
-- A solo consultant who builds sites on retainer: replace the fixed packages with monthly plans and adjust the calculator inputs to match your scope.
+- A freelance web designer: set BRAND to your name, CITY to where you work, and replace the three packages with your own fixed-price offers for one-page, brochure and shop builds.
+- A branding and web studio: swap the case studies for your own before and after redesigns and keep the measured results marked as sample numbers until you have real ones.
+- A small agency selling starter sites: fill the starter shop with your own templates and link each card to its live demo and price.
+- A studio testing a new city: change CITY and LAUNCH_PRICE in the content file to see how the calculator and packages read before you commit.
 
 ## FAQ
 
-### What sections does the Web Design Studio Website template include?
-The Web Design Studio Website template is a single page with a fanning browser-window hero, before and after case study sliders, three fixed-price packages called Launch, Grow and Custom, a project calculator, a process timeline, a small shop for starter sites, an FAQ and a discovery-call booking form. All copy lives in one content file, so you can rewrite each section without touching the layout.
+### What does the Web Design Studio Website template include on the page?
+The Web Design Studio Website template is a single page with a hero of browser windows drawn in code that fan out as you scroll, case studies with before and after sliders, three fixed-price packages called Launch, Grow and Custom, a project calculator, a process timeline, a small shop of starter sites, an FAQ and a discovery-call booking form. Everything is drawn in code, so there are no screenshots or photographs to license.
 
-### How does the project calculator on the Web Design Studio Website template work?
-The project calculator on the Web Design Studio Website template takes pages, a CMS, a shop, extra languages and the timeline and returns a price range and a number of weeks. It is a pure function with the Launch price as its starting figure, and the visitor's inputs are saved in the browser under a key built from your studio name, so a returning visitor keeps their estimate.
+### How does the project calculator work on the Web Design Studio Website template?
+The project calculator on the Web Design Studio Website template turns pages, a CMS, a shop, extra languages and the timeline into a price range and a number of weeks. The formula lives in the estimate module as a pure function, so you can adjust it, and the visitor's inputs persist in their browser under a key built from your studio name, so a returning visitor keeps their estimate.
 
-### Can I use the Web Design Studio Website template for client work?
-The Web Design Studio Website template is a Pro template. Commercial and client use needs Pro, and Pro members get the full prompt and the source code of the demos. The free DESIGN.md and the prompts of free templates cover personal, non-commercial use only. You can rebuild the page for a client studio under Pro and change the studio name, city and Launch price.
+### Can I use the Web Design Studio Website template for my own studio and clients?
+The Web Design Studio Website template is a Pro template. Pro shows the brief, stack and variables publicly and the full prompt plus the demo source code to Pro members, and commercial or client use needs Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but this studio site is not one of the free ones.
 
-### What do I need to change first in the Web Design Studio Website template?
-Change the three variables first: BRAND sets the studio name, CITY sets the location and LAUNCH_PRICE sets the starting figure in the packages and the calculator. Then replace the sample projects in the hero and the before and after case studies with your own launches. The measured results in the case studies are marked as sample numbers, so swap them for your own figures or remove them.
+### What should I change first in the Web Design Studio Website template?
+Change the studio name, city and Launch package price first, because the variables BRAND, CITY and LAUNCH_PRICE feed the headlines, the calculator and the prices across the page. Then swap the case studies and their before and after sliders for your own launches, and rewrite the copy in the content file so the packages, timeline and FAQ describe your studio rather than the default one.
 
-### Which AI coding agents can build the Web Design Studio Website template?
-The Web Design Studio Website template has live demos built by GLM-5.4 in ZCode and Kimi K3.1 Pro in Kimi Code. The prompt is plain text you can paste into Claude Code, Codex, Cursor, GitHub Copilot, Windsurf or Gemini CLI. You can also add the template with the command npx vibefather add web-design-studio-website and then direct your agent to adapt the content file.
+### How do I add a discovery-call booking form or change the packages on the Web Design Studio Website template?
+The booking form and the Launch, Grow and Custom packages are typed objects in the content file, so you edit the questions, options and package contents there rather than in the layout. The form has no backend, so connect its submit to your own scheduling or form service. Keep the package names and the calculator's launch price in step so the estimate matches what you quote.
 
 ### How do I build a web design studio website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add web-design-studio-website, replace [BRAND], [CITY] and [LAUNCH_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -61,27 +61,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A niche espresso reviewer: set CATEGORY to espresso machines, replace the six product records with your tested models, and keep the four sub-score bars for taste, ease, build and value.
-- An affiliate publisher in home office gear: set BRAND and AUDIENCE to desk workers, swap the buying guide steps for desk setup advice, and link the comparison table rows to your affiliate reviews.
-- A creator building a standing desk shortlist: set CATEGORY to standing desks, use the best-of card stack for your top three picks, and rewrite the verdict box to say who each desk suits.
-- A parenting blogger comparing jogging strollers: set AUDIENCE to new parents, replace the product photos with stroller shots on the same neutral background, and rewrite the pros and cons for real family use.
+- An espresso machine reviewer: set CATEGORY to home espresso machines, rewrite the six product records with your own scores and verdicts, and point the table at your affiliate links.
+- A standing desk publication: keep the score badges and comparison table, set AUDIENCE to remote workers, and rewrite the buying guide around height range and stability.
+- A niche review blogger: use the local newsletter box to collect signups before you connect a mailing service, and set BRAND to your publication name.
+- A jogging stroller comparison site: swap the product photos for one consistent studio set, set MOTTO to your testing creed, and rewrite each verdict around who the stroller suits.
 
 ## FAQ
 
-### How do I change the product review blog to review a different category, like standing desks or espresso machines?
-Set the CATEGORY variable to your product category in plain words, then rewrite the H1, table heading, review copy and buying guide to match it. Set BRAND, AUDIENCE and MOTTO at the same time. Each product lives as a record in one content file with name, best-for tag, price, photo path, four sub-scores, overall score, two review paragraphs, pros, cons and verdict, so you swap the records and the layout stays.
+### What does the Product Review Blog template include on each review page?
+Each review page in the Product Review Blog template opens with an overall score and four sub-score bars, then two paragraphs of specific impressions, a two-column pros-and-cons block, and a verdict box that says who the product is for. Pages are routed by a query string, and a 'Read the next review' link cycles through the table order and wraps around.
 
-### How does the sortable comparison table on the Product Review Blog work?
-The Product Review Blog comparison table carries all six products with per-criteria scores. Clicking Brew quality, Ease, Build, Value or Overall toggles descending then ascending order, reorders the rows with a short fade-and-rise stagger, and marks the active header with a filled arrow in score green. The Product column never sorts, and the best-pick ribbon stays on the winner.
+### How does the sortable comparison table work in the Product Review Blog template?
+The Product Review Blog template shows all six products in one comparison table. Clicking Brew quality, Ease, Build, Value, or Overall toggles descending then ascending order, reorders the rows with a short fade-and-rise, and fills the active header's arrow glyph in score green. The Product column never sorts, so the names stay readable while the scores move.
 
-### Where do the review pages live and how does a reader open one?
-Product Review Blog review pages open from the comparison table rows and are routed by a query string that matches each product's slug, always falling back to the first product rather than a not-found state. Each review page shows an overall score with four sub-score bars, two paragraphs of specific impressions, a pros-and-cons block and a verdict box that says who the product is for. A read-the-next-review link cycles through the table order and wraps.
+### Is there a product review blog example I can build with AI?
+Yes. The Product Review Blog template on VibeFather is a working product review blog example, built from one published prompt. It runs a full review publication with a best-of card stack, a sortable six-product table, buying guide, how-we-score card, and individual review pages. Two live demos were built from it: a pour-over reviews site by GLM-5.3 in ZCode and a standing desk review site by DeepSeek V4.1 Flash in DeepSeek Harness.
 
-### Is the newsletter signup on the Product Review Blog connected to an email service?
-No. The Product Review Blog newsletter box saves the signup locally in the browser under a storage key derived from the brand name, validates restored data and recovers silently if it is malformed. No backend, newsletter service or external API is involved, so nothing is sent anywhere. If you need real subscribers, connect the form to your own mailing list after building.
+### Can I turn the Product Review Blog template into a food review blog?
+The Product Review Blog template retunes to a food review blog by changing four variables: BRAND, MOTTO, AUDIENCE, and CATEGORY. Set CATEGORY to the food or drink you rate, then rewrite the dependent copy in the content file, including the H1, table heading, review paragraphs, buying guide, and the six product records with their scores, pros, cons, and verdicts.
 
-### Are the scores and products on the Product Review Blog real, and what should I change first?
-Every score and product on the Product Review Blog is invented sample data, and the demo disclosure sits right beneath the hero headline to say so. Change the four variables first, then replace the six product records with your own products, scores, pros, cons and verdicts, and swap the consistent studio product photos for your own shots. Keep the how-we-scoring card honest about your method.
+### Where do the scores, products, and review text live in the Product Review Blog template?
+All copy and data in the Product Review Blog template sit in one content file: publication strings, the six product records with their sub-scores, overall scores, review paragraphs, pros, cons, and verdicts, plus guide steps, scoring weights, FAQ, and newsletter copy. Overall scores are stored as exact numbers rather than recomputed, so you edit them directly when you swap in your own products.
 
 ### How do I build a product review blog with AI?
 Copy the prompt from this page or run npx vibefather add product-review-blog, replace [BRAND], [CATEGORY], [AUDIENCE] and [MOTTO] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

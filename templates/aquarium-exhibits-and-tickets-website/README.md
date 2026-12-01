@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A butterfly house or conservatory: set BRAND and CITY to your site, swap the hero animal for your star species, and rewrite the five zones as glasshouse rooms with their own light levels.
-- A small city zoo: keep the zone cards and floor map, rename the depths as habitat distances, and replace the feeding schedule with keeper talks and animal encounter times.
-- A botanical garden selling timed entry: change TICKET_PRICE to your admission, rewrite the residents as seasonal plant highlights, and point the membership tiers at your own donor levels.
-- A science center or nature museum: use the zone map for gallery halls, swap the six photographs for your exhibits, and keep the sample ticket picker until you connect real booking.
+- A butterfly conservatory: set BRAND and CITY to your house, make HERO_ANIMAL your showiest species, and rewrite the five zones as flight rooms with their own color hues.
+- A small city zoo: keep the timed-entry picker, rename the zones to habitat trails, and swap the resident cards for your flagship animals with meet-at times.
+- A botanical garden: replace the feeding schedule with seasonal walks and talks, and use the membership tiers for annual garden passes.
+- A science center or nature museum: change TICKET_PRICE, rewrite the depth tags as exhibit halls, and point the floor map blocks at your galleries.
 
 ## FAQ
 
-### What sections does the Aquarium Exhibits and Tickets Website template include?
-The Aquarium Exhibits and Tickets Website template is a one-page site with a sticky header, a hero built around a spotlight animal portrait, five color-coded zone cards beside a drawn SVG floor map, four animal resident portrait cards, a weekly feeding-and-talks schedule, a timed-entry picker that saves the chosen slot in the browser, and three membership tiers. All copy sits in one content file.
+### How do I change the aquarium name, city and mascot animal in the Aquarium Exhibits and Tickets Website template?
+The Aquarium Exhibits and Tickets Website template keeps its editable values in four variables: BRAND, CITY, HERO_ANIMAL and TICKET_PRICE. Set BRAND to your aquarium name, CITY to your harbor or city, HERO_ANIMAL to the animal you want in the hero headline and portrait, and TICKET_PRICE to your adult timed-entry price. All copy, zones, residents and schedule live in one content file, so you can swap them without touching the layout.
 
-### How do I change the animals, zones and feeding times to match my own attraction?
-Set BRAND, CITY, HERO_ANIMAL and TICKET_PRICE to your own values, then rewrite the zone list, the resident cards and the schedule inside the single content file. The template's zones, residents and feeding times are invented sample content, so replace them with your real tanks, animals and talk times. The caustics, floor map and ticket picker carry over unchanged.
+### Does the timed-entry ticket picker actually book tickets or connect to a booking system?
+The timed-entry picker in the Aquarium Exhibits and Tickets Website template is a sample. It shows weekday chips and time slots with availability states, saves your choice in the browser under the brand slug, and says plainly that no booking sits behind it. To take real reservations you would connect the picker to your own ticketing or reservation service; the template itself has no backend, server code or external APIs.
 
-### Does the timed-entry picker actually book tickets or connect to a payment system?
-No. The timed-entry picker on the Aquarium Exhibits and Tickets Website template uses weekday chips and sample time slots with availability states, saves the visitor's choice to the browser, and states plainly that it is a sample with no booking behind it. There is no backend, no server code and no external API, so you would connect your own booking or ticketing service before taking real reservations.
+### What sections and content come with the Aquarium Exhibits and Tickets Website template?
+The Aquarium Exhibits and Tickets Website template is a one-page site with a sticky header, a hero built around the HERO_ANIMAL portrait, five color-coded zones with a drawn SVG floor map, four animal resident cards, a weekly feeding-and-talks schedule, a timed-entry picker and three membership tiers. It also includes a visit band with an address and directions. The default content is an invented harbor aquarium you replace with your own animals, zones and schedule.
 
-### What does the aquarium vibe look like, and can I change the colors?
-The aquarium vibe comes from a midnight-navy canvas, slowly drifting caustic light patterns drawn in CSS and SVG, and one bioluminescent cyan accent for links, chips and ticket states. Animal photographs are single subjects under one spotlight, treated like portraits. Colors, fonts and motion are defined in the Tailwind theme and stylesheet, so you can shift the palette while keeping the calm underwater feel.
+### Can I use the Aquarium Exhibits and Tickets Website template for a zoo, butterfly house or botanical garden?
+Yes. The Aquarium Exhibits and Tickets Website template suits aquariums, zoos, butterfly houses, botanical gardens and any visit-based attraction that sells timed entry and memberships. Change BRAND, CITY, HERO_ANIMAL and TICKET_PRICE, swap the six animal photographs for your own subjects, and rewrite the zones, residents and feeding schedule in the content file. The caustic light, floor map and timed-entry picker carry over unchanged.
 
-### Is the Aquarium Exhibits and Tickets Website template free to use?
-The Aquarium Exhibits and Tickets Website template is a free template: its prompt and the DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client work needs Pro, which also brings the source code of the demos. The live demos on the page were built by GLM-5.3 and GLM-5.4 in ZCode and by DeepSeek V4.1 Flash in DeepSeek Harness.
+### Is there a free aquarium website template I can build with AI?
+The Aquarium Exhibits and Tickets Website template is free to use. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also gives access to the full prompt and the source code of the demos. You can add it to a project with the VibeFather command and run it locally as a static Vite build.
 
 ### How do I build an aquarium exhibits and tickets website with AI?
 Copy the prompt from this page or run npx vibefather add aquarium-exhibits-and-tickets-website, replace [BRAND], [CITY], [HERO_ANIMAL] and [TICKET_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

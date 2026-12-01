@@ -54,27 +54,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A science teacher: set BRAND to your class name, DEFAULT_SCENE to rain-garden, and use the Chemical Reactions legend to walk students through water, fire and acid reactions.
-- A creative coding workshop: keep the default Volcano scene and have students edit the material colours and brush sizes in the content file to build their own palette.
-- A museum exhibit kiosk: set BRAND to the exhibit title, TAGLINE to a one-line instruction, and open on Hourglass so visitors see motion before touching the screen.
-- A game studio prototype: use the Cloner and Wind elements to test particle behaviour, then share scenes by URL with teammates for feedback on the simulation.
+- A classroom science demo: set BRAND to your course name and DEFAULT_SCENE to volcano, then use the reaction legend to explain phase changes and corrosion.
+- A creative coding portfolio piece: keep the GrainLab name, swap TAGLINE for your own line and share saved URL hashes as interactive artwork links.
+- A museum kiosk exhibit: set BRAND to the exhibit title, open on rain-garden and leave the thermal view on so visitors can paint without instructions.
+- A student project on cellular automata: rename BRAND, keep the 16-element palette and use Single-Step to walk through each tick in a write-up.
 
 ## FAQ
 
-### What elements and reactions does the Falling Sand Physics Toy include?
-The Falling Sand Physics Toy includes 16 materials: Sand, Water, Fire, Smoke, Plant, Lava, Ice, Acid, Oil, Wood, Steam, Stone, Seed, Cloner, Wind and Eraser. They react to each other: water puts out fire and turns to steam, lava meeting water forges stone and steam, fire spreads through wood, oil and plants, seeds sprout into plants when watered, acid dissolves everything except stone and cloner, ice melts near heat, cloners duplicate neighbouring grains and wind blows airborne grains.
+### What can you actually do in the Falling Sand Physics Toy template?
+The Falling Sand Physics Toy template is a browser sandbox where you paint 16 reactive elements onto a dark slate canvas and watch real reactions play out at 60fps. Water puts out fire and turns it to steam, lava meeting water forges stone, fire spreads through wood and oil, seeds sprout into plants when watered, acid dissolves everything except stone, and cloners keep replicating neighbouring grains. You control brush size from 1 to 12, switch between circle, square and spray shapes, pause or single-step the simulation, and share scenes through a compact URL.
 
-### Is the Falling Sand Physics Toy free to use?
-The Falling Sand Physics Toy is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client use needs a VibeFather Pro license, which also unlocks the full prompt and the source code of the demos. The page shows the brief, stack and variables publicly either way.
+### Is there a free falling sand game template I can customize and share?
+Yes, the Falling Sand Physics Toy template is free to use for personal, non-commercial projects. Its prompt and DESIGN.md are published under CC BY-NC 4.0, so you can rename the brand, change the tagline and pick a different starter scene, then publish the result. Commercial use or building it for a client needs a VibeFather Pro license. You can install it with the command npx vibefather add falling-sand-physics-toy.
 
-### How do I share a scene I made in the Falling Sand Physics Toy?
-The Falling Sand Physics Toy has a Share URL button in the light instrument header that copies a compact URL hash of your current canvas. Anyone who opens that link sees the same arrangement of elements. You can also pick one of the three starter scenes, Volcano, Hourglass or Rain Garden, from the scene switcher, and the template opens on whichever scene you set as DEFAULT_SCENE.
+### How do I change the brand name and starting scene in the Falling Sand Physics Toy?
+The Falling Sand Physics Toy template exposes three variables: BRAND, TAGLINE and DEFAULT_SCENE. Set BRAND to your own name (the default is GrainLab), write a short TAGLINE, and choose DEFAULT_SCENE from volcano, hourglass or rain-garden. The prompt pre-simulates the chosen scene so the canvas is already erupting or cascading on frame one. The prompt also asks you to rewrite every headline and label that mentions the old values, so the copy stays consistent.
 
-### Can I change the brand name and starting scene in the Falling Sand Physics Toy?
-Yes. The Falling Sand Physics Toy is driven by three variables: BRAND for the app title, TAGLINE for the short subtitle in the top toolbar, and DEFAULT_SCENE for which of the three starter scenes loads first. Set DEFAULT_SCENE to volcano, hourglass or rain-garden, then rewrite the headlines and labels in the content file to match your new name and tone.
+### Which AI coding tools can build the Falling Sand Physics Toy?
+The two live demos of the Falling Sand Physics Toy were built by Gemini 4 Neon in Antigravity and GPT-6.2 Sol in Codex. The published prompt is written to be handed to any capable AI coding agent, including Claude Code, Cursor, Windsurf, GitHub Copilot and Gemini CLI. It specifies the Vite, React, TypeScript and Tailwind CSS stack, the 16 materials, the reactions, the starter scenes and the URL hash sharing, so the agent has a complete brief rather than a vague request.
 
-### How do I add a wine club signup to a winery website built with AI?
-The Falling Sand Physics Toy template does not include a wine club form, so you would add one as a new section near the footer. Keep the light porcelain shell and dark slate canvas, place a simple email field and submit button below the simulation, and link it to your mailing list provider. The template has no backend, so the form needs an external signup service.
+### How does the temperature heatmap and scene sharing work in the Falling Sand Physics Toy?
+The Falling Sand Physics Toy template includes a Thermal View toggle that recolours the canvas with a live heat ramp, so molten lava and fire glow hot while ice and water read cold. The Share button copies a compact URL hash that encodes the current scene, so anyone opening the link sees the same arrangement of grains. Three starter scenes come built in: Volcano, Hourglass and Rain Garden, and you can switch between them from the light instrument bar at any time.
 
 ### How do I build a falling sand physics toy with AI?
 Copy the prompt from this page or run npx vibefather add falling-sand-physics-toy, replace [BRAND], [TAGLINE] and [DEFAULT_SCENE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

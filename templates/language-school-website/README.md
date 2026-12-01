@@ -60,27 +60,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A community language studio: set BRAND and LOCATION to your neighborhood, keep three languages in COURSE_LANGUAGES, and adjust BASE_PRICE for shorter evening courses.
-- A private tutor teaching one language: reduce COURSE_LANGUAGES to your subject, rewrite AUDIENCE for exam preparation, and simplify the schedule to your weekly slots.
-- A university language department: set AUDIENCE to students and staff, use LOCATION for your campus, and rewrite course levels around your term structure.
-- A corporate language training provider: point AUDIENCE at teams and professionals, raise BASE_PRICE for group contracts, and rework teacher bios toward workplace teaching.
+- A community language studio: set BRAND and LOCATION to your neighborhood, swap COURSE_LANGUAGES for the languages you teach and rewrite the quiz banks to match your levels.
+- A private tutor or small teaching studio: keep the course finder, lower the learner cap in the copy and point the enrollment form at your own contact details.
+- A school for a specific audience: set AUDIENCE to newcomers, healthcare staff or university students and rewrite the hero and teacher bios around their goals.
+- A bilingual or heritage-language program: use COURSE_LANGUAGES for the languages you preserve, adjust BASE_PRICE for your term and rework the schedule rows to your class times.
 
 ## FAQ
 
-### How does the placement quiz on the Language School Website template work?
-The Language School Website template includes a ten-question placement quiz with a scored answer bank for each language in COURSE_LANGUAGES. Visitors answer one question at a time with progress tracking, get a level recommendation announced through aria-live, and are routed back to matching courses in the course finder. Scoring runs in the browser, so no backend is needed and the latest result is stored in localStorage.
+### Is there a free language school website template I can build with AI?
+Yes. The Language School Website template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. It is a single-page site with course filters, a ten-question placement quiz, a weekly schedule, teacher profiles and an enrollment form. Commercial or client use needs Pro, which also includes the source code of the demos.
 
-### What do I need to change first in the Language School Website template to make it my own school?
-Start with the five variables: BRAND for your school name, COURSE_LANGUAGES for the languages you teach, AUDIENCE for who the classes serve, LOCATION for your city and region, and BASE_PRICE for your eight-week group course price. The builder then rewrites the hero, course records, quiz banks, schedules, teacher bios, and enrollment copy to match. Review the teachers and schedule sections after the swap.
+### How does the placement quiz work on a language school site built from this prompt?
+The Language School Website template includes a ten-question placement quiz with scored answer banks, progress tracking and level recommendations. Questions crossfade and slide by 20px, the progress bar animates, and the final level is announced through aria-live. Each result links back to matching courses filtered by language and level, so a visitor lands on the right class instead of a generic thank-you message.
 
-### Does the Language School Website template include tuition prices and weekly schedules?
-The Language School Website template shows transparent weekly schedules and prices alongside each course, using BASE_PRICE as the eight-week group course price. Course cards list the language, level, meeting days and times, class length, and maximum group size. The schedule section presents recurring rows in responsive tables, so prospective students can compare time commitments before sending an enrollment request.
+### What do I change first to turn the Language School Website template into my own school?
+Start with the five variables: BRAND, COURSE_LANGUAGES, AUDIENCE, LOCATION and BASE_PRICE. The builder then rewrites the surrounding course names, ten-question quiz banks, teacher bios, schedule rows, pricing copy and enrollment details to fit. The default is Cedar & Verb, an invented Portland school teaching Spanish, French and Italian to adults. Keep the layout, colors, type and motion as described while the copy changes.
 
-### Can I host the Language School Website template without a backend or server?
-The Language School Website template builds to static files in a dist folder with no backend, server code, or external APIs. Quiz scoring, course filters, the mobile menu, and form confirmation all run in the browser. You can host the finished site on any static hosting service and keep enrollment requests as a client-side confirmation until you connect your own form endpoint.
+### Can the Language School Website handle course filters and weekly schedules for several languages?
+Yes. The Language School Website template generates language pills from COURSE_LANGUAGES and level pills for All levels, A1, A2, B1 and B2. Courses filter with Motion layout transitions, and each course card shows its weekly slots, such as Tuesday and Thursday at 18:00, plus 90-minute classes, a maximum of eight learners and the base price. Schedule tables are responsive, so the same information stays readable on a phone.
 
-### Which languages can I teach with the Language School Website template?
-The Language School Website template is built around COURSE_LANGUAGES, which defaults to Spanish, French, and Italian with courses and a quiz bank for each. When you change the variable, the builder rewrites every course record, question bank, schedule row, and dependent headline. The default school, Cedar & Verb in Portland, Oregon, is invented sample content meant to be replaced with your own.
+### Can I host the Language School Website template without a backend or database?
+The Language School Website template runs entirely in the browser, including quiz scoring and form confirmation, so the built site is static files that can be hosted anywhere. Only the latest quiz result and enrollment draft are kept in localStorage. There is no server code and no external API. You can add the template to a project with npx vibefather add language-school-website and build it with your AI coding agent.
 
 ### How do I build a language school website with AI?
 Copy the prompt from this page or run npx vibefather add language-school-website, replace [BRAND], [COURSE_LANGUAGES], [AUDIENCE] and [LOCATION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

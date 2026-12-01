@@ -54,27 +54,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A camera and lens retailer: keep the Optic series framing, set STORE_NAME to your shop, and swap the spec filters for sensor size and lens mount.
-- A refurbished phone seller: use the Phones category, set battery endurance as the lead filter, and rewrite the protection plan copy for your warranty terms.
-- A smart home installer: rename the Smart Home category to your service bundles and link the support email to your installation help desk.
-- An audio equipment shop: lean on the Acoustic series, keep the compare table for driver sizes, and change the deals page to seasonal bundle offers.
+- A refurbished phone and laptop reseller: set STORE_NAME to your shop, swap the invented series for your grade tiers and use the spec filters for storage and battery health.
+- A camera and audio specialist: keep the Optic and Acoustic categories, replace the remaining series with your own lines and rewrite the spec table around sensor size and driver type.
+- An in-house retail design team: use the compare page and protection-plan cart as a working prototype, then relabel the spec rows to match your real catalog attributes.
+- A smart home installer: set the Echo-free Acoustic and Smart Home categories to your product lines, and point SUPPORT_EMAIL at your installation support inbox.
 
 ## FAQ
 
 ### How do I add a product comparison feature to an electronics store built with AI?
-The Consumer Electronics Store template includes a compare route where shoppers pin up to three products and see a side-by-side table with highlighted best-in-class specs. To use it, add '+ Compare' pins on the category catalog, then adjust which spec rows appear in the comparison table. The comparison IDs persist in localStorage, so the selection survives page reloads.
+The Consumer Electronics Store template ships with a compare page that holds up to three products side by side, with best-in-class specs highlighted and quick Add to Cart buttons. Shoppers pin products with the '+ Compare' control on the category catalog, and the selection persists in the browser. To adapt it, change the spec rows and the attributes that count as best-in-class for your own catalog.
 
-### Can I sell products with this template or is it only a catalog?
-The Consumer Electronics Store template is a storefront with a cart drawer, variant pricing, optional protection plans and a three-step mock checkout that creates a trackable order code. It does not connect to a payment processor or backend, so real sales need a separate checkout integration. It works as a product catalog and demo storefront for retailers and e-commerce teams.
+### Can I use the Consumer Electronics Store template for a client's shop?
+Yes, with a Pro membership. The Consumer Electronics Store template is a Pro template, so client and commercial projects are covered, and Pro also unlocks the full prompt and the demo source code. Free templates on VibeFather are limited to personal, non-commercial use, while every DESIGN.md is free to read under CC BY-NC 4.0.
 
-### How do I change the store name, tagline and support email in the Consumer Electronics Store template?
-Set STORE_NAME, TAGLINE and SUPPORT_EMAIL in the content file the prompt asks you to keep. The defaults are VoltGrid Hardware, 'Engineered Essentials. Zero Brand Markup.' and support@voltgrid.example. When your values differ, rewrite every headline, paragraph, label and image reference for them while keeping the same layout, colors, type and motion.
+### What do I need to change first in the Consumer Electronics Store template?
+Start with the three variables: set STORE_NAME to your shop, TAGLINE to your headline and SUPPORT_EMAIL to your support address, then rewrite the headlines, paragraphs and labels written for the default store so they match your brand. After that, replace the five studio product photos and the invented product data with your own devices, prices and specifications.
 
-### What should I change first to make the Consumer Electronics Store template fit my retail business?
-Start with the three variables: STORE_NAME, TAGLINE and SUPPORT_EMAIL. Then replace the invented product series, studio photos and spec tables with your own catalog data. Adjust the category mega menu to your actual departments, and update the seeded tracking order IDs and deals page so the storefront reflects your real ranges and promotions.
+### How does the cart and protection plan work in the Consumer Electronics Store template?
+A slide-over cart drawer opens from every page with quantity steppers and a per-item toggle for a 2-Year Protection Plan add-on. Cart items, plan selections, compare picks and placed mock orders are saved in the browser, so a shopper can leave and return. The three-step checkout is labelled as a demo and creates a trackable order code instead of taking payment.
 
-### How does the mock checkout and order tracking work in this electronics store template?
-The Consumer Electronics Store template walks shoppers through Shipping, Delivery Speed and Review in a three-step checkout that is clearly labelled as a demo with no real payment. Placing an order creates a trackable code, and the tracking page is pre-seeded with two sample order IDs plus any new mock orders, each showing a four-stage fulfillment stepper. Placed orders persist in localStorage.
+### Is there a consumer electronics store website template I can build with AI?
+Yes. VibeFather publishes the Consumer Electronics Store template as a written prompt you hand to an AI coding agent, and two live demos were built from it: VoltGrid Hardware by Gemini 4 Neon in Antigravity and Kinetik Goods by GPT-6.2 Sol in Codex. The template covers seven pages, including a category catalog with spec filters, product detail pages, comparison, deals, checkout and order tracking.
 
 ### How do I build a consumer electronics store with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add consumer-electronics-store, replace [STORE_NAME], [TAGLINE] and [SUPPORT_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

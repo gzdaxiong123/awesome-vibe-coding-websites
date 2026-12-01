@@ -54,27 +54,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A village greengrocer that delivers: set BRAND and CITY to your shop and town, then trim the forty-five products down to the produce you actually stock each week.
-- A farm shop box scheme: raise FREE_DELIVERY to your box threshold, rewrite the recipes around seasonal produce and use the delivery slot picker for your two-hour drop windows.
-- A small health food store: keep the aisle chips but rename them to supplements, grains and dairy-free, and rework the recipes into simple everyday meals from your shelves.
-- A market stall going online: set BRAND to the stall name, keep the quantity steppers for weighed items and link the past orders page so regulars can reorder their usual basket.
+- A farm shop that delivers: set BRAND to the farm name, CITY to its delivery area and FREE_DELIVERY to its threshold, then replace the seed products with its produce and prices.
+- A local greengrocer: keep the aisle chips but rename them to fruit, vegetables and salad in the content file, and swap the studio product photographs for your own plain-background shots.
+- A meal-kit seller: turn each recipe into a box, list its ingredients from the shop, and point the add-everything button at the basket so customers build a box in one click.
+- A health food store: keep the quantity steppers and delivery slot picker, and edit the seed to stock supplements and pantry staples with the leaf green and tomato palette intact.
 
 ## FAQ
 
-### How do I change the shop name, delivery town and free-delivery threshold in the Online Grocery Delivery Store template?
-The Online Grocery Delivery Store template keeps three variables in its content file: BRAND for the shop name, CITY for the delivery town and FREE_DELIVERY for the basket total that unlocks free delivery. Change those three values, then rewrite every headline, label and paragraph that mentions the old ones so the copy stays consistent across the shop, recipes, basket and orders pages.
+### How do I add a wine club signup or subscription box to an online grocery delivery store?
+The Online Grocery Delivery Store template stores its basket, orders and preferences in the browser, so a subscription signup is a new section rather than a checkout change. Add a signup block to the basket page beside the delivery slot picker, label it in the content file, and keep the recurring order as a saved past order that customers can reorder in one click. Real payments and recurring billing need a backend the template does not include.
 
-### How do I edit the products, prices and aisles in the Online Grocery Delivery Store template?
-Products, prices, aisle names, recipes, delivery slots and past orders all live in the seed data file. Edit the product entries to match your own stock, set each price, and rename or regroup the aisle chips so the search and filter still make sense. The product photographs crop from studio image sheets, so swap in your own images and update the cell positions for each tile.
+### Can I change the products, prices and aisles in the grocery shop template?
+Yes. The Online Grocery Delivery Store template keeps its 45 products, aisle names, recipes, delivery slots and two past orders in a seed file, and all copy, aisle labels, search suggestions and form labels in a content file. Edit products and prices in the seed, and change the shop name, delivery town and free-delivery threshold through the BRAND, CITY and FREE_DELIVERY variables. Layout, palette and motion stay as described.
 
-### How does the recipe-to-basket feature work in the Online Grocery Delivery Store template?
-Each recipe in the Online Grocery Delivery Store template lists ingredients that come from the shop, shows three short steps and has one button that adds everything to the basket at once. Recipes are a shortcut for shoppers who do not want to search aisle by aisle. To adapt them, replace the recipe entries in the seed with your own dishes and point each ingredient at the matching product.
+### How does the free delivery meter work in this grocery template?
+The Online Grocery Delivery Store template shows a free-delivery meter on the basket page that fills as the basket total climbs toward the FREE_DELIVERY threshold, which defaults to $40. Change the threshold by editing the FREE_DELIVERY variable. The meter reads the running basket total, so it updates as customers add products with the quantity steppers or empty a recipe into the basket.
 
-### Can I use the Online Grocery Delivery Store template for a client's grocery or farm shop site?
-Commercial and client use of the Online Grocery Delivery Store template needs Pro. Pro templates show the brief, stack and variables publicly and give Pro members the full prompt plus the source code of the demos. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a paid client build requires the Pro route.
+### Where are the basket and past orders stored in the grocery delivery template?
+The Online Grocery Delivery Store template keeps the basket, delivery slot, substitution preferences and past orders in the browser's localStorage, under keys built from the shop name, so nothing is sent to a server. Placing a sample order saves it to past orders, and customers can reorder it in one click. Clearing browser storage wipes the basket and order history, and orders do not sync between devices.
 
-### Where is the basket and order data stored in the Online Grocery Delivery Store template?
-The Online Grocery Delivery Store template stores the basket, past orders and delivery preferences in the browser using localStorage, keyed by a slug built from the shop name. There is no backend, server code or external API, so placing an order saves a sample order to the past orders list rather than sending it anywhere. Connecting a real checkout or order system would need work beyond the template.
+### Can I use the Online Grocery Delivery Store template for a client's farm shop?
+Commercial and client use of the Online Grocery Delivery Store template needs a Pro membership, which also gives you the full prompt and the source code of the demos. Free prompts and every DESIGN.md are for personal, non-commercial use only. For a client farm shop, set BRAND to their name, CITY to their delivery town and FREE_DELIVERY to their threshold, then rewrite the copy in the content file to match.
 
 ### How do I build an online grocery delivery store with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add online-grocery-delivery-store, replace [BRAND], [CITY] and [FREE_DELIVERY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A design studio collective: set SPACE to your studio name, raise DESKS to your real capacity and rewrite the plans around resident desks and shared meeting rooms.
-- A neighborhood cafe with work tables: keep the map and tour form, swap the amenities grid for coffee, Wi-Fi and quiet-hours details, and rename the plans to table passes.
-- A small-town shared office: set CITY to your town, lower DESKS, and rewrite the events section around local meetups and skill swaps for remote workers.
-- A freelance-friendly workspace: adjust VIBE to your atmosphere, keep the noise-honesty strip and rewrite the tour form's reassurance to match how your space actually sounds.
+- A neighborhood studio for freelancers: set SPACE and CITY to your name and street, DESKS to your real count, and swap the private rooms for sound booths on the floor map.
+- A converted warehouse shared office: use VIBE to describe the building honestly, rewrite the noise strip for your actual sound levels, and adjust the three plans to your day-pass and monthly rates.
+- A small-team coworking loft: lower DESKS to your capacity so zone tooltips stay true, trim the amenities grid to what you really offer, and rewrite the events for your own community nights.
+- A coworking brand opening a second location: keep the layout, set SPACE and CITY for the new site, and rewrite the hero and tour reassurance so each location page reads as its own space.
 
 ## FAQ
 
-### How does the interactive floor map on the Coworking Space Website template work?
-The Coworking Space Website template draws its floor map as architectural linework, with hot desks, dedicated desks and private rooms as separate zones. Hovering a zone shows an availability tooltip such as how many desks are free, and clicking selects that spot. The selection carries through to the tour booking form, so the visitor's chosen zone is part of the tour request. Availability is clearly labeled sample state seeded locally, so you replace it with your real desk counts.
+### Is there a free coworking space website template I can build with AI?
+Yes. The Coworking Space Website template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can run the prompt in an AI coding agent and get a single-page site with a floor map, membership plans, amenities, events and a tour form. Commercial or client work needs Pro.
 
-### What membership plans and pricing can I show with the Coworking Space Website template?
-The Coworking Space Website template includes three membership plans with monthly and day-pass pricing, plus a featured card that lifts permanently to draw the eye. Plan names, prices and availability lines are all editable content, so you can set a hot desk plan, a dedicated desk plan and a private room plan for your own space. The hero also shows a desks-from price, which you set alongside the desk count.
+### What is the interactive floor map and how does it work?
+The Coworking Space Website template draws the floor as architectural linework where hot desks, dedicated desks and private rooms are hoverable and clickable. Hovering shows an availability tooltip such as how many desks in a zone are free, and clicking selects that zone, which carries through to the tour booking form. The availability shown is clearly labeled sample state, seeded locally in the browser, so you replace it with your own zone counts.
 
-### Can I change the desk count, city and space name in the Coworking Space Website template?
-Yes. The Coworking Space Website template is driven by four variables: SPACE for the space name, CITY for the location, DESKS for the total desk count and VIBE for a short phrase describing the atmosphere. Changing DESKS updates the hero strip, the map's zone capacities and the plans' availability lines. The default content follows an invented 40-desk space in a converted print works, but the structure suits any shared workspace.
+### How do I change the space name, city and desk count in this template?
+Set the four variables: SPACE for the space name, CITY for the location, DESKS for the total desk count and VIBE for the lowercase atmosphere phrase. They feed the wordmark, page title, hero, map zone capacities, plan availability lines, events and footer, and the email address and saved tour state derive from the space name. Then rewrite the copy in the single content file so headlines match your real space.
 
-### Does the Coworking Space Website template include event RSVP and a tour booking form?
-The Coworking Space Website template includes four community events with client-side RSVP, where clicking toggles a button to Going and updates the count. The tour booking form lets a visitor pick a day, enter their details and confirm, and it carries the floor map selection through to a client-side confirmation. Everything runs in the browser and nothing is submitted anywhere, so you connect the form to your own booking or mailing tool.
+### What sections does the Coworking Space Website template include?
+The Coworking Space Website template is one page with a hero showing desks-from pricing over a lounge photograph, the interactive floor map, three membership plans with monthly and day-pass pricing, an amenities grid, four community events with client-side RSVP, a strip that answers the noise question honestly, and a tour booking form that confirms in the browser. Everything runs client-side with no backend or external APIs.
 
-### Is the Coworking Space Website template free, and can I use it for my own coworking business?
-The Coworking Space Website template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, including running it for your own coworking business or for a client, needs Pro. Pro members see the full prompt and get the source code of the demos. The template shows the brief, stack and variables publicly.
+### Can visitors actually book a tour or RSVP through the site?
+No booking reaches a server. The Coworking Space Website template keeps the tour form, day selection and event RSVPs in browser storage, so a visitor picks a day and gets a client-side confirmation, and an RSVP toggles to Going with a count that updates. Nothing is submitted anywhere, so connect the form and RSVP actions to your own scheduling or mailing tool before you take real tours.
 
 ### How do I build a coworking space website with AI?
 Copy the prompt from this page or run npx vibefather add coworking-space-website, replace [SPACE], [CITY], [DESKS] and [VIBE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

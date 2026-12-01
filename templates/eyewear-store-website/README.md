@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An optician with a physical practice: set BRAND and CITY, set EXAM_FEE to your real exam price, and rewrite the fitting note to mention your in-store adjustments.
-- A coastal sunglasses label: choose cobalt as ACCENT, replace the frame catalog with your sunglass shapes and drop the exam section for a stockist list.
-- A small design eyewear studio: keep the editorial paper look, swap the six photos for your own shoot and set the two in-store fittings to your newest arrivals.
-- A mobile optician visiting offices: keep the frame finder, rewrite the hero sub to mention home and workplace visits, and point exam booking at your own calendar.
+- An independent optician: set BRAND to your practice name, CITY to your town, EXAM_FEE to your real exam price and point the booking chips at your actual clinic days.
+- A coastal sunglasses label: choose cobalt as ACCENT, rewrite the frame names for your sunglass line and swap the exam section copy for a stockist or fitting note.
+- A design-led eyewear studio: keep the paper ground and tracked wordmark, replace the six photographs with your own shoot on matching paper and set each frame's shape and face width.
+- A local shop testing a frame-finder: adjust the quiz steps and result mapping so each face shape, style and material answer lands on a frame you actually stock.
 
 ## FAQ
 
-### How do the frame filters and the frame finder quiz work on the Eyewear Store Website template?
-The Eyewear Store Website template filters its frame grid live by shape, color and face width, and the cards glide into place with a Motion layout animation instead of jumping. The three-question frame finder asks face shape, style and material, then ends with a recommended pair that links to its product page. Six frames carry the catalog and two more are named as in-store fittings.
+### Is there a free optical store website template I can build with AI?
+The Eyewear Store Website template on VibeFather is free to use: its full prompt and DESIGN.md are published for personal, non-commercial projects under CC BY-NC 4.0. It builds a two-page shop with a filtered frame grid, a three-question frame finder, query-routed product pages and an exam-booking section, all running client-side on React, Tailwind CSS and Motion with no backend.
 
-### How do I change the brand name, city, exam fee and accent color on the Eyewear Store Website template?
-The Eyewear Store Website template has four variables: BRAND, CITY, ACCENT and EXAM_FEE. Set ACCENT to persimmon or cobalt and the accent, hover and selected states follow. BRAND drives the wordmark, page titles and the local storage keys, CITY appears in the hero eyebrow, exam section and footer address, and EXAM_FEE is the price string for the twenty-minute exam.
+### How does the frame finder quiz pick a recommendation?
+The Eyewear Store Website template's frame finder asks three questions — face shape, style and material — and maps each combination to one of the six frames in the catalog through a result table in the content file. The recommended pair links straight to its product page. To change the logic, edit the quiz steps and result mapping alongside the frame entries so every path still lands on a real frame.
 
-### How does exam booking work on the Eyewear Store Website template without a backend?
-Exam booking on the Eyewear Store Website template is a demo: sample day chips and time slots, saved in the browser locally and labeled honestly as a demo. Nothing is sent anywhere, so no appointment is confirmed. To take real bookings, point that section at your own scheduling tool or replace it with a form your team reads.
+### Can shoppers filter frames by face width and color on this template?
+Yes. The Eyewear Store Website template's frame grid filters live by shape, color and face width, and cards glide into place with Motion layout animations rather than jumping. Each frame in the content file carries a shape, a colorway, a face width of narrow, medium or wide, and a price, so adding a frame means adding one entry with those fields and its photograph.
 
-### Can I add more frames or a new colorway to the Eyewear Store Website template?
-Yes. The Eyewear Store Website template keeps every frame in one content file: slug, name, shape, colorway, face width, price, image, alt text, a colorway list and a lens note. Add entries there and the grid, filters and product page pick them up. Product pages are query-routed, so a new frame needs its image added alongside the six bundled studio photographs.
+### How do I change the brand name, city, accent color and exam fee?
+Four variables in the Eyewear Store Website template rewrite the site: BRAND sets the wordmark, page titles and saved-list keys; CITY appears in the hero eyebrow, exam section and footer address; ACCENT switches between persimmon and cobalt across buttons, chips, quiz progress and links; and EXAM_FEE sets the price shown in the booking section and the product page fitting note. All copy lives in one content file.
 
-### What should I change first on the Eyewear Store Website template, and what should I watch out for?
-Start with the four variables and the copy in the content file, since the default text is written for Alder & Iris in Hudson, New York. Swap the bundled photographs for your own frames on paper backgrounds, keeping the macro feel and soft daylight. Watch the demo exam booking and the localStorage try-on list: both stay in the visitor's browser, so neither reaches your shop.
+### What happens when someone opens a product page without choosing a frame?
+The Eyewear Store Website template's product page reads the frame from the address query and, if the slug is missing or unknown, shows the first frame in the catalog instead of an empty or not-found state. On that page, colorway swatches and lens options crossfade the backdrop and roll the price as the shopper chooses, so no selection ever leaves the page blank.
 
 ### How do I build an eyewear store website with AI?
 Copy the prompt from this page or run npx vibefather add eyewear-store-website, replace [BRAND], [CITY], [ACCENT] and [EXAM_FEE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

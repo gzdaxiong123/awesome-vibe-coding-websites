@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A condo management firm: set BRAND and CITY to your portfolio, swap the eight listings for your condos, and rewrite the fee table around board reporting and common-area coordination.
-- A single-broker leasing office: set FOUNDER to the broker, trim the owner services to leasing and renewals, and point the rental analysis form at your own inbox.
-- A landlord with a small portfolio: keep the transparent fee table, replace the service-area map with your actual towns, and seed My requests with your real maintenance categories.
-- A regional firm covering several towns: set EXPERIENCE to your years, resize the map dots to your door counts, and add your own towns to the rental analysis form copy.
+- A solo landlord-turned-manager: set BRAND to your name and CITY to your town, then cut the fee table to your actual rates and keep the income estimator as your main sales tool.
+- A condo association manager: swap the eight rental listings for your available units, change the type chips from House and Townhome to your building names, and keep the maintenance flow for owners.
+- A student-housing operator: set EXPERIENCE to your years near campus, replace the towns on the service-area map with your neighborhoods, and point the apply steps at your lease dates.
+- A commercial property firm: keep the owner fee table and rental analysis form, replace the tenant rentals grid with suite listings and change maintenance categories to fit building systems.
 
 ## FAQ
 
-### How does the rental income estimator on the Property Management Company Website work?
-The rental income estimator on the Property Management Company Website takes four inputs: monthly rent, vacancy weeks per year, management fee percentage and maintenance reserve percentage. It shows gross annual rent, the vacancy deduction, the management fee cost and the reserve cost, then net annual and net monthly income with every line visible. Inputs persist in the browser, and a footnote states the math uses sample assumptions rather than a guarantee of income.
+### How does the rental income estimator on the Property Management Company Website template work?
+The Property Management Company Website template includes a rental income estimator with four sliders: monthly rent from $800 to $5,000, vacancy weeks per year from 0 to 8, management fee from 6% to 12% and maintenance reserve from 3% to 10%. It shows net monthly income in large type plus a visible line list: gross annual, vacancy cost, management fee and reserve, each deduction shown separately, with a footnote that it is sample math, not a guarantee of income.
 
-### Can tenants submit maintenance requests through the Property Management Company Website template?
-Tenants can submit maintenance requests through the Property Management Company Website template without creating an account. The form asks for the property, a category such as Plumbing or HVAC, an urgency level and a description. Emergency requests show the office phone number instead of the form. Submitted requests appear in a local My requests list with Submitted, Scheduled and Done steps, and the list starts with two labeled sample requests so it is never empty.
+### What does the transparent fee table on the Property Management Company Website template include?
+The Property Management Company Website template lists five fee rows: a leasing fee of 75% of one month's rent paid only when a tenant signs, management at 8.5% of collected rent never charged on vacancy, a $250 renewal fee when the same tenant re-signs, maintenance coordination included with vendors at volume rates and no markup, and a lease-out guarantee that re-leases free if a placed tenant breaks the lease in the first six months.
 
-### What should I change first after downloading the Property Management Company Website template?
-Set the five variables first: BRAND for the firm name, CITY for the home base, FOUNDER for the managing broker, PHONE for the office and emergency line, and EXPERIENCE for the years managing. Then replace the invented fee rows, the eight sample rental listings, the seeded maintenance requests, the testimonials and the six towns on the service-area map with your own real details.
+### Can tenants submit maintenance requests without creating an account on the Property Management Company Website template?
+Yes. The Property Management Company Website template gives tenants a maintenance form with a property select, category chips for plumbing, electrical, appliance, HVAC and general, urgency chips for routine, urgent and emergency, a description field and an optional photo note. Submitting adds the request to a local My requests list with status steps from Submitted to Scheduled to Done, saved in the browser with no login. Choosing Emergency shows a call line instead of the form.
 
-### How do I adapt the Property Management Company Website to a condo management company instead of houses?
-The Property Management Company Website template already suits condo management. Change the rental listings from houses and townhomes to condos, adjust the type filter chips, and rewrite the owner services and fee table for condo-specific work such as board reporting and common-area coordination. The income estimator, maintenance flow and rental analysis form stay as they are, since the math and request categories apply to any residential unit.
+### What are the property management website examples built from this template?
+The Property Management Company Website template has two live demos: a rental management version set in Ellsworth built with GLM-5.3 in ZCode, and a condo management version set in Port Bay built with Kimi K3.1 Pro in Kimi Code. Both run the same two-path layout for owners and tenants, with the firm name, town, broker, phone and years swapped through the template variables.
 
-### Can I use the Property Management Company Website template for a client's property management firm?
-Commercial and client use of the Property Management Company Website template requires Pro. Pro members see the full prompt and get the source code of the demos, which is what you need to rebrand and deploy a site for a paying client. Free prompts and DESIGN.md files cover personal, non-commercial use only under CC BY-NC 4.0.
+### How do I change the firm name, town and broker on the Property Management Company Website template?
+The Property Management Company Website template has five variables: BRAND for the firm name, CITY for the town used in the map star and office address, FOUNDER for the managing broker named in the hero and testimonials, PHONE for the office and emergency line, and EXPERIENCE for the years managing. Changing them rewrites the dependent copy, the tel link, the service-area map labels and the saved data keys.
 
 ### How do I build a property management company website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add property-management-company-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A small cidery: set BRAND and CITY to your orchard taproom, rewrite the twelve beers as ciders with their own styles and swatch colors, and keep the flight builder and tours booking.
-- A neighborhood taproom with rotating guest taps: replace the invented beer list with your current pours, update the food-truck rhythm to your real weekly schedule, and point PHONE at the bar line.
-- A brewery that runs tours and tastings: fill the tour booking slots with your real times and party sizes, name FOUNDER as your head brewer, and set EXPERIENCE to your years brewing.
-- A meadery or wine taproom: re-point the filter families to dry, sweet and sparkling, swap the merch grid for your bottles and glasses, and keep the age gate and flight paddle as they are.
+- A small cidery: set [BRAND] and [CITY], then rewrite the twelve taps as ciders with their own swatches and keep the flight builder's four-pick limit.
+- A meadery taproom: swap the beer styles and tasting notes for meads and strengths, and re-point the strength filter chips to your session and bold pours.
+- A brewery running tours: keep the tours booking with party size and slots, and rewrite the tour copy around [FOUNDER] and your [EXPERIENCE] years brewing.
+- A new taproom with merch: replace the merch grid items with your own shirt and glass designs, and link each card to your shop or taproom counter.
 
 ## FAQ
 
-### How does the flight builder on the Craft Brewery Taproom Website template work?
-The Craft Brewery Taproom Website template lets a visitor pick any four beers from the tap list, and a code-drawn wooden paddle fills with color-coded tasters in the order they were chosen. A summary card lists each beer's name, style and ABV with the sample pour total. A fifth pick shakes the paddle, and the selection is saved in the browser so it survives a reload.
+### How does the flight builder on the Craft Brewery Taproom Website work?
+The flight builder lets a visitor pick up to four beers from the twelve-beer tap list, and a drawn walnut-brown paddle fills with color-coded tasters in their chosen order. A summary card lists each beer's name, style and ABV with the pour total. A house flight preset picks four beers at once, and the selection is remembered on return visits. A fifth pick shakes the paddle and shows a limit message.
 
-### How do I change the invented beers, food trucks and events to my own brewery's real ones?
-All sample content in the Craft Brewery Taproom Website template sits in one content file, so you replace the twelve invented beers, food trucks, events, tour slots and merch items there. Each beer needs a name, style, family, ABV, IBU, tasting note and swatch color so the filters and flight paddle keep working. Trucks and bands are invented in the demo and should be swapped for your real schedule.
+### Can I change the twelve beers, food trucks and events to match my own brewery?
+Yes. The Craft Brewery Taproom Website keeps all copy and data in one content file, so you can rewrite the twelve beers with your own names, styles, ABV, IBU, tasting notes and swatch colors, plus the food trucks, weekday events, tour slots and merch items. The five variables swap brewery name, town, head brewer, phone and years brewing, and the dependent copy is rewritten to match.
 
-### What do the five variables in the Craft Brewery Taproom Website template control?
-The Craft Brewery Taproom Website template uses five variables: BRAND sets the brewery name and the hop-cone logomark, CITY places the taproom in the hero, hours and footer, FOUNDER names the head brewer in the hero and tour copy, PHONE builds the taproom phone link, and EXPERIENCE states the years brewing. Every other headline is written for the default values and should be rewritten when yours differ.
+### Is there a free craft brewery website template I can build with AI?
+The Craft Brewery Taproom Website is a free template on VibeFather, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client use needs Pro, which also gives you the full prompt and the demo source code. You can add it to a project with the VibeFather command line and edit the content file.
 
-### Can I turn the Craft Brewery Taproom Website template into a cidery or meadery site?
-Yes. The Craft Brewery Taproom Website template is built for breweries, cideries and taprooms, and the tap list fields carry over directly: swap beer styles for cider or mead styles, keep the family and strength filters, and set each swatch color to the drink's real tone. The flight builder, food-truck rhythm, tours booking and age gate all work the same way for a cidery.
+### How do I adapt the tap list filters and flight builder for a cidery or a wine taproom?
+A cidery or wine taproom can re-point the tap list and flight builder by rewriting the twelve entries in the content file: change the style names, strength figures and swatch colors to your pours, then adjust the family and strength filter chips to match. The flight builder's four-pick limit and summary card carry over unchanged, and the drawn paddle still fills in selection order.
 
-### How does the age gate behave for returning visitors on the Craft Brewery Taproom Website template?
-The Craft Brewery Taproom Website template shows a full-screen cream age gate on the first visit only, with a code-drawn hop cone and two choices. Confirming stores the answer in the browser and fades the gate out, so returning visitors go straight to the page. Choosing not yet swaps in a friendly panel pointing to food trucks and root-beer floats instead of blocking the site.
+### What should I change first after adding the Craft Brewery Taproom Website to my project?
+Start with the five variables: set the brewery name, town, head brewer, phone and years brewing so the hero, hours, footer and tour copy all read as yours. Then replace the twelve invented beers and their swatch colors, the food trucks and the weekday events with your real taproom schedule. Check the age gate and tour booking still work after the content swap.
 
 ### How do I build a craft brewery taproom website with AI?
 Copy the prompt from this page or run npx vibefather add craft-brewery-taproom-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

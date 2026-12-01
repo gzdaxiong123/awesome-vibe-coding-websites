@@ -54,27 +54,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie software founder: set [BRAND] to your product name, [PROMISE] to the one thing it does, and [DATE] to your ship date.
-- A coffee subscription roaster: keep the countdown, rewrite the three feature chips as roast, cadence and delivery, and swap the promise for your first box.
-- A podcast or newsletter launch: point [BRAND] at the show, set [PROMISE] to the weekly promise, and change the footer chips to your channels.
-- A local studio opening a new space: use [DATE] for opening day and rewrite the feature chips as what visitors will find inside.
+- An indie software founder: set BRAND to your product, PROMISE to the one job it does, and DATE to your launch day so the countdown runs.
+- A coffee subscription: swap the three feature chips for roast, delivery and pricing notes, and point the email line at your mailing list.
+- A startup running a private beta: keep the promise short, relabel the button around early access, and link the footer to your changelog.
+- A solo maker teasing a side project: use the drawn brand glyph with your initials and keep the single promise line plain and unhyped.
 
 ## FAQ
 
-### How does the countdown on the Coming Soon Page work, and what happens when the date arrives?
-The Coming Soon Page reads the [DATE] variable and ticks a live countdown of days, hours, minutes and seconds every second, with tabular digits so the width never jumps. When the target time passes, the countdown row crossfades to a launch line and the warm aurora layer brightens one step. Set [DATE] to a future date written like a full calendar date; the date itself is never printed on the page.
+### Is there a free coming soon page template I can build with AI?
+The Coming Soon Page on VibeFather is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build and publish your own single-screen launch page at no cost. Commercial or client work needs Pro, which also gives you the source code of the demos.
 
-### Where do the emails from the Coming Soon Page signup form actually go?
-Nowhere. The Coming Soon Page email capture validates the address inline and saves it to the browser's local storage only, then shows a saved state that says the demo sends nothing. There is no backend, no server code and no external API. To collect real addresses you would connect the form to your own mailing list or form service after building the page.
+### How do I set the launch date and brand name in the Coming Soon Page template?
+The Coming Soon Page template runs on three variables: DATE, BRAND and PROMISE. Set DATE to the full future date the countdown runs to, BRAND to your one-word product name, and PROMISE to a short lowercase phrase describing what is coming. The date itself never prints on the page; it only drives the live countdown.
 
-### What do I need to change first to make the Coming Soon Page my own?
-Change the three variables first: [BRAND] sets the wordmark, page title, footer and the hello@ email address; [PROMISE] sets the H1's second line and the feature chips; [DATE] sets the countdown target. Then rewrite the three feature chips and the micro-footer links in the single content file so the copy matches your launch.
+### Does the email signup on the Coming Soon Page actually collect addresses?
+No. The Coming Soon Page email capture is client-side only: it validates the address inline and saves it in the visitor's own browser, then shows the saved state. Nothing is sent anywhere and there is no backend. To collect real signups you would connect the form to your own mailing list service after generating the page.
 
-### Is the aurora background on the Coming Soon Page an image or WebGL, and what about reduced motion?
-The Coming Soon Page aurora is pure CSS: three layered radial gradients in warm apricot, deep blue and violet that drift on slow, staggered loops, plus a fine SVG-noise grain overlay. There are no images and no WebGL. Under prefers-reduced-motion the gradients stay visible but stop moving, and the countdown keeps ticking because the tick is information, not decoration.
+### What happens on the Coming Soon Page when the countdown reaches zero?
+When the countdown on the Coming Soon Page reaches zero, the four digit cells crossfade to a launch line and the aurora's warm layer brightens one step. The countdown keeps ticking under reduced motion while the aurora freezes, so the timer stays accurate for visitors who turn animations off.
 
-### What does the Coming Soon Page template include beyond the countdown and email form?
-The Coming Soon Page is one screen with a drawn brand mark and wordmark, a one-line promise, the live countdown, the email capture with inline validation and a saved state, a teaser row of three feature chips with icons, and a micro-footer with drawn social chips and the credit line. The whole page fits in a single 100dvh column at a 720px max width.
+### Can I get the Coming Soon Page as plain HTML and CSS?
+The Coming Soon Page builds to static files: HTML, hashed JavaScript and CSS, fonts and a favicon in a dist folder, with no backend or external APIs. It is written in React with Tailwind CSS and Motion, so the output is HTML and CSS after a build rather than a hand-written single file.
 
 ### How do I build a coming soon page with AI?
 Copy the prompt from this page or run npx vibefather add coming-soon-page, replace [BRAND], [PROMISE] and [DATE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

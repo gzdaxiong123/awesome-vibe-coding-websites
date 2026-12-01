@@ -66,27 +66,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An AI avatar app for teams: set PRODUCT to avatar generation, rewrite the how-it-works steps around uploading a photo, and swap the gallery tiles for portrait results.
-- A concept art tool for game studios: set AUDIENCE to art directors and illustrators, change the style chips to environment and character tags, and rewrite pricing around concept drafts.
-- An upscaling service for photographers: set CREDIT_NAME to upscales, replace the before and after slider modes with your finishing presets, and rewrite the FAQ around file sizes.
-- An indie founder launching a product shot generator: set BRAND to your tool, rewrite the hero subhead for ecommerce sellers, and point the sign-up band email field at your list.
+- An indie avatar app: set BRAND to your tool, PRODUCT to an avatar generator, and rewrite the gallery tiles around portrait styles with your own credit costs.
+- A concept art tool for game studios: set AUDIENCE to art directors, swap the how-it-works cards for sketch-to-render steps and use your own HD pricing numbers.
+- A product photography service: keep the before and after slider, replace the gallery with studio shots and set CREDIT_NAME to renders for client billing.
+- A solo upscaling launch: set PRODUCT to an upscaler, trim the gallery to one style row and point the sign-up band email field at your waitlist.
 
 ## FAQ
 
-### What happens in the first screen of the AI Image Generator Landing Page?
-The hero shows a glass prompt box typing an example prompt letter by letter while a Generate button fills a progress bar. Beside it, a large image dissolves into a matching picture through a small hand-written WebGL shader. Five prompt and image pairs loop, and a thumbnail strip lets visitors jump between them. The effect is built with React, Tailwind CSS and Motion.
+### Is there a free AI website template generator I can use for an image app landing page?
+The AI Image Generator Landing Page is a free VibeFather template: its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You get the full prompt, the design system and three live demos, so you can run it through Claude Code, Codex, Cursor or another AI coding agent and get a working dark landing page for an image, avatar or upscaling product.
 
-### What sections come after the hero on this AI image generator template?
-The AI Image Generator Landing Page follows a generative product order: a stats strip, three how-it-works cards with interface mocks, a feature bento, a draggable before and after slider with three finishing modes, a filterable masonry gallery, credit-based pricing, an FAQ and a sign-up band over a blurred collage of results. Each section is written to be rewritten for your own product.
+### How does the typing prompt hero and image morph actually work in this template?
+The AI Image Generator Landing Page types an example prompt letter by letter into a glass prompt box while a Generate button fills a progress bar. Beside it, a hand-written WebGL shader dissolves one image into the next with a noise-driven edge glow. Five prompt and image pairs loop, and visitors can jump between them using the thumbnail strip. If WebGL is unavailable, the images crossfade instead.
 
-### How do I change the pricing and the credit name in this template?
-Set the CREDIT_NAME variable to the plural word your users spend per render, such as credits, sparks or tokens. The pricing math is spelled out in the prompt with cost per draft, standard image and HD image, so swapping in your own numbers is quick. The highlighted Creator plan uses the lifted background color and the accent gradient.
+### Can I change the credit pricing and the name of the usage unit to match my own product?
+Yes. The AI Image Generator Landing Page uses the CREDIT_NAME variable for the plural usage word and spells out the pricing math for cost per draft, standard and HD images. Set CREDIT_NAME to credits, sparks or tokens, then replace the numbers with your own. The prompt asks the builder to rewrite every plan, headline and answer so the pricing section stays consistent with your product.
 
-### Can I use the AI Image Generator Landing Page for an avatar or upscaling app instead?
-Yes. The PRODUCT variable is one lowercase phrase that completes the sentence about your brand, and any generative visual product fits: avatars, upscaling, concept art or product shots. The prompt asks the builder to rewrite every headline, step, feature and FAQ answer to match, while layout, colors, type and motion stay as described.
+### What should I change first in the AI Image Generator Landing Page template for my own brand?
+Start with the four variables: BRAND for the wordmark and page title, PRODUCT for the phrase that completes your brand name, AUDIENCE for who the page speaks to, and CREDIT_NAME for the usage unit. Then rewrite the hero subhead, how-it-works cards, feature bento, pricing plans and FAQ to match. The six images share one dusk-lit look, so swap them for your own results in the same tone.
 
-### What should I swap first when adapting this AI image generator template?
-Start with BRAND, PRODUCT, AUDIENCE and CREDIT_NAME, then replace the six images and the four canvas-drawn gallery tiles with your own results. The template keeps all copy, image paths and links in one content file, so you can change the words without touching components. The gallery tiles dim on hover to reveal the exact prompt, a style tag and a copy button.
+### Which parts of the AI Image Generator Landing Page are interactive for visitors?
+The AI Image Generator Landing Page includes a draggable and keyboard-accessible before and after slider with three finishing modes, a masonry gallery whose tiles dim on hover to reveal the prompt, style tag and copy button, and style chips that reflow the gallery. Reduced-motion visitors get full prompts, static images and a manual next button instead of the animated hero.
 
 ### How do I build an AI image generator landing page with AI?
 Copy the prompt from this page or run npx vibefather add ai-image-generator-landing-page, replace [BRAND], [PRODUCT], [AUDIENCE] and [CREDIT_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

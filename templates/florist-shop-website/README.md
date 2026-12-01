@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A wedding florist: set SHOP and CITY, replace the eight bouquets with ceremony and table arrangements, and keep the delivery date picker for event dates.
-- A plant and gift shop: keep the cart drawer and gift message notecard, but swap bouquets for potted plants and add vase-free options in the size picker.
-- A subscription flower service: use the subscriptions strip as the main offer, set BASE_PRICE to your weekly box and point the bouquet catalogue at add-on stems.
-- A farmers market stall: set CUTOFF to your market morning, shorten the delivery days and rewrite the care block for seasonal stems and pickup.
+- A neighborhood flower stall: set SHOP and CITY to your corner, CUTOFF to your real order hour, and rewrite the eight bouquet names and seasonal notes around what is in your buckets this week.
+- A wedding and event florist: keep the catalogue but replace the size picker copy with consultation tiers, and point the gift message field at a brief for the event date and venue.
+- A plant and gift shop: swap the bouquet photography for pots and wrapped gifts, adjust BASE_PRICE, and reword the vase toggle as a pot or wrap option.
+- A subscription-led florist: set the subscriptions strip to your weekly and fortnightly plans, and use the delivery date picker to let members choose their first delivery day.
 
 ## FAQ
 
-### How do I change the same-day cutoff hour and base bouquet price on the Florist Shop Website?
-The Florist Shop Website template drives its countdown, date picker and bouquet prices from two variables: CUTOFF, written like 2pm, and BASE_PRICE, the standard bouquet size price in digits. Set CUTOFF between noon and 4pm and every bouquet's posey and abundant sizes recalculate from its own base around that figure. Change both in the content file and the cutoff banner, same-day chip and catalogue stay consistent.
+### What does the Florist Shop Website template include for selling bouquets?
+The Florist Shop Website template is a single page with a hero and a live same-day cutoff clock, a catalogue of eight arrangements, three sizes (posey, bouquet, abundant) whose prices update live, a vase toggle, a delivery date picker for the next seven days with Sundays closed, a gift message field with a drawn notecard preview, a slide-over cart drawer with per-line sizes, vases, quantities and dates, a subscriptions strip, three reviews and a three-line flower care block. Checkout is a client-side confirmation that states nothing is charged.
 
-### Does the Florist Shop Website template take real payments?
-No. The Florist Shop Website template ends in a client-side confirmation: the cart drawer collects sizes, vases, dates and gift messages, then says plainly that nothing is charged. Everything runs in the browser and nothing is submitted anywhere. To take money you would connect the cart to your own payment and order system, which the template does not include.
+### How do I change the shop name, city and same-day cutoff in this florist template?
+The Florist Shop Website template keeps every string and setting in one content file, and the brief exposes four variables: SHOP, CITY, CUTOFF and BASE_PRICE. Set SHOP to your shop name and CITY to where you deliver; the wordmark, page title, footer and email address follow. Set CUTOFF to an hour between noon and 4pm to drive the countdown banner and the same-day chip, and set BASE_PRICE to the bouquet-size price your other sizes derive from.
 
-### How does the delivery date picker and gift message work on the Florist Shop Website?
-The Florist Shop Website template shows the next seven days as day chips, marks Sundays closed and offers a same-day chip that disappears once the CUTOFF hour passes. The gift message field sits with a drawn notecard preview that updates as you type, and the chosen date and message are stored per cart line, editable later in the slide-over drawer.
+### Is there a free flower shop website template I can build with AI?
+Yes. The Florist Shop Website template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can hand the prompt to an AI coding agent such as Claude Code, Codex or Cursor and get the single-page shop running in the browser. Commercial or client work needs Pro, which also unlocks the full prompt and the demo source code.
 
-### Is the Florist Shop Website template free to use?
-The Florist Shop Website prompt and its DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial work, including building a shop site for a paying client, needs Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and source code of the demos comes with Pro.
+### How does the delivery date picker and same-day cutoff work in the Florist Shop Website template?
+The Florist Shop Website template reads the CUTOFF variable against the visitor's clock. Before the cutoff hour the date picker shows a same-day chip; after it, the chip disappears and the countdown banner reports the hours and minutes left, turning to the deeper poppy accent in the final hour. The picker offers the next seven days, marks Sundays closed, and stores the chosen date on each cart line.
 
-### What should I edit first to make the Florist Shop Website template my own shop?
-Start with the four variables: SHOP for the wordmark, title, footer and email; CITY for delivery copy and reviews; CUTOFF for the countdown and same-day chip; BASE_PRICE for the bouquet price base. Then rewrite the copy in the single content file, including the eight bouquets, seasonal notes, three reviews and flower care lines, keeping the same length and tone.
+### Can I take real payments with the Florist Shop Website template?
+No. The Florist Shop Website template runs entirely in the browser with no backend and no external APIs, so its checkout is an honest client-side confirmation and the page says nothing is charged. To sell for real you would connect the cart to a payment provider or order form yourself; the drawer, line variants, quantities and delivery dates are already in place to hand off.
 
 ### How do I build a florist shop website with AI?
 Copy the prompt from this page or run npx vibefather add florist-shop-website, replace [SHOP], [CITY], [CUTOFF] and [BASE_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

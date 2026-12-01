@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A compounding pharmacy: keep the refill and transfer flows, then re-point the extra-service cards to compounded preparations and set BRAND and FOUNDER to your lab and head pharmacist.
-- A health-supply store: set CITY to your town, swap the vaccine slot chips for equipment fitting appointments and keep the ZIP delivery checker for local drop-offs.
-- A rural pharmacy with one van: narrow the in-zone ZIP list to your actual routes, change the out-of-zone note to mention counter pickup and adjust the hours block near the phone line.
-- A new pharmacist taking over an established counter: set EXPERIENCE to the years the store has stood, name yourself in FOUNDER and keep the transfer walkthrough to win patients from chains.
+- A compounding pharmacy: keep the refill and transfer flows, set BRAND and CITY, and rewrite the extra-services cards for custom compounds and dosage forms.
+- A health-supply store: set FOUNDER to the owner, swap vaccine slots for equipment fittings, and point the delivery checker at your own ZIP list.
+- A new neighborhood pharmacy: set EXPERIENCE low, lead the hero with the counter story, and link the pharmacist-chat line to your real phone number.
+- A rural pharmacy with a van route: keep the delivery checker, replace the invented zone list with your real ZIPs, and add hold-at-counter wording to the out-of-zone note.
 
 ## FAQ
 
 ### How does the refill request work on the Independent Pharmacy Website template?
-The Independent Pharmacy Website template includes a refill form with an Rx number field (pattern RX-######), your name, a pickup-or-delivery choice and morning, afternoon or evening time-window chips. Submitting validates inline, confirms with 'Request sent — we'll text when it's ready' and adds the refill to a 'My refills' list stored in the browser, showing the Rx number, method, window and a Requested chip. Statuses are demo only and never advance on their own.
+The Independent Pharmacy Website template's refill request asks for an Rx number in the RX-###### pattern, your name, pickup or delivery, and a time window of Morning 9–12, Afternoon 12–4 or Evening 4–7. Submitting validates inline, confirms with a success message, and adds the refill to a My refills list stored in the browser with a Requested chip. The list is demo data and never advances on its own.
 
 ### How do I change the pharmacy name, town and pharmacist on this template?
-Five variables control the Independent Pharmacy Website template: BRAND for the pharmacy name, CITY for the town, FOUNDER for the owner-pharmacist, PHONE for the store line and EXPERIENCE for the years on the corner. Change them and rewrite the dependent copy — the hero paragraph, transfer confirmation, delivery map label and footer — so no default-brand remnants remain. The tel: link is derived from PHONE using digits only.
+The Independent Pharmacy Website template exposes five variables: BRAND, CITY, FOUNDER, PHONE and EXPERIENCE. Set BRAND to your pharmacy name, CITY to your town, FOUNDER to the owner-pharmacist, PHONE to your store line and EXPERIENCE to a plain phrase like 12 years. Then rewrite the hero paragraph, transfer success message and footer copy in the content file so no default-brand remnants remain.
 
-### What does the delivery-area checker do and can I set my own ZIP codes?
-The Independent Pharmacy Website template's delivery checker takes a five-digit ZIP and matches it against an invented in-zone list of eight codes. In-zone returns a green 'Yes — same-day windows before 4 p.m., seven days' message; out-of-zone returns a tangerine note about pickup and holding at the counter. A drawn map shows the zone as a green blob over invented streets with the pharmacy marked. Replace the ZIP list and zone copy with your real service area.
+### Is there a free independent pharmacy website template I can build with AI?
+Yes. The Independent Pharmacy Website template is free on VibeFather, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work, including running it for a pharmacy you own as a business site, needs Pro. The demos were built by GLM-5.3 in ZCode and Kimi K3.1 Pro in Kimi Code.
 
-### Does the Independent Pharmacy Website template give medical advice or make drug claims?
-No. The Independent Pharmacy Website template deliberately gives no medical advice and makes no drug claims. Every health question routes to 'ask the pharmacist', and the footer states that the site books the service while the pharmacist answers every health question in person or by phone. Photos show plain-label bottles and boxes only, with no readable product labels or brand marks.
+### How do I add a delivery-area checker to a pharmacy website built with AI?
+The Independent Pharmacy Website template already includes a delivery checker: a five-digit ZIP input compared against an invented in-zone list. In-zone ZIPs get a green success note about same-day windows before 4 p.m., seven days; out-of-zone ZIPs get a tangerine note about pickup and holding at the counter. A drawn map shows the zone as a green blob over invented streets. Replace the ZIP list with your real service area.
 
-### What vaccines and health services can patients book on this pharmacy site?
-The Independent Pharmacy Website template lists five bookable services with slot chips: flu shot (walk-in or slot), shingles, pneumonia, travel health consult and blood pressure check (walk-in only). The booking form has a service select, morning, midday or late-afternoon slot chips, name and phone, and confirms with 'Booked (demo) — we text a confirmation.' Bookings persist in the browser under a brand-namespaced key.
+### Can the Independent Pharmacy Website template book vaccines and health services?
+The Independent Pharmacy Website template lists five services with slot chips: flu shot, shingles, pneumonia, travel health consult and blood pressure check. The booking form takes a service, a slot, name and phone, then confirms with a demo message. Flu shot and blood pressure check allow walk-in; the others book by slot. The footer states the site gives no medical advice and the pharmacist answers health questions in person or by phone.
 
 ### How do I build an independent pharmacy website with AI?
 Copy the prompt from this page or run npx vibefather add independent-pharmacy-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A working developer: set BRAND and AUTHOR_NAME to your own, keep the code blocks and footnotes, and rewrite the 12 seeded essays as build notes on your projects.
-- A travel writer: keep the serif reading layout, replace the seeded train essay with trip dispatches, and use the tag pills for regions instead of craft topics.
-- A design studio owner: set BIO_LINE to the studio's point of view, swap the About colophon for your team, and turn the Now page into current client work.
-- A newsletter author: point the local sign-up card copy at your dispatch rhythm and use the archive and tag collections as the public index of past issues.
+- A developer writing a technical notebook: set BRAND to your handle, keep the code blocks and footnotes, and replace the seeded essays with your own build notes and small-software write-ups.
+- A travel writer documenting slow journeys: set BIO_LINE to your route, swap the linocut figures for your own captioned illustrations, and tag every post under travel.
+- A bookbinder or print maker: use the Now page for workshop notes and the reading shelf, and rename the craft tag to your material or trade.
+- A teacher publishing long-form explainers: use series navigation for multi-part lessons, keep the auto table of contents, and set font size defaults so readers can enlarge body text.
 
 ## FAQ
 
 ### How do I add my own essays to the Personal Blog Website template?
-The Personal Blog Website template stores every post as a real Markdown file with YAML front matter inside the project, so you write your essay in Markdown and add fields like slug, title, volume, issueNum, readingMins, tags, series and excerpt. The 12 seeded essays are replaced by your own files, and no CMS or database sits between you and the writing.
+The Personal Blog Website template stores every essay as a plain Markdown file with front matter inside the project. Each file carries a slug, title, volume, issue number, reading time, tags, series, series part, figure key and excerpt. Add your own Markdown files with the same front matter and the home page, archive, tag collections and series navigation pick them up. The template ships with 12 seeded essays you can replace one by one.
 
 ### Is there a free personal blog website template I can build with AI?
-Yes. The Personal Blog Website template is free, and its published prompt plus the DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can build the full blog with an AI coding agent, including the Markdown essays, reading themes, archive and RSS preview. Commercial or client work needs Pro, which also brings the demo source code.
+Yes. The Personal Blog Website template is free on VibeFather, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can read the brief, stack and variables publicly and run the prompt in an AI coding agent to get the full site. Commercial or client work needs Pro, which also includes the source code of the demos.
 
-### Can readers change the reading theme and font size on the blog?
-Readers of the Personal Blog Website template can switch between Warm Paper, Charcoal Dark and Sepia themes and set body text to Small, Medium or Large. Their choices are saved in the browser with localStorage, so the preference holds across visits. The essay column is set to a 68-character measure and the controls respect reduced-motion settings.
+### What do the reading themes and font-size controls actually change?
+The Personal Blog Website template has three reading themes: Warm Paper, Charcoal Dark and Sepia. Readers switch them from a segmented pill in the top bar, and a separate control sets body text to Small, Medium or Large. Both preferences are saved in the browser, so a returning reader gets the same theme and size. The controls sit beside the masthead on desktop and stay reachable on phones.
 
-### What does the essay reader include besides the text?
-Each essay in the Personal Blog Website template opens with an estimated reading time, a scroll-tracking progress bar and an automatic table of contents that follows you down the page. Long-form posts also get syntax-tinted code blocks with one-click copy, clickable inline footnotes, captioned SVG figures, pull quotes, multi-part series links and a related essays strip.
+### Can I get the Personal Blog Website template from GitHub or install it with a command?
+The Personal Blog Website template is not distributed as a public GitHub repository. You add it to a project with the command npx vibefather add personal-blog-website, or you copy the published prompt into an AI coding agent and let it build the site. The prompt and DESIGN.md are free for personal, non-commercial use. Pro members also get the source code of the live demos.
 
-### How do I change the writer name, publication title and city in the template?
-The Personal Blog Website prompt uses four variables: BRAND for the masthead title, AUTHOR_NAME for the writer, LOCATION for the city shown on the About and Now pages, and BIO_LINE for the one-sentence intro. Set those before you generate, then rewrite the sample headlines, captions and essay copy so they match your own voice and subjects.
+### What should I change first after building the Personal Blog Website template?
+Start with the four variables: set BRAND to your publication name, AUTHOR_NAME to your name, LOCATION to your city and BIO_LINE to your one-sentence introduction. Then replace the 12 seeded Markdown essays with your own writing and update the About and Now pages. The default copy is written for a fictional writer in Gothenburg, so every headline, caption and excerpt needs rewriting for your voice.
 
 ### How do I build a personal blog website with AI?
 Copy the prompt from this page or run npx vibefather add personal-blog-website, replace [BRAND], [AUTHOR_NAME], [LOCATION] and [BIO_LINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

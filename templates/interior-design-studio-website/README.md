@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A home staging company: set STUDIO and CITY to your business, swap the four gallery rooms for staged listings and change the services to consultations, styling and install days.
-- A landscape design practice: rewrite STYLE_WORDS for outdoor rooms, replace the materials strip with hardscape and planting swatches, and use the before/after sliders for garden transformations.
-- A small hospitality design studio: set SCOPES to inns and restaurants, rewrite the four projects as dining rooms and lobbies, and point the consultation form's room options at commercial spaces.
-- A solo interior designer: set STUDIO to your own name, trim the services to your offer, and rewrite the five process steps in your voice while keeping the timeline layout.
+- A landscape design practice: set SCOPES to gardens and terraces, swap the room gallery for outdoor projects and keep the before/after sliders for planted borders.
+- A home staging company: point STYLE_WORDS at buyer-ready interiors, retitle the five process steps around listing timelines and keep the consultation form's budget bands.
+- A small hotel or restaurant owner: set SCOPES to inns and dining rooms, rewrite the four gallery rooms as hospitality spaces and adjust the form's room options.
+- A solo designer starting out: use your own name as STUDIO, set CITY to where you work and cut the services to the two or three you actually deliver.
 
 ## FAQ
 
-### How do the before/after sliders on the Interior Design Studio Website template work?
-The Interior Design Studio Website template hand-rolls two draggable before/after sliders on signature rooms. A centered handle with a circular grip moves with the pointer, and the before image is clipped so dragging right reveals more of the after shot. Arrow keys step the reveal by 5 percent, Home and End snap to the ends, and each slider is labeled for screen readers. Both images are generated in matched pairs so the reveal looks believable.
+### How do I add a wine club signup to a winery website built with AI?
+The Interior Design Studio Website template does not include a wine club signup; its only form is a consultation request that collects room, budget band, timeline and contact details and confirms in the browser. To add a wine club, ask your AI agent to place a second form near the gallery or footer, then point it at your email list tool. The template's form pattern gives the agent a working starting point for fields, focus states and a confirmation card.
 
-### What does the consultation form on the Interior Design Studio Website template ask for?
-The consultation form on the Interior Design Studio Website template asks for room, budget band, timeline, name, email and a short note. It confirms client-side with a sent card and keeps answers in browser storage, so nothing is submitted anywhere. To receive real requests, point the form at your own mailing list or form service. The room options follow the SCOPES variable, so they change with the work you take on.
+### What is the interior design fee structure template in this site?
+The Interior Design Studio Website template does not publish a fee structure. Instead, its services section lists three services with plain deliverables, and the consultation form asks for a budget band rather than a price. Studios using the template usually rewrite those three service descriptions to name their own deliverables and keep the budget bands as ranges in the form, so visitors self-qualify before they get in touch.
 
-### How do I change the studio name, city and style words on the Interior Design Studio Website template?
-Set STUDIO, CITY, STYLE_WORDS and SCOPES in the content file, then rewrite the headlines, captions and project lines to match. The Interior Design Studio Website template reads the wordmark, page title, footer, email address, hero line, materials caption, services intro and gallery from those values, so every section stays consistent. Keep the same tone and length when you rewrite, and replace the room photos with your own before/after pairs.
+### Where do I get interior design website ideas and examples I can actually build?
+The Interior Design Studio Website page shows two live demos built from the same prompt: a residential design studio by GLM-5.3 in ZCode and a hospitality design studio by DeepSeek V4.1 Flash in DeepSeek Harness. Both are full single-page sites you can open and drag through. They show two readings of one brief, which is a faster way to find ideas than browsing screenshots, because you can see the before/after sliders, process and gallery working.
 
-### What sections are included in the Interior Design Studio Website template?
-The Interior Design Studio Website template is one page with a finished-room hero, two before/after sliders, three services with deliverables, a five-step process timeline, a four-room gallery with scope and one line each, a materials palette strip drawn in CSS swatches, and a consultation form. A footer closes the page. Every section reads from one content file, so projects, services and process can be swapped without touching the layout.
+### How do I write the interior design description for the studio on this template?
+The Interior Design Studio Website template keeps every string in one content file, so the studio description lives in the hero line and the services intro. Rewrite those two passages first, using the studio name, city and style words as your anchors, then adjust the four gallery room descriptions and the five process steps to match. The default copy describes an invented two-woman studio, so nothing needs to be kept except the length and calm tone.
 
-### Can I use the Interior Design Studio Website template for a landscape or staging business?
-Yes. The Interior Design Studio Website template suits any design practice, including staging, landscape and renovation work. Change the studio name, city, style words and scopes, then rewrite the services, the five process steps and the four gallery rooms for your projects. The before/after sliders work for any transformation, and the consultation form's room options follow the scopes you set.
+### Which parts of the Interior Design Studio Website template should I change first?
+Change the four variables first: studio name, city, style words and scope of work. The Interior Design Studio Website template drives the wordmark, page title, hero line, services intro, gallery project types and consultation room options from those values, so setting them makes the whole page read correctly. After that, replace the two before/after image pairs with your own matched photos, since the reveal only feels believable when both images show the same room from the same angle.
 
 ### How do I build an interior design studio website with AI?
 Copy the prompt from this page or run npx vibefather add interior-design-studio-website, replace [STUDIO], [CITY], [STYLE_WORDS] and [SCOPES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

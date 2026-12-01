@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A small loft conversion: set BRAND and PROPERTY_TYPE to your building, cut the floor plans to the layouts you actually rent, and point LEASING_EMAIL at the manager's inbox.
-- A student rental community: lower STARTING_RENT to your per-room pricing, adjust move-in dates around term starts, and rewrite the neighborhood section for campus distances.
-- A boutique property manager: keep the four-plan inventory but swap amenities and interior copy for each building you manage, then reuse the tour form for in-person viewings.
-- A waterfront residence: follow the waterfront loft demo, replace the architectural images with your own shoot and rewrite the hero around the water views and building history.
+- An independent landlord with one building: set BRAND and STARTING_RENT, trim the eight units to your actual vacancies, and point LEASING_EMAIL at your inbox.
+- A waterfront loft residence: set PROPERTY_TYPE to loft homes, rewrite the hero and neighborhood copy for the waterfront, and swap the six images for your own shoot.
+- A small property management team: keep all four floor plans, update the availability table with your real move-in dates, and route tour requests to your scheduling tool.
+- A leasing marketer testing a new building: change LOCATION and TOUR_HOURS, draft alternate amenity copy, and compare the courtyard and loft demo variants before launch.
 
 ## FAQ
 
-### How does the floor-plan finder on the Apartment Leasing Website template filter units?
-The Apartment Leasing Website template filters four floor plans and eight concrete units by bedrooms, maximum rent, and desired move-in date. Plan cards show size, price and availability, and each card links to the matching rows in the availability table. Empty states appear when no unit matches, and visitors can carry a selected unit into the tour form.
+### How does the floor-plan finder work on the Apartment Leasing Website template?
+The Apartment Leasing Website template filters four floor plans and eight units by bedrooms, maximum rent and desired move-in date. Visitors narrow the inventory, plan cards show size, price and availability, and each card links to the matching rows in the availability table. Availability is stored as day offsets from the visitor's local date, so the move-in filter and tour calendar stay current without a backend.
 
-### Can renters book a tour on the Apartment Leasing Website template without a backend?
-Yes. The Apartment Leasing Website template handles tour requests entirely on the device. A visitor picks a unit, chooses an in-person or video tour, and gets an on-device confirmation with no server or external API involved. Tour availability comes from the TOUR_HOURS variable, and the leasing contact is set through LEASING_EMAIL.
+### Can a renter book a tour through the Apartment Leasing Website without a backend?
+Yes. On the Apartment Leasing Website template a visitor can carry a selected unit into the tour form, choose an in-person or video tour, and see an on-device confirmation. Nothing is sent to a server, so the request is not delivered anywhere by default. To receive real tour requests you would connect the form to your own scheduling or email service, which the template leaves out of scope.
 
-### Which variables do I change first to adapt the Apartment Leasing Website template to my building?
-Start with the six variables: BRAND for the property name, PROPERTY_TYPE for the short building description, LOCATION for the neighborhood and city, STARTING_RENT for the advertised rent, TOUR_HOURS for the tour schedule, and LEASING_EMAIL for the leasing contact. Then rewrite the property copy, inventory, amenities and neighborhood items so they match your real building.
+### What do I need to change first to make the Apartment Leasing Website my own building?
+Start with the variables: set BRAND, PROPERTY_TYPE, LOCATION, STARTING_RENT, TOUR_HOURS and LEASING_EMAIL to your property. Then edit the single content file for property copy, the four floor plans, the eight units, amenities, neighborhood items and contact details. Keep inventory consistent with your starting rent, and replace the six architectural images with your own property shoot so the page reads as one residence.
 
-### Can I use the Apartment Leasing Website template for client work or a real rental property?
-The Apartment Leasing Website template is a Pro template. Commercial and client use needs Pro, and Pro members see the full prompt and get the demo source code. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The demo content is invented sample data, so replace it with your real inventory before publishing.
+### Is there an apartment rental website template I can use for a loft building or small rental community?
+The Apartment Leasing Website template adapts to lofts, courtyard residences and small rental communities by changing PROPERTY_TYPE and the property copy. The live demos show a courtyard apartment residence built by Kimi K3.1 Pro and a waterfront loft residence built by DeepSeek V4.1 Flash, both from the same prompt. Keep the floor-plan finder and availability table, and rewrite the neighborhood section for your actual area.
 
-### What do I need to change so the availability dates and move-in filter reflect my real units?
-The Apartment Leasing Website template stores unit availability as day offsets from the visitor's current local date, and both the move-in filter and the tour calendar derive from that date. To reflect real inventory, update the unit records in the content file with your own availability offsets, rents and layouts, and keep them consistent with STARTING_RENT.
+### How do I add a lease agreement example or application step to the Apartment Leasing Website?
+The Apartment Leasing Website template ends at the tour request and does not include a lease agreement or application form. To add one, create a new section in the content file for your lease terms or a link to your application, then place it after the availability table or near the tour form. The template has no backend, so a real application needs an external form or document service you link to.
 
 ### How do I build an apartment leasing website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add apartment-leasing-website, replace [BRAND], [PROPERTY_TYPE], [LOCATION] and [STARTING_RENT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

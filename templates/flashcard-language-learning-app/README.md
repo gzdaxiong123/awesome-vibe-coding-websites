@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A language school: set BRAND to your school name, replace the four starter decks with your course vocabulary, and set DAILY_GOAL to the homework target you assign.
-- A medical or biology student: keep the quiz and heatmap, swap the starter decks for anatomy and pharmacology terms, and set PRIMARY_DECK to the exam you are revising for.
-- A travel blogger: set LEARNER_NAME to your own name and build decks of practical phrases for each destination you cover, using the Listen button for pronunciation.
-- A corporate trainer: set BRAND to your team name, use Design Terms as a template for internal jargon cards, and set STREAK_LABEL to your onboarding challenge label.
+- A language school: set BRAND to the school name, replace the four starter decks with your course vocabulary and point PRIMARY_DECK at the deck for the current term.
+- A medical or biology student: swap the seed cards for anatomy and exam terms, keep the Quiz view for recall practice and raise DAILY_GOAL before finals.
+- A corporate onboarding lead: rename the decks to company jargon and product terms, set LEARNER_NAME per new hire and use the 28-day heatmap to track their first month.
+- A solo traveler: keep Travel Spanish as PRIMARY_DECK, add phrases for your next trip through the Create Card modal and set a small DAILY_GOAL you can keep up.
 
 ## FAQ
 
-### How do I add my own vocabulary cards to the Flashcard Language Learning App?
-Open the Decks tab and use the Add Card button to open a modal where you enter a front term, phonetic hint, back translation, and example sentence. Custom cards are saved in localStorage alongside the four starter decks, so they appear in study sessions and quizzes immediately. The starter decks ship with 32 curated cards, and you can add as many of your own as you need.
+### How does the spaced repetition work in the Flashcard Language Learning App template?
+The Flashcard Language Learning App template gives each card four rating buttons — Again, Hard, Good and Easy — that set the next review interval. Rating a card advances the queue, updates the deck's mastery count and increases today's reviewed total. All intervals and progress are saved in localStorage, so a learner's schedule survives a page reload without any backend or account.
 
-### How does the spaced-repetition scheduling work in the Flashcard Language Learning App?
-After flipping a card, you rate recall with Again, Hard, Good, or Easy. Each rating maps to a next-review interval shown on the buttons (Again 10m, Hard 1d, Good 3d, Easy 7d), and the app stores those intervals and mastery counts in localStorage so the due queue carries over between sessions. The app computes and persists the next-review date for every card you rate.
+### What comes pre-loaded in the Flashcard Language Learning App template?
+The Flashcard Language Learning App template ships with four starter decks: Travel Spanish, Japanese Kana & Phrases, French Café and Design Terms, holding 32 curated cards in total. Every card has a term, phonetic hint, translation, example sentence and usage note, so the first screen is ready to flip and study immediately. You can add your own cards through the Create Card modal.
 
-### Can the Flashcard Language Learning App pronounce the words out loud?
-Yes. Each study card has a Listen button that uses the browser's built-in speech synthesis to read the term aloud, with a visual pulse fallback when the browser does not support speech. No external text-to-speech service is called, so pronunciation works offline once the page is loaded. The phonetic hint on the card front gives a written guide alongside the audio.
+### Can I change the app name, learner name and daily review goal?
+Yes. The Flashcard Language Learning App template keeps its copy in one content file with five variables: BRAND for the app name, LEARNER_NAME for the profile, DAILY_GOAL for the daily target shown on the goal ring, PRIMARY_DECK for the deck selected on the Study tab, and STREAK_LABEL for the streak badge in the sidebar and Stats header. Change them and rewrite the headlines to match.
 
-### Is there a free flashcard app template I can build with AI?
-The Flashcard Language Learning App template on VibeFather is free to use. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and commercial or client work needs a Pro license. You can run the prompt with an AI coding agent such as Claude Code, Codex, Cursor, or Gemini CLI, or add the template with the VibeFather command line tool.
+### How does pronunciation audio work without an external API?
+The Flashcard Language Learning App template uses the browser's built-in speech synthesis for the Listen button on each card, so there is no external text-to-speech service and no API key. When a browser does not support it, the button shows a visual pulse instead of audio. Voice quality and available languages depend on the learner's browser and operating system.
 
-### What should I change first after generating the Flashcard Language Learning App?
-Start with the five variables: set BRAND to your study app name, LEARNER_NAME to the learner, DAILY_GOAL to your daily review target, PRIMARY_DECK to the deck that opens first, and STREAK_LABEL to your streak badge text. All of these live in the content file, so you can swap the copy for your own language, exam, or subject without touching the layout, colors, or motion.
+### Is the Flashcard Language Learning App template free to use?
+The prompt for the Flashcard Language Learning App template and every DESIGN.md on VibeFather are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs a Pro license, which also gives you the full prompt and the source code of the demos. You can add the template to a project with the vibefather add command.
 
 ### How do I build a flashcard language learning app with AI?
 Copy the prompt from this page or run npx vibefather add flashcard-language-learning-app, replace [BRAND], [LEARNER_NAME], [DAILY_GOAL] and [PRIMARY_DECK] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

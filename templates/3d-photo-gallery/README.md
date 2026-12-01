@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A regional museum: set BRAND to the institution, ROOMS to four periods in your collection and VISIT_LINE to your opening hours and ticket price, then load your own digitised works.
-- A landscape print shop: use the four rooms for series such as coast, forest, field and mountain, and put your studio address and order line in VISIT_LINE.
-- A photographer with a finished series: set EXHIBITION to the series title, split the 24 frames into four chapters in ROOMS and write COLLECTION_NOTE as the one-line statement.
-- A university special collection: name the archive in BRAND, use ROOMS for donor or subject groupings and keep the license field filled for each digitised item.
+- A small museum archive: set BRAND to the institution, EXHIBITION to the collection title, name the four ROOMS after periods, and fill each caption with maker, date, process and license.
+- A photographer with a finished series: replace the 24 works with your own images, use ROOMS as chapters, and put studio address and viewing hours in VISIT_LINE.
+- A print shop showing a catalogue: name ROOMS after paper or format ranges, set COLLECTION_NOTE to the print run, and keep the lightbox zoom for close inspection.
+- A photo festival or open-call exhibition: set EXHIBITION to the show title, use ROOMS for themes, and put venue and free entry details in VISIT_LINE.
 
 ## FAQ
 
-### How do I replace the 24 photographs and captions in the 3D Photo Gallery?
-The 3D Photo Gallery template keeps all 24 photographs and every caption field in one content file. Put your own images in the photos folder using the same file names, then edit each work's title, maker, date, process, collection and license in that file. The corridor, the four rooms, the detail view and the Index panel all rebuild from that data, so you never touch the scene code.
+### What does the 3D Photo Gallery template include for each photograph?
+Every photograph in the 3D Photo Gallery template carries a full museum-style caption: title, maker, date, process, collection and license, plus a link to the source record. Clicking a work flies the camera up to it and opens a letterboxed detail view with that caption, and a separate lightbox shows the image at full size with click-to-zoom and keyboard paging. An Index panel jumps straight to any work.
 
-### What does the 3D Photo Gallery include besides the walkable corridor?
-The 3D Photo Gallery template includes an endless corridor of 24 framed photographs, four named rooms with large italic titles, a heads-up frame showing the current room, work number and progress, a click-to-open detail view with full caption, credit and license, a lightbox with zoom and keyboard paging, an Index panel, an About panel and a catalogue fallback for browsers without WebGL. Every image is downloaded into the project and credited.
+### How do I replace the sample photographs with my own series?
+The 3D Photo Gallery template keeps all copy, image paths and captions in one content file. Replace the 24 photographs and their caption fields there, and the corridor, the four rooms and the detail view rebuild from that data. Set BRAND, EXHIBITION, ROOMS, VISIT_LINE and COLLECTION_NOTE at the same time so the loader, wordmark, room titles and About panel match your collection.
 
-### How do I set up the rooms and exhibition title for my own collection?
-The 3D Photo Gallery template exposes five variables: BRAND, EXHIBITION, ROOMS, VISIT_LINE and COLLECTION_NOTE. Set ROOMS to exactly four single words in walking order; works 01 to 06 hang in the first room, 07 to 12 in the second, 13 to 18 in the third and 19 to 24 in the fourth. VISIT_LINE carries your address, hours or entry price, and COLLECTION_NOTE describes the collection in one line.
+### Is there a website template with a gallery that visitors can walk through in 3D?
+Yes. The 3D Photo Gallery template on VibeFather is a one-page online exhibition built with Three.js, where framed photographs hang along a dark corridor that wraps around itself. Visitors scroll, drag or swipe in either direction and never reach a wall, and the works are split into four named rooms announced by large italic titles floating in fog.
 
-### What happens if a visitor's browser cannot run WebGL or reduced motion is on?
-The 3D Photo Gallery template serves a clean catalogue page when WebGL is unavailable, so every work stays browsable as a still list. When a visitor has reduced motion enabled, the corridor drops inertia and momentum, planes stop bending, the field-of-view kick is removed, grain and dust hold still, and camera flights become short crossfades instead of movement through space.
+### How does the 3D Photo Gallery behave for visitors who prefer reduced motion or lack WebGL?
+The 3D Photo Gallery template calms its motion fully under reduced-motion settings: no inertia, no velocity bend, no field-of-view kick, static grain and dust, and camera jumps replaced by short crossfades. Browsers without WebGL get a clean catalogue page instead of the corridor, so the collection stays readable on older hardware and locked-down browsers.
 
-### What should I change first to turn the 3D Photo Gallery into my own exhibition?
-Start with BRAND and EXHIBITION so the loader, wordmark and page title carry your name, then set the four ROOMS names and the VISIT_LINE. After that, swap the 24 photographs and their captions in the content file. The template ships with a small archive of nineteenth-century CC0 photography as a working example, so replace those images and their credits before publishing.
+### Can I run the 3D Photo Gallery as a 3D picture gallery slideshow for a print shop?
+The 3D Photo Gallery template suits a print shop that wants a set of images to feel like a place rather than a grid. One of the live demos was built as a landscape print shop. Set BRAND to the shop name, EXHIBITION to the print series, name the four rooms after paper or format ranges, and put opening hours or pickup details in VISIT_LINE.
 
 ### How do I build a 3D photo gallery with AI?
 Copy the prompt from this page or run npx vibefather add 3d-photo-gallery, replace [BRAND], [EXHIBITION], [COLLECTION_NOTE] and [ROOMS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

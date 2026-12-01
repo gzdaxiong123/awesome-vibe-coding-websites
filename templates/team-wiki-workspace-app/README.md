@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A robotics lab: set BRAND to your lab name, replace the seeded roadmap with an engineering log and use the Table view for component status and owners.
-- A small product studio: set STUDIO_NAME and LEAD_NAME to your team, then rename the page templates to your own meeting notes, spec and sprint review formats.
-- A startup founder's handbook: point CYCLE_NAME at your current quarter, seed the sidebar with onboarding and process pages, and keep the database for hiring or launch tasks.
-- A design team lead: keep the callouts and pull quotes for design principles, and use the Board view to track critique rounds and deliverable status.
+- A robotics lab: set STUDIO_NAME to your lab, LEAD_NAME to the principal investigator and rewrite the roadmap page as an engineering milestones log with hardware checklists.
+- A freelance design practice: set BRAND to your studio name, CYCLE_NAME to your current client sprint, and replace the deliverables database rows with live project stages and owners.
+- A startup founder's handbook: keep the nested page tree, swap the seeded pages for onboarding, meeting notes and product specs, and point the Cmd+K palette at your own page titles.
+- An agency team wiki: change the tangerine accent to your brand color, relabel the Table view columns for client accounts, and use the Board view for content production status.
 
 ## FAQ
 
-### What can I actually do inside the Team Wiki Workspace App editor?
-The Team Wiki Workspace App opens on a seeded roadmap page with a block editor. Typing a slash opens a command menu for headings, to-do checklists, collapsible toggles, callouts, pull quotes, code blocks, dividers, visual figures, inline tables and embedded kanban boards. Every block has a drag handle and keyboard move shortcuts, live Markdown shortcuts work as you type, and a selection bar lets you bold, link or attach inline comments.
+### What does the Team Wiki Workspace App template actually include out of the box?
+The Team Wiki Workspace App template opens onto a complete product roadmap page, not a blank canvas. It includes a nested sidebar page tree with drag-to-reorder, Favorites and Trash with restore, one-click templates for Meeting Notes, Product Spec and Roadmap, a slash-command block editor with headings, checklists, toggles, callouts, code blocks and inline tables, plus an embedded deliverables database that switches between Table, Board and 4-week Sprint Calendar views. Breadcrumbs, backlinks, Cmd+K search, Undo/Redo and Export to Markdown are built in.
 
-### How does the embedded deliverables database switch between views?
-The Team Wiki Workspace App includes a team deliverables database that switches instantly between Table, Board and a 4-week Sprint Calendar view. Each view supports status filters and sorting, and records use pastel database pills to show status. The database sits inside a wiki page like any other block, so it stays next to the roadmap copy, owners and milestones rather than in a separate tool.
+### How do I change the seeded studio name, lead and roadmap title to my own team?
+The Team Wiki Workspace App template is driven by four variables: BRAND for the workspace app name, STUDIO_NAME for the seeded team, LEAD_NAME for the workspace lead and CYCLE_NAME for the primary roadmap title shown on load. Set them in the prompt before you generate, or edit the seed content file afterward. The prompt asks you to rewrite every headline, paragraph and label that references the defaults so the copy matches your values at the same length and tone.
 
-### Can I use the Team Wiki Workspace App for client work or inside my company?
-Commercial and client use of the Team Wiki Workspace App needs Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0, so check your plan before deploying it for an employer or a client.
+### Can I use the Team Wiki Workspace App template for a client project?
+Commercial and client use of the Team Wiki Workspace App template requires Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only under CC BY-NC 4.0. Because this is a Pro template, the brief, stack and variables are public, the full prompt is available to Pro members, and the demo source code comes with Pro. That makes it suitable for building an internal wiki you hand to a paying client.
 
-### How do I change the studio name, lead and roadmap title in the template?
-Set four variables before you generate: BRAND for the workspace app name, STUDIO_NAME for the seeded team, LEAD_NAME for the workspace lead and CYCLE_NAME for the roadmap title shown on load. The prompt seeds pages, blocks and database records from these values, so rewriting every headline, paragraph and label to match keeps the workspace consistent instead of mixing default names with yours.
+### What should I change first after generating the Team Wiki Workspace App?
+Start with the four variables: BRAND, STUDIO_NAME, LEAD_NAME and CYCLE_NAME. Then rewrite the seeded roadmap page so its checklists, callouts and sprint milestones describe your real deliverables and owners. Replace the deliverables database records with your own items, statuses and sprint dates so the Table, Board and Calendar views show live work. Finally, adjust the warm soft white, charcoal and tangerine palette if your brand colors differ, and confirm the sidebar drawer opens cleanly on a 390px phone.
 
-### Does the Team Wiki Workspace App save my pages and where does the data live?
-The Team Wiki Workspace App persists workspace state in browser localStorage, including nested pages, block structures, Favorites, Trash and database records. Undo and Redo history keeps up to 30 snapshots, and Export to Markdown gives you a plain-text copy of a page on demand. There is no backend or external API, so data stays in the browser and does not sync between devices or teammates.
+### Who is the Team Wiki Workspace App template designed for?
+The Team Wiki Workspace App template is designed for small product teams, design studios, engineering leads and startup founders who want an internal wiki or project handbook rather than a marketing site. It suits teams that need nested documentation, meeting notes, product specs and a lightweight deliverables database in one workspace. The seeded content is written in a warm, organized studio tone with concrete deliverables and sprint milestones, so it reads as an inhabited workspace from the first load.
 
 ### How do I build a team wiki workspace app with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add team-wiki-workspace-app, replace [BRAND], [STUDIO_NAME], [LEAD_NAME] and [CYCLE_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

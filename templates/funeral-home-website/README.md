@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A memorial chapel: set BRAND and CITY to the chapel, keep the arrangement options and price list, and replace the obituaries with tributes for services held in your own chapel.
-- An independent celebrant: change FOUNDER to your name, rewrite the arrangement options around celebration-of-life ceremonies, and link the contact block to your own phone line.
-- A family funeral home taking pre-planning enquiries: keep the five-step checklist, rewrite the financial step for your prepaid options, and point the conversation booking at your director.
-- A green burial provider: lead the arrangement options with green burial, keep the garden photography, and rewrite the price rows to describe natural burial plots and services.
+- A memorial chapel: set BRAND and CITY to your chapel, keep the obituaries and tribute view, and replace the price packages with your own service figures.
+- A celebrant service: set FOUNDER to the celebrant's name, rewrite the arrangement options around celebration of life gatherings, and link the contact block to their direct line.
+- A funeral home planning ahead: keep the five-step checklist and grief resources, and rewrite the hero copy for adults planning for themselves or a parent.
+- A green burial provider: keep the green burial option in the arrangement list, change the chapel and garden imagery to natural burial grounds, and adjust the packages.
 
 ## FAQ
 
-### How do I change the funeral home name, town, director and phone number in this template?
-The Funeral Home Website template is driven by five variables: BRAND, CITY, FOUNDER, PHONE and EXPERIENCE. Set them once and every headline, the pre-planning copy, the obituary service lines, the footer and the tel: link follow. The prompt asks you to rewrite the dependent copy in the content file so no default name, town or number from Willowmere, Ashton Mill or Eleanor Voss remains.
+### What sections and features does the Funeral Home Website template include?
+The Funeral Home Website template is a single page with arrangement options in family language, a sample price list of three packages, a five-step pre-planning checklist that saves progress in the browser, three sample obituaries with a tribute view and a browser-local guestbook with a candle toggle, grief resources, a look at the chapel and garden, and a 24/7 contact block that leads with the phone number. All families, prices and tributes are invented sample data.
 
-### Does the pre-planning checklist and guestbook actually save what visitors type?
-The Funeral Home Website template keeps both in the visitor's own browser. The five-step pre-planning checklist, with its progress line and sage bar, persists under a storage key built from BRAND, and the guestbook entries and candle count persist under a second key. Nothing is sent to a server, and the page says the demo guestbook lives in your browser only, so treat it as a demonstration of the flow.
+### Is there a funeral home website template I can build with AI?
+Yes. Funeral Home Website is a free VibeFather template built from one published prompt, with two live demos made by AI coding agents. You can preview both demos, read the brief, stack and variables, and add the template to a project with the VibeFather command, then hand the prompt to an AI coding agent to rebuild it with your own home name, town, director, phone and years.
 
-### What does the price list show and can I put my own funeral packages in it?
-The Funeral Home Website template shows three sample packages: Simple cremation, Traditional service and Celebration of life, each with what is included, plus a note that itemized lists are always provided and no one decides today. All prices are invented sample data. Replace them with your own packages and figures in the content file, keeping the same kind, unhurried presentation and the note underneath.
+### How do I change the home name, town, director and phone number?
+Funeral Home Website uses five variables: BRAND for the home name, CITY for the town, FOUNDER for the director, PHONE for the 24/7 line and EXPERIENCE for the years serving. Set them to your values and rewrite the dependent copy in the content file, since the default text is written for Willowmere Funeral Home in Ashton Mill. The phone number also drives the tap-to-call link.
 
-### How do I adapt this funeral home site for a memorial chapel or a celebrant service?
-The Funeral Home Website template suits funeral homes, memorial chapels and celebrant services. Set BRAND and CITY to the chapel, change FOUNDER to the celebrant or director, and rewrite the arrangement options and price rows in their language. Swap the chapel and garden photography for your own rooms, and adjust the obituaries and tribute copy so the sample families read as plausible for your area.
+### How does the pre-planning checklist and guestbook save progress?
+The five-step pre-planning checklist saves each checkbox in the browser under a storage key derived from the home name, shows a progress line such as steps begun, and offers a Start fresh reset. Guestbook entries and the candle count are also stored locally in the browser, seeded with sample entries. Nothing is sent to a server, and the page notes that the demo guestbook lives in your browser only.
 
-### Is the Funeral Home Website template free, and what do I get with Pro?
-The Funeral Home Website template is free: its prompt and the DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client use needs Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and source code of the demos comes with Pro.
+### What should I change first in the Funeral Home Website template?
+Start with the five variables so the home name, town, director, phone and years are yours, then replace the three sample price packages and the note beneath them with your own itemized figures. Next, swap the invented obituaries and tributes for real ones, and check the grief resources and contact block read in your home's voice. The chapel and garden photos can be replaced with your own building and grounds.
 
 ### How do I build a funeral home website with AI?
 Copy the prompt from this page or run npx vibefather add funeral-home-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

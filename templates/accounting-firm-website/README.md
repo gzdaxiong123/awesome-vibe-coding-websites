@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A solo bookkeeper: set FIRM to your own name, FOCUS to monthly bookkeeping, lower BASE_FEE and cut the team section to one accountant card with your photo.
-- A payroll bureau: keep the estimator chips but relabel them for employee count and pay frequency, and rewrite the deadline ledger around payroll filing dates.
-- A small-business tax practice: set FOCUS to small-business returns, raise BASE_FEE for business filings and rewrite the services column around receipts, quarterly estimates and year-end packs.
-- A new firm in another city: set CITY and FIRM, replace the invented street and email in the footer, and swap the desk photography for your own office shots.
+- A solo bookkeeper: set FIRM to your name, FOCUS to monthly bookkeeping, trim the team section to one portrait and point the estimator chips at your service packages.
+- A payroll bureau: keep the deadline ledger but relabel rows as filing dates, swap the estimator for per-employee pricing and link the booking form to your onboarding call.
+- An audit and assurance firm: change FOCUS to audit, rewrite the services columns for statutory and internal audits, and keep the consultation form for scoping meetings.
+- A small-business tax practice: set BASE_FEE to your simple-return starting fee, add business-return chips to the estimator and rewrite the trust strip with your own credentials.
 
 ## FAQ
 
-### How does the fee estimator on the Accounting Firm Website template work?
-The Accounting Firm Website template's estimator takes three inputs: filer type, complexity and forms. The base fee is the individual simple-return starting fee set by BASE_FEE, business filing multiplies it, moderate or messy complexity raises it, and each added form adds a fixed amount. It returns a sample range with the assumptions stated beside it, and it is clearly labeled as an estimate rather than a quote.
+### Is there a free accounting firm website template I can build with AI?
+The Accounting Firm Website template on VibeFather is free. Its prompt and the DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build and preview the two-page site yourself. Commercial use, client work and the demo source code need Pro. The template ships with a home page and a booking page, plus four variables: FIRM, CITY, FOCUS and BASE_FEE.
 
-### Can I replace the four accountants and their AI-generated portraits with my own team?
-Yes. The Accounting Firm Website template ships with four fictional accountants and AI-generated professional portraits. Swap each portrait file for a real photo of your team member and rewrite the name, role and short bio in the content file. The card layout, grid and reveal motion stay as they are, so the team section keeps its ledger-calm look with your own people.
+### How does the fee estimator work on the Accounting Firm Website template?
+The estimator takes three chips: filer type, complexity and forms. A simple individual return starts at BASE_FEE, business filing multiplies it by 2.2, moderate complexity adds 40 percent and messy adds 90 percent, and each form adds a fixed amount. It returns a sample range of plus or minus 15 percent rounded to the nearest ten dollars, labeled with its assumptions so visitors see it is an estimate, not a quote.
 
-### Is the tax deadline ledger on the Accounting Firm Website template real tax advice?
-No. The Accounting Firm Website template's deadline ledger shows recurring, month-labeled dates as a vertical calendar and is written to be clearly generic, not legal or tax advice. Treat it as a reminder structure: update the dates for your own jurisdiction and add a line telling visitors to confirm deadlines with the relevant authority before relying on them.
+### Can I use this template for a CPA or audit firm instead of a tax practice?
+Yes. The Accounting Firm Website template suits any practice because the structure is generic: services split for individuals and small businesses, a deadline ledger, the estimator and a consultation form. Set FOCUS to your practice area such as audit or assurance, rewrite the service columns and deadline lines in the content file, and change FIRM, CITY and BASE_FEE. The default four-person firm is invented and meant to be replaced.
 
-### What do I need to change first to make the Accounting Firm Website template my own practice?
-Start with the four variables: FIRM for your firm name, CITY for your location, FOCUS for your core practice such as bookkeeping or payroll, and BASE_FEE for your individual starting fee. Then rewrite the services columns, deadline lines and trust strip in the single content file. The estimate ranges recalculate from BASE_FEE, so the whole site reads true to your practice.
+### How do I add my own team photos and replace the four accountants?
+The Accounting Firm Website template shows four accountants with AI-generated professional portraits of fictional people. Open the content file, replace each accountant entry with your own team member's name, role and portrait, and put your photos in the images folder using the same file names. The card layout, spacing and captions stay as they are, so your real team drops into the same grid without layout edits.
 
-### Does the consultation booking form on the Accounting Firm Website template send anything to my email?
-No. The Accounting Firm Website template's booking page confirms client-side only: the visitor picks a date chip, a topic and leaves contact details, and the form shows a confirmation in the browser. Nothing is submitted to a server or an inbox. To receive real bookings you connect the form to your own form handler or scheduling tool after generating the site.
+### Where do I change the firm name, city and starting fee?
+Change FIRM, CITY, FOCUS and BASE_FEE in the template's variables. FIRM drives the wordmark, page titles, footer and email address; CITY appears in the hero, deadline context and footer; BASE_FEE is the individual simple-return starting fee that every estimator range derives from. The brief suggests keeping BASE_FEE between 150 and 400. Then rewrite every headline and paragraph in the single content file to match your practice.
 
 ### How do I build an accounting firm website with AI?
 Copy the prompt from this page or run npx vibefather add accounting-firm-website, replace [FIRM], [CITY], [BASE_FEE] and [FOCUS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A children's book illustrator: set BRAND and CITY, swap the five paintings for your spreads, and keep the Books filter so editors land on picture-book work first.
-- A surface and packaging designer: retitle the filter chips to Packaging and Labels, set SPECIALTY to packaging, and point the commission form at your rate card.
-- A muralist working with councils and developers: keep the Murals filter, replace the studio photo with a wall in progress, and add site photos to the project pages.
-- A print-selling illustrator: raise the three print sizes in the content file, reword the free-shipping meter, and link the cart to your own checkout.
+- A children's book illustrator: set BRAND and CITY to your studio, make HERO_TITLE your latest spread and filter the gallery by Books so editors land on picture-book work first.
+- A packaging and surface designer: keep the Packaging filter, rewrite the project briefs around label and pattern work, and swap the rate guide for packaging usage terms.
+- A muralist with a print sideline: lead with the Murals filter, change the hero caption to a public commission, and price the three print sizes for large-format reproductions.
+- A illustrator opening commissions: rewrite the form options for editorial, book and brand work, and set the budget bands and usage-rights choices to match how you quote.
 
 ## FAQ
 
-### How do I swap in my own illustrations without breaking the gallery and process views?
-The Illustrator Portfolio Website template derives thumbnails, pencil lines and colour roughs from each finished artwork in code, so replacing an image means keeping the same file names under public/images. Put your own gouache paintings in place of hero-lighthouse, book-bear, editorial-kitchen, packaging-jam and mural-birds, and the lightbox process stages rebuild themselves from the new files. Update the titles, type tags and alt text in the content file.
+### How does the gallery show a client the process behind an illustration?
+The Illustrator Portfolio Website template opens each finished piece in a lightbox with a Process panel beside it. Four tabs walk through Thumbnail, Pencil, Colour rough and Final, and the pencil stage is drawn from the finished artwork in code rather than stored as a separate file. An art director sees the thinking without reading a long case study, and each project page repeats the four stages with the brief, medium, size and client.
 
-### How does the process lightbox work for art directors who want to see the sketches?
-Clicking any gallery tile in the Illustrator Portfolio Website opens a lightbox with the finished painting on the left and a Process panel on the right. The panel has four tabs: Thumbnail, Pencil, Colour rough and Final. The pencil stage is the finished artwork run through an inline filter that turns it grayscale and traces edges, so you do not need to photograph or store separate sketch files for each piece.
+### Can I sell signed prints from an illustrator portfolio built with AI?
+Yes. The Illustrator Portfolio Website template includes a print shop with three sizes, a cart drawer that remembers itself between visits and a free-shipping meter. Prices live in the content file, so you set them yourself. Because the site is static and runs in the browser, checkout is not built in; the cart collects the order and you take payment and shipping through whatever service you already use.
 
-### Can I sell signed prints from this template and does the cart remember what a visitor added?
-The Illustrator Portfolio Website template includes a small print shop with signed prints in three sizes, a size picker and a cart drawer. The cart saves to the browser under a key built from your illustrator name, so it survives a page reload and a return visit on the same device. Print prices and titles live in the content file, where you can change them. There is no payment backend, so checkout is a placeholder you connect to your own store.
+### What should I change first to make this illustrator portfolio my own?
+Start with the four variables: set BRAND to your name, CITY to your studio city, HERO_TITLE to your lead artwork and SPECIALTY to your one-line focus. Then replace the five images under the same file names with your own gouache-and-ink pieces, and adjust the print prices and rate guide in the content file. Layout, colors and motion stay as described.
 
-### What fields does the commission form collect and can I change them?
-The commission form on the Illustrator Portfolio Website collects project type, budget, deadline and usage rights, which are the details an illustrator needs to quote a job. The form options and the rate guide sit in the content file as typed objects, so you can add a project type, change the budget bands or reword the usage-rights choices without touching the layout. The form is static, so you point it at your own form endpoint or email.
+### What does the commission form ask an illustrator's client?
+The commission form on the Illustrator Portfolio Website template collects project type, budget, deadline and usage rights, which is what an illustrator needs before quoting. The options and the rate guide sit in the content file, so you can rewrite them for how you actually work. The form is a static page, so you connect its submit action to your own email or form service.
 
-### What should I change first to make the Illustrator Portfolio Website mine?
-Start with the four variables: set BRAND to your name, CITY to your studio city, SPECIALTY to your one-line focus and HERO_TITLE to the name of your lead artwork. Then replace the five gallery images under the same file names, rewrite the bio and working habits on the about page, and adjust print prices and the rate guide in the content file. Layout, colours and motion stay as described.
+### Is there a free illustrator portfolio template I can build with AI?
+The Illustrator Portfolio Website template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client work needs Pro, which also covers the source code of the demos. You can add it with the VibeFather command and hand the published prompt to an AI coding agent such as Claude Code, Codex or Cursor.
 
 ### How do I build an illustrator portfolio website with AI?
 Copy the prompt from this page or run npx vibefather add illustrator-portfolio-website, replace [BRAND], [CITY], [HERO_TITLE] and [SPECIALTY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

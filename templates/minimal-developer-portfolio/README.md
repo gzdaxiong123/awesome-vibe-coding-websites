@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A job-seeking frontend engineer: set NAME, ROLE and LOCATION, list four shipped projects with stack tags, and rewrite the now-line to name the role you are looking for.
-- A freelance backend consultant: keep the four project rows but add client outcomes in the one-line descriptions, and point the contact block at a booking email.
-- A data engineer who writes publicly: swap the three writing posts for your technical essays with read times, and set FOCUS to pipelines and data platforms.
-- An open-source maintainer: fill the three repo cards with your real projects, set the language dots and star counts, and keep the now-line on what you are building next.
+- A backend engineer job hunting: set NAME and ROLE to your own, point the four project rows at production systems you ran and link the contact block to your email.
+- A frontend developer building a personal brand: set FOCUS to interface work, swap the repo cards for component libraries and rewrite the now-line to name what you are shipping.
+- A data engineer new to open source: keep the repo cards but point them at your own repositories, set the language dots to match and rewrite the writing list with your own notes.
+- A design-minded developer: replace the night-desk shot with your own workspace photo, keep the burnt-orange accent and rewrite the project lines in plain verbs-first sentences.
 
 ## FAQ
 
-### What can I change on the Minimal Developer Portfolio without touching the layout?
-The Minimal Developer Portfolio template reads every string from one content file. Set NAME, ROLE, FOCUS and LOCATION, then rewrite the bio, the four project rows, the three writing posts, the three repo cards and the now-line in that same file. The email address follows your name automatically, and the page title updates from NAME and ROLE. Layout, type and motion stay as designed.
+### What does the Minimal Developer Portfolio template include?
+The Minimal Developer Portfolio template is one page with an intro, four selected projects as quiet rows with stack tags, three writing entries with read times, three open-source repo cards with language dots and sample stars, and a contact block with a now-line. It also has a light/dark toggle that persists and follows the system preference on first visit. Two photographs, a portrait and a night-desk shot, humanize the page.
 
-### How does the light and dark theme toggle work on this developer portfolio?
-The Minimal Developer Portfolio template ships a 36px sun and moon toggle that saves your choice in the browser and follows the visitor's system preference on a first visit. Both themes are designed separately, with the dark near-black version as the primary look, so nothing is simply inverted. A small script applies the saved theme before the page paints, which avoids a flash of the wrong colors.
+### How do I make the Minimal Developer Portfolio my own with my name, role and location?
+The Minimal Developer Portfolio template reads every string from one content file, and four variables drive the copy: NAME, ROLE, FOCUS and LOCATION. Set them in the content file and the intro, page title, footer, email address and the bio's second sentence update together. Projects, posts, repos and the now-line live in the same file, so you rewrite them in one pass without touching components.
 
-### Is the Minimal Developer Portfolio template free, and how does the license work?
-The Minimal Developer Portfolio template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, client work and the source code of the demos need Pro. Pro members also see the full prompt for every Pro template, while free templates show the brief, stack and variables publicly.
+### Is there a free minimalist developer portfolio template I can build with AI?
+Yes. The Minimal Developer Portfolio template is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can paste the prompt into an AI coding agent and get the full one-page site. Commercial and client use needs Pro, which also gives you the source code of the demos.
 
-### What do I need to replace before publishing the Minimal Developer Portfolio as my own site?
-Replace the sample portrait photo with your own headshot, since the 88px circle is a placeholder for the fictional developer. Rewrite the intro bio, the four project rows with their stack tags, the three writing entries, the three repo cards and the now-line in the content file. The star counts and off-page links are sample values, so point them at your real work and profiles.
+### Can I swap in my own photo and change the light and dark themes?
+The Minimal Developer Portfolio template ships with two photographs: a portrait shown as an 88px circle in the intro and a wide night-desk shot in the middle of the page. Replace the portrait with your own headshot and the desk shot with your own workspace. Both themes are designed rather than inverted, so if you change the accent color, update it in both light and dark. The dark mode is the primary design.
 
-### Can the Minimal Developer Portfolio be hosted anywhere as a static site?
-The Minimal Developer Portfolio template builds to plain static files with no backend, server code or external APIs. That output can be hosted on any static host or file server, and the build is configured with a relative base path so the page also works from a subfolder. Everything runs in the browser, and the contact links are plain email and profile links rather than forms.
+### How do I add a new project or blog post to the Minimal Developer Portfolio?
+The Minimal Developer Portfolio template lists projects, posts and repos from one content file, so adding an entry means adding an object with a title, a one-line what-and-why, stack tags and a link. Writing entries take a title, a short description, a read time and a link. Repo cards take a name, a blurb, a language dot and a star count. Keep the counts consistent with the sections that show them.
 
 ### How do I build a minimal developer portfolio with AI?
 Copy the prompt from this page or run npx vibefather add minimal-developer-portfolio, replace [NAME], [ROLE], [FOCUS] and [LOCATION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

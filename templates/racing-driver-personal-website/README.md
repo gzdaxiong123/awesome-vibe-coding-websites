@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A karting or junior formula driver: set DRIVER_NAME, CAR_NUMBER, TEAM_NAME and SERIES_NAME, then swap the three helmet liveries and the eight-track calendar for your own season.
-- A sim racing creator: keep the 3D helmet and lap telemetry, replace the results table with your league standings and point the merch store at your own replica gear.
-- A motorsport team or sponsor pitch: use the paddock cards and partner strip for your roster and backers, and rewrite the dashboard copy around the team's season.
-- A racing school or experience day: rename the Fan Club pass as a booking pass, list your circuits in the globe calendar and set the store to helmets and driving gear.
+- A karting or junior formula driver: set DRIVER_NAME, CAR_NUMBER and SERIES_NAME to your season, then swap the three helmet liveries for your own team colors and replace the results table with your finishing positions.
+- A sim racing creator: keep the 3D helmet hero, relabel TEAM_NAME as your sim team, and repoint the lap replay telemetry and globe calendar at your league's tracks and race weekends.
+- A sponsor-facing athlete page: set TEAM_NAME and SERIES_NAME to your current program, replace the fictional partner strip with your real sponsors, and use the Fan Club pass as a signup hook for a mailing list.
+- A motorsport design portfolio: keep the draggable helmet and lap replay as showcase pieces, change DRIVER_NAME to your studio name, and replace the merch store with case study cards for your own projects.
 
 ## FAQ
 
-### What is the draggable 3D helmet in the Racing Driver Personal Website template and how does it morph?
-The Racing Driver Personal Website template builds a full-face racing helmet entirely in Three.js code, with no model files. Visitors drag to spin it in the hero, and it morphs between three season liveries, Cobalt Velocity, Safety Flare and Midnight Carbon, as they scroll or click the livery chips. The helmet carries the CAR_NUMBER decal and racing stripes drawn as textures, so changing the number changes the helmet.
+### What does the 3D helmet in the Racing Driver Personal Website actually do?
+The Racing Driver Personal Website builds a full-face racing helmet entirely in code with Three.js, with no model files to load. Visitors can drag it to spin it, and it morphs between three season liveries, Season I Cobalt Velocity, Season II Safety Flare and Season III Midnight Carbon, either as they scroll or when they click a livery chip. The car number appears on the helmet as a generated decal.
 
-### How do I change the driver name, team and car number in this racing driver template?
-The Racing Driver Personal Website template exposes four variables: DRIVER_NAME, CAR_NUMBER, TEAM_NAME and SERIES_NAME. Set them to your own driver, number and fictional team and series, then rewrite the headlines, paragraphs and labels in the content file so the copy matches. The helmet number, merch, results table and Fan Club pass all read from those same values.
+### How do I change the driver name, car number and team on this template?
+Set DRIVER_NAME, CAR_NUMBER, TEAM_NAME and SERIES_NAME to your own values in the content file, then rewrite every headline, paragraph and label that mentions the defaults so they match. The car number is printed on the helmet decal and the merch, so changing it updates both. The template ships with Kaelen Vance, #47, Voltara Motorsport and Apex World Touring as fictional placeholders.
 
-### Can I use the Racing Driver Personal Website template for a real driver or a client site?
-Yes, with Pro. The Racing Driver Personal Website template is a Pro template: its brief, stack and variables are public, and Pro members get the full prompt plus the source code of the demos. Free template prompts and every DESIGN.md are licensed CC BY-NC 4.0 for personal, non-commercial use, so commercial or client work needs Pro. The demo content is fictional, so replace the driver, team, series, partners and store items with real ones.
+### Can I use this racing driver website for a real driver or a sponsor pitch?
+Commercial and client use of the Racing Driver Personal Website needs a Pro membership, which also gives you the full prompt and the source code of the demos. The template is written around a fictional driver, team, series, circuits and partners, so before pitching it to a real driver or sponsor you should replace those names and the results data with your own approved content.
 
-### What does the Season Dashboard and lap telemetry section include in this template?
-The Season Dashboard in the Racing Driver Personal Website template has an interactive code-drawn globe circuit calendar across eight fictional tracks, a round-by-round results table and a cumulative points chart. The On Track section scrubs a lap replay around a code-drawn Grand Prix circuit with live Speed, Gear, RPM and G-Force readouts, driven by scroll or a slider.
+### What is included in the Season Dashboard and lap replay sections?
+The Season Dashboard holds an interactive globe circuit calendar across 8 fictional tracks, a round-by-round results table and a points chart drawn as SVG. Below it, the On Track section scrubs a lap replay around a code-drawn circuit with live Speed, Gear, RPM and G-Force readouts. Both sections run on the data stored in the template's driver data file, so you edit results and telemetry there.
 
-### How do the merch cart and Fan Club pass work in the Racing Driver Personal Website template?
-The Racing Driver Personal Website template includes a Replica Helmet and Merch store with a working local cart drawer, so visitors add items and check the cart without a backend. A Fan Club generator creates a personalized digital pass and saves it to localStorage in the visitor's browser. Both are front-end demos, so connect the cart to your own checkout and the pass to a real signup list before going live.
+### Does the merch store and Fan Club pass need a backend or payment setup?
+No. The Replica Helmet and Merch store uses a local demo cart drawer, and the Fan Club pass generator saves a personalized digital pass to the visitor's browser with localStorage. There is no backend, no server code and no external API in the Racing Driver Personal Website template, so orders and passes stay on the device and nothing is processed or stored remotely.
 
 ### How do I build a racing driver personal website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add racing-driver-personal-website, replace [DRIVER_NAME], [CAR_NUMBER], [TEAM_NAME] and [SERIES_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A motorcycle training school: set the brand and city to your riding academy, swap the quiz for rider-safety questions, and rename the four packages as licence tiers.
-- A defensive-driving academy for companies: keep the package grid but rewrite each tier as a half-day or full-day corporate course, and replace instructor profiles with your trainers.
-- An adult refresher driving service: set the audience variable to returning drivers, change the promise to a no-judgement line, and adjust the packages to single refresher hours.
-- A teen driver programme run by a local charity: set the brand and city, keep the test-prep checklist, and link the booking sample to your volunteer-run scheduling inbox.
+- A motorcycle school: set the brand and city, swap the four packages for licence tiers, and replace the five quiz questions with bike-specific ones.
+- A corporate safety academy: keep the package grid but rename tiers to half-day and full-day sessions, and rewrite the tips as workplace safety checks.
+- A single instructor starting out: change the audience and promise, cut the packages to two, and make the three profiles one detailed coach card.
+- A teen-driver programme for parents: rewrite the hero promise for nervous parents and turn the service-area chips into the school districts you cover.
 
 ## FAQ
 
-### What does the practice theory quiz in the Driving School Website template actually do?
-The Driving School Website template includes a five-question practice quiz with instant right-or-wrong feedback, a short explanation after each answer, and a score readout at the end. The quiz runs as a simple state machine and stores answers in the browser only. It is clearly labelled as practice, not the real theory test, so visitors can sample the school's teaching tone before booking.
+### Is there a free driving school website template I can build with AI?
+Yes. The Driving School Website template on VibeFather is free, and its published prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can run the prompt in an AI coding agent and get the one-page site with lesson packages, instructor profiles, a five-question practice quiz and a booking sample. Commercial or client use needs Pro.
 
-### How do I change the lesson packages and prices on the Driving School Website template?
-Lesson packages on the Driving School Website template are records in one content file, alongside the quiz questions, instructors, tips and FAQs. You edit the package name, the per-lesson price and the description for each of the four packages, then rebuild the site. The layout, the popular-card highlight and the yellow styling stay as they are, so you can swap in your own course tiers without touching the design.
+### How does the practice theory quiz work on the Driving School Website template?
+The Driving School Website template runs a five-question practice quiz with instant right-or-wrong feedback, a short explanation for each answer and a score readout at the end. Questions, options, correct answers and explanations are swappable records in one content file, so you can replace them with your own set without touching the layout. The page states plainly that the quiz is practice, not the real test.
 
-### How does the lesson booking sample work if there is no backend?
-The Driving School Website template saves a booking request to the browser's local storage under a key derived from your brand name. The visitor picks a weekday and a time slot, and the choice is held on their device with no signup and no submission to a server. To take real bookings you would connect that form to your own booking system or email service.
+### How do I adapt the Driving School Website template for a motorcycle school or safety academy?
+The Driving School Website template suits any coached-session business. Change the brand, city, audience and promise variables, then rewrite the four lesson packages as course tiers, swap the three instructor profiles and portraits, and replace the five quiz questions with ones for your discipline. The test-prep checklist, service-area chips and booking sample keep the same structure.
 
-### Can I adapt the Driving School Website template for a motorcycle school or a safety-training academy?
-The Driving School Website template suits motorcycle schools and safety-training academies as well as car schools, because the structure is built for any local business selling coached sessions in packages. You change the brand, city and audience variables, swap the five quiz questions for ones that match your syllabus, and rewrite the package records as course tiers. The road-sign look and the booking sample stay intact.
+### Where does a lesson booking go on the Driving School Website template?
+A lesson booking on the Driving School Website template stays in the visitor's browser. Choosing a weekday and slot saves the request to localStorage under a key derived from the brand name, with no backend, no submissions and nothing sent to a server. That makes it a working sample rather than a live booking system; connect your own form or calendar if you need real requests.
 
-### What should I change first after adding the Driving School Website template to my project?
-Start with the four variables on the Driving School Website template: the brand name, the city, the audience phrase and the one-line promise. Then rewrite the dependent copy in the content file so no default school name remains, replace the sample instructor portraits and the hero car photo, and set the quiz questions to match your own teaching. The proof row figures are sample numbers for the demo, so replace them with your own.
+### What should I change first in the Driving School Website template?
+Start with the brand, city, audience and promise variables in the content file, then rewrite the dependent copy so no default-brand text remains. Next, replace the four lesson packages and their per-lesson pricing, add your own instructor profiles, and swap the five quiz questions. The road-sign look, fonts and motion stay as they are.
 
 ### How do I build a driving school website with AI?
 Copy the prompt from this page or run npx vibefather add driving-school-website, replace [BRAND], [CITY], [AUDIENCE] and [PROMISE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

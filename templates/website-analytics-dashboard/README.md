@@ -58,27 +58,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent newsletter: set PUBLICATION to your title and DOMAIN to your site, then rewrite the top pages and referrers labels for your issues and subscriber sources.
-- A local news desk: use the country map and campaign table to compare district readership, and seed a goal around newsletter signup for each section.
-- A membership publisher: replace the seeded reading funnel with steps from article view to signup to payment, and keep the share view for weekly audience reviews.
-- A creator running a personal blog: set BRAND to your studio name and trim the campaign report to the few sources you actually track.
+- A local newsroom: set PUBLICATION to your masthead and DOMAIN to your site, then rewrite the top pages and referrer rankings for your sections and the outlets that link to you.
+- A newsletter operator: keep the workspace name, replace the article ranking with your issues, and rename the seeded newsletter signup goal to match your own subscribe action.
+- A membership desk: use the funnel builder to trace visits from an article to a join page, and adjust the country ranking to the regions where your members live.
+- A freelance audience consultant: change BRAND to your studio, set the publication to a client outlet, and share read-only reports with the range and filters already locked in.
 
 ## FAQ
 
-### How do I connect the Website Analytics Dashboard to my real traffic data?
-The Website Analytics Dashboard template keeps its sample data in a separate source adapter, so you replace that adapter with aggregated traffic from your existing service rather than editing the display components. The template ships with no tracker, backend or external API, and the sample sessions are anonymous, so you decide what your adapter reads and how it groups visits before the reports update.
+### Does the Website Analytics Dashboard template connect to Google Analytics or another tracking service?
+No. The Website Analytics Dashboard template runs on ninety days of anonymous sample activity held in one replaceable data adapter, with no tracker, consent dialog, backend or external API. A publisher can swap the sample adapter for aggregated traffic from an existing service, keeping the display components and the investigative workflow unchanged.
 
-### What can I change in the Website Analytics Dashboard to make it my publication's report?
-Set BRAND to your analytics workspace name, PUBLICATION to your publication and DOMAIN to its address. The template's copy, sample content and labels live in one content module, so you rewrite the headlines, section names and language to match your editorial desk. The range presets, comparison toggle, campaign table, goals, funnels and share view keep working after the swap.
+### What can I change in the Website Analytics Dashboard template to make it my own publication?
+Set BRAND to your analytics workspace name, PUBLICATION to your outlet and DOMAIN to its address. The prompt asks you to rewrite every headline, paragraph, label and ranking entry for those values, and to keep the sections, colors, type and motion as described. Sections and article rankings come from the same content module, so one edit updates the report.
 
-### How does the funnel builder in the Website Analytics Dashboard work?
-The Website Analytics Dashboard funnel builder starts with a three-step reading funnel. You add, remove, reorder and choose event steps, then name and save the funnel. It counts sessions that reached each step in order within the same session and shows drop-off and conversion as scaled horizontal bars on a shared baseline, recomputed whenever you stack filters on the report.
+### How do I share a filtered report from the Website Analytics Dashboard with an editor?
+Use the Share report control. The Website Analytics Dashboard template copies a working link that encodes the selected range, every active filter and any custom goal or funnel definitions needed to reproduce the view. Opening that link shows a read-only report with the publication header and a Read-only label, without edit controls or access to personal local settings.
 
-### Can I share a filtered analytics report with someone who does not have the template?
-Yes. The share control in the Website Analytics Dashboard opens a read-only version of the current report with its range and filters intact. The link encodes the range, every filter and any custom goal or funnel definitions needed to reproduce the view on another device. The shared view has no edit controls and no access to local settings, and a direct visit with no parameters shows the seeded report.
+### Can I build goals and funnels for newsletter signups in the Website Analytics Dashboard?
+Yes. The Goals & funnels page seeds two working goals, one of them a newsletter signup, and lets you add, rename or delete goals with event or path conditions. The funnel builder starts with a three-step reading funnel; you can add, remove and reorder steps, name and save it, and see drop-off and conversion counts that recompute under stacked filters.
 
-### Is the Website Analytics Dashboard free to use for a personal project?
-The Website Analytics Dashboard prompt is free for personal, non-commercial use under CC BY-NC 4.0, and its DESIGN.md is free as well. Commercial or client work needs a VibeFather Pro license, which also gives you the full prompt and the source code of the demos. The template runs entirely in the browser with no tracking service or backend.
+### Is there a free website analytics dashboard template I can build with AI?
+Yes. The Website Analytics Dashboard template is free and its published prompt is available for personal, non-commercial use under CC BY-NC 4.0, as is every DESIGN.md. Commercial or client work needs a Pro license. Two live demos are published: a Fieldwork publication built with GPT-6.2 Astra in Codex and a Timber journal built with Gemini 4 Neon in Antigravity.
 
 ### How do I build a website analytics dashboard with AI?
 Copy the prompt from this page or run npx vibefather add website-analytics-dashboard, replace [BRAND], [PUBLICATION] and [DOMAIN] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

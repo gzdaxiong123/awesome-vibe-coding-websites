@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A debut memoirist: set BRAND to your name, GENRE to memoir, and replace the featured novel with your book so the excerpt and press kit carry your story.
-- A poet with a small chapbook: keep the portrait hero, swap the book collection for your pamphlets, and point the events archive at your readings.
-- A speculative-fiction author: use the alternate demo case, set GENRE to science fiction and rewrite the excerpts and event copy in that voice.
-- A translator or essayist: set FEATURED_BOOK to your latest collection and use the press kit for rights enquiries via CONTACT_EMAIL.
+- A debut novelist: set BRAND to your pen name, FEATURED_BOOK to your launch title, and rewrite the home hero and excerpt to match your opening chapter.
+- A poet with a small collection: keep the vellum palette, change GENRE to poetry, and replace the four book covers with your chapbook titles and motifs.
+- A memoirist booking readings: update LOCATION and the events archive with your appearances, and point the calendar buttons at your real dates.
+- A translator or literary essayist: use the press kit for your bio and downloadable portrait, and repurpose the book pages for translated titles and essays.
 
 ## FAQ
 
-### How do I change the author name, genre and featured book on the Author Website template?
-The Author Website template keeps all six settings in one content file: BRAND, GENRE, LOCATION, CONTACT_EMAIL, FEATURED_BOOK and NEWSLETTER_NAME. Set BRAND to your pen name and FEATURED_BOOK to the title you want first in the book collection, since the book page falls back to it when no valid book id is given. Then rewrite the headlines and biography copy that mention the defaults.
+### Is there a free author website template I can build with AI?
+Yes. The Author Website template on VibeFather is free to download and build with, and its prompt is free for personal, non-commercial use. It produces five static pages: a portrait-led home page, a reusable book detail page, an events archive, an about page and a press kit. Commercial or client projects need Pro, which also includes the demo source code.
 
-### What pages does the Author Website template include for a novelist?
-The Author Website template produces five static pages: a portrait-led home page with the featured novel and full bibliography, a reusable book detail page with excerpts and buy placeholders, an events archive, an about page and a press kit. The press kit offers a downloadable portrait and copyable biography for booksellers, festival organizers and journalists.
+### What does the author biography template include for a writer's site?
+The Author Website template includes a literary biography page anchored by a generated fictional author portrait, a home page that introduces the author and the featured novel, a book detail page with excerpts, an events archive and a press kit with a copyable biography and downloadable portrait. All author facts, books, events and links sit in one content file so the biography can be rewritten in one place.
 
-### How do readers follow an excerpt or download an event on the Author Website template?
-The Author Website template shows an excerpt progress indicator that follows native scroll position, so readers can see how far they are through the opening pages. Event buttons download calendar files rather than linking to a booking system, and press biographies can be copied without manually selecting text. The newsletter form validates input and stores it in the browser without contacting a server.
+### How do I change the pen name, genre and featured book in the Author Website template?
+Set the six variables in the prompt before you build: BRAND for the pen name, GENRE for the genre label, LOCATION for the city and region, FEATURED_BOOK for the latest title, NEWSLETTER_NAME for the signup and CONTACT_EMAIL for the public address. Then rewrite the headlines, book excerpts, event details and biography to match, keeping the same tone and structure. The alternate demo shows the composition working for a speculative-fiction author.
 
-### Are the book covers and author portrait on the Author Website template real images?
-The Author Website template draws all four book jackets as original SVG compositions using geometric lines, contour paths and typographic title and author text, so the design does not depend on existing cover art. The author portrait is one supplied editorial photograph of a fictional writer at a desk, reused on the home, about and press pages and offered as a press download.
+### Can I add a newsletter signup and event calendar downloads to an author site built with this template?
+The Author Website template already includes a newsletter form that validates input and stores the address in the browser, plus event buttons that download calendar files. The form is a front-end demonstration and does not contact a server, so connect it to your mailing list provider before launch. Event details live in the content file and can be edited or replaced with your own readings and appearances.
 
-### Can I add a working newsletter signup or real buy links to the Author Website template?
-The Author Website template ships with a locally demonstrated newsletter form and explicitly placeholder buy controls. To make them real, replace the placeholder retailer URLs with your own links and connect the NEWSLETTER_NAME form to your mailing list provider, since the demo validates and stores entries in the browser only. The site has no backend, so any live form needs an external service.
+### What should I change first in the Author Website template if I am a poet or memoirist?
+Start with BRAND, GENRE, LOCATION and FEATURED_BOOK, then rewrite the hero copy and the book excerpts so they describe your own work rather than the default mystery novel. Replace the four code-drawn covers' titles and author text, update the events, and revise the press kit biography. The warm vellum palette, Fraunces headlines and reading columns suit poetry and memoir without layout changes.
 
 ### How do I build an author website with AI?
 Copy the prompt from this page or run npx vibefather add author-website, replace [BRAND], [GENRE], [FEATURED_BOOK] and [LOCATION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

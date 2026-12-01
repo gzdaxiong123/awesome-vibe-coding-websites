@@ -69,27 +69,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A school library club: set BRAND to the club name, ITEMS to books and MEASURE to height, and rewrite the SETTING explanations around a shelf being tidied.
-- An interview prep study tool: set AUDIENCE to candidates, keep ITEMS as numbered cards, and point the notes at comparing step counts before a technical interview.
-- A classroom lesson demo: set BRAND to the course name and SETTING to a row of numbered cards on a desk, then use race mode to show two algorithms on the same input.
-- A developer portfolio piece: set BRAND to your own name, keep the numbered cards and MEASURE as number, and use the pattern table as a live example of real logic.
+- A school library club: set BRAND to the club name, ITEMS to books and MEASURE to height, then rewrite SETTING so the explanations talk about shelving a trolley of returns.
+- A coding bootcamp lesson: set AUDIENCE to interview candidates, keep numbered cards, and use the pattern table to show why nearly sorted input changes the step totals.
+- A museum activity kiosk: set BRAND to the exhibit, ITEMS to index tiles and MEASURE to catalogue number, and point the explanations at sorting a drawer of records.
+- A developer portfolio demo: set BRAND to your name, keep the dark instrument look, and add your own algorithm as a sixth entry to show how the engine extends.
 
 ## FAQ
 
 ### What does the Sorting Algorithms Visualizer template actually include?
-The Sorting Algorithms Visualizer template is a single-page sorting lab with a canvas bar stage and transport controls for play, pause, single-step, step back, scrub and reset. It includes bubble, insertion, merge, quick and heap sort, complexity cards with live step counts, a race mode for two algorithms on one array, and a pattern table comparing random, nearly sorted, reversed and few-unique input.
+The Sorting Algorithms Visualizer template is a single-page, browser-only sorting lab. It includes a canvas bar stage with play, pause, single-step, backward step, scrub and reset controls; five algorithms (bubble, insertion, merge, quick and heap sort); complexity cards with best, average and worst time, space, stability and live step counts; a race mode for two algorithms on one array and one clock; and a pattern table covering random, nearly sorted, reversed and few-unique input.
 
-### How do I change what the bars represent in the Sorting Algorithms Visualizer?
-Set ITEMS to the plural name of what the bars stand for and MEASURE to what they are sorted by, then rewrite the stage caption, hover readout and step narration to match. The SETTING variable holds the everyday scene used in the five algorithm explanations and the notes, so update those lines too. The layout, colors and motion stay as they are.
+### How do I change what the bars represent, like books or numbered cards?
+Set the ITEMS variable to what the bars stand for and MEASURE to what they are sorted by. The stage caption, hover readout and step narration all read from those values, so 'Sorting 48 numbered cards by number' becomes 'Sorting 48 books by height'. Then rewrite SETTING and the five one-line algorithm explanations so the everyday comparison matches the new subject, keeping the same length and tone.
 
-### Can I add another sorting algorithm to the Sorting Algorithms Visualizer?
-Yes. The Sorting Algorithms Visualizer keeps its step engine separate from the interface, so a new algorithm is one more step generator that returns a full list of compare, swap, write and sorted steps. Bubble, insertion, merge, quick and heap sort each follow that pattern, and the player, counters and race mode pick up the new algorithm without other changes.
+### Can I add another sorting algorithm to the visualizer?
+Yes. The Sorting Algorithms Visualizer template keeps its step engine separate from the interface, so each algorithm is a pure function that takes an array of numbers and returns a list of compare, swap, write and sorted steps without changing the input. Write one more step generator for your algorithm, register it alongside bubble, insertion, merge, quick and heap sort, and the transport controls, counters, complexity cards and race mode work with it.
+
+### How does race mode compare two sorting algorithms?
+Race mode runs two algorithms you choose on the same array and the same clock, with separate counters for each side. A flag marks whichever finishes in fewer steps. Because every algorithm precomputes its full step list, the comparison is deterministic: the same seed and the same input pattern always produce the same result, so you can replay a race or switch the array and run it again.
 
 ### Is the Sorting Algorithms Visualizer template free to use?
-The Sorting Algorithms Visualizer template is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also gives Pro members the full prompt and the source code of the demos. The page shows the brief, stack and variables publicly.
-
-### How do I run the Sorting Algorithms Visualizer template locally?
-Add the Sorting Algorithms Visualizer template to a project with the command npx vibefather add sorting-algorithms-visualizer, then install dependencies and start the Vite dev server. The build produces static files in dist/ with no backend, no server code and no external APIs, so you can host the output on any static host and open it straight in a browser.
+The Sorting Algorithms Visualizer template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, client work and the source code of the live demos need Pro. The demos were built by Claude Opus 5.5, Claude Sonnet 5.5 and Gemini 4 Carbon, and the page shows the brief, stack and variables publicly.
 
 ### How do I build a sorting algorithms visualizer with AI?
 Copy the prompt from this page or run npx vibefather add sorting-algorithms-visualizer, replace [BRAND], [AUDIENCE], [ITEMS] and [MEASURE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

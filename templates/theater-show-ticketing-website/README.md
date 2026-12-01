@@ -59,27 +59,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A new musical in tryouts: set SHOW to your title and BRAND to your producing company, then rewrite the program copy for your cast and creative team.
-- A repertory season: keep the seat plan and party finder, but replace the single production with your season list and point each performance at its own show.
-- A neighborhood theater with a permanent home: put your venue in BRAND and ADDRESS, and use the visit guide for directions, access and interval details.
-- A group bookings coordinator: keep the group enquiry form and seat plan, and adjust the add-on prices for programs and interval drinks to your own bar list.
+- A new musical in tryouts: set SHOW to your title, rewrite the program copy around your story, and keep the seat plan and hold timer as they are.
+- A repertory season: use the performance list for rotating plays, set BRAND to the company, and point the visit guide at your shared venue.
+- A neighborhood theater with a permanent home: set ADDRESS and CITY to your entrance, then rewrite the access details for your real auditorium.
+- A touring production's local stop: set CITY and ADDRESS for the host venue, and adapt the group enquiry form for school and coach parties.
 
 ## FAQ
 
-### How does the seat selection and booking flow work in the Theater Show Ticketing Website template?
-The Theater Show Ticketing Website template walks a patron from a performance choice to a scannable ticket. A visitor picks a matinee or evening, compares prices and studies a hand-drawn plan of the stalls, circles and boxes. The plan marks sold places, wheelchair spaces and restricted-view seats. Inspecting a seat shows its price and a sightline sketch, the party finder looks for adjacent places in one row, and a visible timer tracks the hold. Programs and interval drinks can be added before a review screen and simulated checkout issue a ticket with a scannable confirmation code.
+### How does the seat selection and ticket hold work in this theater website template?
+The Theater Show Ticketing Website template opens a hand-drawn plan of the stalls, circles and boxes for the performance a patron picks. The plan marks sold places, wheelchair spaces and seats with a restricted view, and a seat inspection shows its price with a sightline sketch. Choosing seats starts a visible timer that holds them, and the party finder looks for adjacent places in one row before the hold expires.
 
-### Can I use the Theater Show Ticketing Website template for a real box office and connect it to my ticketing system?
-The Theater Show Ticketing Website template ships with a small box-office adapter that holds performance inventory, add-on prices and local orders, so a developer can connect a real box office later. As published it has no backend, no server code and no external APIs: holds, baskets and checkouts run in the browser and no real payments are taken. Commercial and client use requires Pro, which also gives you the full prompt and the source code of the demos.
+### Can I use this theater template for a real venue and connect it to a box office?
+Yes. The Theater Show Ticketing Website template keeps performance inventory, add-on prices and local orders behind one small adapter, so a developer can connect a real box office later. Out of the box the demonstration runs on a simulated schedule and seat inventory in the browser with no backend and no real payments, so patrons see a working flow before anything is wired to a live ticketing system.
 
-### What do I need to change first after adding the Theater Show Ticketing Website template?
-Set the four content variables before building: BRAND for the theater name, SHOW for the production title, CITY for the location and ADDRESS for the entrance. Then rewrite every headline, paragraph, label and image for your own values, keeping the same length, tone and structure. Cast, reviews and access details live in one content file, so swap those in the same pass. The default values describe Vesper Arch Theatre, The Gilded Hour and Bellcross.
+### What do I need to change first to make the theater site my own production?
+Set the four content variables first: BRAND for the theater name, SHOW for the production title, CITY for the location and ADDRESS for the entrance. The Theater Show Ticketing Website template then needs its program copy, cast, reviews and access details rewritten for your production in the same length, tone and structure, since the default text is written for the show called The Gilded Hour at Vesper Arch Theatre.
 
-### Does the Theater Show Ticketing Website template include access information and group bookings?
-The Theater Show Ticketing Website template covers access and groups in two ways. The seat plan distinguishes wheelchair spaces and seats with a restricted view, and a seat inspection shows a sightline sketch alongside the price. A visit guide gives patrons a route into the house even when they are planning a later trip, and a group enquiry form lets organizers bring a party. Group requests sit in the same box-office adapter as performance inventory, so they persist locally.
+### Does the theater ticketing template include a visit guide and group booking form?
+The Theater Show Ticketing Website template includes a visit guide and a group enquiry form, so patrons planning a later trip still have a route into the house. The visit guide covers access arrangements and practical details, while the group enquiry form gives organizers a way to ask about bringing a party. Both sit alongside the booking flow rather than replacing it, so single-ticket buyers and group planners each get their own path.
 
-### How do I run the Theater Show Ticketing Website template locally with an AI coding agent?
-Add the Theater Show Ticketing Website template with npx vibefather add theater-show-ticketing-website, then open the folder in an AI coding agent such as Claude Code, Codex, Cursor, Windsurf, Gemini CLI or GitHub Copilot and ask it to set your four variables and rewrite the copy. The build uses Vite and React with Vanilla CSS, qrcode and lucide-react, and npm run build produces static files in dist. No backend or external APIs are needed, so the built site can be hosted anywhere static files are served.
+### Can I add programs and interval drinks to an order in this template?
+The Theater Show Ticketing Website template lets a patron add programs and interval drinks to the order before checkout. The review step lists every line, including the seats, the add-ons and their prices, before simulated checkout issues a ticket with a scannable confirmation code. Add-on prices sit in the same adapter as performance inventory, so a developer can change them when connecting a real box office.
 
 ### How do I build a theater show ticketing website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add theater-show-ticketing-website, replace [BRAND], [SHOW], [CITY] and [ADDRESS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A pilates or barre studio: set PRACTICE to your three class formats, rename the practice cards and swap the teacher specialties to match your instructors.
-- A meditation and breathwork space: keep the calm sand palette, rewrite the intro offer for a first-session pass and replace the schedule classes with sits and breath sessions.
-- A single teacher building a personal practice site: set BRAND to your name, trim the teacher cards to one and point the membership tiers at class packs.
-- A wellness collective sharing a room: set CITY and STREET to the space, list each resident teacher in the teacher cards and filter the week by their styles.
+- A single-teacher studio: set BRAND to your own name, reduce the four teacher cards to one with your photo, and keep the intro offer and FAQ as they are.
+- A pilates or movement space: change PRACTICE to your three class styles, rename the level pills, and rewrite the style cards in plain words about equipment and pace.
+- A studio with a real booking system: keep the schedule grid and filter chips, then link each class card to your booking tool instead of the in-browser modal.
+- A new studio without memberships yet: set FOUNDED to your opening year, replace the three-tier comparison with a single class-pack price, and keep the first-timer FAQ.
 
 ## FAQ
 
-### How do I change the studio name, city and street on the Yoga Studio Website template?
-The Yoga Studio Website template reads its identity from five variables: BRAND, CITY, STREET, FOUNDED and PRACTICE. Set BRAND to your studio name, CITY to your town, STREET to your street, FOUNDED to your opening year and PRACTICE to exactly three comma-separated styles. The wordmark, page titles, hero eyebrow, address line, email and saved-spot storage keys all follow from those values.
+### Is there a free yoga classes website template I can build with AI?
+The Yoga Studio Website template on VibeFather is free. You get the published brief, the stack and the variables, and the prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also unlocks the full prompt and the source code of the demos.
 
-### How does the class booking work if there is no backend?
-Booking on the Yoga Studio Website template confirms entirely in the browser. A visitor picks a class in the weekly grid, opens the booking modal, enters a name and gets a saved spot card. The confirmed spot is stored in local storage under a key prefixed with the studio's brand slug, so it survives a reload on that device. Nothing is sent to a server, so you would connect your own booking or payment system to take real reservations.
+### What sections does the Yoga Studio Website template include?
+The Yoga Studio Website template has two pages. The home page carries the hero photograph, three practice-style cards, an intro-offer band, four teacher cards, a three-tier membership comparison with per-class math and a first-timer FAQ. The schedule page holds the weekly class grid with filter chips for level and style, plus a booking modal that confirms in the browser.
 
-### What does the weekly schedule page include and how do visitors filter it?
-The schedule page of the Yoga Studio Website template shows the full week as day columns of class cards, each with time, class name, level pill, duration and teacher. Filter chips narrow the grid by level and by practice style, and a class card opens the booking modal. The default content sets three practice styles and twenty weekly classes, which you rewrite in the content file.
+### How do I change the studio name, city and practice styles in this template?
+Set BRAND, CITY, STREET, FOUNDED and PRACTICE in the content file, then rewrite the copy around them. PRACTICE takes exactly three comma-separated style names and drives the style cards, the twenty weekly classes, the filter chips and the teacher specialties. The brand name also feeds the email address and the browser storage keys.
 
-### What sections are on the home page of the Yoga Studio Website template?
-The Yoga Studio Website template's home page moves through an airy hero photograph of the empty studio, three practice-style cards, an intro-offer band, four teacher cards with portraits, specialties and a one-line philosophy, a three-tier membership comparison showing the per-class math, and a first-timer FAQ. A header, footer and mobile menu wrap both pages, and a studio open indicator reads from the hours table.
+### Does the booking modal actually take payments or send bookings anywhere?
+No. The booking modal in the Yoga Studio Website template confirms entirely in the browser and saves a spot card to local storage, so nothing is submitted to a server. It does prevent booking a class that is already full, using the capacity and seeded taken counts from the content file. You would connect a real booking system yourself.
 
-### Is the Yoga Studio Website template free, and what do I get with Pro?
-The Yoga Studio Website template is free. Its prompt and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build and run the site for yourself. Commercial use, client work and the demo source code need Pro. Pro templates show the brief, stack and variables publicly, and the full prompt is available to Pro members.
+### How do I swap the AI-generated teacher portraits for my own staff photos?
+The four teacher cards use AI-generated portraits of fictional people, and every image path sits in the content file. Replace those files with your own staff photographs at the same paths and aspect ratio, then update each teacher's name, specialty and one-line philosophy. Keep the portraits in the same warm, natural light as the empty-studio hero so the page stays calm.
 
 ### How do I build a yoga studio website with AI?
 Copy the prompt from this page or run npx vibefather add yoga-studio-website, replace [BRAND], [CITY], [STREET] and [PRACTICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

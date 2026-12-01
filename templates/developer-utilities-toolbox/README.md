@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An internal platform team: set BRAND to your engineering portal name, keep the privacy banner, and point SUPPORT_EMAIL at your platform on-call alias.
-- A security consultancy: rewrite the JWT and hash sample payloads for your own domains, and use the regex tester as a client-facing pattern validation demo.
-- A frontend course or bootcamp: set TAGLINE to your curriculum line, use the diff viewer and case converter as teaching aids, and link the footer to your course site.
-- A design systems team: rebrand the color converter and WCAG contrast checker with your palette tokens and share it as a self-hosted accessibility companion.
+- An internal engineering team: set BRAND to your platform name, TAGLINE to your privacy line, and point SUPPORT_EMAIL at your on-call alias in the footer.
+- A security consultancy: keep the JWT decoder, hash generator and Base64 tools, and rewrite the sample payloads with your DOMAIN_HINT and client-safe examples.
+- A design systems team: lead with the color converter and WCAG contrast checker, then set BRAND and TAGLINE to match your component library.
+- A solo developer's portfolio: use BRAND as your handle, keep the Cmd+K jumper, and replace the sample JSON and regex presets with examples from your own projects.
 
 ## FAQ
 
-### What developer tools are included in the Developer Utilities Toolbox template?
-The Developer Utilities Toolbox template includes 15 working utilities: a JSON formatter and validator, Base64 encoder and decoder, URL parser with query parameter editor, JWT decoder, live regex highlighter, line-by-line diff viewer, UUID and password generator, color converter with WCAG contrast checker, Unix timestamp converter, cron explainer, Markdown preview, image-to-Data-URI encoder, case converter, lorem ipsum generator, and a Web Crypto hash generator. Each utility has its own hash route with a synced page title.
+### Is there a free developer tools website template I can build with AI?
+The Developer Utilities Toolbox template on VibeFather is free to use for personal, non-commercial projects. Its prompt and DESIGN.md are available under CC BY-NC 4.0, so you can build the 15-tool workbench yourself with an AI coding agent. Commercial or client work requires the Pro plan, which also includes the full prompt and demo source code.
 
-### Does the Developer Utilities Toolbox template run offline and keep my data private?
-The Developer Utilities Toolbox template runs every operation locally in the browser with no network calls or uploads. You can format JSON, decode JWTs, test regex, hash files and convert images without sending sensitive payloads to a server. Favorites, recent history and your theme choice are stored in localStorage under keys derived from your brand name. You can build the static files and host them anywhere, including offline environments.
+### How do I customize the Developer Utilities Toolbox for my own brand?
+Set the four variables in the prompt: BRAND for the app name shown in the sidebar and page titles, TAGLINE for the subtitle on the home directory, DOMAIN_HINT for sample JSON, JWT and URL payloads, and SUPPORT_EMAIL for sample contact details. The prompt instructs you to rewrite every headline, label and sample input to match your values while keeping the layout, colors and motion.
 
-### How do I change the brand name, tagline and sample data in the Developer Utilities Toolbox template?
-Set the four variables in the prompt before building: BRAND is the app name shown in the sidebar and page titles, TAGLINE is the subtitle on the home directory and privacy banner, DOMAIN_HINT appears inside sample JSON, JWT, URL and email snippets, and SUPPORT_EMAIL is used in payloads and the footer. The prompt asks the AI agent to keep utility metadata and sample inputs in one content file so you can swap copy later without touching components.
+### What tools are included in the Developer Utilities Toolbox?
+The Developer Utilities Toolbox template includes 15 working utilities: JSON formatter and validator, Base64 encoder and decoder, URL parser, JWT decoder, regex highlighter, line-by-line diff viewer, UUID and password generator, color converter with WCAG contrast checker, Unix timestamp converter, cron explainer, Markdown preview, image-to-Data-URI encoder, case converter, lorem ipsum generator and Web Crypto hash generator.
 
-### Can I add my own utility to the Developer Utilities Toolbox template?
-Yes. The Developer Utilities Toolbox template organizes its 15 utilities into five sidebar categories, each on its own hash route with a matching document title and description. To add a sixteenth tool, ask your AI agent to follow the same pattern: a route, a workbench layout, a sample input, and an entry in the tool directory and command palette. Favorites, recent history and the Cmd+K jumper pick up new tools once they are listed in the shared tool metadata.
+### Does the Developer Utilities Toolbox send my data anywhere?
+No. Every utility in the Developer Utilities Toolbox template runs entirely in the browser with zero network calls or uploads. JSON, tokens, regex test strings and hashes stay on your machine, which is why the app shell shows a '100% Local · Nothing Uploaded' badge. The prompt specifies no backend, no server code and no external APIs.
 
-### How does the Cmd+K command palette and favorites system work in the Developer Utilities Toolbox template?
-The Developer Utilities Toolbox template opens a command palette with Cmd+K or Ctrl+K, where you can search all 15 utilities and jump with the arrow keys and Enter. The sidebar shows pinned favorites and the last five tools you used, both saved in localStorage so they survive a refresh. A star button on every utility card adds it to favorites, and the theme toggle switches between paper-white and ink-black modes.
+### Can I run the Developer Utilities Toolbox offline or host it as a static site?
+Yes. The Developer Utilities Toolbox template builds to static files in a dist folder with Vite, so it can be hosted on any static host or opened locally. Because all 15 utilities run client-side with no external APIs, the workbench keeps working offline once the page is loaded, including favorites and history stored in localStorage.
 
 ### How do I build a developer utilities toolbox with AI?
 Copy the prompt from this page or run npx vibefather add developer-utilities-toolbox, replace [BRAND], [TAGLINE], [DOMAIN_HINT] and [SUPPORT_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

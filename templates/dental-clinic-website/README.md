@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A neighbourhood vet clinic: set BRAND and SPECIALTY to veterinary care, rewrite the sixteen treatments as vaccinations, dental checks and surgery, and keep the emergency banner pointing at your phone number.
-- A physiotherapy practice: change the treatment cards to sports injury, back pain and post-surgery rehab, replace the aligner feature with a recovery plan section and adjust the payment calculator.
-- A solo dentist building a first site: set BRAND to your own name, use the monogram team card for yourself, and set NEW_PATIENT_OFFER to your real first-visit price.
-- A freelancer pitching clinics: duplicate the template per client, change CITY and PHONE, and swap the gallery photos for each practice's own rooms before sending the demo.
+- A neighbourhood vet clinic: set SPECIALTY to veterinary care, rewrite the treatments as vaccinations, dental checks and surgery, and swap the interior photos for your consulting rooms and kennels.
+- A physiotherapy practice: change SPECIALTY and the treatment cards to sports injury, back pain and post-surgery rehab, and set NEW_PATIENT_OFFER to your first assessment price.
+- A dermatology or optometry clinic: keep the calm layout, rewrite the sixteen treatments and what-to-expect lists for your procedures, and replace the team monograms with your clinicians' credentials.
+- A freelancer building for a local dentist: set BRAND, CITY and PHONE to the client's details, link the booking form to their inbox, and use the price ranges to show costs up front.
 
 ## FAQ
 
 ### Is there a free dental clinic website template I can build with AI?
-Yes. The Dental Clinic Website template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You get a two-page site with a booking form, treatment prices and team cards. Commercial or client work needs Pro, which also unlocks the full prompt and the demo source code. You can add it with the command npx vibefather add dental-clinic-website.
+Yes. The Dental Clinic Website template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You get the full brief, the calm linen-and-sage design and the two pages: a home page with treatments, team, reviews and booking, and a treatments page with price ranges and a payment plan calculator. Commercial or client work needs Pro.
 
-### How does the appointment booking form work, and does it send requests anywhere?
-The appointment request form in the Dental Clinic Website template runs entirely in the browser. Visitors pick a reason, choose one of the next fourteen days and a time slot grouped by morning, afternoon and evening, then see a confirmation with a reference number. Nothing is sent to a server. To receive real requests, connect the form to your own booking system or email service, or keep the phone number as the main route.
+### How does the appointment request form work if there is no backend?
+The Dental Clinic Website booking form runs entirely in the browser. Visitors pick a reason, choose one of the next fourteen days and a time slot from chips grouped into morning, afternoon and evening, then enter their details and see a confirmation with a reference number. Nothing is sent anywhere, so you connect the form to your own inbox, booking system or phone line before going live.
 
-### Can I change the treatments, prices and opening hours for my own practice?
-Yes. The Dental Clinic Website template keeps every treatment, price range, duration, insurance note, team member, review, FAQ and opening hour in one content file. You edit that file and the home page and treatments page update together. The treatments page lists sixteen treatments by category, and links from it preselect the reason in the booking form. Change the practice type, town, offer and phone number first, then the prices.
+### Where do I change the treatments, prices, opening hours and team on the dental template?
+Every string, price, treatment, team member, review, FAQ, opening hour, image path and alt text sits in the single content file, keyed by section. Edit that file to update the sixteen treatments, their price ranges, durations and insurance notes, the opening hours table and the monogram team cards. Layout, colors and motion stay as designed, so you never touch the components.
 
-### What should I change first to turn this into a vet or physiotherapy clinic site?
-Start with the five variables: BRAND, CITY, SPECIALTY, NEW_PATIENT_OFFER and PHONE. Then rewrite the treatments, prices, team credentials and FAQ answers for your practice, since the default copy is written for family and cosmetic dentistry. The Dental Clinic Website template also suits physiotherapists, vets, dermatology and optometry practices. Swap the interior photos for your own rooms and keep the photographs free of patients.
+### Can I adapt this dental clinic template for a vet, physio or dermatology practice?
+Yes. The Dental Clinic Website template is built for any local health practice, and the SPECIALTY variable drives the hero eyebrow, titles, treatments, prices, team credentials, FAQ answers and photos. Change SPECIALTY, BRAND, CITY, PHONE and NEW_PATIENT_OFFER, then rewrite the treatments and what-to-expect lists for your practice. The vet clinic demo was built from the same prompt.
 
-### Where can I get the dental clinic website template as HTML and CSS or from GitHub?
-The Dental Clinic Website template is built with Vite, React, TypeScript and Tailwind CSS, and builds to static HTML, CSS and JavaScript files in a dist folder that you can host anywhere. You add it to a project with npx vibefather add dental-clinic-website. The source code of the demos comes with Pro. The template is not distributed as a plain HTML and CSS download or through a GitHub repository.
+### What should I change first on the dental clinic website template?
+Start with the five variables: BRAND, CITY, SPECIALTY, PHONE and NEW_PATIENT_OFFER. Then replace the invented Calder Springs address, the sixteen treatments and their price ranges, the opening hours and the team credentials in the content file. Swap the clinic interior photos for your own rooms and equipment, and point the booking form at a real destination.
 
 ### How do I build a dental clinic website with AI?
 Copy the prompt from this page or run npx vibefather add dental-clinic-website, replace [BRAND], [CITY], [SPECIALTY] and [NEW_PATIENT_OFFER] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

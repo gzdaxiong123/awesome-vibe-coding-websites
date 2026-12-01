@@ -60,27 +60,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An apartment specialist in a dense city: set AUDIENCE to renters and building managers, trim the inventory presets to studio and one-bedroom layouts, and rewrite the mileage copy for tight urban access.
-- A small office relocation team: keep the quote studio but swap the room tabs for desks, servers and filing, then adjust BASE_RATE and the crew rules for commercial moves.
-- A long-distance mover: set SERVICE_AREA to your corridor, make mileage the dominant ledger line, and rewrite the FAQ to explain how distance affects truck and labor time.
-- A family-run local mover: set BRAND and PHONE to your company, replace the sample reviews with your own, and point the booking step at your coordinator's inbox.
+- An apartment-only mover: set AUDIENCE to renters and small studios, trim the inventory presets to studio and one-bedroom, and keep the mileage field for building-to-building jobs.
+- A long-distance relocation team: raise BASE_RATE for packing crews, rewrite the ledger labels for line-haul and fuel charges, and point SERVICE_AREA at your corridor cities.
+- A small office mover: swap the room tabs for desks, monitors and server racks, and change the booking panel copy to mention after-hours and weekend windows.
+- A family-run local mover: set BRAND and PHONE to your own details, replace the sample reviews with real customer quotes, and keep the coordinator review line in the hero.
 
 ## FAQ
 
-### How does the moving quote calculator actually work out truck size, crew and price?
-The Moving Company Quote Page template starts from a move-size preset that sets a room-by-room inventory, then adjusts cubic-foot values as visitors add or remove items. Mileage and the two-mover hourly rate feed the same calculation, so the recommended truck, crew count, labor hours and price range update together. A persistent ledger shows the labor, truck and mileage charges separately, so the estimate reads as a planning range rather than a single unexplained number.
+### How does the moving quote calculator work on this template?
+The Moving Company Quote Page turns three inputs into an estimate: home size, a room-by-room inventory you can adjust, and driving distance in miles. A ledger beside the quote studio shows the recommended truck, crew size, labor hours and price range, and updates as you change quantities. The calculation rules and cubic-foot values live in the centralized content file, so you can adjust presets and rates without touching the layout.
 
-### Can I change the hourly rate and service area for my own moving company?
-Yes. The Moving Company Quote Page template exposes BASE_RATE for the two-mover hourly rate and SERVICE_AREA for the region you serve, alongside BRAND, PHONE and AUDIENCE. The calculator adds 45 per additional mover per hour on top of that base rate. When you change any variable, rewrite the default Portland-area copy, reviews, FAQs and image prompts in the centralized content so nothing from the sample mover is left behind.
+### What does a visitor see before they enter their contact details?
+Visitors on the Moving Company Quote Page see a full planning range before any contact form appears. They pick a home size, edit room inventory, enter mileage, and read a breakdown of labor, truck and mileage charges in the ledger. The booking request comes at the end and carries the completed estimate with it, so the coordinator receives the same numbers the visitor saw.
 
-### Where do booking requests go if the site has no backend?
-The Moving Company Quote Page template keeps inventory, estimate state and the demo booking request in the browser, with the current draft saved locally. The final booking step carries the live estimate into a clear request summary, but it does not send anything to a server or external form service. To receive real requests, connect that step to your own form endpoint or inbox after generating the site.
+### Is there a moving company quote template I can use for free?
+Yes. The Moving Company Quote Page is a free template on VibeFather, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, client work and the demo source code need Pro. You can preview the prompt and run the build with the VibeFather command line, then adapt the brand, service area and rate to your own company.
 
-### What should I change first after generating the Moving Company Quote Page?
-Set the five variables first: BRAND, PHONE, AUDIENCE, BASE_RATE and SERVICE_AREA. Then revise the centralized content for the move-size presets and inventory items, since those drive every estimate, and check the reviews, service details and FAQs against what your company actually offers. The four coordinated image prompts are worth regenerating for real moving-day scenes in your area rather than reusing the sample photography.
+### How do I change the brand, phone number and hourly rate in this template?
+Set BRAND, PHONE, SERVICE_AREA, AUDIENCE and BASE_RATE in the variables, then rewrite the default copy in the centralized content file to match. The Moving Company Quote Page ships with an invented Portland-area mover and a 145 two-mover hourly rate, and the calculator adds 45 per additional mover per hour. Changing the rate updates the ledger, the truck and crew recommendation and the price range together.
 
-### Is the Moving Company Quote Page prompt free to use?
-The Moving Company Quote Page is a free template. Its prompt and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, including building a quote page for a client or for your own moving business, requires Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and source code of the demos comes with Pro.
+### Does the booking request on the Moving Company Quote Page send real emails?
+No. The Moving Company Quote Page runs as a static React site with no backend and no external form service, so the booking request stays in the browser and inventory, estimate state and the draft request persist in local storage. To receive real requests you connect the final step to your own form service or booking system after building from the prompt.
 
 ### How do I build a moving company quote page with AI?
 Copy the prompt from this page or run npx vibefather add moving-company-quote-page, replace [BRAND], [SERVICE_AREA], [AUDIENCE] and [BASE_RATE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

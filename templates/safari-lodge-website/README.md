@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A private conservancy lodge: set BRAND and REGION to your own, keep the conservancy strip and rewrite it around your land-care work, and set SUITES to your real tent count.
-- A photo-safari camp: keep the golden-hour hero and day timeline, replace the experience cards with photography hides and golden-hour drives, and price them in the rates table.
-- A tented camp for small groups: set SUITES low, rewrite the suites gallery around shared decks, and adjust the dry season column to your group nightly rate.
-- A wilderness retreat studio pitch: hand the four variables and the content file to a client, then swap the suites gallery and day timeline for their own property before launch.
+- A tented camp in a private conservancy: set [BRAND] and [REGION] to your camp, adjust [SUITES] and [RATE_FROM], and swap the experience cards for your own drives and walks.
+- A photo-safari outfit: keep the golden-hour layout, replace the suites gallery with hides and vehicles, and rewrite the day timeline around dawn and dusk shooting sessions.
+- A wilderness retreat for small groups: lower [SUITES], change the rates table seasons to your quiet and peak months, and point the inquiry form at your mailing list.
+- A lodge studio building for clients: keep the content file structure, swap in the client's conservancy and suites, and rework the rates table with their real seasonal pricing.
 
 ## FAQ
 
-### How do I change the lodge name, conservancy and nightly rate in the Safari Lodge Website template?
-The Safari Lodge Website template keeps every user-facing string in one content file, so you set BRAND to your lodge name, REGION to your conservancy, SUITES to your suite count and RATE_FROM to your starting nightly rate there. The wordmark, page title, hero sub-line, day-at-the-lodge heading, rates table and contact email all read from those values, so nothing needs editing in the layout.
+### What sections does the Safari Lodge Website template include?
+The Safari Lodge Website template is a single page with a full-bleed golden-hour hero, an editorial strip on the lodge's role in its conservancy, a suites gallery showing tented suites at dawn, dusk and lantern light, a vertical day-at-the-lodge timeline from dawn drive to night drive, experience cards for drives, walking safaris, birding and a community visit, a seasonal rates table comparing green, shoulder and dry season, and an inquiry form for season, nights, party size and a note.
 
-### What does the inquiry form on the Safari Lodge Website template collect, and where do submissions go?
-The inquiry form on the Safari Lodge Website template collects season, number of nights, party size and a free-text note. Submissions save to local storage in the visitor's own browser only, and the form says so on the page. There is no backend, server code or external API, so connecting the form to your own inbox or booking system is the change you make before going live.
+### How do I change the lodge name, conservancy, suite count and starting rate?
+The Safari Lodge Website template keeps every user-facing string in one content file, so you swap [BRAND] for your lodge name, [REGION] for your conservancy, [SUITES] for your tented suite count and [RATE_FROM] for your high-season starting rate in a single place. The wordmark, page title, hero sub-line, intro strip, rates table and contact email all read from those values, so sections update together without touching layout.
 
-### How does the seasonal rates table work on the Safari Lodge Website template?
-The Safari Lodge Website template draws a seasonal rates table in code with hairlines rather than card chrome, comparing green, shoulder and dry season per suite. The dry season column uses your RATE_FROM starting rate. All rates are sample data in the content file, so replace them with your real per-suite seasonal prices and keep the three-season structure that lets guests compare before they inquire.
+### Where does the inquiry form send bookings?
+The inquiry form on the Safari Lodge Website template saves to local storage only and says so on the page. It collects season, nights, party size and a note, but there is no backend, no server code and no external API, so nothing is emailed or sent to a booking system. To take real inquiries you would connect the form to your own mailing list, inbox or booking tool.
 
-### Can I use the Safari Lodge Website template for a photo safari camp or a tented camp rather than a lodge?
-Yes. The Safari Lodge Website template was built for safari lodges, tented camps, wilderness retreats and photo-safari outfits, and one of the two live demos is a photography-first safari lodge that keeps the same layout. You change the suites gallery, experience cards and day timeline copy to match your camp, and the golden-hour identity, seasonal rates table and inquiry form carry over unchanged.
+### Can I use the Safari Lodge Website template for a client's lodge?
+The Safari Lodge Website template is a Pro template, so commercial and client use needs Pro. The brief, stack and variables are shown publicly, while the full prompt and the source code of the demos come with Pro membership. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, which does not cover client work.
 
-### What can I edit first to make the Safari Lodge Website template feel like my own lodge?
-Start with the four variables: set BRAND, REGION, SUITES and RATE_FROM, then swap the full-bleed landscape photography for your own first-and-last-light shots and rewrite the conservancy strip so it describes how your lodge behaves as a guest in its landscape. After that, adjust the five day timeline stops, the four experience cards and the seasonal rates to your real offering.
+### What should I change first in the Safari Lodge Website template?
+Start with the four variables in the content file: [BRAND], [REGION], [SUITES] and [RATE_FROM]. Then replace the photography, since the Safari Lodge Website template is built around full-bleed landscape images shot at first and last light, and rewrite the timeline stops, experience cards and seasonal rates so they match your actual drives, seasons and pricing rather than the sample data.
 
 ### How do I build a safari lodge website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add safari-lodge-website, replace [BRAND], [REGION], [SUITES] and [RATE_FROM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

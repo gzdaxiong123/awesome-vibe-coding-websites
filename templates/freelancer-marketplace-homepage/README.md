@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An event staffing directory: set MARKET_FOCUS to event professionals, swap the categories for catering, photography, and AV, and rewrite the profiles with crew specialties and day rates.
-- A regional design collective: set LOCATION to your city, replace the sample profiles with member studios, and point the project form at a brief your coordinators review.
-- A startup hiring board for contract specialists: set AUDIENCE to founders and operators, keep the talent search, and rewrite the categories around engineering, design, and operations roles.
-- A photography agency roster: change MARKET_FOCUS to photographers and retouchers, edit the portfolio items to real shoots, and use the profile pages for each photographer's working style.
+- A wedding and events directory: set MARKET_FOCUS to event professionals, swap the creative categories for photographers, florists and planners, and rewrite each profile with local rates.
+- A design studio network: keep the editorial look, set AUDIENCE to studio founders, and replace portfolio pieces with real case studies and availability notes for each specialist.
+- A regional trades marketplace: change LOCATION to your service area, replace the sample freelancers with plumbers and electricians, and adjust the project form to ask for job site details.
+- A university careers board: set BRAND to your program, reframe profiles as alumni mentors, and rework the post-a-project steps into a request for mentorship or short-term help.
 
 ## FAQ
 
-### How do the search form and category filters work on the Freelancer Marketplace Homepage without a backend?
-The Freelancer Marketplace Homepage passes search terms, category choices, and sort order as URL query parameters into a filterable talent results page, so every view can be linked and reloaded. Visitors narrow the sample directory by category chips, sort the profiles, and open any profile directly. All of it runs in the browser from one content file, so no server or database is involved.
+### Is there a freelance marketplace website template I can build with AI?
+The Freelancer Marketplace Homepage on VibeFather is a free template for a two-sided services directory. It includes a homepage with a working search form, a filterable category page, individual freelancer profiles, and a four-step post-a-project flow. The prompt and DESIGN.md are free for personal, non-commercial use, and Pro members get the full prompt and demo source code for client work.
 
-### What does the four-step post-a-project form actually do when someone finishes it?
-The four-step project form on the Freelancer Marketplace Homepage validates each stage, saves a draft in the browser, and preselects a freelancer when one is supplied in the URL. At the end it offers copy and download actions for the finished brief. It does not submit anything to a server, so the template never pretends a project has been posted.
+### How does the talent search and category filtering work without a backend?
+The Freelancer Marketplace Homepage template passes search terms, category selections and freelancer IDs through URL query parameters. The category page reads those parameters and filters the sample directory in the browser, with sorting and narrowing controls. Each profile link opens a sensible default when no ID is supplied. No server, database or external API is involved, so the whole directory runs as a static build.
 
-### How do I change the marketplace from creative talent to a different industry, like event professionals?
-Set MARKET_FOCUS and AUDIENCE to your niche, then rewrite the categories, profiles, portfolio pieces, FAQs, and form options in the single content file so they match. The Freelancer Marketplace Homepage derives every view from BRAND, MARKET_FOCUS, AUDIENCE, HERO_HEADLINE, and LOCATION. The event talent marketplace demo shows the same structure serving a different industry.
+### How do I add a wine club signup to a winery website built with AI?
+The Freelancer Marketplace Homepage template is built for a services directory, not a winery, so a wine club signup is not one of its sections. You can still repurpose its four-step project form as a signup flow by rewriting the form options and final copy actions in the content file. For a genuine winery site, start from a template whose brief covers a vineyard, tasting menu and wine club instead.
 
-### What do I need to change first to make the Freelancer Marketplace Homepage look and sound like my own brand?
-Start with the five variables: BRAND, AUDIENCE, LOCATION, MARKET_FOCUS, and HERO_HEADLINE. Then rewrite the sample profiles, categories, and FAQs in the content file, since the default people and ratings are invented placeholders. The six coordinated images set the documentary editorial mood, so replace them with portraits and studio photography that match your own marketplace before sharing the site.
+### Can I adapt the Freelancer Marketplace Homepage for event professionals instead of creative talent?
+Yes. The Freelancer Marketplace Homepage template ships with an alternate set of values that turns the same structure into a marketplace for event professionals. Change MARKET_FOCUS to the talent niche, AUDIENCE to describe both sides of that market, and BRAND, LOCATION and HERO_HEADLINE to match. Then rewrite categories, profiles, portfolio pieces, FAQs and form options together in the single content file so every page stays consistent.
 
-### Is the Freelancer Marketplace Homepage free, and can I use it commercially?
-The Freelancer Marketplace Homepage is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client work needs Pro, which also gives access to the full prompt and the source code of the demos. The brief, stack, and variables are shown publicly on the template page.
+### What should I change first in the Freelancer Marketplace Homepage template?
+Start with the five variables: BRAND, MARKET_FOCUS, AUDIENCE, HERO_HEADLINE and LOCATION. They drive the navigation labels, hero copy, category names and footer details across all four pages. Once those read correctly, rewrite the sample profiles, portfolio pieces, ratings, hourly rates and form options in the content file so the directory describes your real market rather than the invented Workkind defaults.
 
 ### How do I build a freelancer marketplace homepage with AI?
 Copy the prompt from this page or run npx vibefather add freelancer-marketplace-homepage, replace [BRAND], [MARKET_FOCUS], [AUDIENCE] and [HERO_HEADLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

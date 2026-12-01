@@ -54,27 +54,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A furniture designer: set BRAND to your studio, swap the kettle and lamp for seating and tables, and rewrite the CMF boards with your own timber and textile swatches.
-- A housewares startup founder: use the process pages to show one product from research to spec, and point the CV download at a deck or investor one-pager instead.
-- A design studio with several people: set BRAND to the studio name, replace the studio group shot and add each designer's projects to the work index with their own spec tables.
-- A design graduate building a first portfolio: keep the four objects, rewrite the research notes for student projects and use the awards timeline for competitions and press.
+- A freelance furniture designer: set [BRAND] to your name, [CITY] to your workshop town and swap the kettle, lamp, speaker and chair for your own pieces in the process pages.
+- A small housewares startup preparing a first product: use the research notes and spec table to present one object end to end, and point the enquiry link at your team.
+- A design studio pitching to design directors: set [FEATURED_PRODUCT] to your strongest object, fill the awards and press timeline with studio credits and keep the CV download for hiring.
+- A design graduate entering the field: set [BRAND] and [CITY], replace the foam model photograph with your own, and let the material library carry the swatches from your degree project.
 
 ## FAQ
 
-### What does the Industrial Designer Portfolio template include besides the project pages?
-The Industrial Designer Portfolio template includes a home page and a work index, plus project pages that walk through research notes, pencil sketches, a foam model photograph, a CMF board with real swatches, a final render and a spec table. It also has a graphite process band, a material library of named swatches, an awards and press timeline, a one-click CV download and a 3D turntable for two of the four objects.
+### How do I add my own product renders to the Industrial Designer Portfolio template?
+The Industrial Designer Portfolio template keeps every image path in one content file, so you replace your renders under the same file names and the layout stays as described. All renders should come from one clean studio shoot in the same style, with no logos. The palette is concrete grey, graphite and a single safety orange, so photographs that share that light read as one body of work.
 
-### How do I turn this industrial design portfolio into my own site?
-Change BRAND, CITY and FEATURED_PRODUCT in the content file, then swap your own renders in under the same file names and edit the CV text. All copy, products, process steps, swatches, awards and press live in one typed content file, so you can rewrite every headline and paragraph for your own objects without touching the layout, palette or motion.
+### Can I use the Industrial Designer Portfolio template for client work?
+The Industrial Designer Portfolio template is a Pro template, so commercial and client use is covered by Pro. Pro shows the brief, stack and variables publicly, gives Pro members the full prompt, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use only.
 
-### Can I use the 3D turntable for my own product models?
-The 3D turntable in the Industrial Designer Portfolio template is built in code with Three.js from primitives, not loaded model files. Two of the four objects rotate on drag and switch between chalk matte, safety orange and graphite. To show your own product you would rebuild its geometry in the same code-built approach, since the template does not load external 3D files.
+### What do the CMF boards and spec tables in this portfolio actually show?
+Each project page in the Industrial Designer Portfolio template carries a colour, material and finish board with real swatches, plus a spec table for the finished object. The page also walks through research notes, pencil sketches drawn in code and a photograph of the hand-shaped foam model before the final render. A separate material library collects the named swatches in one place.
 
-### Is this portfolio template good for a freelance industrial designer looking for clients?
-The Industrial Designer Portfolio template is written for design directors at housewares brands, startups preparing a first product and studios looking for a freelance industrial designer. It leads with process rather than finished renders, so the CV download and the enquiry path sit at the end of a walkthrough that shows research, sketches, CMF boards and specs for each object.
+### How does the 3D turntable work, and can I put my own object in it?
+The Industrial Designer Portfolio template builds its 3D turntable in code with three.js from primitives, so no model files are loaded. Visitors drag to rotate and switch the body between chalk matte, safety orange and graphite. Two of the four objects sit in the viewer. Putting your own object in means describing its shapes to your AI agent rather than uploading a file.
 
-### What do I need to change first in the Industrial Designer Portfolio template?
-Start with BRAND, CITY and FEATURED_PRODUCT in the content file, then replace the four objects and their renders under the same file names. After that, rewrite the research notes, CMF swatches and spec tables for your own products, and update the awards, press timeline and CV text so the site reads as your studio rather than the default designer.
+### How do I change the designer name, city and featured product?
+The Industrial Designer Portfolio template exposes three variables: BRAND for the designer's name, CITY for the studio city and FEATURED_PRODUCT for the object shown first. Change them in the content file, then rewrite every headline, paragraph and label that mentions the old values, keeping the same length and tone. Layout, palette and motion stay as described.
 
 ### How do I build an industrial designer portfolio with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add industrial-designer-portfolio, replace [BRAND], [CITY] and [FEATURED_PRODUCT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

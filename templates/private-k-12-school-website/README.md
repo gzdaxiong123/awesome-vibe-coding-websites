@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A charter network: set BRAND to the network name, relabel the three divisions to your grade bands and rewrite the admissions steps with your lottery and enrolment dates.
-- A faith-independent academy: keep the wordmark and red rule, swap the day-in-the-life stops for your chapel, seminar and service blocks, and retune the estimator tables.
-- A small independent day school: set CITY and FOUNDER, shorten the athletics and arts grids to your real offerings, and point the tour booking at your admissions calendar.
-- A school marketing lead: replace the sample news feed with your own announcements, keep the estimator labeled illustrative, and link the phone number to the admissions line.
+- A faith-independent academy: set BRAND and CITY, rename the three divisions to your grade bands, and rewrite each six-stop timeline with your own daily rhythm.
+- A charter network: keep the estimator layout but replace base tuition and aid bands with your fee schedule, and swap the tour options for enrollment info sessions.
+- A small independent day school: set FOUNDER to your head of school, point PHONE at the admissions line, and replace the news feed with real term events.
+- A school marketing lead: keep the athletics and arts grids, swap in your real programs, and update the photography to your own sunlit campus shoot.
 
 ## FAQ
 
-### How does the tuition and aid estimator on the Private K-12 School Website show its math?
-The Private K-12 School Website estimator takes three inputs — division, household size and income band — and prints every line of the calculation in the result panel, such as the division base tuition, the aid percentage for the income band, the household-size multiplier and the estimated yearly figure rounded to the nearest $10. It also labels the result illustrative only, since aid decisions are made by committee with a full application.
+### How does the tuition and aid estimator on the Private K-12 School Website template work?
+The estimator on the Private K-12 School Website template takes three inputs: division, household size and income band. It shows every line of the math, from the division base tuition through the income-band aid percentage and the household-size multiplier to the rounded estimate, plus a note that aid decisions are made by committee. Base tuition is set per division and the aid bands and size adjustments live in the content file, so a school can swap in its own tables.
 
-### What is a day-in-the-life timeline and how do the division tabs work on this school template?
-The Private K-12 School Website gives each of its three divisions — lower, middle and upper — a timeline of six stops with fixed times of day, from morning circle and reading workshop in the lower school to Harkness English and ensembles in the upper school. Tabs switch between divisions with a short crossfade, and the navy timeline line draws in with red nodes as it enters view.
+### What does the day-in-the-life timeline show for each division?
+The Private K-12 School Website template gives each of its three divisions a timeline of six stops with fixed times of day, told in concrete details rather than slogans. Lower school runs from morning circle through the woods walk to pick-up line, middle school includes advisory check-in and a science lab, and upper school covers Harkness English, advanced math tracks and afternoon practice or rehearsal. Tabs switch between divisions with a short crossfade.
 
-### What do I need to change first after downloading the Private K-12 School Website template?
-Start with the five variables: set BRAND to your school name, CITY to your town, FOUNDER to your head of school, PHONE to your admissions line and EXPERIENCE to your years of operation. Then replace the invented sample stats, staff names, news items and event dates in the content file, and re-point the division descriptions and estimator tables to match your own program.
+### Is there a free private school website template I can build with AI?
+Yes. The Private K-12 School Website template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The live demos built from the prompt are public, and the full prompt with the source code of the demos comes with Pro for commercial or client work. You can add it to a project with the VibeFather command line and run it in an AI coding agent.
 
-### Is the Private K-12 School Website template free, and can a school use it commercially?
-The Private K-12 School Website template is free to use for personal, non-commercial projects under CC BY-NC 4.0, and its DESIGN.md is free as well. A school using it for its public website, or an agency building for a client, needs Pro access, which also unlocks the full prompt and the source code of the demos.
+### How do I change the school name, town, head of school and phone number in the template?
+The Private K-12 School Website template uses five variables: BRAND for the school name, CITY for the town, FOUNDER for the head of school, PHONE for the admissions line and EXPERIENCE for the years phrase. The wordmark, red-rule logomark, telephone link and saved estimator data all derive from those values. When you change them, rewrite the dependent copy in the content file so no default-brand remnants remain.
 
-### How do I book campus tours and capture parent enquiries with this school website template?
-The Private K-12 School Website includes a campus tour booking section with tour options, and tour requests persist in the browser under a storage key derived from the school name. Because the template builds to static files with no backend, you connect the tour form and the admissions call to action to your own email service or scheduling tool before launch.
+### What should I change first to adapt this template for a charter network or small academy?
+Start with the three divisions and their six-stop timelines, since a charter network or academy may group grades differently, then re-point the tuition and aid estimator tables to your own base tuition, income bands and size adjustments. After that, set the five variables, replace the athletics and arts grids and the news feed with real programs and events, and update the tour booking options to your campus visit schedule.
 
 ### How do I build a private K-12 school website with AI?
 Copy the prompt from this page or run npx vibefather add private-k-12-school-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -54,27 +54,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A heat-pump installer hiring field engineers: set [BRAND] and [CITY], keep the benefits grid, and rewrite the role pages for installation and service technician openings.
-- A climate-tech startup recruiting its first team: use [MISSION] as the hero line, trim the roles list to a few openings, and keep the talent community sign-up for speculative applicants.
-- A solar or home-retrofit company: swap the team stories for your own installers and designers, and change the heat-pump benefit to a staff discount on your own installations.
-- A design or engineering studio with a playful tone: keep the forest and sunshine palette, replace the roles with your disciplines, and rewrite the benefits as learning budget and flexible hours.
+- A solar installer with twenty crews: set BRAND and CITY, rewrite the benefits around van time and certification bonuses, and replace the open roles with electrician and site surveyor listings.
+- A battery startup hiring its first plant team: keep the mission and timeline sections, swap the heat-pump perks for shift patterns, and load roles for technicians and line operators.
+- A climate nonprofit recruiting volunteers: turn the talent community sign-up into the main call to action and set the benefits grid to training days and travel support.
+- A regional heat-pump installer: set MISSION to your service area, keep the role filters for department and location, and swap the team stories for your own installers and schedulers.
 
 ## FAQ
 
-### How do I change the company name, city and mission on the Company Careers Page template?
-The Company Careers Page template keeps the company name, city and mission in one content file as [BRAND], [CITY] and [MISSION]. Set [BRAND] to your company, [CITY] to your office location and [MISSION] to your one-line purpose, then rewrite the headlines, paragraphs, labels and image captions that mention the default values so the whole page reads as one employer.
+### How do I change the company name, city and mission on the Company Careers Page?
+The Company Careers Page keeps all copy, roles, benefits and stories in one content file, with three variables at the top: BRAND for the company name, CITY for the office location and MISSION for the one-line purpose. Set those three, then rewrite every headline, paragraph and label that mentions the default company so the text matches your own business. Layout, palette and motion stay as described.
 
-### What does the application form on the Company Careers Page template include?
-The Company Careers Page template gives each role its own page with the work, requirements, pay range and hiring process, followed by a structured application form that asks set questions and takes a CV as a file chip. The form is a local sample that says so: no file is stored or sent, so you connect it to your own hiring system before using it for real candidates.
+### What sections does the Company Careers Page template include?
+The Company Careers Page template has four pages and a home scroll that covers a full-bleed hero photograph, a mission with three sample numbers, an eight-card benefits grid, three team stories, a preview of open roles, a filterable roles list, individual role pages with pay range and hiring process, an application form with a CV file chip, a hiring timeline and a talent community sign-up.
 
-### Can I filter the open roles by department and location in this careers template?
-Yes. The Company Careers Page template lists open roles on a dedicated roles page and lets visitors filter them by department and location, with rows fading out and in as filters change. Roles, departments and locations all live in the content file, so you add or remove a role there and the filters follow without touching the layout.
+### How do the department and location filters on the open roles work?
+Open roles on the Company Careers Page can be filtered by department and location. Leaving rows fade out over 150ms and entering rows fade up over 250ms with a 40ms stagger, and with reduced motion turned on the filters change instantly. The roles themselves live in the content file, so you add, remove or edit a role there and the list and role pages follow.
 
-### Is the Company Careers Page template free to use for my own company?
-The Company Careers Page template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and the live demos are built from that prompt. Commercial use, including a careers page for a company you work for or a client, needs Pro, which also brings the full prompt and the demo source code.
+### Does the application form on the Company Careers Page send CVs anywhere?
+No. The application form and the talent community sign-up on the Company Careers Page are local samples that say so on the page. The CV upload keeps only the file name and size in the browser and no file is stored or sent, and the site has no backend or external APIs. To receive real applications you connect the form to your own hiring system or form service.
 
-### How do I add a talent community sign-up and hiring timeline to a careers site built with AI?
-The Company Careers Page template already includes both: a hiring timeline that shows what happens after someone applies, and a talent community sign-up for people who are interested but not ready to apply. Both are local samples in the content file, so you keep the wording and layout and point the sign-up at your own mailing list or applicant tracking tool.
+### Is the Company Careers Page template free to use?
+The Company Careers Page is a free template. Its prompt and the DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, including building a careers site for a client or for your own company, needs Pro, and Pro also gives you the full prompt and the source code of the demos.
 
 ### How do I build a company careers page with AI?
 Copy the prompt from this page or run npx vibefather add company-careers-page, replace [BRAND], [CITY] and [MISSION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

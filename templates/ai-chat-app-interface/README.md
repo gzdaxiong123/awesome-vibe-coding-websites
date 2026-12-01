@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A solo indie developer: set BRAND to your assistant's name, WORKSPACE to your own studio, and rewrite the seeded conversation around your product's launch checklist.
-- A customer support team: keep the history sidebar and editable profiles, then rewrite the system prompts and starter prompts for refund and onboarding questions.
-- A writing coach: point ASSISTANT_NAME and the profiles at drafting and editing help, and swap the code sample and table for outline and revision examples.
-- A learning community: set AUDIENCE to students, adapt the starter prompts to study topics, and use the local attachment previews for shared notes and images.
+- A solo indie developer shipping an AI side project: set BRAND and ASSISTANT_NAME to your product, point PROJECT at your own app, and rewrite the three profiles for coding, copy and research.
+- An internal support team: set WORKSPACE to your company and AUDIENCE to support agents, then swap the launch-checklist conversation for your refund and escalation playbook.
+- A writing coach or editor: rename ASSISTANT_NAME, rewrite the writing profile prompt for your house style, and replace the code answer with a before-and-after paragraph example.
+- A community learning assistant: set AUDIENCE to students, change PROJECT to your course, and turn the starter prompts into lesson questions with the comparison table as a syllabus.
 
 ## FAQ
 
-### What features does the AI Chat App Interface template include out of the box?
-The AI Chat App Interface template opens on a seeded conversation with a highlighted code sample and a Markdown table. Conversations can be searched, pinned, renamed and deleted, and replies stream locally and can be stopped or regenerated. It adds a model picker, editable assistant profiles for general help, writing and development, keyboard shortcuts, mobile drawers, persistent drafts and local file and image previews.
+### How do I connect the AI Chat App Interface to a real model like Claude Code or my own API?
+The AI Chat App Interface ships with a single response adapter that returns local example replies, so the demo never calls an outside service. To connect a real model, replace that adapter with your own request and stream the tokens back through it. Every send, retry, regenerate and edit-and-resend already goes through that one boundary, so the rest of the workspace keeps working. You will need your own server or proxy to hold the API key.
 
-### Does the AI Chat App Interface connect to a real AI model like Claude or GPT?
-No. The AI Chat App Interface template runs entirely in the browser with no credentials, external model requests or remote uploads. Replies come from a local response bank, and the model picker only changes the local reply style. The prompt leaves one isolated response adapter as the single place to connect your own model service later, so every send, retry and regenerate stays in one boundary.
+### What can I edit in the AI Chat App Interface before showing it to my team?
+The AI Chat App Interface is driven by six variables: BRAND, WORKSPACE, USER_NAME, ASSISTANT_NAME, AUDIENCE and PROJECT. Changing them rewrites the app name, sidebar workspace, greeting, assistant label, sample conversations, code snippet, table rows and attachment text together. Start with BRAND and WORKSPACE, then set PROJECT so the launch-checklist conversation matches what your team actually works on. The layout and palette stay the same.
 
-### How do I change the app name, workspace and assistant name in the AI Chat App Interface?
-Set BRAND, WORKSPACE, USER_NAME and ASSISTANT_NAME to your own values, then rewrite the sample conversations, starter prompts, profile descriptions, code snippets, table rows and attachment text so they follow the new values. The prompt keeps the layout, palette and interactions fixed while the copy stays coherent with your product. The default fictional values are Plumline, Juniper Studio, Nora Vale and Mira.
-
-### Where does the AI Chat App Interface store conversation history and attachments?
-The AI Chat App Interface template stores conversation history, attachments, preferences and assistant profiles in the browser. File and image chips open real local previews rather than decorative placeholders, and drafts persist between visits. Nothing is uploaded to a server, so clearing browser storage removes the saved workspace. A storage namespace derived from the app name keeps the data separate.
+### Does the AI Chat App Interface save conversations and attachments between visits?
+The AI Chat App Interface stores conversation history, attachments, preferences and assistant profiles in the browser, so the workspace survives a reload without a backend. Nothing is uploaded or sent to a remote server. Because storage is local to one browser, history does not follow a person across devices, and clearing site data removes it. That makes the template a good fit for a prototype or an internal tool before you add accounts.
 
 ### Can I use the AI Chat App Interface for a client project or a paid product?
-The AI Chat App Interface is a Pro template, so commercial and client use needs Pro membership. Pro shows the brief, stack and variables publicly and gives Pro members the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
+The AI Chat App Interface is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the source code of the demos to adapt. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only. If you plan to ship the workspace inside a product you sell or hand it to a client, work from the Pro version.
+
+### What should I check first when adapting the AI Chat App Interface to my own assistant?
+Open the assistant profiles first. The AI Chat App Interface keeps editable system prompts for general help, writing and development, and those prompts set the tone of every local reply. Rewrite them for your product, then update the starter prompts on a new conversation and the model picker labels so they describe your assistant. After that, check the seeded conversation, code sample and table read correctly on a narrow screen.
 
 ### How do I build an AI chat app interface with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ai-chat-app-interface, replace [BRAND], [WORKSPACE], [USER_NAME] and [ASSISTANT_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

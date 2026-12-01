@@ -59,27 +59,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A ceramics studio: set BRAND to your kiln name, CAMPAIGNS to glaze drops, studio notes and shelf rituals, and swap the five stationery photographs for your own pots.
-- A freelance photographer: set AUDIENCE to small brands booking shoots, replace the stationery shots with your portfolio, and write captions that lead to your booking form.
-- A wholesale stationery seller: name CYCLE_NAME after your trade preview, use the long-post format for stockist notes, and export the CSV for your sales team.
-- A home desk shop owner: keep the default four-week cycle but rewrite every caption for your first-home readers and link saved hashtag sets to your shop tags.
+- A ceramics studio: set BRAND to your studio, CYCLE_NAME to your next collection, and swap the stationery photographs for kiln and glaze shots.
+- A photographer planning a wholesale preview: keep the four-week grid, rename CAMPAIGNS to your client lines, and write captions for buyers rather than first-home readers.
+- A small bakery running a seasonal launch: use the pink, blue and yellow campaigns for three product drops and move tickets as bakes sell out.
+- A solo maker posting workshop stories: set AUDIENCE to people booking classes, then break explanations into text threads and tall video covers.
 
 ## FAQ
 
-### Can I use the Social Media Content Calendar template for client work?
-The Social Media Content Calendar template is a Pro template, so commercial and client use is covered by Pro membership. Pro also gives you the full prompt, the brief, stack and variables, and the source code of the demos. Free templates' prompts and every DESIGN.md are for personal, non-commercial use only under CC BY-NC 4.0.
+### How do I set up the Social Media Content Calendar for my own shop or brand?
+Open the Social Media Content Calendar template, set BRAND to your shop name, CYCLE_NAME to the name of your four-week editorial collection, AUDIENCE to the readers your posts are written for, and CAMPAIGNS to three short campaign names in pink, blue and yellow order. Then replace the five stationery photographs with your own product shoot and rewrite the post titles, captions and hashtag sets for your readers.
 
-### How do I replace the stationery sample posts with my own social media plan?
-Set BRAND to your business, CYCLE_NAME to your four-week cycle, AUDIENCE to the readers you write for and CAMPAIGNS to three short campaign names in pink, blue and yellow order. Then replace the five stationery photographs with your own product shoot and rewrite the captions, titles and saved hashtag sets for your posts.
+### Where do my edits go when I move a post to another day or week?
+The Social Media Content Calendar keeps a stable post ID as you move a ticket, so edits follow the post rather than the slot. Drag a ticket to a new day, or choose a new week and daypart in the editor, and the board picks up the change. Edits are saved in your browser's local storage, so your plan is still there when you reopen it, and a CSV export carries the updated captions and schedule.
 
-### What does the Social Media Content Calendar template include for planning posts?
-The Social Media Content Calendar template opens on a four-week Monday to Sunday grid with a photographic next-post strip, a ticket editor for captions with a live character count, square and tall video cover crops, a thread and long-post format, saved hashtag sets, a media contact sheet, a sample insights view and a CSV export of your captions and schedule.
+### Can the calendar check how one photo crops for a square post and a tall video cover?
+Yes. The Social Media Content Calendar lets you check how the same image crops to a square or a tall video cover inside the post editor, next to the caption. A character count follows your edits, and saved hashtag sets keep recurring tags together. A media contact sheet also shows which posts use each photograph, so you can see where one image appears before you publish.
 
-### Is there a free social media content calendar template I can build with AI?
-The Social Media Content Calendar template on VibeFather is a Pro template, not a free one. Free templates on VibeFather cover other site types, and their prompts and DESIGN.md files are free for personal, non-commercial use. Commercial or client use of any template needs Pro.
+### Is there a way to see which posts got the most saves before I schedule more?
+The Social Media Content Calendar includes a sample insights view where you inspect a publishing slot and see which published pieces collected the most saves. Use it to decide which formats and dayparts to repeat in the next cycle, then move drafts onto the board. The insights are sample data, so replace them with your own figures when you adapt the planner.
 
-### Does my schedule stay after I close the browser, and can I export it?
-The Social Media Content Calendar template saves your edited captions, moved posts, media selections and saved hashtag sets in versioned local storage, so your plan is still there when you reopen the browser. A CSV export includes your edited captions and schedule for a handoff to someone else.
+### Can I export the calendar to a spreadsheet for a client or teammate?
+Yes. The Social Media Content Calendar has a CSV export that includes your edited captions and schedule, built in the browser, so you can hand the plan to a client or teammate without retyping it. The export is a handoff file, not a live sync, so re-export after you move tickets or rewrite captions. It also carries your campaign names through for filtering.
 
 ### How do I build a social media content calendar with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add social-media-content-calendar, replace [BRAND], [CYCLE_NAME], [AUDIENCE] and [CAMPAIGNS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

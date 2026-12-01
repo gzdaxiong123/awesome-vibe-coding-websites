@@ -54,27 +54,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A coding bootcamp: set PLATFORM_NAME to your school, replace the seeded courses with your curriculum tracks, and keep the Canvas diagrams for architecture and data lessons.
-- A corporate training team: set LEARNER_NAME to a sample employee, rewrite the dashboard around compliance modules, and use the quiz explanations as knowledge checks.
-- An independent course creator: keep the three-course catalog shape but swap in your own topics, instructor bio and reviews, and print certificates with your serial ID format.
-- A music or science educator: use the Everyday Sound and Acoustics course as a model for animated Canvas lessons, then rebuild the catalog around your subject.
+- A solo course creator: set PLATFORM_NAME to your academy, LEARNER_NAME to a sample student and replace the three seeded courses with your own lessons, syllabi and instructor bio.
+- A corporate training team: keep the dashboard and player, rename the catalog topics to internal skills, and swap the certificate course selector for your onboarding tracks.
+- A cohort-based educator: use the study streak and weekly focus tracker as the learner home, then replace the seeded reviews with feedback from your current cohort.
+- A tutoring studio: set STREAK_DAYS to a short trial streak, swap the three courses for your subject modules, and point the certificate at your studio name.
 
 ## FAQ
 
-### Is there a free online learning platform template I can build with AI?
-The Online Learning Platform template is a Pro template, so its full prompt and the demo source code come with a Pro membership. Every DESIGN.md on VibeFather is free to read and reuse for personal, non-commercial work under CC BY-NC 4.0, and commercial or client use needs Pro. You can study the public brief, stack and variables before deciding.
+### Is there an online learning platform template I can build with AI?
+The Online Learning Platform template on VibeFather is a complete course platform prompt for AI coding agents. It builds a five-page learning workspace: a learner dashboard with study streak and course progress, a filterable catalog of three seeded courses, a course detail page, an interactive lesson player with Canvas diagrams, captions, notes and quizzes, and a printable certificate. The brief, stack and variables are public; the full prompt and demo source come with Pro.
 
-### How do I add a course catalog with topic, level and length filters to an online learning platform?
-The Online Learning Platform template ships a filterable Course Catalog on its own route with Topic, Level and Length filters and three complete seeded courses: Visual Data Storytelling, Systems Design for Product Builders, and Everyday Sound and Acoustics. To add your own, edit the seeded course data in the content file with real syllabi, instructor bios and reviews, then point the filters at your new topics and levels.
+### How do I add a course catalog and lesson player to an online learning platform?
+The Online Learning Platform template already includes both. The catalog route filters three seeded fictional courses by topic, level and length, each with a syllabus, instructor bio and reviews. The player route runs animated HTML5 Canvas diagrams in place of video, with chapter jumps, playback speed from 1x to 2x, toggleable captions, per-lesson notes saved in the browser and instant-feedback quizzes. To use your own courses, edit the seeded course content in the template's content file and keep the same structure.
 
-### Can Claude Code or Cursor build the lesson player with animated diagrams, captions and quizzes?
-Yes. The Online Learning Platform prompt specifies an interactive Lesson Player with animated HTML5 Canvas diagrams, chapter markers, playback speed from 1x to 2x, toggleable live captions, per-lesson notes saved in localStorage, and instant-feedback quizzes. Paste the prompt into Claude Code, Cursor, Codex, Windsurf or Gemini CLI. The two live demos were built with Gemini 4 Neon in Antigravity and GPT-6.2 Sol in Codex, and you can compare those models on the site.
+### Can I use this online learning platform template for my own course business or clients?
+Commercial and client use of the Online Learning Platform template requires Pro. Free use covers the prompt and every DESIGN.md for personal, non-commercial projects under CC BY-NC 4.0. With Pro you get the full prompt and the source code of the demos, so you can rebrand the platform for a client, replace the seeded courses with their catalog and adjust the palette and copy before handing it over.
 
-### How do I change the learner name, platform name and study streak on the dashboard?
-Set PLATFORM_NAME, LEARNER_NAME and STREAK_DAYS in the template's variables before you run the prompt. The Online Learning Platform then opens on a mid-course learner dashboard with the streak calendar strip, weekly focus tracker, three enrolled course progress bars and the Resume Lesson card filled in with your values. The learner name also appears on the printable completion certificate, so keep the two in sync.
+### What do I need to change first in the Online Learning Platform template?
+Start with the three variables: set PLATFORM_NAME to your academy name, LEARNER_NAME to the learner shown on the dashboard and certificate, and STREAK_DAYS to the streak counter you want displayed. Then replace the three seeded fictional courses with your own topics, syllabi, instructor bios and reviews, and swap the four illustrated course cover images. The lesson player, quizzes, notes and certificate follow the course content automatically.
 
-### How do I turn this online learning platform into an e learning portal for my own school or course business?
-Start by replacing the three seeded courses with your own curriculum, then rewrite the dashboard copy around your learner. The Online Learning Platform has five routes: dashboard, catalog, course detail, lesson player and certificate. Swap the illustrated course covers, set the instructor bios and reviews, and link the Mark Complete and quiz results to whatever tracking you use. The certificate prints from the browser, so add your serial ID format and total hours.
+### Does the Online Learning Platform template save notes and quiz scores between visits?
+Yes. The Online Learning Platform template keeps completed lesson IDs, quiz scores and per-lesson Markdown notes in the browser's localStorage, so a learner's progress and notes stay in place after a reload. There is no backend or account system in the template, so that data lives only in the browser on that device. For real learner accounts you would connect the platform to your own authentication and storage.
 
 ### How do I build an online learning platform with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add online-learning-platform, replace [PLATFORM_NAME], [LEARNER_NAME] and [STREAK_DAYS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

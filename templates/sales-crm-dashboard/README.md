@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie founder selling software licenses: set BRAND to your app, FOCUS to your product, and rewrite the five pipeline stages to match your trial-to-paid sales motion.
-- A small agency tracking new business: set TEAM to the agency, swap seeded deals for retainer and project pitches, and use the owner filter to split work across partners.
-- A hardware supplier's sales team: set FOCUS to your product line, set CURRENCY to your code, and replace the seeded companies with real distributor and reseller accounts.
-- A consultant who needs a lightweight client tracker: keep the contacts table and deal drawer, rename the stages to proposal, negotiation and signed, and edit the chart labels to your reporting periods.
+- An indie founder tracking early sales: set BRAND to your product, TEAM to your studio, FOCUS to what you sell, and replace the seeded deals with your real pipeline.
+- A small agency selling retainers: rename the five stages to Lead, Scoping, Proposal, Negotiation and Signed, and rewrite deal titles around monthly retainers in your CURRENCY.
+- A hardware startup: keep the default industrial sensor framing, set TEAM to your company and edit the roughly forty seed companies to match your target accounts.
+- A sales ops lead demoing to a team: change the owners list to your reps, adjust the insights chart labels to your quarters, and use Reset demo data before each walkthrough.
 
 ## FAQ
 
-### Does the Sales CRM Dashboard save my changes after a page reload?
-Yes. The Sales CRM Dashboard template seeds about forty invented companies and deals on first load, then persists every change to localStorage under a key built from the brand name. A drag to a new stage, an inline-edited deal value or a new note survives reload. A Reset demo data button restores the seeded dataset whenever you want a clean slate.
+### What can I actually do in the Sales CRM Dashboard demo?
+The Sales CRM Dashboard is a working single-page app, not a mockup. You can drag deal cards between five pipeline stages or move them with the keyboard, open a deal drawer to edit values and add notes, search and filter the contacts table, and switch to an insights view with a revenue-by-month bar chart, stage distribution and top deals. Every change persists to localStorage and survives a reload until you press Reset demo data.
 
-### How do I change the pipeline stages or the seeded deals in the Sales CRM Dashboard?
-The Sales CRM Dashboard template reads stages, owners, seed companies, deals, activities and chart labels from one content file. Rewrite the stages array to match your sales process, replace the seeded companies and deal titles with your own examples, and set the TEAM, BRAND, FOCUS and CURRENCY variables. Every screen and chart updates from that single file.
+### How do I change the pipeline stages, owners and sample deals in the Sales CRM Dashboard template?
+The Sales CRM Dashboard reads stages, owners, seed companies, deals, activities and chart labels from one content file. Edit that file to rename stages, replace the roughly forty invented companies and deals, and change owners. The kanban columns, filters, drawer timeline and charts all follow the content file, so you do not touch components to rebrand the data.
 
-### Can I use the Sales CRM Dashboard for a real client project?
-Commercial and client use of the Sales CRM Dashboard template requires Pro. The full prompt, the stack and variables are shown publicly, and Pro members also get the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### What do the TEAM, BRAND, FOCUS and CURRENCY variables control in the Sales CRM Dashboard?
+BRAND is the app name shown in the title, top bar and footer, and it also sets the localStorage key so each brand keeps separate data. TEAM is the company using the CRM and drives the top-bar label and welcome line. FOCUS is what the team sells and shapes the seed company names and deal titles. CURRENCY is the three-letter code used by every money value, total and chart tick.
 
-### How does drag-and-drop work on the Sales CRM Dashboard kanban?
-The Sales CRM Dashboard template builds drag-and-drop by hand with pointer events, no drag library. Pointer down on a deal card starts a drag after a six-pixel threshold, a fixed-position copy follows the pointer while the original fades, and stage columns are hit-tested by bounding rect. Escape cancels mid-drag, and Alt with the arrow keys moves a focused card between stages.
+### Can I use the Sales CRM Dashboard template for a client project?
+The Sales CRM Dashboard is a Pro template. Pro membership covers commercial and client use and gives you the full prompt plus the source code of the demos. Free prompts and every DESIGN.md on VibeFather are licensed for personal, non-commercial use only. The public page shows the brief, stack and variables; the complete prompt is visible to Pro members.
 
-### What should I change first after adding the Sales CRM Dashboard template?
-Start with the four variables: set BRAND to your app name, TEAM to the company using it, FOCUS to what you sell and CURRENCY to your three-letter code so every value and chart tick formats correctly. Then rewrite the seeded deals and owners in the content file so the pipeline and insights view show believable examples for your market.
+### How do I add a wine club signup or other custom form to the Sales CRM Dashboard?
+The Sales CRM Dashboard keeps everything in the browser and submits nothing anywhere, so a signup form needs your own endpoint. Add the form to the content file and wire its submit to your mailing list or CRM API. The existing deal drawer and note box show the pattern for editable fields and saved changes, and the localStorage store is where you would persist new fields.
 
 ### How do I build a sales CRM dashboard with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add sales-crm-dashboard, replace [BRAND], [TEAM], [FOCUS] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

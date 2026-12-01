@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A meditation or breathwork teacher: set BRAND to the studio name, raise FOCUS_MINUTES to match a longer session, and open in spring with night off for a lighter first impression.
-- A developer building a portfolio piece: keep KOI_COUNT near the default, start in autumn, and use the linkable season and night parameters to show every state in one case study.
-- A calm landing page for a small studio: put the studio name in BRAND, write a short TAGLINE, and let focus mode hide the dock so visitors see only the pond.
-- A classroom or library screen: set START_NIGHT to on, shorten FOCUS_MINUTES to a single lesson block, and leave the gesture hints visible for first-time visitors.
+- A meditation or breathwork teacher: set BRAND to your studio name, write a short TAGLINE, and set FOCUS_MINUTES to match your session length so the timer fits your practice.
+- A developer building a portfolio piece: keep the default Emberfin pond, set START_SEASON and START_NIGHT to the mood you want on first load, and share the scene as your canvas demo.
+- A small studio making a client gift page: rename BRAND to the client, lower KOI_COUNT for a quieter scene, and set START_SEASON to a season that matches their launch.
+- A creator keeping a desk tab open: set TAGLINE to a line you want to read while working, choose START_SEASON autumn or winter, and set FOCUS_MINUTES to your own work block.
 
 ## FAQ
 
 ### What can I actually do in the Koi Pond Web Toy besides watch the fish?
-The Koi Pond Web Toy responds to three gestures: tap the water for ripples, press and hold to scatter food so the school gathers, and drag to draw a current the koi follow. On top of that you can switch between spring, summer, autumn and winter, toggle night mode and rain, turn on a generative pentatonic soundtrack, and start a focus session that hides the interface.
+The Koi Pond Web Toy responds to three gestures: tap the water for ripples, press and hold to scatter food so the school gathers, and drag to draw a current the koi follow. A rain toggle adds drops to the surface, a generative pentatonic soundtrack plays once you turn it on, and focus mode hides the interface and runs a timer that ends on a soft chime.
 
-### Is the Koi Pond Web Toy free to use, and what does Pro add?
-The Koi Pond Web Toy prompt and its DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client work needs Pro, and Pro members also get the full prompt and the source code of the live demos. The page shows the brief, stack and variables publicly either way.
+### Is the Koi Pond Web Toy free to use, and what does the free version include?
+The Koi Pond Web Toy is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build your own pond for yourself at no cost. Commercial or client work needs Pro, which also brings the source code of the demos. The demo was built with Claude Opus 5.5 in Claude Code.
 
-### How do I change the name, the opening season or the number of koi in the pond?
-Set the BRAND, TAGLINE, START_SEASON, START_NIGHT, KOI_COUNT and FOCUS_MINUTES variables before you hand the prompt to an agent. KOI_COUNT takes a whole number from 4 to 16 on desktop, and FOCUS_MINUTES takes 1 to 90. Phones and slower devices automatically show fewer fish and thinner particles.
+### How do I change the seasons, night mode and number of fish in the pond?
+Set START_SEASON to spring, summer, autumn or winter, START_NIGHT to on or off, and KOI_COUNT to a whole number from 4 to 16. BRAND, TAGLINE and FOCUS_MINUTES work the same way. The pond also reads season, night and rain as query parameters on load, so you can link straight to a state without editing anything.
 
-### Can I link someone straight to the pond in winter at night?
-Yes. The Koi Pond Web Toy reads three optional query parameters on load: season (spring, summer, autumn or winter), night (1 or 0) and rain (1 or 0). Those override the START_SEASON and START_NIGHT variables, so any combination of season, night and rain is a linkable state you can share or bookmark.
+### Are there image or audio files in the Koi Pond Web Toy build?
+No. The Koi Pond Web Toy draws the entire pond in code, using a small WebGL water shader with a Canvas 2D fallback for the surface and Canvas 2D for the koi, lily pads, stepping stones, bridge and particles. The soundtrack is synthesized in the browser rather than loaded as a file, so the build carries no image, video or audio assets.
 
-### Does the Koi Pond Web Toy need image, video or audio files to run?
-No. The Koi Pond Web Toy draws the whole scene in code with a small WebGL water shader and Canvas 2D on top, so there are no image, video or audio files in the build. The pentatonic soundtrack is synthesized in the browser once you turn it on, and the only asset is a hand-written favicon.
+### How does the Koi Pond Web Toy keep the pond calm for people who prefer less motion?
+The Koi Pond Web Toy scales quality down on phones and slower devices by capping pixel ratio and thinning fish and particles, and reduced-motion settings calm the whole pond. A single seeded random generator places fish, pads and particle paths, so every load opens on the same composition rather than a different scene each time.
 
 ### How do I build a koi pond web toy with AI?
 Copy the prompt from this page or run npx vibefather add koi-pond-web-toy, replace [BRAND], [TAGLINE], [START_SEASON] and [START_NIGHT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.

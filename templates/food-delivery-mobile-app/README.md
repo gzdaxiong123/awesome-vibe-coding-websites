@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A single-location taqueria: set BRAND to your shop name, NEIGHBORHOOD to your pickup area, and replace the six dish photos and cuisine chips with your own menu.
-- A meal-prep subscription service: keep the customization sheet for portion size and spice level, and rewrite the seeded orders as weekly plan deliveries in your neighborhood.
-- A neighborhood grocery or bakery marketplace: swap the cuisine chips for product categories, set DELIVERY_FEE to your rate, and link the cart drawer to your order intake.
-- A food truck with rotating stops: use NEIGHBORHOOD for today's location, keep the live tracker for order status, and set PROMO_CODE to your loyalty offer.
+- A single-location taqueria: set BRAND to your shop, NEIGHBORHOOD to your street, and swap the six dish photos for your own menu shots.
+- A meal-prep subscription: rename the cuisine chips to weekly plans and point the cart drawer at your signup form.
+- A campus late-night delivery startup: set PROMO_CODE to a student code and edit the seeded kitchens to your partner outlets.
+- A bakery doing preorders: replace portion and spice options with pickup slots and cake sizes in the customization sheet.
 
 ## FAQ
 
+### How do I change the restaurant name, neighborhood and promo code in the Food Delivery Mobile App template?
+The Food Delivery Mobile App template keeps its marketplace settings in one TypeScript data file. Set BRAND to your app name, NEIGHBORHOOD to the district shown in the delivery header, PROMO_CODE to the code that applies the cart discount, DELIVERY_FEE to your standard fee, and USER_NAME to the diner profile shown in Account. The default values are SaffronRun, Maple Quarter · 218 Cedar St, WELCOME5, $2.49 and Liam Ortiz.
+
+### Can I use the Food Delivery Mobile App template for a real restaurant or takeout business?
+The Food Delivery Mobile App template suits independent kitchens, neighborhood marketplaces and founders launching a branded ordering app, but the demo is a front-end experience with mock checkout and a working promo code, not a payment or dispatch system. To run it commercially you need the Pro license, which covers client work and comes with the source code so you can connect your own ordering and payment flow.
+
 ### How does the live order tracker work in the Food Delivery Mobile App template?
-The Food Delivery Mobile App template includes a mock animated order tracker that moves a meal through Confirmed, Cooking and Courier En Route along a stylized SVG neighborhood route map. Because the template has no backend or external APIs, the tracker is a front-end demo driven by seeded order data. To use it for real orders, connect the order status in your data file to your own delivery or dispatch system.
+The Food Delivery Mobile App template animates an active order through three stages: Confirmed, Cooking and Courier En Route, drawn along a stylized SVG neighborhood route map. Orders, cart items, saved addresses and favorite kitchens persist in localStorage, so the tracker and order history survive a page refresh. The stage names and route are front-end mock states, so you replace them with your own order statuses when you connect real data.
 
-### Can I change the promo code and delivery fee in the Food Delivery Mobile App template?
-Yes. The Food Delivery Mobile App template keeps PROMO_CODE and DELIVERY_FEE as editable variables in one TypeScript data file. The default promo code applies a $5 discount in the cart drawer, and the delivery fee appears on restaurant cards and in the cart summary. Change both values there and the copy across the browse grid, cart and checkout updates to match.
+### What does the dish customization sheet let diners choose?
+Tapping any dish in the Food Delivery Mobile App template opens a slide-up bottom sheet where diners pick portion size, spice level and extra toppings, with the price recalculating live as they add options. The sheet is built for phones under 768 pixels and closes back to the browse view, so the customization step stays quick on a small screen. The add-ons come from the seeded menu data, so you edit them there.
 
-### Is the Food Delivery Mobile App template usable for a client project or a real restaurant marketplace?
-Commercial and client use of the Food Delivery Mobile App template requires Pro, and Pro also includes the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are for personal, non-commercial use only. The template itself is a front-end mock with no backend, so a real marketplace would need payment, ordering and courier systems connected separately.
-
-### What should I change first when adapting the Food Delivery Mobile App template to my own brand?
-Start with the five variables in the template's data file: set BRAND to your marketplace name, NEIGHBORHOOD to your delivery district, USER_NAME to the diner profile name, and adjust PROMO_CODE and DELIVERY_FEE. Then replace the six studio-photographed dish images and rewrite the fictional kitchens, menus and seeded orders so the browse grid, customization sheet and tracker all describe your real food offering.
-
-### Which AI coding tools can build the Food Delivery Mobile App template?
-The two live demos on the Food Delivery Mobile App page were built by Gemini 4 Neon in Antigravity and by GLM-5.4 in ZCode. The published prompt is plain text, so you can paste it into Claude Code, Codex, Cursor, GitHub Copilot, Windsurf or Gemini CLI as well. The template's stack is Vite, React, TypeScript and Tailwind CSS, and the prompt asks the agent to produce static files with no backend.
+### How do I run the Food Delivery Mobile App template locally or add it to my project?
+Run npx vibefather add food-delivery-mobile-app to pull the Food Delivery Mobile App template into your project, or open the full prompt for Pro members and hand it to an AI coding agent such as Claude Code, Codex or Cursor. The build uses Vite with React and Tailwind CSS and outputs static files, so it deploys to any static host. No backend or external APIs are required.
 
 ### How do I build a food delivery mobile app with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add food-delivery-mobile-app, replace [BRAND], [NEIGHBORHOOD], [PROMO_CODE] and [USER_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

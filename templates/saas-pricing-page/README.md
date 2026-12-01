@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A field service software startup: set BRAND to your product, PRODUCT to job scheduling and dispatch, BASE_PRICE to your Starter seat rate, and rewrite the comparison rows for crew tracking and invoicing.
-- An indie hacker launching a time-tracking tool: set BRAND and PRODUCT to your app, choose a SEAT_DEFAULT that matches a small team, and rewrite the FAQ to answer billing and cancellation questions.
-- A team-scheduling SaaS founder: keep the per-seat structure, set BASE_PRICE to your Starter monthly rate, and rewrite the enterprise block to describe your onboarding and support terms.
-- A B2B analytics startup: set PRODUCT to analytics and reporting, adjust BASE_PRICE and SEAT_DEFAULT, and replace the comparison table rows with your data limits, integrations and export features.
+- A per-seat analytics tool: set [BRAND] and [PRODUCT] to your platform, raise [BASE_PRICE] to your real seat rate and rewrite the comparison rows for your own metrics.
+- An indie hacker launching a first paid product: keep the three tiers, set [SEAT_DEFAULT] to a typical solo or small-team count and rewrite the FAQ to answer billing questions honestly.
+- A field service scheduling SaaS: follow the DeepSeek demo, rename the tiers around crew size and change the enterprise block to a mailto for multi-site deals.
+- A team-tracking app sold to operations leads: keep the seat slider, rewrite the trust strip and feature lines around your integrations and set the featured tier to your most common plan.
 
 ## FAQ
 
-### How does the seat calculator on the SaaS Pricing Page work?
-The SaaS Pricing Page template includes a seat slider from 1 to 100 seats, starting at your SEAT_DEFAULT value. Every price on the page is derived from BASE_PRICE: Starter is the base, Team is double, Business is quadruple, and annual billing takes 20% off each. Moving the slider recalculates each tier's total and per-seat rate live, so a visitor sees the real math for their own headcount.
+### How does the seat calculator on the SaaS Pricing Page template work?
+The SaaS Pricing Page template has a seat slider from 1 to 100 that recalculates every tier total and per-seat rate as you move it. Each tier price comes from [BASE_PRICE]: Starter is the base, Team doubles it and Business quadruples it, and annual billing takes 20% off. Change the base price and default seats and the whole page follows.
 
-### What do I need to change to make this pricing page fit my own SaaS product?
-The SaaS Pricing Page template is driven by four variables in one content file: BRAND, PRODUCT, BASE_PRICE and SEAT_DEFAULT. Set BRAND to your product name, describe what it does in PRODUCT, enter your Starter monthly per-seat price as BASE_PRICE and choose where the slider should start with SEAT_DEFAULT. Then rewrite the tier feature lines, the sixteen comparison rows and the six FAQ answers to match your product.
+### Can I change the prices and tiers to match my own SaaS product?
+Yes. The SaaS Pricing Page template derives every number from four variables: [BRAND], [PRODUCT], [BASE_PRICE] and [SEAT_DEFAULT]. Set your base per-seat monthly price and the tier cards, per-seat lines, totals, comparison numbers and FAQ answers all recalculate. The tier multipliers are fixed at one, two and four times the base, so pick a base that makes your three tiers sensible.
 
-### Is the SaaS Pricing Page template free to use?
-The SaaS Pricing Page template is free. Its prompt and DESIGN.md are available for personal, non-commercial use under CC BY-NC 4.0. Commercial use, including building a pricing page for a client, requires Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and source code of the demos comes with Pro.
+### Is there a SaaS pricing page example I can look at before building?
+The SaaS Pricing Page template page links two live demos built from the same prompt: one for a scheduling SaaS by GLM-5.3 in ZCode and one for a field service SaaS by DeepSeek V4.1 Flash in DeepSeek Harness. Both show the monthly and annual toggle, the seat slider, the trust strip, the sixteen-row comparison table with a sticky header and the six-question FAQ.
 
-### Can I host the SaaS Pricing Page on my own domain or static host?
-Yes. The SaaS Pricing Page builds to static files in a dist folder with no backend, server code or external APIs, so it can be hosted anywhere that serves static files, including your own domain. Everything runs in the browser: the monthly and annual toggle, the seat slider and the live totals all work without a server.
+### What should I change first in the SaaS Pricing Page template?
+Start with the content file: set [BRAND] and [PRODUCT], then [BASE_PRICE] and [SEAT_DEFAULT] so the calculator shows realistic totals for your buyer. Rewrite the three tier feature lines, the sixteen comparison rows and the six FAQ answers for your own product, because those are written for the default team-scheduling tool. Layout, colors and motion can stay as they are.
 
-### What should I edit first after generating the SaaS Pricing Page?
-Start with the content file: set BRAND, PRODUCT, BASE_PRICE and SEAT_DEFAULT, then rewrite the hero headline, the three tier names and feature lines, the sixteen-row comparison table and the six FAQ answers. After that, adjust the enterprise block's contact email and review the save-20% chip wording. All prices and totals update automatically from BASE_PRICE.
+### What does the SaaS Pricing Page template include besides the tier cards?
+The SaaS Pricing Page template is one page with a hero that holds the monthly and annual toggle and the seat slider, three tier cards with the middle one featured, a trust strip, a sixteen-row feature comparison table with a sticky header row, an enterprise contact block with a sales email and a six-question pricing FAQ. The product panel in the hero is an app mock drawn in SVG, so there is no photography to replace.
 
 ### How do I build a SaaS pricing page with AI?
 Copy the prompt from this page or run npx vibefather add saas-pricing-page, replace [BRAND], [PRODUCT], [BASE_PRICE] and [SEAT_DEFAULT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

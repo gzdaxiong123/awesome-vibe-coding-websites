@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A freelance motion designer: set BRAND to your name, CITY to where you work and HERO_PROJECT to your strongest piece, then redraw the showreel scenes with your own timing.
-- A studio pitching to festival organizers: keep the case player and storyboard strip, swap the projects for event title sequences and set DAY_RATE to your project rate.
-- A UI motion specialist: replace the six project thumbnails with interface transitions and rewrite the services cards around product and interface animation.
-- A design graduate building a first portfolio: set BRAND and CITY, feature one student project as HERO_PROJECT and keep the easing curve cards to show you understand timing.
+- A freelance motion designer: set BRAND and CITY to your studio, make HERO_PROJECT your strongest reel piece and set DAY_RATE to your product and UI motion rate.
+- A festival motion designer: point HERO_PROJECT at a title sequence, rewrite the services cards for stage visuals and keep the case page scrubber to show frame-by-frame timing.
+- A design studio with several animators: set BRAND to the studio name, replace the six project thumbnails with team work and adjust the tools strip to your pipeline.
+- A motion design teacher: use the easing curve cards and storyboard strip as teaching material, and rewrite the rates section into workshop or course details.
 
 ## FAQ
 
-### How do I change the name, city and day rate in the Motion Designer Portfolio template?
-The Motion Designer Portfolio template keeps every piece of copy in one content file, so you set BRAND to your name, CITY to your studio city and DAY_RATE to your own rate there rather than editing components. HERO_PROJECT names the featured project shown first. After changing the values, rewrite the headlines and paragraphs that mention the old ones so the copy still reads consistently.
+### How does the code-drawn showreel work without any video files?
+The Motion Designer Portfolio template draws its showreel live on a canvas: a twenty-second loop of five kinetic scenes in acid yellow and electric violet, built from pure drawing functions rather than video. It has play and pause, a progress bar and a synthesized sound track that stays off until a visitor turns it on. Because nothing is a video file, there is nothing to host or license, and the whole site stays well under a megabyte.
 
-### Can I use the Motion Designer Portfolio template for client work?
-The Motion Designer Portfolio template is a Pro template, so commercial and client use is covered by Pro membership, which also includes the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. If you are building a portfolio for a paying client, keep the work under Pro.
+### Can I change the day rate and services to match my own freelance pricing?
+Yes. The Motion Designer Portfolio template keeps all copy, projects, services and rates in one content file. The services and rates section shows three plain cards with a day rate you can edit, and DAY_RATE is one of the template's variables, defaulting to $650 for product and UI motion. Change the rate and the card copy in the content file and the section updates without touching the layout, type or motion.
 
-### What does the case page in the Motion Designer Portfolio template actually show?
-Each case page in the Motion Designer Portfolio template plays a three-second title animation in a player you can scrub frame by frame, with a frame counter, timecode and single-frame step buttons. A storyboard strip of eight frames seeks the player when clicked, and three easing curves are plotted beside it, each with a play button that sends a square along a track so the timing can be felt.
+### What do the frame-by-frame case pages include for showing animation timing?
+Each case page in the Motion Designer Portfolio template plays a three-second title animation in a player you can scrub frame by frame, with a frame counter, timecode and single-frame step buttons. A storyboard strip of eight frames seeks the player when clicked, and three easing curves are plotted beside it, each with a play button that sends a square along a track so the timing can be felt rather than described.
 
-### Do I need to host video files for the showreel in the Motion Designer Portfolio template?
-No. The showreel in the Motion Designer Portfolio template is drawn live in code as a twenty-second loop of five kinetic scenes, and the six project thumbnails are small looping animations built from the same drawing functions. There are no video files to host and nothing to license, and the whole site stays well under a megabyte.
+### How do I make the portfolio mine if I am a motion designer in another city?
+Change the name, city, featured project and day rate in the content file, then redraw the scenes with your own timing. The Motion Designer Portfolio template exposes BRAND, CITY, HERO_PROJECT and DAY_RATE as variables, with defaults like Marta Ives, Rotterdam and Neon Transit. The type, palette and motion system stay as they are, so you get a consistent look while the copy and featured work become yours.
 
-### How do I add my own project animations to the Motion Designer Portfolio template?
-The Motion Designer Portfolio template draws its scenes with pure drawing functions that take a time value, so any frame can be rendered on demand. To make the work yours, redraw the showreel and project scenes with your own shapes and timing while keeping the type, palette and motion system as they are, then update the project titles and descriptions in the content file.
+### Does the portfolio respect visitors who prefer reduced motion?
+Yes. Every animation in the Motion Designer Portfolio template rests on a still frame when a visitor prefers reduced motion, so the showreel, the looping project thumbnails and the case page player all fall back to a poster. That keeps the site readable and calm for people who turn motion off at the system level, while visitors who allow motion still get the full kinetic experience.
 
 ### How do I build a motion designer portfolio with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add motion-designer-portfolio, replace [BRAND], [CITY], [HERO_PROJECT] and [DAY_RATE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

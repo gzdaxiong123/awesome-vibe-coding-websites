@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A regional utility holding: set BRAND and HQ_CITY to your territory, replace the three divisions with generation, distribution and customer operations, and point the investor chart at your own sample series.
-- An infrastructure contractor: keep the global map but swap regional office cards for project sites, and rewrite the newsroom filters around contract awards and project milestones.
-- An advanced manufacturing group: rename the divisions to your product lines, update the tonnage and capacity metrics in the performance band, and rewrite leadership bios for your executive team.
-- A sustainability-led energy storage company: keep the progress rings and reword each commitment to your own targets, then route the contact form's procurement path to your commercial team.
+- A renewable energy developer: set BRAND and HQ_CITY to your company, rename the three divisions to solar, wind and storage, and replace the share-price series with your own project pipeline figures.
+- A mid-cap infrastructure fund: keep the investor relations route but swap the quarterly table for fund performance, and point the contact form's Investor Relations option at your IR inbox.
+- A manufacturing group preparing for a listing: use the by-the-numbers band for output and capacity, add your regional plants to the global map, and mark every financial figure as illustrative until audited.
+- A trade association or industry body: repurpose the newsroom for member updates and the leadership grid for your board, and route Media inquiries to your press contact.
 
 ## FAQ
 
-### How do I change the company name, ticker, HQ city and CEO on the Corporate Company Website?
-The Corporate Company Website template keys its content from four variables: BRAND, TICKER, HQ_CITY and CEO_NAME. Set them to your group's name, exchange symbol, headquarters city and chief executive, then rewrite every headline, paragraph, label and image caption that referenced the defaults. The divisions, regional offices, financial sample series, sustainability targets, newsroom articles, leadership bios and open roles all sit in one content file, so the swap stays contained.
+### What is a company profile template and is this corporate website one?
+A company profile template is a pre-built structure for presenting a business: who it is, what it owns, how it performs and who leads it. The Corporate Company Website template on VibeFather is a full version of that idea, with six hash-routed views covering an executive overview, three business divisions, investor relations, sustainability, newsroom, leadership, careers and a routed contact form.
 
-### What does the Investor Relations section of the Corporate Company Website include?
-The Corporate Company Website Investor Relations route carries an interactive SVG share-price chart with timeframe toggles, a quarterly results table, downloadable report summary cards and an investor events schedule. Every financial figure on the page is marked as illustrative sample data, so the section reads as a working structure for your own numbers rather than a claim about performance. Replace the sample series with your reported figures before publishing.
+### How do I change the company name, ticker, headquarters and CEO in the Corporate Company Website?
+Set the BRAND, TICKER, HQ_CITY and CEO_NAME variables in the Corporate Company Website template, then rewrite the headlines, paragraphs and labels that reference the default values so the prose matches your group. Keep the same length, tone and structure, and keep all copy, image paths and links in one content file so the site can be swapped later without touching layout.
 
-### Can the Corporate Company Website contact form send investor, media and careers inquiries to different people?
-The Corporate Company Website contact view routes submissions by inquiry type: Investor Relations, Commercial Procurement, Media and Careers. Each path shows a local confirmation state after submission. The template has no backend and no server code, so the routing is a front-end structure you connect to your own form handler or inbox rules when you deploy the static build.
+### Can I use the Corporate Company Website template for a client's investor relations page?
+Yes, with Pro. The Corporate Company Website template is a Pro template, and commercial or client work needs Pro access, which also gives you the full prompt and the demo source code. The share-price chart, quarterly results table, report cards and investor events schedule are illustrative sample data, so replace every figure with the client's own before publishing.
 
-### Who is the Corporate Company Website template built for?
-The Corporate Company Website template suits diversified industrial, infrastructure, energy storage and advanced manufacturing groups that need to present several business divisions, an investor story and a newsroom on one site. It is aimed at institutional investors, municipal rail and utility procurement leaders, sustainability analysts, prospective engineering talent and trade press. The tone is measured, engineering-led corporate prose rather than generic stock imagery.
+### What corporate website examples does the Corporate Company Website template include?
+Two live demos built from the same prompt show how far the Corporate Company Website template stretches: a Swiss industrial rail and energy group built with Gemini 4 Neon in Antigravity, and a Dutch materials and grid storage group built with GPT-6.2 Sol in Codex. Both keep the dusk photography, navy, teal and copper palette, and the investor and newsroom views.
 
-### How do I adapt the Corporate Company Website for a company with different business divisions?
-The Corporate Company Website template ships with three division deep-dives covering Advanced Materials, Electric Rail Systems and Grid Energy Storage. Rewrite each division's name, tonnage or capacity metrics and description to match your own segments, then update the global presence map's regional office cards and the by-the-numbers performance band. Keep the illustrative sample data badges on any financial figure until you replace it with your own reported numbers.
+### How do I add a new business division or regional office to the Corporate Company Website?
+Add the division or office to the template's data file, keyed from BRAND, TICKER, HQ_CITY and CEO_NAME. The Corporate Company Website template keeps divisions, regional offices, financial sample series, sustainability targets, newsroom articles, leadership bios and open roles in that one data file, so the overview, the global presence map and the regional office cards update together.
 
 ### How do I build a corporate company website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add corporate-company-website, replace [BRAND], [TICKER], [HQ_CITY] and [CEO_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

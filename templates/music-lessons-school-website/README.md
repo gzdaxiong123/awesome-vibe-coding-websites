@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A neighborhood tutoring center: set BRAND and CITY, swap the six instruments for school subjects, and keep the age, level and format filters on the lesson finder.
-- An art studio for children and adults: rename the instrument chips to drawing, painting and ceramics, and relabel the practice tracker as weekly studio minutes.
-- A private piano teacher growing a studio: use FOUNDER and EXPERIENCE for your own story, trim the teacher grid to yourself, and point the trial booking at your phone line.
-- A community choir or voice school: keep Voice and Piano in the finder, rewrite the recital events as concerts and open nights, and adjust pricing by lesson length.
+- A neighborhood tutoring center: set BRAND and CITY to your center, swap the six instrument chips for school subjects, and rewrite each teacher card with real tutors and their weekly openings.
+- An art studio for kids and adults: keep the lesson finder, replace instruments with drawing, painting and ceramics, and reframe the practice tracker as a sketch-minutes log toward a weekly goal.
+- A private violin or piano teacher going solo: set FOUNDER to your name, trim the teacher grid to yourself, and point the trial booking at your own phone and weekly slots.
+- A community choir or band program: use the recitals and events section for your concert calendar, then adapt the finder to voice parts and rehearsal formats instead of instruments.
 
 ## FAQ
 
-### How does the lesson finder on the Music Lessons School Website template match students to teachers?
-The Music Lessons School Website lesson finder takes four choices: instrument (Piano, Guitar, Violin, Voice, Drums, Cello), student age, level and format (in-person, online or either). It returns every teacher who teaches that instrument and fits the filters, showing each teacher's weekly openings as bookable chips. Choosing an opening prefills the trial booking form with the teacher and time, so a parent can go from question to booked trial in a few taps.
+### How does the lesson finder on the Music Lessons School Website template work?
+The lesson finder asks for four things: instrument, student age, level and format. You tap chips for Piano, Guitar, Violin, Voice, Drums or Cello, pick a child, tween, teen or adult age band, a beginner, some-experience or advanced level, then in-person, online or either. It returns every teacher who teaches that instrument and fits your filters, each with weekly openings you can book straight into the trial form.
 
-### What does the practice tracker on the Music Lessons School Website template actually do?
-The Music Lessons School Website practice tracker is a Monday-to-Sunday grid where tapping a day cycles through 10, 20, 30 and 45-plus minutes. It totals the week, fills a goal bar toward 100 minutes and counts consecutive logged weeks as a streak. Everything is saved in the visitor's browser under a name derived from the school name, and the page says plainly that the streak lives only in that browser.
+### What does the practice tracker do and where is a student's streak saved?
+The practice tracker is a Monday-to-Sunday grid where tapping a day cycles through 10, 20, 30 and 45+ minutes, filling the cell in brass. A week total counts toward a 100-minute goal bar, and a streak line counts consecutive logged weeks. Everything is saved in the student's own browser under a storage key built from the school name, so no account or server is involved and the streak stays on that device.
 
-### How much does a music school website template cost to use commercially?
-The Music Lessons School Website template is free for personal, non-commercial use under CC BY-NC 4.0, which covers its prompt and every DESIGN.md. Commercial use, including building a site for a client or for a paying music school, needs a Pro membership. Pro also unlocks the full prompt of Pro templates and the source code of the demos; this template's brief, stack and variables are already public.
+### Can I change the school name, town, director, phone number and years of experience?
+Yes. The Music Lessons School Website template has five variables: BRAND for the school name, CITY for the town, FOUNDER for the director, PHONE for the school line and EXPERIENCE for the years phrase. Change them and the hero, header phone link, events and footer copy follow. Every teacher, opening, price and event is invented sample data, so replace those with your real staff and schedule before publishing.
 
-### What should I change first after generating the Music Lessons School Website template?
-Start with the five variables: BRAND, CITY, FOUNDER, PHONE and EXPERIENCE. Changing them rewrites the hero, footer, phone link and storage keys, but the four teachers, their weekly openings, the pricing tiers and the recital events are invented sample data, so replace those in the content file with your own staff, times and prices. Check the lesson finder after the swap so every teacher still matches the instruments you offer.
+### How do I turn the lesson finder and practice tracker into a tutoring center or art studio site?
+Keep the layout and swap the subject matter. In the Music Lessons School Website template, replace the six instrument chips with your subjects or media, rewrite each teacher card's instruments, ages, levels and weekly openings, and adjust the pricing tiers to your session lengths. The practice tracker still works as a homework or sketch-minutes log, and the trial booking carries whatever the finder selected.
 
-### Can the Music Lessons School Website template be adapted for a tutoring center or art studio?
-The Music Lessons School Website template suits any small teaching business that matches students to instructors. A tutoring center can re-point the finder's instrument chips to subjects and keep the age, level and format filters. An art studio can swap instruments for media such as drawing, painting and ceramics, then relabel the practice tracker as studio time. Pricing by session length, the trial booking and the events page carry over unchanged.
+### What pricing and booking details come with the Music Lessons School Website template?
+The pricing section lists 30 minutes at $38, 45 minutes at $52 and 60 minutes at $64, with notes for online lessons at $6 less per lesson and 10% off a second student in a family, billed monthly with no registration fee. The template labels these as sample prices, so set your own before launch. Booking a teacher opening prefills the trial lesson form with that teacher and time.
 
 ### How do I build a music lessons school website with AI?
 Copy the prompt from this page or run npx vibefather add music-lessons-school-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

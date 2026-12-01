@@ -56,27 +56,30 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A credit union in a small town: set BRAND and CITY to your field of membership, keep the loan calculator, and rewrite the personal and business sections around member-owned language.
-- An independent mortgage broker: keep the loan calculator and amortization chart, swap the rates table for your loan programs, and replace the branch map with office hours and a booking form.
-- A farm credit lender: point the CD ladder builder at seasonal deposit planning, retitle the rungs, and rewrite the switch checklist for agricultural accounts.
-- A fee-only investment advisor: repoint the two tools at portfolio scenarios, replace the rates table with a services overview, and keep the calm serif layout.
+- A credit union in a small town: set BRAND and CITY, swap the rates table for your share and loan rates, and relabel the switch checklist for membership.
+- An investment advisor: keep the calm evergreen palette, re-point the CD ladder builder to a portfolio income schedule and rewrite the security tips for account safety.
+- A regional savings bank: set FOUNDER and EXPERIENCE in the hero, replace the three branches with your own and adjust the loan calculator defaults to your typical mortgage.
+- A local lender focused on small business: lead with the business and lending sections, keep the branch map, and change the contact form options to commercial loan enquiries.
 
 ## FAQ
 
-### How does the loan calculator on the Community Bank Website work?
-The loan calculator on the Community Bank Website takes an amount from $5,000 to $600,000, a rate from 3.0% to 9.0% and a term of 120, 180, 240 or 360 months, then shows the monthly payment, total interest and total paid in whole dollars. A code-drawn chart plots the remaining balance and cumulative interest across the term and redraws as you move the sliders.
+### How does the loan calculator on the Community Bank Website template work?
+The Community Bank Website template's loan calculator takes an amount from $5,000 to $600,000, a rate from 3.0% to 9.0%, and a term of 120, 180, 240 or 360 months. It returns the monthly payment, total interest and total paid in whole dollars, and redraws a code-drawn amortization chart showing the remaining balance line and cumulative-interest area as you move the sliders.
 
-### What does the CD ladder builder in the Community Bank Website show?
-The CD ladder builder in the Community Bank Website splits a deposit of $5,000 to $500,000 evenly across four rungs at 12, 24, 36 and 60 months, each with its own sample APY. It shows each rung's share and maturity value, the blended APY, the total value if all four run to term, and a note that a rung matures every 12 months.
+### What is a CD ladder builder and how do I use it on this bank site?
+The Community Bank Website template's CD ladder builder spreads a deposit from $5,000 to $500,000 across four rungs at 12, 24, 36 and 60 months. It shows each rung's APY, share and maturity value, the blended APY, the total if all four run to term, and a note that a rung matures every 12 months. Enter your deposit and the numbers update on screen.
 
-### Is the branch map on the Community Bank Website a real map?
-The branch map on the Community Bank Website is a stylized inline drawing, not a real map service. It shows a simplified street grid, a river curve, three branch markers with names and six ATM dots, with filter chips for All, Branches and ATMs only, plus branch hours beside it. All branches, ATMs and hours are invented sample data for the demo.
-
-### Can I use the Community Bank Website template for a credit union or a local lender?
-The Community Bank Website template suits credit unions and local lenders as well as community banks, because the structure is rates, tools, branches and security rather than anything specific to a bank charter. Commercial and client use requires Pro. Change the five variables and rewrite the copy in the content file so the tools, rates table and branch list match your institution.
+### Can I use the Community Bank Website template for a credit union or local lender?
+Yes. The Community Bank Website template suits community banks, credit unions and local lenders, and it adapts to investment advisors by re-pointing the two tools. Set BRAND, CITY, FOUNDER, PHONE and EXPERIENCE, then rewrite the rates table, branch list and services copy in the content file so nothing reads as the default bank.
 
 ### What should I change first in the Community Bank Website template?
-Start with the five variables: set BRAND to your institution's name, CITY to your town, FOUNDER to your president, PHONE to your branch line and EXPERIENCE to your years serving. Then replace the sample rates table, branch and ATM data and calculator defaults in the content file, since the template labels every rate as sample data and names no real institution.
+Start with the five variables: BRAND, CITY, FOUNDER, PHONE and EXPERIENCE. Then replace the sample rates table, the three branches and six ATMs, and the calculator defaults in the content file. The template labels every rate as sample data and keeps an as-of note, so update that note alongside your real figures before publishing.
+
+### How do I customize the branch and ATM map on the Community Bank Website template?
+The Community Bank Website template draws its map as a stylized inline SVG with a street grid, a river curve, three brass branch markers and six gold ATM dots, plus filter chips for All, Branches and ATMs only. Edit the branch names, hours and marker positions in the content file. It uses no real map tiles or geography, so it stays a demo-style panel.
+
+### Does the Community Bank Website template claim deposit insurance or give financial advice?
+No. The Community Bank Website template never names real institutions, never claims deposit insurance and never offers financial advice. Every rate is invented sample data with an as-of note, the loan calculator carries a sample-math footnote, and the branch hours note says holiday hours post in-branch. Keep those labels when you adapt the page.
 
 ### How do I build a community bank website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add community-bank-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

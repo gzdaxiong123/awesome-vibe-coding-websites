@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A VP of Product at a developer tools company: set BRAND and PRODUCT_AREA to your platform, then replace the three feature mockups with your next API and dashboard releases.
-- A startup founder preparing a board review: set HORIZON_LABEL to your planning window, trim the roadmap board to two tracks and rewrite the strategic bets slide around funding milestones.
-- A staff PM running a design partner session: set BETA_COHORT to your partner count, swap the retention telemetry for your own cohort numbers and use the feedback prompt slide to collect priorities.
-- A design lead presenting cross-team dependencies: keep the SVG timeline, replace the Engineering, Design and Growth tracks with your teams and add speaker notes for each release handoff.
+- A VP of Product at a developer tools company: set BRAND and PRODUCT_AREA to your platform, then replace the Engineering, Design and Growth tracks with your actual delivery teams.
+- A startup founder pitching to a board: set HORIZON_LABEL to your planning window and swap the beta telemetry slide for your own pilot cohort numbers.
+- A staff PM running a quarterly review: keep the Now/Next/Later board and dependency timeline, and rewrite the speaker notes with your own talking points and timings.
+- A design lead presenting UI direction: replace the three code-rendered feature mockups with your upcoming screens and set PRODUCT_LEAD to the presenter's name and title.
 
 ## FAQ
 
-### What slides are included in the Product Roadmap Presentation Deck?
-The Product Roadmap Presentation Deck has 12 slides. Early slides cover product vision and strategic bets, plus a customer discovery feedback theme bar chart drawn in SVG. A Now, Next and Later roadmap board filters across Engineering, Design and Growth tracks. Three deep-dive slides show code-built UI mockups, then an SVG dependency timeline, beta cohort adoption and retention telemetry, and a stakeholder feedback prompt slide close the deck.
+### What slides and interactive sections are included in the Product Roadmap Presentation Deck?
+The Product Roadmap Presentation Deck has 12 slides: product vision and strategic bets, a customer discovery feedback theme bar chart drawn as SVG, a Now/Next/Later roadmap board filterable across Engineering, Design and Growth tracks, three deep-dive slides with UI mockups built in code, a cross-team dependency timeline, beta cohort adoption and retention telemetry, and a stakeholder feedback slide where attendees tag priorities or copy a session summary.
 
-### How do I change the product name, planning horizon and roadmap tracks in the deck?
-The Product Roadmap Presentation Deck keeps its content in one TypeScript content file. Set BRAND to your product name, PRODUCT_AREA to your platform focus, HORIZON_LABEL to your planning horizon, BETA_COHORT to your design partner cohort size and PRODUCT_LEAD to the presenter's name and title. Roadmap items, feedback data, dependencies, beta metrics and speaker notes live in the same file, so swap them there and every slide updates.
+### How do I present the deck and move between slides during a review?
+The Product Roadmap Presentation Deck supports arrow-key, spacebar, swipe and click navigation, a bottom progress bar, a G-key thumbnail overview grid, an N-key presenter notes drawer with a live talk timer, and F-key fullscreen mode. The slide index syncs to the URL, so you can open a specific slide directly. A print-ready landscape stylesheet exports all 12 slides one per page for a PDF handout.
 
-### Can I present the Product Roadmap Presentation Deck live and print it as a PDF?
-The Product Roadmap Presentation Deck supports arrow-key, spacebar, swipe and click navigation, a bottom progress bar, a G-key thumbnail overview grid, an N-key presenter notes drawer with a talk timer, F-key fullscreen and Escape to exit. A print stylesheet lays out all 12 slides one per landscape page, so you can export a PDF from the browser for handouts or async review.
+### How do I tailor the roadmap deck to my own product and planning horizon?
+Edit the TypeScript content file to set BRAND, PRODUCT_AREA, HORIZON_LABEL, BETA_COHORT and PRODUCT_LEAD. The same file holds roadmap items, customer feedback data, dependencies, beta metrics and speaker notes. If your values differ from the defaults, rewrite every headline, paragraph and label for them in the same tone and length, and keep layout, colors, type and motion as they are.
 
-### Can I use the Product Roadmap Presentation Deck for a client product review?
-Commercial and client use of the Product Roadmap Presentation Deck needs Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
+### Can I use the Product Roadmap Presentation Deck for client work or an internal product review?
+Commercial and client use of the Product Roadmap Presentation Deck needs Pro, which also gives you the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members.
 
-### How do I add my own roadmap items and beta metrics to the deck?
-The Product Roadmap Presentation Deck reads roadmap items, customer feedback data, dependencies, beta metrics and speaker notes from a single TypeScript content file. Add or edit entries there, keep the Now, Next and Later horizons and the Engineering, Design and Growth tracks consistent, and the filterable board, dependency timeline and telemetry slides pick them up. Rewrite headlines and labels for your values in the same pass.
+### Which AI coding agents built the Product Roadmap Presentation Deck demos, and can I rebuild them?
+Two live demos were built from the same prompt: a collaborative workspace roadmap by Gemini 4 Neon in Antigravity, and a design prototyping platform roadmap by GLM-5.4 in ZCode. You can run the prompt in Claude Code, Codex, Cursor, GitHub Copilot, Windsurf or Gemini CLI. The deck is a static Vite, React, TypeScript and Tailwind CSS build with no backend, so you can host the output anywhere that serves static files.
 
 ### How do I build a product roadmap presentation deck with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add product-roadmap-presentation-deck, replace [BRAND], [PRODUCT_AREA], [HORIZON_LABEL] and [BETA_COHORT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

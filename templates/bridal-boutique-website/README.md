@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A suit atelier: keep the quiz and alterations timeline, rename the silhouettes to suit cuts, and swap the eight gowns for made-to-measure jackets with the same filter chips.
-- A mother-of-the-bride boutique: set BRAND and CITY to your salon, replace the bridal stories with occasion-wear stories, and keep the party-size appointment chips for family fittings.
-- A destination wedding planner: point EXPERIENCE at your years of planning, rewrite the quiz around venue type, and turn the gown grid into a venue and package collection.
-- A formal-occasion rental shop: keep the filterable grid, change the price bands to rental tiers, and rewrite the alterations timeline as a fitting and return schedule.
+- A suit atelier: set BRAND and FOUNDER to your house, re-point the quiz toward fits and lapels, and swap the eight gowns for your made-to-measure suits.
+- A formal-occasion boutique: keep the filterable collection but change silhouette and price chips to dress lengths and hire-versus-buy bands, and rewrite the alterations timeline.
+- A mother-of-the-bride stylist: set CITY and PHONE to your studio, narrow the quiz to occasion and palette, and replace the gown grid with your personal shopping packages.
+- A destination bridal salon: set CITY to your location, use the party-size appointment chips for travel groups, and rewrite the stories section around couples who flew in.
 
 ## FAQ
 
-### How does the style quiz on the Bridal Boutique Website template work?
-The quiz asks three questions: where the wedding is happening, the vibe you want, and the dress you sketch in margins. Answers map to silhouettes, and the result shows the top two with a one-sentence reason each and a link that filters the gown collection to that silhouette. The quiz is style advice about movement and mood, never body commentary.
+### How do I make a bridal shop website with AI?
+Start from the Bridal Boutique Website prompt and give it to an AI coding agent such as Claude Code, Codex or Cursor. The prompt describes the whole page: the blush and wine palette, the editorial serif, the three-step style quiz, the eight-gown filterable collection, party-size appointment booking and the six-step alterations timeline. Replace the five variables with your boutique details, then adjust the sample gowns, stories and prices to your own.
 
-### Can I filter the gown collection by silhouette, neckline and price on this bridal template?
-The Bridal Boutique Website template has a gown collection grid with silhouette chips (A-line, Ballgown, Mermaid, Sheath), neckline chips (Sweetheart, V, Boat, Off-shoulder) and price bands (Under $2,000, $2,000–3,000, Over $3,000). A live count shows how many gowns match, a clear-filters chip appears when filters are active, and a zero-result state offers the clear chip. The collection ships with eight invented gowns.
+### How does the style quiz on the Bridal Boutique Website work?
+The quiz asks three questions: where the wedding is happening, the vibe you want and the dress you sketch in margins. Answers map to silhouettes, so a garden wedding leans A-line and sheath while an estate ballroom leans ballgown and mermaid. The result shows two suggested silhouettes with a one-sentence reason each, a link that filters the gown grid to that silhouette, and a Retake option. Suggestions are style advice about movement and mood, never body commentary.
 
-### What does the appointment booking include on the Bridal Boutique Website template?
-Appointment booking on the Bridal Boutique Website template collects party size (Just me, 2–3 VIPs, The whole parade), a time window (Weekday morning, Weekday afternoon or Saturday), name, phone and an optional wedding-season select. The success message says the salon calls within a day to confirm, and the request is saved in the browser under a name derived from the boutique name.
+### Can the gown collection be filtered by silhouette, neckline and price?
+Yes. The Bridal Boutique Website collection grid filters by silhouette (A-line, Ballgown, Mermaid, Sheath), neckline (Sweetheart, V, Boat, Off-shoulder) and price band (Under $2,000, $2,000–3,000, Over $3,000). A live count shows how many of the eight gowns match, and a Clear filters chip appears when any filter is active. When nothing matches, the zero-result state offers the clear chip so visitors are never stuck.
 
-### Which variables do I change to make the Bridal Boutique Website my own salon?
-The Bridal Boutique Website template exposes five variables: BRAND for the boutique name, CITY for the town, FOUNDER for the stylist-owner, PHONE for the salon line, and EXPERIENCE for the years phrase used in the hero. Changing them rewrites the dependent copy, the phone link and the saved-data names, so no default-boutique remnants remain. Gowns, stories and prices are invented sample data you replace.
+### How do I adapt the Bridal Boutique Website for a suit atelier or formal-occasion boutique?
+Keep the layout and re-point the content. Set BRAND, CITY, FOUNDER, PHONE and EXPERIENCE to your business, then rewrite the quiz questions and silhouette mapping toward your fits, swap the eight gowns for your suits or occasion wear, and replace the alterations timeline wording with your own fitting stages. The appointment form with party size and the stories section carry over unchanged, and the house rule of no faces in photography keeps the editorial tone.
 
-### Can I use the Bridal Boutique Website template for a suit atelier or formal-occasion boutique?
-Yes. The Bridal Boutique Website template is built so formal-occasion and suit boutiques can re-point the style quiz and the six-step alterations timeline at their own fittings. You would rewrite the quiz answers and silhouette names, swap the gown collection for suits or occasion wear, and adjust the alterations steps. The editorial blush-and-wine palette and appointment flow stay as they are.
+### What should I change first in the Bridal Boutique Website template?
+Change the five variables first: BRAND, CITY, FOUNDER, PHONE and EXPERIENCE. The prompt asks the agent to rewrite every dependent headline, paragraph and label so no default-brand remnants remain, including the appointment storage key and the phone link. After that, replace the eight invented gowns, their prices and one-line notes, the real-wedding stories and the accessories with your own. Every gown, story and price in the template is invented sample data.
 
 ### How do I build a bridal boutique website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add bridal-boutique-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

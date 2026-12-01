@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An open-source maintainer: set BRAND to your project, ORG_HANDLE and PRIMARY_REPO to your repository, and seed real issues and releases so visitors see live activity.
-- An internal platform team: keep the dark Midnight Ink theme and fill the repository tree with your services, using Insights charts to show code activity across teams.
-- A developer-tools startup: point MAINTAINER_NAME and MAINTAINER_HANDLE at your lead engineer and use the profile view as a public engineering showcase.
-- A coding bootcamp: swap the seeded source files for lesson repositories in Rust, Go and Python, and use issues as exercise threads students can reply to.
+- An internal platform team: set BRAND to your developer portal name and PRIMARY_REPO to the service catalog repo your engineers browse most.
+- An open-source maintainer: point ORG_HANDLE and PRIMARY_REPO at your real project and set the maintainer variables to your own name and handle.
+- A developer-tools startup: use the Insights and Releases views to demo code activity and version history during a funding or sales conversation.
+- A documentation sandbox: seed the file tree with SDK examples in TypeScript, Go and Python so readers can browse runnable code before installing anything.
 
 ## FAQ
 
 ### How do I adapt the Code Hosting Platform App to my own engineering team or open-source project?
-The Code Hosting Platform App exposes five variables: BRAND for the platform name, ORG_HANDLE for the organization slug, PRIMARY_REPO for the repository shown on first load, and MAINTAINER_NAME plus MAINTAINER_HANDLE for the lead maintainer. Change those values, then rewrite the seeded repositories, source files, issues, pull requests, commits and releases so they describe your project. The prompt asks you to keep all copy in one content file so you can swap it without touching components.
+The Code Hosting Platform App template exposes five variables: BRAND, ORG_HANDLE, PRIMARY_REPO, MAINTAINER_NAME and MAINTAINER_HANDLE. Set BRAND to your platform name, ORG_HANDLE to your organization slug, PRIMARY_REPO to the repository shown on first load, and the maintainer variables to the lead engineer shown on commits and the profile view. The seeded repositories, files, issues, pull requests, commits and releases all key off those values, so the workspace reads as your project after the swap.
 
-### Can I use the Code Hosting Platform App for a client project?
-Commercial and client use of the Code Hosting Platform App needs a Pro membership, which is also how you get the full prompt and the demo source code. The published brief, stack and variables are visible to everyone, but the complete prompt and the source files of the demos are reserved for Pro members. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### What can visitors actually do in the Code Hosting Platform App without a backend?
+The Code Hosting Platform App persists stars, watches, forks, new issues, issue replies, reaction counters, inline pull request review comments and theme choice in the browser through a dedicated storage adapter. Visitors can browse the file tree, switch branches, open split or unified diffs, triage issues, read releases and inspect code activity charts. Nothing leaves the browser and no server or external API is involved, so the workspace feels inhabited on first load.
 
-### Where does the Code Hosting Platform App store stars, new issues and review comments without a backend?
-The Code Hosting Platform App keeps all browser persistence inside a single storage adapter, which writes to localStorage. Stars, watches, forks, new issues, issue replies, reaction counters, inline pull request review comments and the theme choice all survive a page reload. Because every write goes through that one adapter, pointing the app at a real API later means editing one file rather than hunting through components.
+### Can I connect the Code Hosting Platform App to a real repository or API later?
+Yes. The Code Hosting Platform App template keeps all browser persistence inside a single storage adapter module, so swapping local storage for a real API only edits that one file. Seeded repositories, source files, issues, pull requests, diffs, commits, releases and profile metrics live in one seed data file keyed from the template variables, which gives you a clean place to replace sample data with live responses from your own service.
 
-### How does the search palette and keyboard shortcut work in the Code Hosting Platform App?
-The Code Hosting Platform App opens a global command palette when you press the slash key or Cmd+K. The palette searches across repositories, files and issues in real time as you type, so you can jump to a source file or an open issue without leaving the keyboard. The rest of the workspace uses hash routing between the Repository Code, Issues, Pull Requests, Commits, Releases, Insights and User Profile views.
+### Which languages does the code viewer in the Code Hosting Platform App highlight?
+The Code Hosting Platform App ships a lightweight, zero-dependency syntax tokenizer that covers Rust, TypeScript, Go, Python, SQL and Markdown without CDN scripts. JetBrains Mono drives the syntax-highlighted code viewer, clickable line numbers and commit hashes, while Space Grotesk and Inter handle navigation and prose. If your project uses another language, you extend the tokenizer rather than pulling in an external highlighting library.
 
-### How do I add a new issue reply or a pull request review comment in the Code Hosting Platform App?
-The Code Hosting Platform App lets you create issues, reply to existing threads, react to comments and leave inline review comments directly on a pull request diff. Every one of those actions is saved locally through the storage adapter, so the thread you build stays visible the next time you open the page. The split and unified diff views both show added lines in Mint and deleted lines in Coral.
+### How does the search palette and light mode work in the Code Hosting Platform App?
+The Code Hosting Platform App includes a global command palette triggered by '/' or Cmd+K that searches across repositories, files and issues in real time. A high-contrast light mode toggle sits alongside the Midnight Ink dark theme, with Mint for additions and open states, Coral for deletions and closed items, and Amber for highlights. Both the theme choice and the palette are part of the same static single-page app, so no backend is needed to use them.
 
 ### How do I build a code hosting platform app with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add code-hosting-platform-app, replace [BRAND], [ORG_HANDLE], [PRIMARY_REPO] and [MAINTAINER_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

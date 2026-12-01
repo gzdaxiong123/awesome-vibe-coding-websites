@@ -54,27 +54,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent brokerage: set BRAND and CITY to your market and AGENT_NAME to your lead agent, then replace the forty listings and swap in photographs of your own inventory.
-- A property startup building a listings product: keep the map, URL-synced filters and mortgage estimate, and rewrite the seed data with your neighbourhoods, schools and commute lines.
-- A single agent who runs tours: set AGENT_NAME to yourself, edit the tour request time slots to your availability and point the saved-homes list at your own follow-up process.
-- A rental or new-build specialist: keep the split list and map layout, change the filter options from beds and type to rent range and move-in window, and rewrite the listing facts.
+- An independent brokerage: set [BRAND] to your firm, [CITY] to your market and [AGENT_NAME] to your lead agent, then load your own listings and keep the tour request form as the lead capture.
+- A property startup building a listings product: keep the URL-synced filters and saved searches, and replace the fictional seed listings with your inventory and neighbourhood labels.
+- A relocation consultant: point [CITY] at your destination, use the school and commute cards to answer the questions clients ask first, and rename the saved homes section for client shortlists.
+- A rental agency: reuse the split list and map, swap price history for rent history, and relabel the mortgage sliders as a monthly budget estimate for prospective tenants.
 
 ## FAQ
 
-### How does the map work if it doesn't use a map service like Google Maps?
-The Property Search Map Portal draws its map entirely in code as one inline SVG: sand blocks, white streets, a water band, three park shapes and neighbourhood labels. Each of the forty fictional listings has an x and y position, so coral price pins sit on the right block. Pins cluster when zoomed out, pan and zoom are clamped so the map cannot be dragged away, and clicking a pin opens a preview card. No external APIs are called.
+### How do the map and the listing cards work together in the Property Search Map Portal?
+The Property Search Map Portal splits the first screen between scrolling listing cards and a map drawn entirely in code, with coral price pins that cluster when zoomed out. Clicking a pin opens a preview card above it, and hovering a listing card lifts its matching pin. Pan and zoom controls keep the map inside its bounds, so scanning the list and reading the map stay one motion.
 
-### Can I share or bookmark a specific property search?
-Yes. The Property Search Map Portal writes every filter into the URL, so a search like price, beds, type, neighbourhood and sort order can be bookmarked, pasted into a message or opened later and applied again. Visitors can also save a search by name, and saved homes and saved searches persist in the browser through localStorage under a key built from the portal name.
+### Can I share or bookmark a property search with its filters applied?
+Yes. Filters for price, beds, type, neighbourhood and more are written into the URL in the Property Search Map Portal, so any search can be bookmarked, shared or saved by name and applied again later. Saved homes and saved searches persist in the browser under a key built from your portal name, so a returning visitor finds their shortlist waiting.
 
-### How do I estimate the monthly mortgage cost on a listing page?
-Each listing page in the Property Search Map Portal includes a mortgage estimate with sliders for down payment and interest rate. The estimate is calculated in the browser from the listing price, so moving a slider updates the monthly figure immediately. There is no backend and no lender integration; the numbers are an illustration to help a visitor judge what a home might cost each month.
+### What does a listing page include besides the photos?
+Each listing page in the Property Search Map Portal has a photo gallery, the property facts, a price history chart, school and commute cards, and a mortgage estimate with sliders for down payment and rate. The page ends with a tour request form offering time slots, and the agent named in your content file is the one the request goes to.
 
-### What do I need to change to make this portal my own brokerage's site?
-Set the three variables: BRAND for the portal name, CITY for the city and AGENT_NAME for the person who runs tours. Then replace the forty fictional listings, neighbourhoods, schools and commute lines in the data file, and swap the photographs for your own shoot. All copy, filter options, tour slots and form labels live in one content file, so you can rewrite the wording without touching the layout, palette or motion.
+### Do I need a map service or API key to run the price map?
+No. The Property Search Map Portal draws its map as inline SVG: sand blocks, white streets, a water band, three park shapes and neighbourhood labels, with pins positioned by each listing's coordinates. There is no map service, no external API and no backend, so the built site is static files you can host anywhere.
 
-### Can I use the Property Search Map Portal for a client project?
-The Property Search Map Portal is a Pro template. Its brief, stack and variables are public, while the full prompt and the source code of the demos come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use; commercial work, including building a site for a client, needs Pro. The live demos were built by GLM-5.4 in ZCode and Kimi K3.1 Pro in Kimi Code.
+### How do I put my own listings and city into the Property Search Map Portal?
+Change the portal name, city and agent in the content file, then replace the forty fictional listings and their photographs in the seed data with your own. Keep one shoot of interiors and exteriors with no house numbers or signs so the grid stays even. Layout, palette and motion stay as described, and every headline, label and filter option lives in the content file rather than the components.
 
 ### How do I build a property search map portal with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add property-search-map-portal, replace [BRAND], [CITY] and [AGENT_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

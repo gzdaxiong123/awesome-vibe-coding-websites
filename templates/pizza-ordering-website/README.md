@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A ghost kitchen with no dining room: set BRAND and CITY, drop the visit section, and rewrite the announcement to delivery-only hours and slots.
-- A late-night slice shop: change TAGLINE and PIZZA_STYLE to your slice style, then extend the time slots past midnight.
-- A small restaurant group: set BRAND to the group name, keep one menu, and point ADDRESS at each location's pickup counter.
-- A front-end builder's hospitality demo: swap the menu items and prices for a fictional case, and keep the Pizza Lab as the portfolio centerpiece.
+- A ghost kitchen with no dining room: set BRAND and CITY, drop the dining-room photograph and visit copy, and keep the menu, builder and time slots.
+- A small restaurant group testing a new pizza concept: change TAGLINE and PIZZA_STYLE, then swap the menu items and prices for the trial menu.
+- A neighborhood slice shop: set ADDRESS to your counter, rewrite the opening hours and time slots, and keep the pickup-first flow.
+- A front-end developer building a hospitality demo: keep the invented Juniper & Crust content and use the live SVG builder and cart flow as a portfolio piece.
 
 ## FAQ
 
-### How does the build-your-own pizza feature work in the Pizza Ordering Website template?
-The Pizza Ordering Website template includes a build-your-own pizza workstation where customers pick a size, sauce, and toppings. Each choice immediately redraws a top-down SVG pizza and updates the price. Custom pizzas flow into the same cart as menu items, so a customer can mix a signature pie and a personal creation in one order without leaving the page.
+### Is there a free online pizza order website template I can build with AI?
+The Pizza Ordering Website template on VibeFather is a free template, and its prompt is free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also unlocks the full prompt and the source code of the demos. It builds a single-page pizzeria storefront with a menu, a live pizza builder, a cart and a demo order flow, all client-side.
 
-### What do I need to change to make the Pizza Ordering Website template my own pizzeria?
-Set the five variables: BRAND for your pizzeria name, CITY for your location, TAGLINE for the hero headline, PIZZA_STYLE for the style of pizza you serve, and ADDRESS for your pickup address. Then replace the default Juniper & Crust menu items, prices, opening hours, and service details. The template keeps this content centralized so a new case changes one content module rather than scattered page sections.
+### How does the build-your-own pizza feature work in this template?
+The Pizza Ordering Website template centers on a build-your-own workstation where customers pick a size, sauce and toppings. Each choice immediately redraws a top-down SVG pizza and updates the price, and the finished custom pizza drops into the same cart as menu items. Prices are stored as integer cents and totals are calculated through shared functions, so the builder, cart and confirmation always agree.
 
-### Does the Pizza Ordering Website template take real payments or send orders to a kitchen?
-No. The Pizza Ordering Website template is a client-side demo. It calculates subtotal, delivery fee, tax, and total, collects customer details, and shows a confirmation screen, but no payment is processed and no order is transmitted. To take real orders you would connect the checkout to your own payment and order system outside the template.
+### Can customers actually pay or place a real order with this pizza delivery website template?
+No. The Pizza Ordering Website template runs entirely client-side and presents the flow explicitly as a demo, so no payment is taken and no order is transmitted. Customers can choose pickup or delivery, pick a time slot, enter details and reach a confirmation screen, but nothing leaves the browser. Connecting a real ordering or payment service would be your own addition to the static build.
 
-### Can I add pickup and delivery time slots to the Pizza Ordering Website template?
-The Pizza Ordering Website template already includes pickup or delivery selection and time slots in the cart drawer. Customers choose a fulfillment method, pick a slot, and enter their details before confirming. The time slots and service copy live in the content module, so you can rewrite them to match your kitchen's real hours and lead times.
+### What should I change first when turning this pizzeria template into my own shop?
+Start with the five variables: BRAND, CITY, TAGLINE, PIZZA_STYLE and ADDRESS. Those drive the wordmark, hero headline, announcement strip, service copy and visit information. Then rewrite the menu items, ingredient lists, prices, opening hours and time slots, which all sit in one content module so a new case changes a single place rather than scattered page code.
 
-### Is the Pizza Ordering Website template free, and what does Pro add?
-The Pizza Ordering Website template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client use needs Pro, which also gives Pro members the full prompt and the demo source code for templates where the brief, stack, and variables are shown publicly.
+### Does the Pizza Ordering Website template save the cart if a customer refreshes the page?
+Yes. The Pizza Ordering Website template persists the cart and the current custom pizza in the browser's local storage under a key derived from the brand name, and it validates stored data before rendering it. The cart drawer supports quantity changes, item removal, subtotal and fee calculations, so a returning visitor keeps their selections. The cart state resets per brand because the key follows the BRAND value.
 
 ### How do I build a pizza ordering website with AI?
 Copy the prompt from this page or run npx vibefather add pizza-ordering-website, replace [BRAND], [CITY], [TAGLINE] and [PIZZA_STYLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

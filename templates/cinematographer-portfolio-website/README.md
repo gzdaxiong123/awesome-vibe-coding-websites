@@ -54,27 +54,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A commercial director of photography: set BRAND and CITY, then swap the credits roll for your spot work and rewrite the gear notes around the camera and lighting kit you actually own.
-- A music video cinematographer: point FEATURED_FILM at one recent video, replace the stills with graded frames and keep the lighting breakdowns for the setups producers ask about most.
-- A film student building a first portfolio: use the credits roll for shorts and student films, trim the gear notes and lead the contact panel with a reel request instead of representation.
-- A camera assistant moving into shooting: keep the lighting breakdowns as your strongest proof, list the crews you worked with in the credits and set the CV download to your full credits.
+- A commercial director of photography: set BRAND to your name, CITY to your base, and swap the featured film for your latest campaign, keeping the credits roll format.
+- A music video cinematographer: edit the project list to lead with music films, rewrite each lighting breakdown for stage and practical setups, and point the reel at your clips.
+- A film student building a first portfolio: keep the credits roll and lighting diagrams, trim gear notes to the kit you have used, and write the CV text around your shorts and crew roles.
+- A production company representing several DPs: use BRAND for the studio, list each DP's films in the credits roll, and set the contact panel to your bookings address.
 
 ## FAQ
 
-### What does the Cinematographer Portfolio Website template include?
-The Cinematographer Portfolio Website template includes a letterboxed hero cycling through graded film stills, a project list laid out as a credits roll, project pages with stills grids and enlarged detail crops, a top-down lighting breakdown with camera, key, fill and practicals you can toggle, a reel section with a running timecode, gear notes, a contact panel for representation and bookings, and a CV that downloads as a text file.
+### What sections does the Cinematographer Portfolio Website template include?
+The Cinematographer Portfolio Website template has a letterboxed hero cycling graded stills, a credits-roll project list with stills that follow the pointer, project pages with detail crops and a lighting breakdown, a reel section with a running timecode, gear notes, a contact panel for representation and bookings, and a CV that downloads as a text file. All copy and projects live in one content file.
 
-### How does the lighting breakdown work on the Cinematographer Portfolio Website?
-The Cinematographer Portfolio Website draws each lighting setup as an inline diagram in code: the set, the camera with its view cone, the key, fill and practicals with their beam cones, and the subject. You switch each light on and off to read the note for it. Setups live in the content file as typed data, so you add a new one by describing the lights rather than drawing anything.
+### How do I change the cinematographer's name, city and featured film in this template?
+Set BRAND to the cinematographer's name, CITY to the base city and FEATURED_FILM to the title of the project shown first in the Cinematographer Portfolio Website template. They sit in the content file, which defaults to Rafael Mendes, Lisbon and Night Shift. Every headline, paragraph and label written around those defaults should be rewritten to match the new values.
 
-### Can I use the Cinematographer Portfolio Website template for client work?
-Commercial and client use of the Cinematographer Portfolio Website template needs Pro, which is the tier this template sits in. Pro shows the brief, stack and variables publicly and gives members the full prompt plus the source code of the demos. Free prompts and every DESIGN.md on VibeFather are licensed for personal, non-commercial use only.
+### How does the lighting breakdown diagram work on the project pages?
+The Cinematographer Portfolio Website template draws a top-down lighting plan in code from data in the content file: the set, the camera with its view cone, key, fill and practicals, and the subject. Visitors switch each light on and off to read the note for it. To change a setup, edit that project's lighting data rather than the diagram itself.
 
-### How do I put my own film stills into the Cinematographer Portfolio Website?
-The Cinematographer Portfolio Website keeps every still path in one content file, so you swap in your own images under the same file names and the layout, palette and motion stay as they are. The template is built around one shared grade with tungsten highlights and teal shadows and people shown from behind or in silhouette, so pick stills that sit together in that look.
+### Can I use the Cinematographer Portfolio Website template for a client or commercial project?
+Commercial and client use of the Cinematographer Portfolio Website template needs Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro.
 
-### What should I change first in the Cinematographer Portfolio Website template?
-Start with the three variables: set BRAND to your name, CITY to your base and FEATURED_FILM to the project you want on the first screen. Then rewrite the credits roll with your own titles, directors, formats and years, and replace the default lighting setups and gear notes so the proofs on the page are yours.
+### How do I swap in my own film stills and keep the same grade?
+Replace the stills in the Cinematographer Portfolio Website template with your own files under the same file names, so the hero, credits list, project pages and reel pick them up without touching components. Grade your images before export to one look with tungsten highlights and teal shadows, and choose frames where people appear from behind or in silhouette, as the template's art direction describes.
 
 ### How do I build a cinematographer portfolio website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add cinematographer-portfolio-website, replace [BRAND], [CITY] and [FEATURED_FILM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
