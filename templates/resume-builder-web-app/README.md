@@ -15,7 +15,7 @@ Career coaches can replace the sample with a recent graduate’s coursework and 
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Web App](../../types/web-app.md) |
+| Site type | [Web App](../../types/web-app.md), [Resume & CV](../../types/resume.md) |
 | Style | [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md) |
 | Effects | Drag & Physics, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Vanilla CSS |

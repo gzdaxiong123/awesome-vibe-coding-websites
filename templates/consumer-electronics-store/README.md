@@ -12,7 +12,7 @@ A sharp, industrial-design consumer electronics storefront showcasing brand-free
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [E-commerce](../../types/ecommerce.md), Catalog |
-| Style | [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md), [Modern](../../styles/modern.md) |
+| Style | [Minimal](../../styles/minimal.md), [Modern](../../styles/modern.md), [Clean](../../styles/clean.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + lucide-react |
 | Pages | 7 |

@@ -12,7 +12,7 @@ Company All-Hands Presentation Deck is an energetic 11-slide 16:9 widescreen web
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md) |
-| Style | [Bento Grid](../../styles/bento.md), [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md) |
+| Style | [Minimal](../../styles/minimal.md), [Bento Grid](../../styles/bento.md), [Editorial](../../styles/editorial.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |

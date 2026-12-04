@@ -12,7 +12,7 @@ Smart Home Control App is a tactile, dark-slate connected home controller PWA en
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Mobile App](../../types/mobile-app.md) |
-| Style | [Bento Grid](../../styles/bento.md), [Glass](../../styles/glass.md), [Dark](../../styles/dark.md) |
+| Style | [Glass](../../styles/glass.md), [Dark](../../styles/dark.md), [Bento Grid](../../styles/bento.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |

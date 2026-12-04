@@ -12,7 +12,7 @@ Holographic Trading Card Showcase is a tactile collector showcase and pre-order 
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
-| Style | [Luxury](../../styles/luxury.md), [Playful](../../styles/playful.md), [Dark](../../styles/dark.md) |
+| Style | [Luxury](../../styles/luxury.md), [Dark](../../styles/dark.md), [Playful](../../styles/playful.md) |
 | Effects | Cursor Effects, 3D / WebGL, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + lucide-react |
 | Pages | 1 |

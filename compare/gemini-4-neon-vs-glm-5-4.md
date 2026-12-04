@@ -41,6 +41,13 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/smart-home-control-app/ca93c67d-0aff-4829-8ddc-fd85de297421/shot_desktop.be62ee32bb.webp" width="100%" alt="Smart Home Control App built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
 </tr>
 <tr>
+<td colspan="2"><b><a href="../templates/flashcard-language-learning-app">Flashcard Language Learning App</a></b> — <sub>Spaced-repetition flashcard PWA with 3D flip cards, pronunciation, quiz mode, and streak stats.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/flashcard-language-learning-app/798ac9db-8445-49c1-b5fc-d56c91a1d46b/shot_desktop.e8b1470087.webp" width="100%" alt="Flashcard Language Learning App built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/flashcard-language-learning-app/e50ad1d4-89e7-4a35-8244-aa4cfbd5f746/shot_desktop.4ca19a9700.webp" width="100%" alt="Flashcard Language Learning App built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
+</tr>
+<tr>
 <td colspan="2"><b><a href="../templates/food-delivery-mobile-app">Food Delivery Mobile App</a></b> — <sub>A responsive mobile-first food delivery PWA with dish photos, customization sheet, promo cart, and live map tracker.</sub></td>
 </tr>
 <tr>
@@ -53,13 +60,6 @@
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/product-roadmap-presentation-deck/74dc3cd6-0185-4400-8f12-e36625718d10/shot_desktop.7dd5ab03ec.webp" width="100%" alt="Product Roadmap Presentation Deck built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/product-roadmap-presentation-deck/40d91b6f-18db-427f-bb19-3bbeb355a52f/shot_desktop.9e30561d2c.webp" width="100%" alt="Product Roadmap Presentation Deck built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
-</tr>
-<tr>
-<td colspan="2"><b><a href="../templates/flashcard-language-learning-app">Flashcard Language Learning App</a></b> — <sub>Spaced-repetition flashcard PWA with 3D flip cards, pronunciation, quiz mode, and streak stats.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/flashcard-language-learning-app/798ac9db-8445-49c1-b5fc-d56c91a1d46b/shot_desktop.e8b1470087.webp" width="100%" alt="Flashcard Language Learning App built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/flashcard-language-learning-app/e50ad1d4-89e7-4a35-8244-aa4cfbd5f746/shot_desktop.4ca19a9700.webp" width="100%" alt="Flashcard Language Learning App built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/design-system-guidelines-deck">Design System Guidelines Deck</a></b> — <sub>Swiss 12-slide design system deck with click-to-copy color tokens, live type scale, and motion curves.</sub></td>
@@ -104,20 +104,6 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/creative-agency-pitch-deck/38e5d237-652f-4c46-a534-6638eb57da46/shot_desktop.3e62e254e6.webp" width="100%" alt="Creative Agency Pitch Deck built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/marketing-campaign-strategy-deck">Marketing Campaign Strategy Deck</a></b> — <sub>An 11-slide Go-To-Market campaign strategy deck with clickable personas, budget scenario allocator, and Gantt timeline.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/marketing-campaign-strategy-deck/5e6cb5c8-e61d-404b-9041-cf63d00bb893/shot_desktop.884babea3a.webp" width="100%" alt="Marketing Campaign Strategy Deck built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/marketing-campaign-strategy-deck/3331d343-7466-487b-80b3-7d0eb67e5453/shot_desktop.664412b538.webp" width="100%" alt="Marketing Campaign Strategy Deck built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
-</tr>
-<tr>
-<td colspan="2"><b><a href="../templates/company-all-hands-presentation-deck">Company All-Hands Presentation Deck</a></b> — <sub>Lively 11-slide all-hands deck with KPI sparklines, shipped spotlights, and live Q&amp;A upvote board.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/company-all-hands-presentation-deck/25818737-f484-4bb1-9fc0-f150e0583f3e/shot_desktop.983c473c1c.webp" width="100%" alt="Company All-Hands Presentation Deck built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/company-all-hands-presentation-deck/3836ef63-d601-490b-857c-6b22a8734830/shot_desktop.f487805093.webp" width="100%" alt="Company All-Hands Presentation Deck built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/city-transit-route-planner-app">City Transit &amp; Route Planner App</a></b> — <sub>Swiss-style responsive coastal metro &amp; bus route planner PWA with interactive SVG map.</sub></td>
 </tr>
 <tr>
@@ -125,11 +111,25 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/city-transit-route-planner-app/206d9c8d-f7a0-42de-a0d6-9ed5c5af3739/shot_desktop.8e769342da.webp" width="100%" alt="City Transit &amp; Route Planner App built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
 </tr>
 <tr>
+<td colspan="2"><b><a href="../templates/marketing-campaign-strategy-deck">Marketing Campaign Strategy Deck</a></b> — <sub>An 11-slide Go-To-Market campaign strategy deck with clickable personas, budget scenario allocator, and Gantt timeline.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/marketing-campaign-strategy-deck/5e6cb5c8-e61d-404b-9041-cf63d00bb893/shot_desktop.884babea3a.webp" width="100%" alt="Marketing Campaign Strategy Deck built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/marketing-campaign-strategy-deck/3331d343-7466-487b-80b3-7d0eb67e5453/shot_desktop.664412b538.webp" width="100%" alt="Marketing Campaign Strategy Deck built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
+</tr>
+<tr>
 <td colspan="2"><b><a href="../templates/b2b-sales-proposal-slide-deck">B2B Sales Proposal Slide Deck</a></b> — <sub>A 12-slide interactive B2B sales proposal deck with clickable architecture, live ROI calculator, and PDF print.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/b2b-sales-proposal-slide-deck/3554da52-820a-42e8-ad8a-3053879515d3/shot_desktop.7fa76b3b74.webp" width="100%" alt="B2B Sales Proposal Slide Deck built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/b2b-sales-proposal-slide-deck/4ff7af8b-18c8-451d-81f4-d3ae68501133/shot_desktop.11b462dbf0.webp" width="100%" alt="B2B Sales Proposal Slide Deck built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/company-all-hands-presentation-deck">Company All-Hands Presentation Deck</a></b> — <sub>Lively 11-slide all-hands deck with KPI sparklines, shipped spotlights, and live Q&amp;A upvote board.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/company-all-hands-presentation-deck/25818737-f484-4bb1-9fc0-f150e0583f3e/shot_desktop.983c473c1c.webp" width="100%" alt="Company All-Hands Presentation Deck built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/company-all-hands-presentation-deck/3836ef63-d601-490b-857c-6b22a8734830/shot_desktop.f487805093.webp" width="100%" alt="Company All-Hands Presentation Deck built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/engineering-tech-talk-slide-deck">Engineering Tech Talk Slide Deck</a></b> — <sub>A dark 12-slide conference engineering talk deck with interactive architecture, code diffs, and live benchmarks.</sub></td>

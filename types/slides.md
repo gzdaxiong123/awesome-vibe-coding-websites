@@ -2,7 +2,7 @@
 
 > Presentation-style websites: full-screen slides you step through with keys or scroll, animated charts and speaker-ready layouts for pitches, talks and reports.
 
-13 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/slides?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
+18 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/slides?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
 
 <table>
 <tr>
@@ -69,32 +69,66 @@
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/marketing-campaign-strategy-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/marketing-campaign-strategy-deck/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/company-all-hands-presentation-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/company-all-hands-presentation-deck/3836ef63-d601-490b-857c-6b22a8734830/shot_desktop.f487805093.webp" width="100%" alt="Company All-Hands Presentation Deck website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
-<b><a href="../templates/company-all-hands-presentation-deck">Company All-Hands Presentation Deck</a></b><br>
-<sub>Lively 11-slide all-hands deck with KPI sparklines, shipped spotlights, and live Q&amp;A upvote board.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/company-all-hands-presentation-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/company-all-hands-presentation-deck/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/b2b-sales-proposal-slide-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/b2b-sales-proposal-slide-deck/4ff7af8b-18c8-451d-81f4-d3ae68501133/shot_desktop.11b462dbf0.webp" width="100%" alt="B2B Sales Proposal Slide Deck website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
 <b><a href="../templates/b2b-sales-proposal-slide-deck">B2B Sales Proposal Slide Deck</a></b><br>
 <sub>A 12-slide interactive B2B sales proposal deck with clickable architecture, live ROI calculator, and PDF print.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/b2b-sales-proposal-slide-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/b2b-sales-proposal-slide-deck/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/company-all-hands-presentation-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/company-all-hands-presentation-deck/3836ef63-d601-490b-857c-6b22a8734830/shot_desktop.f487805093.webp" width="100%" alt="Company All-Hands Presentation Deck website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/company-all-hands-presentation-deck">Company All-Hands Presentation Deck</a></b><br>
+<sub>Lively 11-slide all-hands deck with KPI sparklines, shipped spotlights, and live Q&amp;A upvote board.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/company-all-hands-presentation-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/company-all-hands-presentation-deck/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/company-profile-partnership-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/company-profile-partnership-deck/fb803fe3-6eaf-4fa5-9140-b8416c82899c/shot_desktop.66b99616c9.webp" width="100%" alt="Company Profile Partnership Deck website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/company-profile-partnership-deck">Company Profile Partnership Deck</a></b><br>
+<sub>12-slide corporate credentials &amp; partnership deck with architectural photography, interactive global footprint map and PDF print.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/company-profile-partnership-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/company-profile-partnership-deck/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/engineering-tech-talk-slide-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/engineering-tech-talk-slide-deck/f0ca5083-9f6d-4499-8124-49e3d3e38783/shot_desktop.f3d7cafe4c.webp" width="100%" alt="Engineering Tech Talk Slide Deck website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
 <b><a href="../templates/engineering-tech-talk-slide-deck">Engineering Tech Talk Slide Deck</a></b><br>
 <sub>A dark 12-slide conference engineering talk deck with interactive architecture, code diffs, and live benchmarks.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/engineering-tech-talk-slide-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/engineering-tech-talk-slide-deck/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/team-onboarding-handbook-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/team-onboarding-handbook-deck/98df55fd-ad5d-4e4c-87d7-af104edc0f22/shot_desktop.d91418b78d.webp" width="100%" alt="Team Onboarding Handbook Deck website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
 <b><a href="../templates/team-onboarding-handbook-deck">Team Onboarding Handbook Deck</a></b><br>
 <sub>Warm 11-slide remote onboarding deck with org directory, 30/60/90 roadmap, and persistent checklist.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/team-onboarding-handbook-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/team-onboarding-handbook-deck/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/thesis-defense-academic-slide-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/thesis-defense-academic-slide-deck/6f4e40e2-a170-495d-bd20-1f498eccae5e/shot_desktop.7cd169b375.webp" width="100%" alt="Thesis Defense Academic Slide Deck website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/thesis-defense-academic-slide-deck">Thesis Defense Academic Slide Deck</a></b><br>
+<sub>12-slide scholarly defense deck with live treatment/control data charts, G overview grid, N speaker timer and A4/16:9 PDF print.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/thesis-defense-academic-slide-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/thesis-defense-academic-slide-deck/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/editorial-magazine-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/editorial-magazine-pitch-deck/da47c34a-564f-4de1-a815-b718156a5849/shot_desktop.b3acb525ce.webp" width="100%" alt="Editorial Magazine Pitch Deck website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/editorial-magazine-pitch-deck">Editorial Magazine Pitch Deck</a></b> <sup>PRO</sup><br>
+<sub>12-slide print-magazine creative campaign deck with full-bleed editorial spreads, live Concept A/B comparator and PDF print.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/editorial-magazine-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/editorial-magazine-pitch-deck/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/series-a-investor-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/series-a-investor-pitch-deck/b57dab68-8460-4142-9182-c50ec5d918a1/shot_desktop.d03abe5849.webp" width="100%" alt="Series A Investor Pitch Deck website template — live demo built by Claude Opus 5.5"></a><br>
+<b><a href="../templates/series-a-investor-pitch-deck">Series A Investor Pitch Deck</a></b> <sup>PRO</sup><br>
+<sub>12-slide dark-gold Series A pitch deck with interactive ARR &amp; runway slider, cohort curve and 16:9 PDF print.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · <a href="https://vibefather.ai/templates/series-a-investor-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/series-a-investor-pitch-deck/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/management-consulting-strategy-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/management-consulting-strategy-deck/323e866d-a5d8-4e61-b680-f34a62fb1a3a/shot_desktop.5ac96e4de8.webp" width="100%" alt="Management Consulting Strategy Deck website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/management-consulting-strategy-deck">Management Consulting Strategy Deck</a></b> <sup>PRO</sup><br>
+<sub>12-slide boardroom strategy deck with interactive EBITDA waterfall bridge, MECE issue tree and 16:9 PDF print.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/management-consulting-strategy-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/management-consulting-strategy-deck/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

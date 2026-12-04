@@ -12,7 +12,7 @@ Crafted for staff engineers, systems architects, and developer advocates deliver
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md), [Docs](../../types/docs.md) |
-| Style | [Dark](../../styles/dark.md), [Terminal](../../styles/terminal.md) |
+| Style | [Terminal](../../styles/terminal.md), [Dark](../../styles/dark.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |

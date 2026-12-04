@@ -2,7 +2,7 @@
 
 > Content packed into a grid of tiles of different sizes, each tile one idea.
 
-12 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/bento?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
+13 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/bento?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
 
 <table>
 <tr>
@@ -87,6 +87,14 @@
 <b><a href="../templates/company-all-hands-presentation-deck">Company All-Hands Presentation Deck</a></b><br>
 <sub>Lively 11-slide all-hands deck with KPI sparklines, shipped spotlights, and live Q&amp;A upvote board.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/company-all-hands-presentation-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/company-all-hands-presentation-deck/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/tactile-saas-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/tactile-saas-landing-page/f4af3ca8-39e9-40cc-93a0-bead7f15e787/shot_desktop.af5c15fff4.webp" width="100%" alt="Tactile SaaS Landing Page website template — live demo built by Claude Opus 5.5"></a><br>
+<b><a href="../templates/tactile-saas-landing-page">Tactile SaaS Landing Page</a></b> <sup>PRO</sup><br>
+<sub>Physics-driven SaaS landing page with morphing island nav, draggable cards and synthesized Web Audio clicks.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · <a href="https://vibefather.ai/templates/tactile-saas-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/tactile-saas-landing-page/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

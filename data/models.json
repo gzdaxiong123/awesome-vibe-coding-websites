@@ -14,8 +14,8 @@
     "slug": "gpt-6-2-sol",
     "name": "GPT-6.2 Sol",
     "vendor": "OpenAI",
-    "sites": 30,
-    "templates": 30,
+    "sites": 36,
+    "templates": 36,
     "tools": [
       "Codex"
     ],
@@ -44,11 +44,23 @@
     "url": "https://vibefather.ai/models/gemini-4-carbon"
   },
   {
+    "slug": "claude-fable-5-2",
+    "name": "Claude Fable 5.2",
+    "vendor": "Anthropic",
+    "sites": 5,
+    "templates": 5,
+    "tools": [
+      "Claude Code",
+      "Cursor"
+    ],
+    "url": "https://vibefather.ai/models/claude-fable-5-2"
+  },
+  {
     "slug": "gemini-4-neon",
     "name": "Gemini 4 Neon",
     "vendor": "Google",
-    "sites": 59,
-    "templates": 59,
+    "sites": 69,
+    "templates": 69,
     "tools": [
       "Antigravity",
       "Cursor"
@@ -59,8 +71,8 @@
     "slug": "kimi-k3-1-pro",
     "name": "Kimi K3.1 Pro",
     "vendor": "Moonshot AI",
-    "sites": 105,
-    "templates": 105,
+    "sites": 108,
+    "templates": 108,
     "tools": [
       "Kimi Code"
     ],
@@ -81,8 +93,8 @@
     "slug": "claude-opus-5-5",
     "name": "Claude Opus 5.5",
     "vendor": "Anthropic",
-    "sites": 67,
-    "templates": 53,
+    "sites": 73,
+    "templates": 59,
     "tools": [
       "Claude Code",
       "Cursor"

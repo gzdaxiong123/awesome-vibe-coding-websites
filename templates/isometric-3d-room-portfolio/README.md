@@ -15,7 +15,7 @@ A plain HTML navigation mirrors the four objects for keyboard and screen-reader 
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Personal Site](../../types/personal.md), [Portfolio](../../types/portfolio.md) |
+| Site type | [Portfolio](../../types/portfolio.md), [Personal Site](../../types/personal.md) |
 | Style | [Playful](../../styles/playful.md), Isometric |
 | Effects | 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + @react-three/fiber + @react-three/drei |

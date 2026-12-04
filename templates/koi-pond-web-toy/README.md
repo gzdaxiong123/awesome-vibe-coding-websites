@@ -2,7 +2,7 @@
 
 > A code-drawn koi pond with four seasons, night mode, touch ripples and a 25-minute focus timer.
 
-<a href="https://vibefather.ai/templates/koi-pond-web-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/koi-pond-web-toy/8efc33b2-f202-41e2-95ec-7e2b006fab13/webp.f61ec1b8a7.webp" width="100%" alt="Koi Pond Web Toy — Interactive Koi Pond Canvas Toy with Seasons built by Claude Opus 5.5"></a>
+<a href="https://vibefather.ai/templates/koi-pond-web-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/koi-pond-web-toy/1db79b12-d8d9-490c-8d30-93389e2dd89d/webp.c663b1eb9b.webp" width="100%" alt="Koi Pond Web Toy — Interactive Koi Pond Canvas Toy with Seasons built by Claude Fable 5.2 and Claude Opus 5.5"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/koi-pond-web-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,17 +16,22 @@ To adapt it, change the name, tagline, opening season, number of koi and session
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Interactive Toy](../../types/toy.md) |
-| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
+| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
 | Effects | Drag & Physics, Generative / Canvas, Micro-interactions |
 | Stack | Vite 5 + TypeScript, no UI framework + Vanilla CSS + lucide-static |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
 | Access | Free for personal and non-commercial use (CC BY-NC 4.0) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/koi-pond-web-toy?case=1db79b12-d8d9-490c-8d30-93389e2dd89d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/koi-pond-web-toy/1db79b12-d8d9-490c-8d30-93389e2dd89d/shot_desktop.0c803d20a8.webp" width="100%" alt="Koi Pond Web Toy — Autumn koi pond, built by Claude Fable 5.2 in Claude Code"></a><br>
+<b>Autumn koi pond</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 in Claude Code · <a href="https://vibefather.ai/templates/koi-pond-web-toy?case=1db79b12-d8d9-490c-8d30-93389e2dd89d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/koi-pond-web-toy?case=8efc33b2-f202-41e2-95ec-7e2b006fab13&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/koi-pond-web-toy/8efc33b2-f202-41e2-95ec-7e2b006fab13/shot_desktop.a3b20c2211.webp" width="100%" alt="Koi Pond Web Toy — Summer night study pond, built by Claude Opus 5.5 in Claude Code"></a><br>
 <b>Summer night study pond</b><br>
@@ -56,33 +61,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A meditation or breathwork teacher: set BRAND to your studio name, write a short TAGLINE, and set FOCUS_MINUTES to match your session length so the timer fits your practice.
-- A developer building a portfolio piece: keep the default Emberfin pond, set START_SEASON and START_NIGHT to the mood you want on first load, and share the scene as your canvas demo.
-- A small studio making a client gift page: rename BRAND to the client, lower KOI_COUNT for a quieter scene, and set START_SEASON to a season that matches their launch.
-- A creator keeping a desk tab open: set TAGLINE to a line you want to read while working, choose START_SEASON autumn or winter, and set FOCUS_MINUTES to your own work block.
+- A freelance designer: set BRAND to your studio name and TAGLINE to a short line about your practice, then link the pond from your portfolio as a calm interstitial page.
+- A study or coworking space: set FOCUS_MINUTES to a shared session length, open on summer at night, and keep the pond on a lobby screen as a quiet background.
+- A meditation or journaling creator: set BRAND to your publication, choose winter as START_SEASON, and point readers to the focus timer as a writing prompt.
+- A generative art hobbyist: raise KOI_COUNT toward 16, swap the fish roster and seasonal dressing in the scene modules, and share season and rain links as small artworks.
 
 ## FAQ
 
-### What can I actually do in the Koi Pond Web Toy besides watch the fish?
-The Koi Pond Web Toy responds to three gestures: tap the water for ripples, press and hold to scatter food so the school gathers, and drag to draw a current the koi follow. A rain toggle adds drops to the surface, a generative pentatonic soundtrack plays once you turn it on, and focus mode hides the interface and runs a timer that ends on a soft chime.
+### What can visitors actually do on the Koi Pond Web Toy page?
+Visitors tap the water for ripples, press and hold to scatter food and watch the koi school gather, and drag to draw a current the fish follow. They can cross-fade between spring, summer, autumn and winter, toggle night mode for fireflies and lantern reflections, switch on rain, and start a 25-minute focus timer that hides the interface and ends on a soft chime.
 
-### Is the Koi Pond Web Toy free to use, and what does the free version include?
-The Koi Pond Web Toy is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build your own pond for yourself at no cost. Commercial or client work needs Pro, which also brings the source code of the demos. The demo was built with Claude Opus 5.5 in Claude Code.
+### Is the Koi Pond Web Toy free to use and share?
+The Koi Pond Web Toy prompt and its DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build the pond and share the result as a personal project. Commercial or client work needs Pro, which also gives you the full prompt and the source code of the demos.
 
-### How do I change the seasons, night mode and number of fish in the pond?
-Set START_SEASON to spring, summer, autumn or winter, START_NIGHT to on or off, and KOI_COUNT to a whole number from 4 to 16. BRAND, TAGLINE and FOCUS_MINUTES work the same way. The pond also reads season, night and rain as query parameters on load, so you can link straight to a state without editing anything.
+### Which settings can I change in the Koi Pond Web Toy template?
+The Koi Pond Web Toy template exposes six variables: BRAND for the pond name, TAGLINE for the line under the title, KOI_COUNT for the number of fish from 4 to 16, START_SEASON for the opening season, START_NIGHT to open in night mode, and FOCUS_MINUTES for the length of a focus session from 1 to 90 minutes. All copy sits in one content file.
 
-### Are there image or audio files in the Koi Pond Web Toy build?
-No. The Koi Pond Web Toy draws the entire pond in code, using a small WebGL water shader with a Canvas 2D fallback for the surface and Canvas 2D for the koi, lily pads, stepping stones, bridge and particles. The soundtrack is synthesized in the browser rather than loaded as a file, so the build carries no image, video or audio assets.
+### Can I link someone straight to a specific season or night mode in the pond?
+Yes. The Koi Pond Web Toy reads three optional query parameters on load: season, night and rain. Setting them overrides the START_SEASON and START_NIGHT variables, so you can share a link that opens on a winter pond at night or a rainy summer afternoon, and the state stays linkable.
 
-### How does the Koi Pond Web Toy keep the pond calm for people who prefer less motion?
-The Koi Pond Web Toy scales quality down on phones and slower devices by capping pixel ratio and thinning fish and particles, and reduced-motion settings calm the whole pond. A single seeded random generator places fish, pads and particle paths, so every load opens on the same composition rather than a different scene each time.
+### How do I adapt the Koi Pond Web Toy for a personal desk page or a small brand?
+Change BRAND and TAGLINE to your own name or studio, pick the season and night state you want the pond to open on, and set FOCUS_MINUTES to the session length you actually work in. The palette and scene stay as designed, and the fish roster and seasonal dressing are contained edits in small TypeScript modules.
 
 ### How do I build a koi pond web toy with AI?
-Copy the prompt from this page or run npx vibefather add koi-pond-web-toy, replace [BRAND], [TAGLINE], [START_SEASON] and [START_NIGHT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the prompt from this page or run npx vibefather add koi-pond-web-toy, replace [BRAND], [TAGLINE], [START_SEASON] and [START_NIGHT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Koi Pond Web Toy demo?
-The Summer night study pond case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added.
+The Autumn koi pond case was built by Claude Fable 5.2 in Claude Code; the Summer night study pond case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Koi Pond Web Toy template use?
 Koi Pond Web Toy is a single-page site built with Plain HTML, with drag & physics, generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

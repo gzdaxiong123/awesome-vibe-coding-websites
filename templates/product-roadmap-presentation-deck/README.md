@@ -11,8 +11,8 @@ Designed for VP of Product leaders, staff PMs, and founders presenting multi-qua
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [SaaS](../../types/saas.md), [Slide Deck](../../types/slides.md) |
-| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
+| Site type | [Slide Deck](../../types/slides.md), [SaaS](../../types/saas.md) |
+| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |

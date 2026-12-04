@@ -11,8 +11,8 @@ Designed for SaaS operations leaders, chief operating officers, and revenue team
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Slide Deck](../../types/slides.md), [Dashboard](../../types/dashboard.md) |
-| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
+| Site type | [Dashboard](../../types/dashboard.md), [Slide Deck](../../types/slides.md) |
+| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |

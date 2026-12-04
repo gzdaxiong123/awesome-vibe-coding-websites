@@ -12,7 +12,7 @@ A calm, accessible regional hospital website built around big readable typograph
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | Corporate, Portal |
-| Style | [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md), [Modern](../../styles/modern.md) |
+| Style | [Minimal](../../styles/minimal.md), [Modern](../../styles/modern.md), [Clean](../../styles/clean.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + lucide-react |
 | Pages | 7 |

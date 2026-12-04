@@ -16,7 +16,7 @@ It suits promoters, venues, city weekends and community music events that want a
 |---|---|
 | Category | [Events & Communities](../../README.md#events--communities) |
 | Site type | [Event](../../types/event.md) |
-| Style | [Playful](../../styles/playful.md), [Dark](../../styles/dark.md) |
+| Style | [Dark](../../styles/dark.md), [Playful](../../styles/playful.md) |
 | Effects | Scroll Animation, Generative / Canvas, Marquee |
 | Stack | Vite 5 multi-page + vanilla TypeScript + Tailwind CSS 3.4 + tailwindcss@3.4 + gsap@3 + lucide |
 | Pages | 3 |

@@ -12,7 +12,7 @@ A precision dark gallery of 30 original animated UI components engineered for la
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Portfolio](../../types/portfolio.md), [Docs](../../types/docs.md) |
-| Style | [Bento Grid](../../styles/bento.md), [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
+| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Bento Grid](../../styles/bento.md) |
 | Effects | Text Animation, Cursor Effects, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + lucide-react |
 | Pages | 1 |

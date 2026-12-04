@@ -1,6 +1,6 @@
 # Websites built with GPT-6.2 Sol
 
-> 30 live websites built by GPT-6.2 Sol (OpenAI) from published VibeFather prompts, ran in Codex. Every one used the prompt in its template folder with nothing added.
+> 36 live websites built by GPT-6.2 Sol (OpenAI) from published VibeFather prompts, ran in Codex. Every one used the prompt in its template folder with nothing added.
 
 [See them live on VibeFather →](https://vibefather.ai/models/gpt-6-2-sol?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model)
 
@@ -81,9 +81,21 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/how-a-mechanical-watch-works?case=32916f21-39c4-49cf-8683-b5cefc549371&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/how-a-mechanical-watch-works/32916f21-39c4-49cf-8683-b5cefc549371/shot_desktop.545d48c6d6.webp" width="100%" alt="How a Mechanical Watch Works built by GPT-6.2 Sol in Codex"></a><br>
+<b><a href="../templates/how-a-mechanical-watch-works">How a Mechanical Watch Works</a></b><br>
+<sub>Horology Atlas (Caliber M-12) · Codex · <a href="https://vibefather.ai/templates/how-a-mechanical-watch-works?case=32916f21-39c4-49cf-8683-b5cefc549371&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/product-documentation-website?case=dc2b03ec-8ba9-4d8a-a91c-9dd47c63000d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/product-documentation-website/dc2b03ec-8ba9-4d8a-a91c-9dd47c63000d/shot_desktop.62b7650244.webp" width="100%" alt="Product Documentation Website built by GPT-6.2 Sol in Codex"></a><br>
 <b><a href="../templates/product-documentation-website">Product Documentation Website</a></b><br>
 <sub>Background job queue SDK · Codex · <a href="https://vibefather.ai/templates/product-documentation-website?case=dc2b03ec-8ba9-4d8a-a91c-9dd47c63000d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/weather-forecast-app?case=dde3ed94-1f57-47db-ba84-1b321162e232&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/weather-forecast-app/dde3ed94-1f57-47db-ba84-1b321162e232/shot_desktop.15e702e7c7.webp" width="100%" alt="Weather Forecast App built by GPT-6.2 Sol in Codex"></a><br>
+<b><a href="../templates/weather-forecast-app">Weather Forecast App</a></b><br>
+<sub>Cirrus Forecast · Codex · <a href="https://vibefather.ai/templates/weather-forecast-app?case=dde3ed94-1f57-47db-ba84-1b321162e232&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/animated-ui-components-gallery?case=70945929-420e-48dc-9370-27648869eb4b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/animated-ui-components-gallery/70945929-420e-48dc-9370-27648869eb4b/shot_desktop.cc50497c70.webp" width="100%" alt="Animated UI Components Gallery built by GPT-6.2 Sol in Codex"></a><br>
@@ -98,28 +110,16 @@
 <sub>Uncle Otto's Windfall ($100B Estate) · Codex · <a href="https://vibefather.ai/templates/spend-a-billion-dollars-game?case=b93489a8-ce71-43bb-9a95-59cb23ad35eb&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/weather-forecast-app?case=dde3ed94-1f57-47db-ba84-1b321162e232&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/weather-forecast-app/dde3ed94-1f57-47db-ba84-1b321162e232/shot_desktop.15e702e7c7.webp" width="100%" alt="Weather Forecast App built by GPT-6.2 Sol in Codex"></a><br>
-<b><a href="../templates/weather-forecast-app">Weather Forecast App</a></b><br>
-<sub>Cirrus Forecast · Codex · <a href="https://vibefather.ai/templates/weather-forecast-app?case=dde3ed94-1f57-47db-ba84-1b321162e232&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+<a href="https://vibefather.ai/templates/consumer-electronics-store?case=f7de7bf0-6beb-4e23-b512-8b1c6c88e915&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/consumer-electronics-store/f7de7bf0-6beb-4e23-b512-8b1c6c88e915/shot_desktop.ffe5e9489a.webp" width="100%" alt="Consumer Electronics Store built by GPT-6.2 Sol in Codex"></a><br>
+<b><a href="../templates/consumer-electronics-store">Consumer Electronics Store</a></b> <sup>PRO</sup><br>
+<sub>Kinetik Goods · Codex · <a href="https://vibefather.ai/templates/consumer-electronics-store?case=f7de7bf0-6beb-4e23-b512-8b1c6c88e915&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/how-a-mechanical-watch-works?case=32916f21-39c4-49cf-8683-b5cefc549371&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/how-a-mechanical-watch-works/32916f21-39c4-49cf-8683-b5cefc549371/shot_desktop.545d48c6d6.webp" width="100%" alt="How a Mechanical Watch Works built by GPT-6.2 Sol in Codex"></a><br>
-<b><a href="../templates/how-a-mechanical-watch-works">How a Mechanical Watch Works</a></b><br>
-<sub>Horology Atlas (Caliber M-12) · Codex · <a href="https://vibefather.ai/templates/how-a-mechanical-watch-works?case=32916f21-39c4-49cf-8683-b5cefc549371&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/online-code-playground?case=a5cc8c47-8a3e-44a6-b894-ab1e652bd923&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/online-code-playground/a5cc8c47-8a3e-44a6-b894-ab1e652bd923/shot_desktop.2542f670ae.webp" width="100%" alt="Online Code Playground built by GPT-6.2 Sol in Codex"></a><br>
 <b><a href="../templates/online-code-playground">Online Code Playground</a></b><br>
 <sub>LoomLab · Codex · <a href="https://vibefather.ai/templates/online-code-playground?case=a5cc8c47-8a3e-44a6-b894-ab1e652bd923&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/consumer-electronics-store?case=f7de7bf0-6beb-4e23-b512-8b1c6c88e915&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/consumer-electronics-store/f7de7bf0-6beb-4e23-b512-8b1c6c88e915/shot_desktop.ffe5e9489a.webp" width="100%" alt="Consumer Electronics Store built by GPT-6.2 Sol in Codex"></a><br>
-<b><a href="../templates/consumer-electronics-store">Consumer Electronics Store</a></b> <sup>PRO</sup><br>
-<sub>Kinetik Goods · Codex · <a href="https://vibefather.ai/templates/consumer-electronics-store?case=f7de7bf0-6beb-4e23-b512-8b1c6c88e915&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/fluid-simulation-agency-website?case=7ad0e959-1dd8-4918-b6c1-7de2aba2ca7f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/fluid-simulation-agency-website/7ad0e959-1dd8-4918-b6c1-7de2aba2ca7f/shot_desktop.dff1230feb.webp" width="100%" alt="Fluid Simulation Agency Website built by GPT-6.2 Sol in Codex"></a><br>
@@ -134,16 +134,16 @@
 <sub>Audio DSP toolkit org · Codex · <a href="https://vibefather.ai/templates/code-hosting-platform-app?case=20464864-d9d7-464f-b5d3-6974df1dc7ed&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/roguelike-deckbuilder-card-game?case=c43e059d-ae22-4a3f-b588-2a44d7daf782&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/roguelike-deckbuilder-card-game/c43e059d-ae22-4a3f-b588-2a44d7daf782/shot_desktop.71c84d72dc.webp" width="100%" alt="Roguelike Deckbuilder Card Game built by GPT-6.2 Sol in Codex"></a><br>
-<b><a href="../templates/roguelike-deckbuilder-card-game">Roguelike Deckbuilder Card Game</a></b> <sup>PRO</sup><br>
-<sub>Beacon Drift · Warden Corvus · Codex · <a href="https://vibefather.ai/templates/roguelike-deckbuilder-card-game?case=c43e059d-ae22-4a3f-b588-2a44d7daf782&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+<a href="https://vibefather.ai/templates/music-audio-visualizer?case=6b44b8bd-118d-4a64-8bb3-681074957785&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/music-audio-visualizer/6b44b8bd-118d-4a64-8bb3-681074957785/shot_desktop.1fdc846c12.webp" width="100%" alt="Music Audio Visualizer built by GPT-6.2 Sol in Codex"></a><br>
+<b><a href="../templates/music-audio-visualizer">Music Audio Visualizer</a></b><br>
+<sub>ChromaBeat (Solar Pulse) · Codex · <a href="https://vibefather.ai/templates/music-audio-visualizer?case=6b44b8bd-118d-4a64-8bb3-681074957785&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/music-audio-visualizer?case=6b44b8bd-118d-4a64-8bb3-681074957785&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/music-audio-visualizer/6b44b8bd-118d-4a64-8bb3-681074957785/shot_desktop.1fdc846c12.webp" width="100%" alt="Music Audio Visualizer built by GPT-6.2 Sol in Codex"></a><br>
-<b><a href="../templates/music-audio-visualizer">Music Audio Visualizer</a></b><br>
-<sub>ChromaBeat (Solar Pulse) · Codex · <a href="https://vibefather.ai/templates/music-audio-visualizer?case=6b44b8bd-118d-4a64-8bb3-681074957785&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+<a href="https://vibefather.ai/templates/roguelike-deckbuilder-card-game?case=c43e059d-ae22-4a3f-b588-2a44d7daf782&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/roguelike-deckbuilder-card-game/c43e059d-ae22-4a3f-b588-2a44d7daf782/shot_desktop.71c84d72dc.webp" width="100%" alt="Roguelike Deckbuilder Card Game built by GPT-6.2 Sol in Codex"></a><br>
+<b><a href="../templates/roguelike-deckbuilder-card-game">Roguelike Deckbuilder Card Game</a></b> <sup>PRO</sup><br>
+<sub>Beacon Drift · Warden Corvus · Codex · <a href="https://vibefather.ai/templates/roguelike-deckbuilder-card-game?case=c43e059d-ae22-4a3f-b588-2a44d7daf782&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/pathfinding-algorithms-visualizer?case=9a20a83b-3e97-4a7a-bbf4-31e9cd6ca3b2&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/pathfinding-algorithms-visualizer/9a20a83b-3e97-4a7a-bbf4-31e9cd6ca3b2/shot_desktop.59b70f2857.webp" width="100%" alt="Pathfinding Algorithms Visualizer built by GPT-6.2 Sol in Codex"></a><br>
@@ -157,12 +157,18 @@
 
 | Template | Content | Tool | |
 |---|---|---|---|
-| [Movie Promo Website](../templates/movie-promo-website) | SLEEPER CAR NINE | Codex | [Live demo](https://vibefather.ai/templates/movie-promo-website?case=ae098322-41fe-4ca6-bdb3-a79d07f98efa&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
-| [Hospital Website](../templates/hospital-website) | Harborview Regional Medical | Codex | [Live demo](https://vibefather.ai/templates/hospital-website?case=bac74a33-fde2-49bb-abca-d0e259eb59e3&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
-| [New Home Development Website](../templates/new-home-development-website) | Linden Terrace (48 Townhomes) | Codex | [Live demo](https://vibefather.ai/templates/new-home-development-website?case=f03d9f65-44e6-43a1-8662-31e627d0e299&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
-| [Team Wiki Workspace App](../templates/team-wiki-workspace-app) | Robotics lab engineering wiki | Codex | [Live demo](https://vibefather.ai/templates/team-wiki-workspace-app?case=9ee0b215-064a-4b97-b2a5-2400dc6d215e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Racing Driver Personal Website](../templates/racing-driver-personal-website) | Tomasz Lind #19 (Nordring Racing) | Codex | [Live demo](https://vibefather.ai/templates/racing-driver-personal-website?case=0b4f34d2-c75f-4aaf-bef6-5e4a04f3c94d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
+| [Movie Promo Website](../templates/movie-promo-website) | SLEEPER CAR NINE | Codex | [Live demo](https://vibefather.ai/templates/movie-promo-website?case=ae098322-41fe-4ca6-bdb3-a79d07f98efa&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
+| [New Home Development Website](../templates/new-home-development-website) | Linden Terrace (48 Townhomes) | Codex | [Live demo](https://vibefather.ai/templates/new-home-development-website?case=f03d9f65-44e6-43a1-8662-31e627d0e299&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
+| [Hospital Website](../templates/hospital-website) | Harborview Regional Medical | Codex | [Live demo](https://vibefather.ai/templates/hospital-website?case=bac74a33-fde2-49bb-abca-d0e259eb59e3&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
+| [Team Wiki Workspace App](../templates/team-wiki-workspace-app) | Robotics lab engineering wiki | Codex | [Live demo](https://vibefather.ai/templates/team-wiki-workspace-app?case=9ee0b215-064a-4b97-b2a5-2400dc6d215e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Falling Sand Physics Toy](../templates/falling-sand-physics-toy) | DuneCraft (Rain Garden) | Codex | [Live demo](https://vibefather.ai/templates/falling-sand-physics-toy?case=4c30de54-9132-4e54-b496-75065373cd98&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
+| [Visual AI Agent Workflow Builder](../templates/visual-ai-agent-workflow-builder) | Support escalation agent workflow | Codex | [Live demo](https://vibefather.ai/templates/visual-ai-agent-workflow-builder?case=d50e5db2-bd17-43fb-8a18-3489504deee0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
+| [Mobile Digital Wallet Banking App](../templates/mobile-digital-wallet-banking-app) | Personal neobank & card wallet | Codex | [Live demo](https://vibefather.ai/templates/mobile-digital-wallet-banking-app?case=e1cafdbf-b180-4061-a680-0216c000e2cc&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
+| [Form Survey Builder Web App](../templates/form-survey-builder-web-app) | Product NPS & feedback form studio | Codex | [Live demo](https://vibefather.ai/templates/form-survey-builder-web-app?case=aa694001-6fc7-4d78-8c14-b02522a572aa&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
+| [Cafe Boba Mobile Ordering App](../templates/cafe-boba-mobile-ordering-app) | Matcha & boba pickup cafe app | Codex | [Live demo](https://vibefather.ai/templates/cafe-boba-mobile-ordering-app?case=4133ce5c-2ef2-40a2-a552-3a3a1dda1c8c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
+| [AI Prompt Playground Eval Studio](../templates/ai-prompt-playground-eval-studio) | Customer support triage eval | Codex | [Live demo](https://vibefather.ai/templates/ai-prompt-playground-eval-studio?case=755abc18-915b-44c7-9421-099d6a9ed20e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
+| [AI Voice Notes Meeting Summary App](../templates/ai-voice-notes-meeting-summary-app) | Product & founder voice notes | Codex | [Live demo](https://vibefather.ai/templates/ai-voice-notes-meeting-summary-app?case=d726b8aa-6dd9-4b81-9582-94894473d7d6&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 
 ---
 

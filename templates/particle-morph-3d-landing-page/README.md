@@ -11,7 +11,7 @@ A flagship 3D product landing page for an original spatial-audio headset powered
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Landing Page](../../types/landing-page.md), Product |
+| Site type | [Landing Page](../../types/landing-page.md), [Product](../../types/product.md) |
 | Style | [Dark](../../styles/dark.md), Futuristic |
 | Effects | 3D / WebGL, Particle Morph, Scroll 3d, Webgl Shaders |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + three + lucide-react |
