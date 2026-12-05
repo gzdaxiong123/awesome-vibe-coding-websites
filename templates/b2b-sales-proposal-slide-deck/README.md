@@ -11,7 +11,7 @@ This interactive web presentation template turns an enterprise B2B sales proposa
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Slide Deck](../../types/slides.md), [SaaS](../../types/saas.md) |
+| Site type | [SaaS](../../types/saas.md), [Slide Deck](../../types/slides.md) |
 | Style | [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |

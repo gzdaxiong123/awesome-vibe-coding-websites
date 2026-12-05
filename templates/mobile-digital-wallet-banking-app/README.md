@@ -2,7 +2,7 @@
 
 > Mobile-first digital wallet & neobank PWA with 3D-tilting virtual cards, quick peer transfer, multi-currency pockets and insights.
 
-<a href="https://vibefather.ai/templates/mobile-digital-wallet-banking-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/mobile-digital-wallet-banking-app/e1cafdbf-b180-4061-a680-0216c000e2cc/webp.48806d3858.webp" width="100%" alt="Mobile Digital Wallet Banking App — Mobile-First Digital Wallet Neobank PWA built by GPT-6.2 Sol"></a>
+<a href="https://vibefather.ai/templates/mobile-digital-wallet-banking-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/mobile-digital-wallet-banking-app/cb28bcaf-98e7-43c1-8952-62bc99375639/webp.f584cd7045.webp" width="100%" alt="Mobile Digital Wallet Banking App — Mobile-First Digital Wallet Neobank PWA built by MiniMax M4 and GPT-6.2 Sol"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/mobile-digital-wallet-banking-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ Mobile Digital Wallet Banking App is a sleek, full-bleed mobile-first fintech Pr
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/mobile-digital-wallet-banking-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/mobile-digital-wallet-banking-app?case=cb28bcaf-98e7-43c1-8952-62bc99375639&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/mobile-digital-wallet-banking-app/cb28bcaf-98e7-43c1-8952-62bc99375639/shot_desktop.df1eb96607.webp" width="100%" alt="Mobile Digital Wallet Banking App — Personal neobank &amp; card wallet, built by MiniMax M4 in MiniMax Code"></a><br>
+<b>Personal neobank &amp; card wallet</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/mobile-digital-wallet-banking-app?case=cb28bcaf-98e7-43c1-8952-62bc99375639&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mobile-digital-wallet-banking-app?case=e1cafdbf-b180-4061-a680-0216c000e2cc&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/mobile-digital-wallet-banking-app/e1cafdbf-b180-4061-a680-0216c000e2cc/shot_desktop.9ffa33e330.webp" width="100%" alt="Mobile Digital Wallet Banking App — Personal neobank &amp; card wallet, built by GPT-6.2 Sol in Codex"></a><br>
 <b>Personal neobank &amp; card wallet</b><br>
@@ -50,33 +55,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A neobank startup: set [BRAND] to your product, [CARD_TIER] to your card name and replace the sample ledger with your own category set.
-- A freelance designer's portfolio: rename the pockets to project budgets and the transfer contacts to clients with outstanding invoices.
-- A personal finance coach: keep the spending donut and limit slider, and rewrite the transaction categories to match a budgeting method you teach.
-- A fintech product team's prototype: swap the fictional account holder for a demo persona and use the freeze and reveal toggles to show card controls in sales demos.
+- A neobank founder: set [BRAND] to your app name, [ACCOUNT_HOLDER] to a demo persona, [PRIMARY_BALANCE] to a representative starting balance and [CARD_TIER] to your card product label.
+- A fintech product team prototyping card controls: keep the 3D card deck, Freeze Card toggle and Monthly Spending Limit slider, and swap the sample ledger for your own categorized transaction data.
+- An indie maker building a personal finance PWA: use the multi-currency pockets and spending donut chart for budgeting, and replace the fictional contacts with your own transfer recipients.
+- A digital banking agency pitching a wallet concept: keep the obsidian dark theme and light mode toggle, rewrite every headline for the client's brand, and relabel the demo account for the pitch.
 
 ## FAQ
 
-### How do I customize the Mobile Digital Wallet Banking App for my own neobank brand?
-The Mobile Digital Wallet Banking App template exposes four variables: [BRAND] for the wallet name, [ACCOUNT_HOLDER] for the sample account owner, [PRIMARY_BALANCE] for the starting USD figure and [CARD_TIER] for the label engraved on the virtual card. Set them in the content file, then rewrite every headline, label and sample transaction so the copy matches your brand instead of the default Vespera demo.
+### What can I actually change in the Mobile Digital Wallet Banking App template before I show it to anyone?
+The Mobile Digital Wallet Banking App template uses four variables: [BRAND] for the neobank name, [ACCOUNT_HOLDER] for the account holder, [PRIMARY_BALANCE] for the starting USD balance and [CARD_TIER] for the label engraved on the primary virtual card. The prompt asks you to rewrite every headline, paragraph and label for your own values while keeping layout, colors, type and motion. Sample transactions, currency pockets and contacts live in one content file so you can swap them without touching components.
 
-### What can users actually do in the Mobile Digital Wallet Banking App demo?
-The Mobile Digital Wallet Banking App demo lets visitors tilt the 3D virtual card deck, reveal mock card digits, freeze a card with a frosted-lock toggle, drag a monthly spending limit slider, switch between USD, EUR, GBP and JPY pockets, send simulated transfers to fictional contacts with animated receipts, explore a categorized SVG spending donut and search a sample transaction ledger. Transfers, freeze state, limits and theme mode persist in localStorage.
+### Can I use the Mobile Digital Wallet Banking App template for a client project or a commercial fintech product?
+The Mobile Digital Wallet Banking App template is a Pro template. Commercial and client use needs Pro, and Pro also gives you the full prompt and the source code of the demos. Free templates on VibeFather are limited to personal, non-commercial use under CC BY-NC 4.0. If you are building a wallet or neobank front end for a paying client, work from the Pro version and keep the sample-account labeling clear.
 
-### Is the Mobile Digital Wallet Banking App a real banking app or a front-end prototype?
-The Mobile Digital Wallet Banking App is a front-end prototype. It builds to static files with no backend, no server code and no external APIs, and the ledger is clearly labeled a Sample Demo Account with fictional contacts and realistic sample transactions. You get the full interface and client-side interactions to adapt, but connecting real accounts, card issuing or payments is work you add yourself.
+### How do I connect the transfer flow and transaction ledger to a real backend?
+The Mobile Digital Wallet Banking App template runs entirely client-side with no backend, server code or external APIs, so transfers, card freeze state, spending limits and theme mode persist in localStorage. To go live, replace the sample contacts, balances and 10 categorized transactions with your own API responses and keep the same send-money flow, animated receipt confirmation and searchable ledger. The demo is clearly labeled a Sample Demo Account, so remove that framing only when real data is wired in.
 
-### Can I use the Mobile Digital Wallet Banking App for a client fintech project?
-The Mobile Digital Wallet Banking App is a Pro template. Its brief, stack and variables are public, while the full prompt and the demo source code come with Pro membership. Free prompts and DESIGN.md files are licensed for personal, non-commercial use only, so commercial and client work requires Pro. The demo was built by GPT-6.2 Sol in Codex.
+### What makes the card controls and currency pockets in this template feel interactive?
+The Mobile Digital Wallet Banking App template centers on a 3D pointer-tilting virtual card deck with working Reveal Mock Details, a Freeze Card frosted-lock toggle and a live Monthly Spending Limit slider. Users switch between USD, EUR, GBP and JPY pockets, send simulated instant transfers to fictional contacts with illustrated avatars, and explore a categorized SVG spending donut chart. These are client-side interactions, so they demonstrate the feel of card controls without connecting to a real card issuer.
 
-### How do I add a new currency pocket or transfer contact to the wallet template?
-The Mobile Digital Wallet Banking App stores its initial data in one content file: balances for the four currency pockets, two virtual cards, five fictional transfer contacts and ten categorized sample transactions. Add or edit entries there, keep the same shape, and the pockets, contact list, chart and searchable ledger pick them up. Because state persists in localStorage, use the Reset Demo control to clear old values while testing.
+### How do I take the Mobile Digital Wallet Banking App template from demo to a launchable PWA?
+The Mobile Digital Wallet Banking App template builds to static files with Vite, so you can host the output on any static host. The prompt asks for a mobile-first PWA layout with a 4-tab bottom bar on phones and a multi-pane workspace on desktop, but it does not include a service worker or install manifest. Add those yourself, then replace the fictional contacts, sample balances and demo transactions with real account data before launch.
 
 ### How do I build a mobile digital wallet banking app with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add mobile-digital-wallet-banking-app, replace [BRAND], [ACCOUNT_HOLDER], [PRIMARY_BALANCE] and [CARD_TIER] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add mobile-digital-wallet-banking-app, replace [BRAND], [ACCOUNT_HOLDER], [PRIMARY_BALANCE] and [CARD_TIER] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Mobile Digital Wallet Banking App demo?
-The Personal neobank & card wallet case was built by GPT-6.2 Sol in Codex. Each build used the published prompt with nothing added.
+The Personal neobank & card wallet case was built by MiniMax M4 in MiniMax Code; the Personal neobank & card wallet case was built by GPT-6.2 Sol in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Mobile Digital Wallet Banking App template use?
 Mobile Digital Wallet Banking App is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

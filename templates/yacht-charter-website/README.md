@@ -2,7 +2,7 @@
 
 > A crisp navy-and-brass yacht charter site with fleet filters, SVG deck plans and route maps.
 
-<a href="https://vibefather.ai/templates/yacht-charter-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/yacht-charter-website/74ee13d5-b7d3-41a6-8141-d33834efb5c9/webp.ee601041e5.webp" width="100%" alt="Yacht Charter Website — Yacht Charter with Deck Plans built by DeepSeek V4.1 Flash and GLM-5.3"></a>
+<a href="https://vibefather.ai/templates/yacht-charter-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/yacht-charter-website/8ddc6d25-0731-4d65-8622-3c60cf6747c3/webp.b331944a26.webp" width="100%" alt="Yacht Charter Website — Yacht Charter with Deck Plans built by Kimi K3.1 Pro, DeepSeek V4.1 Flash and GLM-5.3"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/yacht-charter-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -12,11 +12,11 @@ A two-page site for a crewed yacht charter house, dressed like a chart table: de
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
 | Site type | [Landing Page](../../types/landing-page.md) |
-| Style | [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md), [Swiss](../../styles/swiss.md) |
+| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Luxury](../../styles/luxury.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 2 |
-| Built with | <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/yacht-charter-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -24,10 +24,17 @@ A two-page site for a crewed yacht charter house, dressed like a chart table: de
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/yacht-charter-website?case=8ddc6d25-0731-4d65-8622-3c60cf6747c3&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/yacht-charter-website/8ddc6d25-0731-4d65-8622-3c60cf6747c3/shot_desktop.c867d3132a.webp" width="100%" alt="Yacht Charter Website — Yacht charter, built by Kimi K3.1 Pro in Kimi Code"></a><br>
+<b>Yacht charter</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/yacht-charter-website?case=8ddc6d25-0731-4d65-8622-3c60cf6747c3&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/yacht-charter-website?case=74ee13d5-b7d3-41a6-8141-d33834efb5c9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/yacht-charter-website/74ee13d5-b7d3-41a6-8141-d33834efb5c9/shot_desktop.026fe98a90.webp" width="100%" alt="Yacht Charter Website — Day-charter catamaran fleet, built by DeepSeek V4.1 Flash in DeepSeek Harness"></a><br>
 <b>Day-charter catamaran fleet</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash in DeepSeek Harness · <a href="https://vibefather.ai/templates/yacht-charter-website?case=74ee13d5-b7d3-41a6-8141-d33834efb5c9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/yacht-charter-website?case=4193f25b-2a96-4a84-afca-87848d4bb6ae&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/yacht-charter-website/4193f25b-2a96-4a84-afca-87848d4bb6ae/shot_desktop.a338e0af30.webp" width="100%" alt="Yacht Charter Website — Yacht charter, built by GLM-5.3 in ZCode"></a><br>
 <b>Yacht charter</b><br>
@@ -55,36 +62,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A crewed charter broker: set [BRAND] and [PORT] to your base, list your managed yachts in the fleet array, and keep the quote form as an enquiry capture for your inbox.
-- A day-charter catamaran operator: point [WATERS] at your bay, cut the fleet to your boats, and retitle the itineraries as half-day and sunset runs.
-- A sailing school or skippered trips outfit: keep the fleet filters, relabel cabins as berths, and rewrite the deck plan labels for your training vessels.
-- A charter marketing studio: duplicate the content file per client, swap [BRAND], [WATERS] and [WEEK_FROM], and hand over the static build from one command.
+- A crewed charter house in the Mediterranean: set [BRAND] to your fleet name, [WATERS] to your cruising ground, [PORT] to your base and [WEEK_FROM] to your entry weekly rate.
+- A day-charter catamaran operator: follow the second demo case, cut the itineraries to single-day stops and rewrite the quote form around half-day and sunset charters.
+- A charter broker with no fleet of its own: keep the filterable grid but rewrite each yacht card as a sample vessel and point the quote form at your enquiry inbox.
+- A yacht management studio pitching charter clients: duplicate the content file per client, swap the photography for their sea-light shots and keep the navy, brass and mono spec treatment.
 
 ## FAQ
 
-### How do I filter the yacht fleet by party size or boat type?
-The Yacht Charter Website template's fleet grid carries three filter groups as mono chips: type (All, Sailing, Motor), guests (All, Up to 8, 9–12) and cabins (All, 4+, 6+). Picking a chip re-sorts the four yacht cards with a layout animation, and cards that no longer match fade out at 40% scale. Filter labels and the fleet array live in the content file, so you can change the ranges to match your own boats.
+### How do I change the yacht fleet, rates and itineraries in the Yacht Charter Website template?
+The Yacht Charter Website template keeps every yacht, rate, itinerary and piece of copy in one content file. Edit the fleet array to set each yacht's name, type, meters, guests, cabins, weekly rate and blurb, then rewrite the itinerary stops and their map positions. The deck plan renders each yacht's own cabin count, so a new yacht only needs its cabin number changed to draw correctly.
 
-### Can I swap the sample yachts, rates and cruising ground for my own charter business?
-Yes. The Yacht Charter Website template keeps brand, waters, port, entry weekly rate and the whole fleet array in one content file, and both pages read from it. Set [BRAND] to your charter house, [WATERS] to your cruising ground, [PORT] to your base and [WEEK_FROM] to your entry rate, then rewrite each yacht's name, type, meters, guests, cabins, rate and blurb. The default values are invented sample data, so replace them before going live.
+### Can I use the Yacht Charter Website template for a client's charter business?
+The Yacht Charter Website template is a Pro template, so commercial and client work requires a Pro membership. Pro members get the full prompt and the source code of the demos, which is what you need to rebrand the site for a charter house. The free prompt and DESIGN.md files on VibeFather are licensed for personal, non-commercial use only.
 
-### What does the yacht detail page show, and how do visitors reach it?
-Each fleet card links to a query-routed detail page that opens on the flagship when entered bare. The Yacht Charter Website template's detail page shows a photo strip, a mono specification table, the sample weekly rate and a deck plan drawn in SVG with the hull, cabins, salon, cockpit and swim platform labeled by brass leader lines, plus a jump to the quote form. Cabin count is a prop, so each yacht draws its own layout.
+### How does the yacht detail page know which yacht to show?
+The Yacht Charter Website template's detail page reads the yacht id from the address, so a link like yacht.html?id=aletia opens that yacht's photo strip, specification table, deck plan and sample weekly rate. If the id is missing or unknown, the page shows the flagship yacht instead of an empty state, which keeps shared links and direct visits useful.
 
-### Where does the quote request go when someone submits it?
-The Yacht Charter Website template saves the quote request locally in the browser and shows an honest note that nothing is sent. The form collects yacht, season, guests and notes. To receive real enquiries you need to connect the form to your own mailing list or booking inbox; the template ships with no backend and no external APIs, so that connection is the first thing to add.
+### Is there a boat charter website template I can build with AI?
+Yes. The Yacht Charter Website template on VibeFather is a boat charter website template built from a published prompt by AI coding agents, with three live demos including a day-charter catamaran fleet. You give the prompt to an AI coding agent, replace the brand, waters, port and entry rate, and get a two-page site with a filterable fleet, deck plans and route maps.
 
-### Is there a boat charter website template I can build with an AI coding agent?
-Yes. The Yacht Charter Website template on VibeFather is a two-page boat charter site with a filterable fleet grid, SVG deck plans and illustrated route maps, built from one published prompt. Two live demos were made from it: a crewed yacht charter by GLM-5.3 in ZCode and a day-charter catamaran fleet by DeepSeek V4.1 Flash in DeepSeek Harness. The brief, stack and variables are public; the full prompt and demo source code come with Pro.
+### Where does the quote request form send enquiries?
+The Yacht Charter Website template's quote request collects yacht, season, guests and notes, then saves locally in the browser with a clear note that nothing is sent. There is no backend in the template. To receive real enquiries, connect the form to your own form handling or mailing service, and keep the honest note until that connection exists.
 
 ### How do I build a yacht charter website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add yacht-charter-website, replace [BRAND], [WATERS], [PORT] and [WEEK_FROM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Yacht Charter Website demo?
-The Day-charter catamaran fleet case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Yacht charter case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Yacht charter case was built by Kimi K3.1 Pro in Kimi Code; the Day-charter catamaran fleet case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Yacht charter case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Yacht Charter Website template use?
-Yacht Charter Website is a 2-page site built with React, Motion and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Yacht Charter Website is a 2-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Yacht Charter Website template free to use?
 Yacht Charter Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

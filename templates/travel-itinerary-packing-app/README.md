@@ -2,7 +2,7 @@
 
 > Sunlit 5-day coastal trip companion PWA with timeline stops, FX budget converter, and packing list.
 
-<a href="https://vibefather.ai/templates/travel-itinerary-packing-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/travel-itinerary-packing-app/58a7f4ca-414d-46d1-9e2b-89983bce7605/webp.130c7e55f1.webp" width="100%" alt="Travel Itinerary &amp; Packing App — Coastal Trip Itinerary &amp; Packing List PWA built by GLM-5.4"></a>
+<a href="https://vibefather.ai/templates/travel-itinerary-packing-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/travel-itinerary-packing-app/0590ecb8-9808-4d3e-bf63-f074eaa34d37/webp.adfed24f61.webp" width="100%" alt="Travel Itinerary &amp; Packing App — Coastal Trip Itinerary &amp; Packing List PWA built by MiniMax M4 and GLM-5.4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/travel-itinerary-packing-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ Travel Itinerary & Packing App is a sunlit, editorial trip companion PWA pre-see
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/travel-itinerary-packing-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/travel-itinerary-packing-app?case=0590ecb8-9808-4d3e-bf63-f074eaa34d37&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/travel-itinerary-packing-app/0590ecb8-9808-4d3e-bf63-f074eaa34d37/shot_desktop.4beced3ee6.webp" width="100%" alt="Travel Itinerary &amp; Packing App — 5-day Mediterranean coastal getaway, built by MiniMax M4 in MiniMax Code"></a><br>
+<b>5-day Mediterranean coastal getaway</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/travel-itinerary-packing-app?case=0590ecb8-9808-4d3e-bf63-f074eaa34d37&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/travel-itinerary-packing-app?case=58a7f4ca-414d-46d1-9e2b-89983bce7605&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/travel-itinerary-packing-app/58a7f4ca-414d-46d1-9e2b-89983bce7605/shot_desktop.8e15764629.webp" width="100%" alt="Travel Itinerary &amp; Packing App — Island hopping summer ferry trip, built by GLM-5.4 in ZCode"></a><br>
 <b>Island hopping summer ferry trip</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A honeymoon planner: set DESTINATION to the couple's coast, TRAVELERS to their names, and rewrite the Day 1 to Day 5 stops for flights, check-in, dinners and a sunset sail.
-- A solo digital nomad: set TRAVELERS to one name, lower TRIP_BUDGET, and swap the packing categories for laptop gear, adapters and workday items.
-- A group trip organizer: widen TRAVELERS to the whole party, add shared expense lines to the budget tab, and tag saved places as must-see or backup.
-- A boutique travel agency: set BRAND to the agency name, replace the mock converter copy with your booking notes, and link confirmation details to your own references.
+- A honeymoon planner: set BRAND and DESTINATION to the couple's coast, swap the five seeded days for their flights and dinners, and set TRIP_BUDGET to their cap.
+- A solo slow-travel creator: change TRAVELERS to one name, keep the Packing tab as a public demo, and rewrite the saved Places notes as blog teasers.
+- A boutique travel agency: rename BRAND to the studio, replace the six coastal photos with client trips, and use the booking details panels for confirmation references.
+- A family road-trip organizer: set TRIP_DURATION to the drive length, rewrite Day 1 to Day 5 stops around stops and lodgings, and add packing categories for kids.
 
 ## FAQ
 
-### How do I change the destination and travelers in the Travel Itinerary & Packing App?
-The Travel Itinerary & Packing App keeps its copy in one content file, so you set BRAND, DESTINATION, TRAVELERS, TRIP_BUDGET and TRIP_DURATION there and the trip header, map labels and budget target update together. You also rewrite the seeded Day 1 to Day 5 stops, expenses, packing items and saved places for your own trip, then ask your AI agent to adjust the six coastal photographs to match.
+### How do I change the destination, travelers and budget in the Travel Itinerary & Packing App?
+The Travel Itinerary & Packing App keeps its copy and seed data in one content file, so you set BRAND, DESTINATION, TRAVELERS, TRIP_BUDGET and TRIP_DURATION there. The default trip is a fictional 5-day coastal getaway to Cala Sol for Elena & Marco on a $2,800 budget. When your values differ, rewrite the headlines, labels and image alt text to match, then replace the six coastal photographs with your own destination.
 
-### Can the Travel Itinerary & Packing App track spending in more than one currency?
-The Travel Itinerary & Packing App includes a live multi-currency mock converter covering USD, EUR, JPY and GBP, and trip spending is tracked against the TRIP_BUDGET cap you set. The rates are mock values, not a live feed, because the template has no backend or external APIs. If you need real exchange rates, ask your AI coding agent to connect a rates service and keep the same budget panel layout.
+### Can I add my own itinerary stops and packing items to the Travel Itinerary & Packing App?
+Yes. The Travel Itinerary & Packing App lets travelers add new stops, edit or reorder existing schedule blocks and inspect confirmation details, and it lets them check off categorized packing items with a live progress bar. Saved places can be tagged and annotated. Everything is stored in localStorage in the browser, so each traveler's edits stay on their own device and are not shared between people or synced to a server.
 
-### Does the packing list in the Travel Itinerary & Packing App save my check-offs?
-Yes. The Travel Itinerary & Packing App stores every packing check-off, new itinerary stop, expense and saved place in localStorage, so your progress survives a page reload on the same device. The packing tab groups items by category and shows a live readiness bar. Because storage is local to the browser, a different device or a cleared cache starts from the seeded trip again unless you add a backend.
+### How does the currency converter and trip budget work in the Travel Itinerary & Packing App?
+The Travel Itinerary & Packing App tracks trip spending against TRIP_BUDGET and includes a mock multi-currency converter covering USD, EUR, JPY and GBP, so you can log an expense in another currency and see it against your dollar target. The converter uses fixed sample rates rather than live market data, so it is a planning aid for the demo rather than a source of real exchange rates.
+
+### What can travelers do in the Places tab of the Travel Itinerary & Packing App?
+The Places tab in the Travel Itinerary & Packing App holds six saved coastal places that travelers can curate with tags and notes, so restaurants, hikes and viewpoints sit in one list instead of scattered across chats. On mobile the app switches between Itinerary, Budget, Packing and Places through a fixed bottom tab bar, and on desktop the same four areas open from a full-height sidebar next to the schedule timeline.
 
 ### Can I use the Travel Itinerary & Packing App for a client travel project?
-Commercial and client use of the Travel Itinerary & Packing App needs Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only under CC BY-NC 4.0, so a paid client trip app needs the Pro route.
-
-### How do I add a new stop or reorder days in the Travel Itinerary & Packing App?
-The Travel Itinerary & Packing App lets travelers add new stops and edit or reorder existing schedule blocks directly in the itinerary timeline, then open expandable booking details for confirmation references. Each stop sits under its Day 1 to Day 5 heading, so reordering means moving blocks between days. All changes persist in localStorage. To change the seeded trip itself, edit the trip data your AI agent generated and rebuild.
+The Travel Itinerary & Packing App is a Pro template, so commercial and client work needs Pro. Pro shows the brief, stack and variables publicly, gives members the full prompt and includes the demo source code. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can install the template with npx vibefather add travel-itinerary-packing-app and hand the built site to a client.
 
 ### How do I build a travel itinerary & packing app with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add travel-itinerary-packing-app, replace [BRAND], [DESTINATION], [TRAVELERS] and [TRIP_BUDGET] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add travel-itinerary-packing-app, replace [BRAND], [DESTINATION], [TRAVELERS] and [TRIP_BUDGET] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Travel Itinerary & Packing App demo?
-The Island hopping summer ferry trip case was built by GLM-5.4 in ZCode. Each build used the published prompt with nothing added.
+The 5-day Mediterranean coastal getaway case was built by MiniMax M4 in MiniMax Code; the Island hopping summer ferry trip case was built by GLM-5.4 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Travel Itinerary & Packing App template use?
 Travel Itinerary & Packing App is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

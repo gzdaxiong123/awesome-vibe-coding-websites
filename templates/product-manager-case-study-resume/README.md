@@ -2,7 +2,7 @@
 
 > Dual-mode Staff PM resume with interactive before/after wireframe case studies, executive KPI telemetry and monochrome A4 ATS PDF print.
 
-<a href="https://vibefather.ai/templates/product-manager-case-study-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/product-manager-case-study-resume/97f1bb26-b899-42c2-91f6-5b2d26ae3c9c/webp.2fb7a5c7d8.webp" width="100%" alt="Product Manager Case Study Resume — Dual-Mode PM Resume with Case Studies built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/product-manager-case-study-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/product-manager-case-study-resume/cb66f89e-75a2-49ab-8f53-eb59c06f49c4/webp.57039a37fe.webp" width="100%" alt="Product Manager Case Study Resume — Dual-Mode PM Resume with Case Studies built by MiniMax M4 and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/product-manager-case-study-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -11,18 +11,23 @@ Product Manager Case Study Resume is a flagship dual-mode career showcase design
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [SaaS](../../types/saas.md), [Portfolio](../../types/portfolio.md), [Resume & CV](../../types/resume.md) |
+| Site type | [Portfolio](../../types/portfolio.md), [SaaS](../../types/saas.md), [Resume & CV](../../types/resume.md) |
 | Style | [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/product-manager-case-study-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/product-manager-case-study-resume?case=cb66f89e-75a2-49ab-8f53-eb59c06f49c4&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/product-manager-case-study-resume/cb66f89e-75a2-49ab-8f53-eb59c06f49c4/shot_desktop.bb6e0e4c81.webp" width="100%" alt="Product Manager Case Study Resume — Principal PM developer platform resume, built by MiniMax M4 in MiniMax Code"></a><br>
+<b>Principal PM developer platform resume</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/product-manager-case-study-resume?case=cb66f89e-75a2-49ab-8f53-eb59c06f49c4&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/product-manager-case-study-resume?case=97f1bb26-b899-42c2-91f6-5b2d26ae3c9c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/product-manager-case-study-resume/97f1bb26-b899-42c2-91f6-5b2d26ae3c9c/shot_desktop.a34ea0ca36.webp" width="100%" alt="Product Manager Case Study Resume — Staff PM fintech &amp; growth resume, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>Staff PM fintech &amp; growth resume</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A fintech growth PM: set PRIMARY_KPI to your activation or revenue result, keep the three case study cards and swap in your own before/after wireframes and verified metric lift.
-- A platform or infrastructure PM: replace the case studies with API adoption and reliability stories, and rewrite the four product philosophy principles around developer experience.
-- A design-minded product leader: use the bespoke SVG portrait slot for your own illustrated headshot and lean the case study modals on the Before/After UX comparison.
-- An executive recruiter building a candidate microsite: set PERSON_NAME and CURRENT_COMPANY per candidate, keep the ATS Print Preview for hiring packets and update the stakeholder endorsements.
+- A Senior PM moving into fintech: set PERSON_NAME and PRIMARY_KPI to your activation metric, then rewrite the three case studies around payments or onboarding launches.
+- A growth-focused Lead PM: keep the before/after wireframe sliders but swap the case study wireframes for funnel and pricing page experiments you actually shipped.
+- A Principal PM in developer tools: change CURRENT_COMPANY and ROLE_TITLE, then replace the stakeholder endorsements with quotes from platform and engineering partners.
+- A career switcher targeting Staff PM roles: use the product philosophy principles to explain your transition story and keep the ATS print view to one tight page.
 
 ## FAQ
 
-### How do I add my own product case studies to the Product Manager Case Study Resume?
-The Product Manager Case Study Resume stores its three case study cards in one content file, each with a Problem, Hypothesis, Before/After wireframe specs, Launch Trade-offs and Verified Metric Lift. Open that file and rewrite the copy for your own products, keeping the same structure. The Before/After slider reads the wireframe specs from the same entry, so the comparison updates with your text. Swap the metrics for real, defensible numbers.
+### How do I add wine club signup to a winery website built with AI?
+The Product Manager Case Study Resume template is not a winery site, but its recruiter contact block shows the pattern you would reuse: a dedicated section with a short form and clear next step. In a winery build, ask your AI agent to replace that block with a wine club signup form and a mailing list confirmation message, then point the case study cards at tasting notes instead of product outcomes.
 
-### How does the ATS Print Preview turn the resume into a PDF for job applications?
-The Product Manager Case Study Resume includes a working ATS Print Preview toggle and a Print / Save PDF action. Both switch the page into a monochrome A4 layout rendered from the same content file, so the interactive web view and the printable resume never drift apart. Use the browser print dialog to save the monochrome version as a PDF for applicant tracking systems and hiring committee packets.
+### What do the interactive before/after wireframe case studies actually show?
+Each of the three Product Case Study cards opens a modal with a draggable Before/After UX comparison drawn in SVG, plus written Problem, Hypothesis, Launch Trade-offs and Verified Metric Lift sections. The card itself shows a small code-drawn wireframe thumbnail so a recruiter can see the product thinking before clicking. All case study content lives in one content file, so you swap the wireframes and text without touching the layout.
 
-### What should I change first in the Product Manager Case Study Resume template?
-Start with the variables: set PERSON_NAME, ROLE_TITLE, LOCATION, PRIMARY_KPI and CURRENT_COMPANY to your own details, then rewrite every headline, paragraph and label that still references the default persona. After that, replace the four career timeline roles, the three case studies, the four product principles and the three stakeholder endorsements. Keep the layout, colors, type and motion as they are.
+### How do I make the ATS print version come out as a clean one or two page PDF?
+Click ATS Print Preview in the header to see the monochrome A4 layout on screen, then use Print / Save PDF to export it. The template renders a dedicated ATS resume component for both the preview and the browser print styles, so the same content file feeds the web view and the PDF. Keep your role bullets concise and your case studies tight so the export stays within one or two pages.
 
-### Who is the Product Manager Case Study Resume template designed for?
-The Product Manager Case Study Resume template is built for Senior, Lead, Staff and Principal Product Managers who need to show measurable outcomes and product judgment in a single link. It suits candidates applying to hiring managers, VP or CPO product leaders and executive recruiters, and it works for growth, activation, monetization or platform-focused PMs who can point to verified metric lift.
+### Which parts of the resume should I change first for my own job search?
+Start with the five variables: PERSON_NAME, ROLE_TITLE, LOCATION, PRIMARY_KPI and CURRENT_COMPANY. Then rewrite the four career timeline roles, the three case studies and the product philosophy principles in the content file, since the default copy is written for a fictional Staff Product Manager. The executive KPI bar and stakeholder endorsements should reflect your own verified numbers and real references.
 
-### Can I use the Product Manager Case Study Resume for my own job search or a client's?
-The Product Manager Case Study Resume is a Pro template. Its brief, stack and variables are public, while Pro members get the full prompt and the source code of the demos. Commercial and client use needs Pro, and free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use. For your own job search, the Pro version lets you edit the content file and rebuild the site.
+### Can I use the Product Manager Case Study Resume template for client work?
+Commercial and client use of the Product Manager Case Study Resume template requires Pro, which also unlocks the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The built site is a single static page in English, so you can hand the exported files to a client once you hold Pro access.
 
 ### How do I build a product manager case study resume with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add product-manager-case-study-resume, replace [PERSON_NAME], [ROLE_TITLE], [LOCATION] and [PRIMARY_KPI] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add product-manager-case-study-resume, replace [PERSON_NAME], [ROLE_TITLE], [LOCATION] and [PRIMARY_KPI] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Product Manager Case Study Resume demo?
-The Staff PM fintech & growth resume case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
+The Principal PM developer platform resume case was built by MiniMax M4 in MiniMax Code; the Staff PM fintech & growth resume case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Product Manager Case Study Resume template use?
 Product Manager Case Study Resume is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

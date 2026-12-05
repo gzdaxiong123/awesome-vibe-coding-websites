@@ -2,7 +2,7 @@
 
 > Course platform opening mid-course on a learner dashboard with animated visual lessons, captions, notes, quizzes, and certificates.
 
-<a href="https://vibefather.ai/templates/online-learning-platform?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/online-learning-platform/a5e7a3a5-6a9e-46de-af89-7272eb249e8a/webp.351abae725.webp" width="100%" alt="Online Learning Platform — Interactive Online Learning &amp; Course Platform built by GPT-6.2 Sol and Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/online-learning-platform?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/online-learning-platform/0b27d891-35e4-4b76-9efd-5eef9cdd3013/webp.c440ccd931.webp" width="100%" alt="Online Learning Platform — Interactive Online Learning &amp; Course Platform built by MiniMax M4, GPT-6.2 Sol, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/online-learning-platform?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -12,11 +12,11 @@ A focused online learning workspace opening immediately on a learner's active mi
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Dashboard](../../types/dashboard.md), [Web App](../../types/web-app.md) |
-| Style | [Playful](../../styles/playful.md), [Editorial](../../styles/editorial.md), [Clean](../../styles/clean.md) |
+| Style | [Editorial](../../styles/editorial.md), [Playful](../../styles/playful.md), [Clean](../../styles/clean.md) |
 | Effects | Interactive Canvas, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + lucide-react |
 | Pages | 5 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/online-learning-platform?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -24,14 +24,26 @@ A focused online learning workspace opening immediately on a learner's active mi
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/online-learning-platform?case=0b27d891-35e4-4b76-9efd-5eef9cdd3013&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/online-learning-platform/0b27d891-35e4-4b76-9efd-5eef9cdd3013/shot_desktop.de94f2b52f.webp" width="100%" alt="Online Learning Platform — Brightleaf Academy, built by MiniMax M4 in MiniMax Code"></a><br>
+<b>Brightleaf Academy</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/online-learning-platform?case=0b27d891-35e4-4b76-9efd-5eef9cdd3013&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/online-learning-platform?case=a5e7a3a5-6a9e-46de-af89-7272eb249e8a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/online-learning-platform/a5e7a3a5-6a9e-46de-af89-7272eb249e8a/shot_desktop.9578aa52b0.webp" width="100%" alt="Online Learning Platform — Northstar Guild, built by GPT-6.2 Sol in Codex"></a><br>
 <b>Northstar Guild</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol in Codex · <a href="https://vibefather.ai/templates/online-learning-platform?case=a5e7a3a5-6a9e-46de-af89-7272eb249e8a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/online-learning-platform?case=4c1e66db-4d1e-4bdf-a699-9fe0a0679e2f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/online-learning-platform/4c1e66db-4d1e-4bdf-a699-9fe0a0679e2f/shot_desktop.efbbd23f9e.webp" width="100%" alt="Online Learning Platform — Brightleaf Academy, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>Brightleaf Academy</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/online-learning-platform?case=4c1e66db-4d1e-4bdf-a699-9fe0a0679e2f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/online-learning-platform?case=08d9b47c-3900-4a62-b70e-1d715587cdb0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/online-learning-platform/08d9b47c-3900-4a62-b70e-1d715587cdb0/shot_desktop.b49465f353.webp" width="100%" alt="Online Learning Platform — Brightleaf Academy, built by Kimi K3.1 Pro in Kimi Code"></a><br>
+<b>Brightleaf Academy</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/online-learning-platform?case=08d9b47c-3900-4a62-b70e-1d715587cdb0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
 </tr>
 </table>
@@ -54,33 +66,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A solo course creator: set PLATFORM_NAME to your academy, LEARNER_NAME to a sample student and replace the three seeded courses with your own lessons, syllabi and instructor bio.
-- A corporate training team: keep the dashboard and player, rename the catalog topics to internal skills, and swap the certificate course selector for your onboarding tracks.
-- A cohort-based educator: use the study streak and weekly focus tracker as the learner home, then replace the seeded reviews with feedback from your current cohort.
-- A tutoring studio: set STREAK_DAYS to a short trial streak, swap the three courses for your subject modules, and point the certificate at your studio name.
+- A solo course creator: set [PLATFORM_NAME] to your studio name, replace the three seeded courses with your own syllabi, and link the catalog filters to your topics and levels.
+- A corporate training team: set [LEARNER_NAME] to a sample employee, swap course titles for onboarding modules, and keep the quiz explanations as compliance checkpoints.
+- A university educator: use the course detail page for one seminar, rewrite the instructor bio and learning outcomes, and print the certificate as a completion record.
+- A coding bootcamp: replace the animated diagrams with your own lesson flow, set [STREAK_DAYS] to a realistic study streak, and use the dashboard as a daily progress check.
 
 ## FAQ
 
-### Is there an online learning platform template I can build with AI?
-The Online Learning Platform template on VibeFather is a complete course platform prompt for AI coding agents. It builds a five-page learning workspace: a learner dashboard with study streak and course progress, a filterable catalog of three seeded courses, a course detail page, an interactive lesson player with Canvas diagrams, captions, notes and quizzes, and a printable certificate. The brief, stack and variables are public; the full prompt and demo source come with Pro.
+### What does the Online Learning Platform template include for learners?
+The Online Learning Platform template includes a learner dashboard with a study streak, weekly focus tracker, enrolled course progress and a Resume Lesson card, a filterable catalog of three complete fictional courses with syllabi and instructor bios, a course detail page, an interactive lesson player with animated diagrams, captions, notes and quizzes, and a printable completion certificate. The dashboard opens mid-course rather than on an empty catalog.
 
-### How do I add a course catalog and lesson player to an online learning platform?
-The Online Learning Platform template already includes both. The catalog route filters three seeded fictional courses by topic, level and length, each with a syllabus, instructor bio and reviews. The player route runs animated HTML5 Canvas diagrams in place of video, with chapter jumps, playback speed from 1x to 2x, toggleable captions, per-lesson notes saved in the browser and instant-feedback quizzes. To use your own courses, edit the seeded course content in the template's content file and keep the same structure.
+### How do I add my own courses and lessons to the Online Learning Platform template?
+Edit the content file the prompt asks you to keep, replacing the three seeded courses with your own titles, chapters, learning outcomes, instructor bios and reviews. Set PLATFORM_NAME and LEARNER_NAME, then adjust STREAK_DAYS for the dashboard counter. Ask your AI agent to rewrite every headline, paragraph and image for your new values at the same length and tone so layout and motion stay intact.
 
-### Can I use this online learning platform template for my own course business or clients?
-Commercial and client use of the Online Learning Platform template requires Pro. Free use covers the prompt and every DESIGN.md for personal, non-commercial projects under CC BY-NC 4.0. With Pro you get the full prompt and the source code of the demos, so you can rebrand the platform for a client, replace the seeded courses with their catalog and adjust the palette and copy before handing it over.
+### Can I use the Online Learning Platform template for a client course business?
+Commercial and client use of the Online Learning Platform template needs Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, while Pro templates show the brief, stack and variables publicly and the full prompt plus the demo source code to Pro members. The demo sites were built by Gemini 4 Neon, GPT-6.2 Sol, MiniMax M4 and Kimi K3.1 Pro.
 
-### What do I need to change first in the Online Learning Platform template?
-Start with the three variables: set PLATFORM_NAME to your academy name, LEARNER_NAME to the learner shown on the dashboard and certificate, and STREAK_DAYS to the streak counter you want displayed. Then replace the three seeded fictional courses with your own topics, syllabi, instructor bios and reviews, and swap the four illustrated course cover images. The lesson player, quizzes, notes and certificate follow the course content automatically.
+### Is there a free online learning platform website template I can build with AI?
+The Online Learning Platform template is a Pro template, so its full prompt and demo source code are available to Pro members rather than free. The page shows the brief, stack and variables publicly so you can judge the structure first. Free templates on VibeFather are limited to personal, non-commercial use under CC BY-NC 4.0.
 
-### Does the Online Learning Platform template save notes and quiz scores between visits?
-Yes. The Online Learning Platform template keeps completed lesson IDs, quiz scores and per-lesson Markdown notes in the browser's localStorage, so a learner's progress and notes stay in place after a reload. There is no backend or account system in the template, so that data lives only in the browser on that device. For real learner accounts you would connect the platform to your own authentication and storage.
+### How do the animated lessons, captions and notes work without video files?
+The Online Learning Platform template uses animated HTML5 Canvas diagrams instead of video, with play and pause, a timeline scrubber, chapter markers and playback speed from 1× to 2×. Toggleable live captions sync to the animation, and per-lesson Markdown notes are saved in the browser through localStorage alongside completed lesson IDs and quiz scores, so no backend or external API is needed.
 
 ### How do I build an online learning platform with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add online-learning-platform, replace [PLATFORM_NAME], [LEARNER_NAME] and [STREAK_DAYS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Online Learning Platform demo?
-The Northstar Guild case was built by GPT-6.2 Sol in Codex; the Brightleaf Academy case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Brightleaf Academy case was built by MiniMax M4 in MiniMax Code; the Northstar Guild case was built by GPT-6.2 Sol in Codex; the Brightleaf Academy case was built by Gemini 4 Neon in Antigravity; the Brightleaf Academy case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Online Learning Platform template use?
 Online Learning Platform is a 5-page site built with React, Tailwind CSS and Typescript, with interactive canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

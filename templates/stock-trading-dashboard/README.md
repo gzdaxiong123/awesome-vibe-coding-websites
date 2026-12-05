@@ -2,7 +2,7 @@
 
 > Explore a fictional market, read its tape, and follow a paper order from ticket to fill.
 
-<a href="https://vibefather.ai/templates/stock-trading-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/stock-trading-dashboard/c63a370b-d7c4-489c-b2a8-9cb6c824e65f/webp.1ef0d01445.webp" width="100%" alt="Stock Trading Dashboard — Interactive Paper Trading Terminal built by GPT-6.2 Astra and Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/stock-trading-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/stock-trading-dashboard/28012101-7c1c-4895-a52f-b46a7f8b866e/webp.e4b97e05e3.webp" width="100%" alt="Stock Trading Dashboard — Interactive Paper Trading Terminal built by MiniMax M4, GLM-5.4, GPT-6.2 Astra and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/stock-trading-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -20,12 +20,24 @@ The order ticket connects to the same synthetic market as the chart. Market orde
 | Effects | Generative / Canvas, Micro-interactions |
 | Stack | Vite + React + TypeScript + Vanilla CSS |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Astra](../../models/gpt-6-2-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Astra](../../models/gpt-6-2-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/stock-trading-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/stock-trading-dashboard?case=28012101-7c1c-4895-a52f-b46a7f8b866e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/stock-trading-dashboard/28012101-7c1c-4895-a52f-b46a7f8b866e/shot_desktop.f300867d8c.webp" width="100%" alt="Stock Trading Dashboard — Industrial equities desk, built by MiniMax M4 in MiniMax Code"></a><br>
+<b>Industrial equities desk</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/stock-trading-dashboard?case=28012101-7c1c-4895-a52f-b46a7f8b866e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/stock-trading-dashboard?case=b347bff4-4e19-481e-8190-31e89281ee5e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/stock-trading-dashboard/b347bff4-4e19-481e-8190-31e89281ee5e/shot_desktop.9ec398c32e.webp" width="100%" alt="Stock Trading Dashboard — Industrial equities desk, built by GLM-5.4 in ZCode"></a><br>
+<b>Industrial equities desk</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 in ZCode · <a href="https://vibefather.ai/templates/stock-trading-dashboard?case=b347bff4-4e19-481e-8190-31e89281ee5e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/stock-trading-dashboard?case=c63a370b-d7c4-489c-b2a8-9cb6c824e65f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/stock-trading-dashboard/c63a370b-d7c4-489c-b2a8-9cb6c824e65f/shot_desktop.fab7e3a5c4.webp" width="100%" alt="Stock Trading Dashboard — Industrial equities desk, built by GPT-6.2 Astra in Codex"></a><br>
@@ -59,33 +71,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A finance instructor: set BRAND to your course desk, OPENING_CASH to a small practice balance, and use the order ticket for a lesson on market versus pending orders.
-- A developer prototyping a data-heavy product: keep the market adapter but swap its simulated feed for your own data source, leaving the chart, book and blotter intact.
-- A trading club: set PRIMARY_ISSUER and PRIMARY_SYMBOL to a fictional company your members follow, and rename the watchlist rows to match your own imaginary universe.
-- A fintech design team: set BRAND to your product name and use the portfolio view and blotter to present account layouts before connecting real data.
+- A university finance course: set BRAND to your course desk, OPENING_CASH to the semester budget, and PRIMARY_ISSUER to a company your syllabus covers.
+- A developer prototyping a brokerage product: keep the dark terminal layout and replace the market adapter with your own feed and execution rules.
+- A trading club or study group: set BRAND to the club name and use the watchlist of six companies for weekly paper-trading rounds.
+- A fintech portfolio demo: set PRIMARY_ISSUER and PRIMARY_SYMBOL to your sample company, then use the portfolio view to show cash against invested positions.
 
 ## FAQ
 
-### How do I change the companies on the watchlist and set my starting cash?
-The Stock Trading Dashboard template keeps its issuer universe and account setup in a small content configuration. Set BRAND to your desk name, OPENING_CASH to the starting balance in USD, and PRIMARY_ISSUER and PRIMARY_SYMBOL to the featured company and ticker. The watchlist tracks six imaginary companies, so changing the universe means editing that configuration rather than the chart or order ticket.
+### How do I set up a teaching exercise for students using the Stock Trading Dashboard template?
+The Stock Trading Dashboard template is built for exactly that. Set BRAND to your course or desk name, set OPENING_CASH to the starting balance you want students to manage, and set PRIMARY_ISSUER and PRIMARY_SYMBOL to the company you want them to watch first. The account, open positions, pending orders and chart settings persist in the browser, so a student can leave and return to the same paper account. The workspace keeps the notice "Simulated, not financial advice" visible.
 
-### Can I use the Stock Trading Dashboard for a classroom trading exercise?
-The Stock Trading Dashboard template is built for exactly that. Students can inspect a price move, try market and pending orders, cancel an instruction and watch open positions change as the simulated feed advances. The workspace keeps the notice "Simulated, not financial advice" visible, and no brokerage account or external API is needed, so an educator can run an exercise from a local build.
+### How do I connect the Stock Trading Dashboard template to real market data?
+The Stock Trading Dashboard template ships with a simulated feed and execution rules in one replaceable adapter, so the interface stays intact when the underlying model changes. You replace that adapter with your own data source and order handling; the watchlist, candles, order book, trade ticket and blotter keep reading from it. The prompt keeps no backend and no external APIs by default, so a live feed means you add the connection yourself rather than editing each panel.
 
-### Does the paper trading account and my open orders survive a page refresh?
-Yes. The Stock Trading Dashboard template saves a versioned account and feed snapshot in the browser, including pending orders, fills, the selected symbol and chart settings. Refreshing the page brings back the account, open instructions and saved chart preferences. It seeds only on first use and recovers from malformed storage, so a broken save does not leave the workspace empty.
+### Can I use the Stock Trading Dashboard template for a client project or a commercial product?
+Commercial and client use of the Stock Trading Dashboard template needs Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only. A developer prototyping a data-heavy product for a client should work from the Pro prompt and source.
 
-### How does the order ticket fill orders in this simulated market?
-The order ticket connects to the same synthetic market as the chart. Market orders fill at the quoted side, and a pending order shows its trigger, remaining buying power and a cancel action. Execution rules live in one replaceable adapter alongside the simulated feed, so the interface stays intact if you change how the market behaves underneath.
+### What should I change first in the Stock Trading Dashboard template to make it my own desk?
+Start with the four variables: set BRAND to your desk name, OPENING_CASH to your starting balance, and PRIMARY_ISSUER and PRIMARY_SYMBOL to the featured company and its ticker. Then rewrite the editorial copy that refers to the default issuer so headlines, labels and paragraphs match your values. The issuer universe, initial account and desk name live in one small content configuration, so the rest of the layout, dark canvas and colored candles stay as designed.
 
-### What do I need to change first to make the desk look like my own firm?
-Start with the four variables: BRAND for the desk name, OPENING_CASH for the account balance, and PRIMARY_ISSUER and PRIMARY_SYMBOL for the featured company and ticker. Then rewrite the headlines, labels and feedback copy to match those values, keeping the same length and tone. The dark canvas, candle colors, moving average and volatility bands stay as described.
+### What does the order ticket in the Stock Trading Dashboard template actually do?
+The order ticket in the Stock Trading Dashboard template connects to the same synthetic market as the chart. Market orders fill at the quoted side, and a pending order shows its trigger, remaining buying power and a cancel action. Beneath the chart, an account blotter shows how open positions move with the tape, and the portfolio view includes cash so you can see how much of the account is invested. Refreshing the page brings back the account, open instructions and saved chart preferences.
 
 ### How do I build a stock trading dashboard with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add stock-trading-dashboard, replace [BRAND], [PRIMARY_ISSUER], [PRIMARY_SYMBOL] and [OPENING_CASH] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Stock Trading Dashboard demo?
-The Industrial equities desk case was built by GPT-6.2 Astra in Codex; the Maritime equities desk case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Industrial equities desk case was built by MiniMax M4 in MiniMax Code; the Industrial equities desk case was built by GLM-5.4 in ZCode; the Industrial equities desk case was built by GPT-6.2 Astra in Codex; the Maritime equities desk case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Stock Trading Dashboard template use?
 Stock Trading Dashboard is a single-page site built with React, with generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

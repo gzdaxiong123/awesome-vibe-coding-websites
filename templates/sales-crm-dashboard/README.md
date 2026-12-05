@@ -2,7 +2,7 @@
 
 > Working CRM app screens: drag-and-drop pipeline kanban, contacts table, deal drawer and revenue charts — all in localStorage.
 
-<a href="https://vibefather.ai/templates/sales-crm-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/sales-crm-dashboard/6822ae0a-ea33-49a7-a48c-f6674e113742/webp.a2234d4649.webp" width="100%" alt="Sales CRM Dashboard — Sales CRM App with Kanban built by DeepSeek V4.1 Flash and GLM-5.3"></a>
+<a href="https://vibefather.ai/templates/sales-crm-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/sales-crm-dashboard/c955b481-23a2-4566-a993-fa0521dda10f/webp.4d37c5cbd5.webp" width="100%" alt="Sales CRM Dashboard — Sales CRM App with Kanban built by MiniMax M4, Kimi K3.1 Pro, DeepSeek V4.1 Flash and GLM-5.3"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/sales-crm-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,12 +16,24 @@ A single-page CRM app: an app shell with a left nav and a top bar; a pipeline ka
 | Effects | Drag & Physics, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/sales-crm-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/sales-crm-dashboard?case=c955b481-23a2-4566-a993-fa0521dda10f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/sales-crm-dashboard/c955b481-23a2-4566-a993-fa0521dda10f/shot_desktop.3067124a65.webp" width="100%" alt="Sales CRM Dashboard — B2B sales team CRM, built by MiniMax M4 in MiniMax Code"></a><br>
+<b>B2B sales team CRM</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/sales-crm-dashboard?case=c955b481-23a2-4566-a993-fa0521dda10f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/sales-crm-dashboard?case=ca889609-39a4-4503-a83b-5d62ecd00196&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/sales-crm-dashboard/ca889609-39a4-4503-a83b-5d62ecd00196/shot_desktop.f6aae00fe1.webp" width="100%" alt="Sales CRM Dashboard — B2B sales team CRM, built by Kimi K3.1 Pro in Kimi Code"></a><br>
+<b>B2B sales team CRM</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/sales-crm-dashboard?case=ca889609-39a4-4503-a83b-5d62ecd00196&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/sales-crm-dashboard?case=6822ae0a-ea33-49a7-a48c-f6674e113742&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/sales-crm-dashboard/6822ae0a-ea33-49a7-a48c-f6674e113742/shot_desktop.4a3236feb2.webp" width="100%" alt="Sales CRM Dashboard — Agency pipeline CRM, built by DeepSeek V4.1 Flash in DeepSeek Harness"></a><br>
@@ -55,36 +67,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie founder tracking early sales: set BRAND to your product, TEAM to your studio, FOCUS to what you sell, and replace the seeded deals with your real pipeline.
-- A small agency selling retainers: rename the five stages to Lead, Scoping, Proposal, Negotiation and Signed, and rewrite deal titles around monthly retainers in your CURRENCY.
-- A hardware startup: keep the default industrial sensor framing, set TEAM to your company and edit the roughly forty seed companies to match your target accounts.
-- A sales ops lead demoing to a team: change the owners list to your reps, adjust the insights chart labels to your quarters, and use Reset demo data before each walkthrough.
+- An indie founder selling a niche product: set BRAND to your tool, FOCUS to what you sell, and rename the five pipeline stages to match your sales motion.
+- A small agency tracking client work: set TEAM to the agency, swap seed companies for real prospects and change CURRENCY to match your invoicing.
+- A startup founder preparing an investor walkthrough: keep the seeded deals, relabel chart months and owners, and use the insights view as the demo centerpiece.
+- A sales operator comparing CRM tools: run the template with your own stage names and deal values to feel how a pipeline should behave before committing.
 
 ## FAQ
 
-### What can I actually do in the Sales CRM Dashboard demo?
-The Sales CRM Dashboard is a working single-page app, not a mockup. You can drag deal cards between five pipeline stages or move them with the keyboard, open a deal drawer to edit values and add notes, search and filter the contacts table, and switch to an insights view with a revenue-by-month bar chart, stage distribution and top deals. Every change persists to localStorage and survives a reload until you press Reset demo data.
+### What can I actually do inside the Sales CRM Dashboard template?
+The Sales CRM Dashboard template is a working single-page app, not a mockup. You drag deal cards across a five-stage pipeline kanban, search and filter a contacts table, open a deal drawer to edit values and add notes to an activity timeline, and read an insights view with a revenue-by-month bar chart, stage distribution and top deals. Every change persists to localStorage and survives a reload, with a Reset demo data button to start over.
 
-### How do I change the pipeline stages, owners and sample deals in the Sales CRM Dashboard template?
-The Sales CRM Dashboard reads stages, owners, seed companies, deals, activities and chart labels from one content file. Edit that file to rename stages, replace the roughly forty invented companies and deals, and change owners. The kanban columns, filters, drawer timeline and charts all follow the content file, so you do not touch components to rebrand the data.
+### How do I change the company name, team, product and currency in the CRM?
+Set four variables: BRAND is the app name shown in the title and top bar, TEAM is the company using the CRM, FOCUS is what they sell and drives deal titles, and CURRENCY is the three-letter code used for every value, total and chart tick. All copy, stages, owners, seed data and chart labels live in one content file, so you rewrite the text there without touching components.
 
-### What do the TEAM, BRAND, FOCUS and CURRENCY variables control in the Sales CRM Dashboard?
-BRAND is the app name shown in the title, top bar and footer, and it also sets the localStorage key so each brand keeps separate data. TEAM is the company using the CRM and drives the top-bar label and welcome line. FOCUS is what the team sells and shapes the seed company names and deal titles. CURRENCY is the three-letter code used by every money value, total and chart tick.
+### Can I use the Sales CRM Dashboard for a client project?
+Commercial and client use of the Sales CRM Dashboard template requires Pro. Pro templates show the brief, stack and variables publicly, and the full prompt plus the source code of the demos come with Pro membership. The free prompts and every DESIGN.md on VibeFather are licensed for personal, non-commercial use only.
 
-### Can I use the Sales CRM Dashboard template for a client project?
-The Sales CRM Dashboard is a Pro template. Pro membership covers commercial and client use and gives you the full prompt plus the source code of the demos. Free prompts and every DESIGN.md on VibeFather are licensed for personal, non-commercial use only. The public page shows the brief, stack and variables; the complete prompt is visible to Pro members.
+### Where does the sample data come from and how do I replace it with my own deals?
+About forty invented companies and deals are seeded deterministically on first load and saved to localStorage under a key built from the brand name. To replace them, edit the seed companies, deals and activities in the content file, or clear the stored data with the Reset demo data button. Stages, owners and chart labels read from the same content file, so changing them updates the whole app.
 
-### How do I add a wine club signup or other custom form to the Sales CRM Dashboard?
-The Sales CRM Dashboard keeps everything in the browser and submits nothing anywhere, so a signup form needs your own endpoint. Add the form to the content file and wire its submit to your mailing list or CRM API. The existing deal drawer and note box show the pattern for editable fields and saved changes, and the localStorage store is where you would persist new fields.
+### How do I add a wine club signup or other custom form to a CRM built from this template?
+The Sales CRM Dashboard template runs entirely in the browser with no backend and submits nothing anywhere, so a signup form would need its own endpoint. The practical route is to add the form to the deal drawer or a new view, then wire it to a service you control. The existing note box and editable fields show how inline input is handled, and all copy sits in the content file.
 
 ### How do I build a sales CRM dashboard with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add sales-crm-dashboard, replace [BRAND], [TEAM], [FOCUS] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Sales CRM Dashboard demo?
-The Agency pipeline CRM case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the B2B sales team CRM case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The B2B sales team CRM case was built by MiniMax M4 in MiniMax Code; the B2B sales team CRM case was built by Kimi K3.1 Pro in Kimi Code; the Agency pipeline CRM case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the B2B sales team CRM case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Sales CRM Dashboard template use?
-Sales CRM Dashboard is a single-page site built with React, Motion and Tailwind CSS, with drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Sales CRM Dashboard is a single-page site built with React, Tailwind CSS and Motion, with drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Sales CRM Dashboard template free to use?
 Sales CRM Dashboard is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

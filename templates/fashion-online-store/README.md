@@ -2,7 +2,7 @@
 
 > Four-page fashion storefront with filterable collections, variant product pages, a cart drawer and a mock checkout.
 
-<a href="https://vibefather.ai/templates/fashion-online-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/fashion-online-store/106e7582-2eb4-4e08-8635-cce354cb7848/webp.a691e22d48.webp" width="100%" alt="Fashion Online Store — Fashion Store with Cart Drawer built by DeepSeek V4.1 Flash and GLM-5.3"></a>
+<a href="https://vibefather.ai/templates/fashion-online-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/fashion-online-store/a93b746f-a65f-4668-a674-5be017deb10d/webp.deab6cfc24.webp" width="100%" alt="Fashion Online Store — Fashion Store with Cart Drawer built by MiniMax M4, Kimi K3.1 Pro, DeepSeek V4.1 Flash and GLM-5.3"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/fashion-online-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,12 +16,24 @@ A four-page storefront for a small fashion label: a campaign home with new arriv
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 4 |
-| Built with | <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/fashion-online-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/fashion-online-store?case=a93b746f-a65f-4668-a674-5be017deb10d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/fashion-online-store/a93b746f-a65f-4668-a674-5be017deb10d/shot_desktop.2ecbb4c9b2.webp" width="100%" alt="Fashion Online Store — Linen label in Lisbon, built by MiniMax M4 in MiniMax Code"></a><br>
+<b>Linen label in Lisbon</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/fashion-online-store?case=a93b746f-a65f-4668-a674-5be017deb10d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/fashion-online-store?case=a7891bc5-8e33-464c-9cb7-e96bbab6c73b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/fashion-online-store/a7891bc5-8e33-464c-9cb7-e96bbab6c73b/shot_desktop.4e4498c931.webp" width="100%" alt="Fashion Online Store — Linen label in Lisbon, built by Kimi K3.1 Pro in Kimi Code"></a><br>
+<b>Linen label in Lisbon</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/fashion-online-store?case=a7891bc5-8e33-464c-9cb7-e96bbab6c73b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/fashion-online-store?case=106e7582-2eb4-4e08-8635-cce354cb7848&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/fashion-online-store/106e7582-2eb4-4e08-8635-cce354cb7848/shot_desktop.d46d1129ac.webp" width="100%" alt="Fashion Online Store — Cotton label in Portland, built by DeepSeek V4.1 Flash in DeepSeek Harness"></a><br>
@@ -55,36 +67,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A slow-fashion knitwear label: set MATERIAL to wool and cashmere, list your knits with color and size variants, and rewrite the care facts for hand washing.
-- A menswear studio in Copenhagen: set BRAND and CITY, trim the collection to shirts and trousers, and shorten the about story to a workshop note.
-- A jewelry maker selling online: keep the filterable shop grid, swap garment sizes for ring and chain lengths, and adjust the size guide table.
-- A creator's capsule merch drop: use the campaign home and new arrivals band for one small run, and point the newsletter form at your list.
+- A small linen label: set BRAND and CITY to your studio, MATERIAL to linen and merino, and rewrite the about story and care facts around your own garments and shipping policy.
+- A Portland cotton brand: set CITY to Portland and MATERIAL to organic cotton and denim, then swap the new arrivals and shop grid for your own product lines and filter categories.
+- A slow-fashion newsletter shop: keep the campaign home and materials strip, replace the editorial band with a letter from the maker, and link the newsletter form to your mailing list.
+- A made-to-order tailor: keep the product pages and size guide, set SHIP_FREE to your threshold, and rewrite the size table and care facts for measurements and alterations.
 
 ## FAQ
 
-### How do I change the brand name, city, materials and free-shipping threshold in the Fashion Online Store?
-The Fashion Online Store template drives its wordmark, page titles, announcement bar, footer email and cart storage keys from four variables: BRAND, CITY, MATERIAL and SHIP_FREE. Set them once and rewrite the copy in the single content file, and the announcement bar, cart drawer progress bar, product fabric lines, about story and checkout review all follow. Keep exactly two materials and a shipping threshold between 100 and 300.
+### What comes in the Fashion Online Store template?
+The Fashion Online Store template is a four-page storefront: a campaign home page with new arrivals and a materials strip, a shop page with category, size and color filters plus sorting, product pages with galleries, color and size variants, quantity and a size guide, and an about page. A slide-over cart drawer shows a free-shipping progress bar, and a mock checkout runs shipping form, review and order placed in the browser.
 
-### How does the cart and mock checkout work in the Fashion Online Store template?
-The Fashion Online Store template keeps cart lines in the browser, keyed by product, color and size, so the drawer and its free-shipping progress bar survive page changes and reloads. Checkout runs shipping form, then review, then order placed entirely in the browser. Nothing is submitted or charged, and the flow says so. To take real orders you would connect the form and cart to a payment or order service yourself.
+### Does the cart in the Fashion Online Store template save between pages and reloads?
+Yes. The Fashion Online Store template keeps cart lines in localStorage under a key built from your brand name, so items survive page changes and reloads. Each line stores the product, color, size and quantity, and the drawer can be opened from the header on any page. The checkout never submits or charges anything and says so.
 
-### Can I use the Fashion Online Store template for a client's clothing brand?
-Client and commercial work on the Fashion Online Store template needs Pro, which also gives you the full prompt and the source code of the demos. The published brief, stack and variables are visible to anyone. Free use of prompts and DESIGN.md files covers personal, non-commercial projects only. With Pro, set the four variables to the client's label, city, materials and shipping threshold, then rewrite the content file.
+### How do I change the brand, city, materials and free-shipping threshold in the Fashion Online Store template?
+Set BRAND, CITY, MATERIAL and SHIP_FREE in the template's variables, then rewrite the copy in the single content file. BRAND drives the wordmark, page titles, announcement bar, footer and email address, CITY appears in the about story and made-in line, MATERIAL fills the materials strip and care copy, and SHIP_FREE sets the cart drawer's progress bar math and the checkout review line.
 
-### How do I add a wine club signup to a winery website built with AI?
-That question is about a winery site, not this template. The Fashion Online Store template does include a newsletter signup block that you can point at a mailing list, plus a contact block on the about page. A winery build would need its own prompt and content. Start from the template closest to the business you are building for and change the copy and variables.
+### Can I use the Fashion Online Store template for a real shop and client work?
+The Fashion Online Store template is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the source code of the demos. The storefront itself is a front-end demo: the checkout is mock and entirely client-side, so a real shop needs a payment and order system connected behind it before taking money.
 
-### What should I change first in the Fashion Online Store template?
-Start with the four variables: BRAND, CITY, MATERIAL and SHIP_FREE. Then replace the invented Lisbon linen-and-merino products with your own garments, colors, sizes and prices, and check that the shop filters, sort options and size guide still make sense for what you sell. Finally rewrite the about story and care facts, and confirm the announcement bar matches your shipping rule.
+### Is there an online clothing store template I can build with AI?
+Yes. The Fashion Online Store template on VibeFather is a four-page online clothing store built from one published prompt, with filterable collections, variant product pages, a cart drawer and a mock checkout. Four live demos were built from it by GLM-5.3 in ZCode, DeepSeek V4.1 Flash in DeepSeek Harness, MiniMax M4 in MiniMax Code and Kimi K3.1 Pro in Kimi Code.
 
 ### How do I build a fashion online store with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add fashion-online-store, replace [BRAND], [CITY], [MATERIAL] and [SHIP_FREE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Fashion Online Store demo?
-The Cotton label in Portland case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Linen label in Lisbon case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Linen label in Lisbon case was built by MiniMax M4 in MiniMax Code; the Linen label in Lisbon case was built by Kimi K3.1 Pro in Kimi Code; the Cotton label in Portland case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Linen label in Lisbon case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Fashion Online Store template use?
-Fashion Online Store is a 4-page site built with React, Motion and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Fashion Online Store is a 4-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Fashion Online Store template free to use?
 Fashion Online Store is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -2,7 +2,7 @@
 
 > Interactive annual recap poster & 5-slide story generator with 3 presets, 4 art themes and native 2x Canvas PNG export.
 
-<a href="https://vibefather.ai/templates/year-in-review-data-card-generator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/year-in-review-data-card-generator/c127965e-700b-42b1-9140-577c49f81c4c/webp.535e6c8278.webp" width="100%" alt="Year In Review Data Card Generator — Interactive Year-in-Review Poster Studio built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/year-in-review-data-card-generator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/year-in-review-data-card-generator/153ce039-b4be-45d7-adf5-5c30379a6559/webp.0dfcb82928.webp" width="100%" alt="Year In Review Data Card Generator — Interactive Year-in-Review Poster Studio built by MiniMax M4 and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/year-in-review-data-card-generator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -12,17 +12,22 @@ Year In Review Data Card Generator is an expressive visual-asset studio that tur
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Landing Page](../../types/landing-page.md), [Generator](../../types/generator.md) |
-| Style | [Brutalist](../../styles/brutalist.md), [Editorial](../../styles/editorial.md) |
+| Style | [Editorial](../../styles/editorial.md), [Brutalist](../../styles/brutalist.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/year-in-review-data-card-generator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/year-in-review-data-card-generator?case=153ce039-b4be-45d7-adf5-5c30379a6559&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/year-in-review-data-card-generator/153ce039-b4be-45d7-adf5-5c30379a6559/shot_desktop.b66ffe188d.webp" width="100%" alt="Year In Review Data Card Generator — Indie founder year recap studio, built by MiniMax M4 in MiniMax Code"></a><br>
+<b>Indie founder year recap studio</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/year-in-review-data-card-generator?case=153ce039-b4be-45d7-adf5-5c30379a6559&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/year-in-review-data-card-generator?case=c127965e-700b-42b1-9140-577c49f81c4c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/year-in-review-data-card-generator/c127965e-700b-42b1-9140-577c49f81c4c/shot_desktop.a1ab370d59.webp" width="100%" alt="Year In Review Data Card Generator — Developer annual milestone poster, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>Developer annual milestone poster</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie developer: set the person name and handle to yours, choose Developer Year and replace the shipped projects and streak numbers with your own before exporting.
-- A startup founder: pick the Founder Year preset, rewrite the recap title for your company and swap the highlight win for your funding or launch milestone.
-- A content creator: use the Creator Year preset, put your handle on the poster footer and replace the skills pills with your platform and audience metrics.
-- A design studio: set the studio brand to your practice, apply Swiss Newsprint or Acid Neo-Brutalist and export client recap posters from the same editor.
+- A solo developer publishing an annual portfolio recap: set PERSON_NAME and PERSON_HANDLE to your own, pick Developer Year, and enter projects shipped, focus hours and top skills.
+- An indie founder sharing a company milestone post: choose Founder Year, set HEADLINE_METRIC to your key number, and swap the highlight win for your launch result.
+- A content creator building a Wrapped-style story deck: select Creator Year, edit the five story slides' numbers, and export the 5-Card Story Deck for social sharing.
+- A design studio producing client recap cards: change STUDIO_BRAND and RECAP_TITLE per client, switch art themes to match their brand, and export 2x PNG posters.
 
 ## FAQ
 
-### How do I export a year in review poster as a PNG from the Year In Review Data Card Generator?
-The Year In Review Data Card Generator exports posters with its Export 2x PNG button, which draws the full typography and data art onto an HTML5 Canvas and downloads a 1080×1440 image. Because the renderer uses no external assets, the canvas never taints and the download starts immediately. Set your stats first, pick a theme, then export from the 3:4 Shareable Summary Poster view.
+### How do I export my year in review card as an image?
+The Year In Review Data Card Generator exports a 1080×1440 PNG when you click Export 2x PNG. The poster is drawn natively onto an HTML5 Canvas, with no external assets, so the download is not blocked by CORS and arrives at 2x resolution for a crisp 3:4 share-ready image. The same export is available from the Shareable Summary Poster view.
 
-### What are the three presets in the Year In Review Data Card Generator?
-The Year In Review Data Card Generator ships with three one-click presets: Developer Year, Founder Year and Creator Year. Each preset fills the editor with a matching set of numbers, top skills, favorite tools and a signature highlight win, so you can see a complete poster before editing. You can jump between presets at any time or replace every field with your own values.
+### What can I customize in the year in review generator before exporting?
+The Year In Review Data Card Generator lets you edit your name, handle, recap title, studio brand and headline focus metric through the five variables PERSON_NAME, RECAP_TITLE, STUDIO_BRAND, PERSON_HANDLE and HEADLINE_METRIC. In the editor panel you can also change projects shipped, deep-focus hours, longest streak, top three skills, favorite tools and a signature highlight win, then switch between the Developer Year, Founder Year and Creator Year presets.
 
-### Can I change the art style of my annual recap card?
-The Year In Review Data Card Generator includes four art themes: Risograph Editorial, which loads by default, plus Acid Neo-Brutalist, Midnight Telemetry and Swiss Newsprint. Switching a theme restyles the poster background, texture, typography and data art instantly. The selected theme also carries into the 2x PNG export, so the downloaded image matches what you see in the preview stage.
+### What art themes does the year in review poster include?
+The Year In Review Data Card Generator ships with four art themes: Risograph Editorial, which is the default warm print look, plus Acid Neo-Brutalist, Midnight Telemetry and Swiss Newsprint. Each theme changes the poster background, texture, typography treatment and data art, so you can match the mood of a developer, founder or creator recap without editing the layout.
 
-### What is the 5-Card Story Deck Player in the Year In Review Data Card Generator?
-The 5-Card Story Deck Player is the second preview mode in the Year In Review Data Card Generator. It turns the same yearly metrics into an interactive deck of five clickable slides, which you can step through in the browser. The deck sits alongside the 3:4 Shareable Summary Poster, and both views update live as you edit stats, skills, tools or your highlight win in the left panel.
+### Can I turn my annual recap into a story deck instead of a single poster?
+Yes. The Year In Review Data Card Generator has a dual-mode preview stage that toggles between the 3:4 Shareable Summary Poster and an interactive 5-Card Story Deck Player. The five story slides are clickable, so you can review each card in sequence and share the deck format instead of one static image. Both views update instantly as you edit numbers in the left panel.
 
-### How do I turn the Year In Review Data Card Generator into a recap for my own brand?
-Set the studio brand, person name, handle, recap title and headline focus metric in the content file, then replace the preset numbers with your own projects shipped, deep-focus hours, longest streak, top skills and tools. The Year In Review Data Card Generator keeps all copy in one content file, so you can swap the defaults without touching the layout, themes or export renderer.
+### How do I use the year in review template for a client or commercial project?
+The Year In Review Data Card Generator is a Pro template. Commercial and client use requires Pro, while free templates' prompts and every DESIGN.md are available for personal, non-commercial use under CC BY-NC 4.0. Pro members see the full prompt, the stack and variables, and get the source code of the demos, so a client recap can be rebranded with STUDIO_BRAND, PERSON_NAME and the other variables.
 
 ### How do I build a year in review data card generator with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add year-in-review-data-card-generator, replace [STUDIO_BRAND], [PERSON_NAME], [PERSON_HANDLE] and [RECAP_TITLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add year-in-review-data-card-generator, replace [STUDIO_BRAND], [PERSON_NAME], [PERSON_HANDLE] and [RECAP_TITLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Year In Review Data Card Generator demo?
-The Developer annual milestone poster case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
+The Indie founder year recap studio case was built by MiniMax M4 in MiniMax Code; the Developer annual milestone poster case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Year In Review Data Card Generator template use?
 Year In Review Data Card Generator is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

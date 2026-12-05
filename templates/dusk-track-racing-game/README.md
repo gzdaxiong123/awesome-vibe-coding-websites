@@ -2,7 +2,7 @@
 
 > Chase a banked dusk circuit, fill a drift boost, and beat the ghost of your best lap.
 
-<a href="https://vibefather.ai/templates/dusk-track-racing-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/dusk-track-racing-game/78a80404-72e7-4bfe-97cf-4cef2f809eb8/webp.2f53615589.webp" width="100%" alt="Dusk Track Racing Game — Golden-Hour Banked Circuit Racer built by Grok 4.7"></a>
+<a href="https://vibefather.ai/templates/dusk-track-racing-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/dusk-track-racing-game/cc9e7fc5-6f0f-4c5d-96ad-c0fe10eb3c3c/webp.cdfe04d643.webp" width="100%" alt="Dusk Track Racing Game — Golden-Hour Banked Circuit Racer built by MiniMax M4 and Grok 4.7"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/dusk-track-racing-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -22,7 +22,7 @@ Developers and indie hackers can reskin the heat from one content file: club, ri
 | Effects | 3D / WebGL, Micro-interactions |
 | Stack | Vite 6 + TypeScript 5 + Vanilla CSS + three |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/grok.svg"><img src="https://vibefather.ai/icons/tools/grok.svg" width="13" height="13" alt=""></picture> [Grok 4.7](../../models/grok-4-7.md) in Grok Build |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/grok.svg"><img src="https://vibefather.ai/icons/tools/grok.svg" width="13" height="13" alt=""></picture> [Grok 4.7](../../models/grok-4-7.md) in Grok Build |
 | Access | Free for personal and non-commercial use (CC BY-NC 4.0) |
 
 ## Live demos
@@ -30,10 +30,17 @@ Developers and indie hackers can reskin the heat from one content file: club, ri
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/dusk-track-racing-game?case=cc9e7fc5-6f0f-4c5d-96ad-c0fe10eb3c3c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/dusk-track-racing-game/cc9e7fc5-6f0f-4c5d-96ad-c0fe10eb3c3c/shot_desktop.8aa07f35a6.webp" width="100%" alt="Dusk Track Racing Game — Wickpenny dusk heat, built by MiniMax M4 in MiniMax Code"></a><br>
+<b>Wickpenny dusk heat</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/dusk-track-racing-game?case=cc9e7fc5-6f0f-4c5d-96ad-c0fe10eb3c3c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/dusk-track-racing-game?case=78a80404-72e7-4bfe-97cf-4cef2f809eb8&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/dusk-track-racing-game/78a80404-72e7-4bfe-97cf-4cef2f809eb8/shot_desktop.32e27456f4.webp" width="100%" alt="Dusk Track Racing Game — Wickpenny dusk heat, built by Grok 4.7 in Grok Build"></a><br>
 <b>Wickpenny dusk heat</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/grok.svg"><img src="https://vibefather.ai/icons/tools/grok.svg" width="12" height="12" alt=""></picture>&nbsp;Grok 4.7 in Grok Build · <a href="https://vibefather.ai/templates/dusk-track-racing-game?case=78a80404-72e7-4bfe-97cf-4cef2f809eb8&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/dusk-track-racing-game?case=63b071cd-e5d6-42c5-ac76-8a9ecd270853&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/dusk-track-racing-game/63b071cd-e5d6-42c5-ac76-8a9ecd270853/shot_desktop.2328ff1986.webp" width="100%" alt="Dusk Track Racing Game — Bramble wick heat, built by Grok 4.7 in Grok Build"></a><br>
 <b>Bramble wick heat</b><br>
@@ -63,33 +70,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A local karting club: set BRAND to the club, PLACE to the town and TRACK to the circuit, then swap DRIVER and RIVALS for member names on the podium.
-- A studio portfolio piece: keep the dusk circuit, set BRAND to your studio name and use CAR and DRIVER to credit the project and the person who built it.
-- A birthday or party game: name BRAND after the host, set RIVALS to the guests and keep the three-lap heat as the main event on a laptop or phone.
-- A game jam entry: keep the banked ribbon and drift boost, rename TRACK and the three rivals to fit your theme, and publish the static build as the playable demo.
+- An indie game studio: set BRAND to your label, TRACK to your fictional circuit and RIVALS to your own characters, then keep the car mesh and the golden-hour palette as they are.
+- A sim-racing club night: use PLACE for your real ridge or region and DRIVER for the host, and leave the three laps, checkpoint gates and ghost lap untouched.
+- A developer portfolio piece: set BRAND and DRIVER to your own name, rename TRACK to a personal circuit, and link the start panel to your other work.
+- A game jam entry: swap CAR and RIVALS for jam-themed names, adjust the club copy for the jam, and keep the banked sweeper, hairpin and podium that already ship.
 
 ## FAQ
 
-### What can I change in the Dusk Track Racing Game without touching the 3D code?
-The Dusk Track Racing Game template keeps every name and label in one content file. Set BRAND to your club, PLACE to the ridge, TRACK to the circuit, CAR to the car name, DRIVER to the player and RIVALS to three comma-separated names. Those values rewrite the start panel, trackside sign, podium and the saved-lap key, while the ribbon, gates, speeds and HUD stay the same.
+### How do I change the club name, circuit and rivals in the Dusk Track Racing Game?
+The Dusk Track Racing Game template keeps every name in one content file. Set BRAND to your racing club, PLACE to the ridge, TRACK to the circuit, CAR to the invented car, DRIVER to the player and RIVALS to three comma-separated names. Those values rewrite the start panel, the trackside hut sign, the podium and the saved-lap key, so a different club runs the same race.
 
-### How does the ghost lap and best-lap saving work in the Dusk Track Racing Game?
-The Dusk Track Racing Game saves your best lap in the browser and replays it as a translucent ghost on later runs. The save key is built from the lowercased brand and track names, so changing BRAND or TRACK starts a fresh best lap and ghost. Times never leave the browser; there is no account or backend.
+### Is there a free 3D racing game template I can build with AI?
+Yes. The Dusk Track Racing Game is a free browser racing game template on VibeFather, built with Three.js and shipping as static files. You get one page with a banked circuit, three laps, three rivals, a drift boost, checkpoint gates, a minimap and a podium. The prompt is free for personal, non-commercial use; commercial and client work needs Pro.
 
-### How do I change the three rivals and their colors in the Dusk Track Racing Game?
-Edit the RIVALS value in the content file as three comma-separated names, in teal, gold and dusk-blue order. The Dusk Track Racing Game keeps rival colors and numbers fixed for every variable set, so the names change but the three cars keep their assigned colors. The rivals hold fixed lines around the banked circuit.
+### How does the drift boost and the saved-lap ghost work in this racing game?
+Drifting fills a boost meter in the Dusk Track Racing Game, and the meter spends as a short burst of speed. Your best lap is saved in the browser and comes back as a translucent ghost car that repeats that lap. Both the boost bar and the ghost are part of the template as published, so you do not need to build them yourself.
 
-### Is the Dusk Track Racing Game free to use, and can I ship it as my own project?
-The Dusk Track Racing Game is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, client work and shipping it as your own product need Pro, which also includes the source code of the demos. The page shows the brief, stack and variables publicly.
+### What controls does the Dusk Track Racing Game use on a phone?
+Desktop play uses the keyboard. On narrow screens the Dusk Track Racing Game adds a circular steer pad plus gas, brake and drift buttons, placed clear of the minimap. The start panel becomes a bottom sheet that stays within 58 vh and scrolls inside itself, and the camera lifts so the car and sky fill the top of the screen.
 
-### What happens when I drive off the asphalt in the Dusk Track Racing Game?
-Off the asphalt the car slows, then returns to the last checkpoint gate instead of stalling. The Dusk Track Racing Game loop is 1000 meters with a banked sweeper, a hairpin, four gates and edge obstacles like hay bales, tire stacks and cones. Three laps end on a podium, and the HUD shows place, lap, time and speed.
+### Can I run the Dusk Track Racing Game as a static site without a backend?
+The Dusk Track Racing Game builds to static files with Vite, with no backend, server code or external APIs. The race, the rivals, the minimap and the ghost all run in the browser, and lap times stay in local storage. You can host the built files on any static host and the game plays the same way.
 
 ### How do I build a dusk track racing game with AI?
 Copy the prompt from this page or run npx vibefather add dusk-track-racing-game, replace [BRAND], [PLACE], [TRACK] and [CAR] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Dusk Track Racing Game demo?
-The Wickpenny dusk heat case was built by Grok 4.7 in Grok Build; the Bramble wick heat case was built by Grok 4.7 in Grok Build. Each build used the published prompt with nothing added.
+The Wickpenny dusk heat case was built by MiniMax M4 in MiniMax Code; the Wickpenny dusk heat case was built by Grok 4.7 in Grok Build; the Bramble wick heat case was built by Grok 4.7 in Grok Build. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Dusk Track Racing Game template use?
 Dusk Track Racing Game is a single-page site built with Three.js, with 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

@@ -27,10 +27,10 @@
 <sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/perfume-product-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/perfume-product-page/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/template-library-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/lumen-index/6d74b1e8-61ef-4995-9312-cc976ab35452/shot_desktop.bb2672d0d2.webp" width="100%" alt="Template Library Landing Page website template — live demo built by Claude Opus 5.5"></a><br>
+<a href="https://vibefather.ai/templates/template-library-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/template-library-landing-page/3e09db51-c28a-4a06-a5ab-699addbd2ab8/shot_desktop.164c334298.webp" width="100%" alt="Template Library Landing Page website template — live demo built by MiniMax M4 and Claude Opus 5.5"></a><br>
 <b><a href="../templates/template-library-landing-page">Template Library Landing Page</a></b><br>
 <sub>Near-black template-library landing with an auto-scrolling wall of browser demos and one acid-lime accent.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · <a href="https://vibefather.ai/templates/template-library-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/template-library-landing-page/prompt.md">Prompt</a></sub>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · <a href="https://vibefather.ai/templates/template-library-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/template-library-landing-page/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

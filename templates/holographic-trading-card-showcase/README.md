@@ -2,7 +2,7 @@
 
 > An interactive 3D holographic foil card showcase with six optical finishes, pack opening, binder, and deck builder.
 
-<a href="https://vibefather.ai/templates/holographic-trading-card-showcase?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/holographic-trading-card-showcase/f72ddf3e-b875-4025-a4d4-3b09b4463b2b/webp.d1b4009cde.webp" width="100%" alt="Holographic Trading Card Showcase — 3D Holographic Foil Collectible Card Showcase built by GPT-6.2 Sol and Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/holographic-trading-card-showcase?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/holographic-trading-card-showcase/03410584-7fd4-4d5c-a1f5-cfa781624c00/webp.6839a3dc33.webp" width="100%" alt="Holographic Trading Card Showcase — 3D Holographic Foil Collectible Card Showcase built by MiniMax M4, GLM-5.4, GPT-6.2 Sol, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/holographic-trading-card-showcase?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,12 +16,24 @@ Holographic Trading Card Showcase is a tactile collector showcase and pre-order 
 | Effects | Cursor Effects, 3D / WebGL, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/holographic-trading-card-showcase?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/holographic-trading-card-showcase?case=03410584-7fd4-4d5c-a1f5-cfa781624c00&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/holographic-trading-card-showcase/03410584-7fd4-4d5c-a1f5-cfa781624c00/shot_desktop.280cc6d40e.webp" width="100%" alt="Holographic Trading Card Showcase — Deep-sea bioluminescent card set, built by MiniMax M4 in MiniMax Code"></a><br>
+<b>Deep-sea bioluminescent card set</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/holographic-trading-card-showcase?case=03410584-7fd4-4d5c-a1f5-cfa781624c00&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/holographic-trading-card-showcase?case=41edcfba-e7b2-4b05-9b68-96a8d8d82e39&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/holographic-trading-card-showcase/41edcfba-e7b2-4b05-9b68-96a8d8d82e39/shot_desktop.5872ff1af8.webp" width="100%" alt="Holographic Trading Card Showcase — Deep-sea bioluminescent card set, built by GLM-5.4 in ZCode"></a><br>
+<b>Deep-sea bioluminescent card set</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 in ZCode · <a href="https://vibefather.ai/templates/holographic-trading-card-showcase?case=41edcfba-e7b2-4b05-9b68-96a8d8d82e39&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/holographic-trading-card-showcase?case=f72ddf3e-b875-4025-a4d4-3b09b4463b2b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/holographic-trading-card-showcase/f72ddf3e-b875-4025-a4d4-3b09b4463b2b/shot_desktop.92071b17ab.webp" width="100%" alt="Holographic Trading Card Showcase — Bathyal drift creature card set, built by GPT-6.2 Sol in Codex"></a><br>
@@ -32,6 +44,13 @@ Holographic Trading Card Showcase is a tactile collector showcase and pre-order 
 <a href="https://vibefather.ai/templates/holographic-trading-card-showcase?case=dfbae922-946c-4490-abc6-3f402f0a4b25&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/holographic-trading-card-showcase/dfbae922-946c-4490-abc6-3f402f0a4b25/shot_desktop.0ac6a4b243.webp" width="100%" alt="Holographic Trading Card Showcase — Deep-sea bioluminescent card set, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>Deep-sea bioluminescent card set</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/holographic-trading-card-showcase?case=dfbae922-946c-4490-abc6-3f402f0a4b25&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/holographic-trading-card-showcase?case=c01bf4d9-8af6-4287-a14e-4704a293ac0b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/holographic-trading-card-showcase/c01bf4d9-8af6-4287-a14e-4704a293ac0b/shot_desktop.aad554acee.webp" width="100%" alt="Holographic Trading Card Showcase — Deep-sea bioluminescent card set, built by Kimi K3.1 Pro in Kimi Code"></a><br>
+<b>Deep-sea bioluminescent card set</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/holographic-trading-card-showcase?case=c01bf4d9-8af6-4287-a14e-4704a293ac0b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
 </tr>
 </table>
@@ -55,33 +74,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie tabletop publisher: set [BRAND] and [SERIES_NAME] to your first set, swap the creature art for your characters, and keep the pack opening as a preview.
-- A trading card shop: keep the Collection Binder and Deck Builder, replace the booster box reservation with a stock request form for your own sealed product.
-- A fantasy illustrator: use the Detail Inspector and six foil finishes to present a portfolio series, with lore and stats rewritten as process notes.
-- A board game studio: relabel the deck synergy stats as team loadouts and use the pack sequence as a teaser for a crowdfunding campaign.
+- An indie tabletop publisher: set BRAND and SERIES_NAME to your card game, change BOX_PRICE and PACK_COUNT, and rewrite the lore for your own creatures.
+- A front-end designer's portfolio: keep the tilt and foil switcher, swap the card catalog for your interface or illustration pieces, and turn the binder into a project gallery.
+- A museum or aquarium shop: name BRAND after the institution, replace deep-sea creatures with your specimens, and use the reservation form for gift box pre-orders.
+- A creator launching a collectible drop: set SERIES_NAME to your series, adjust the booster box variables, and point the pack opening and deck builder at your own card set.
 
 ## FAQ
 
-### How do I add a wine club signup to a winery website built with AI?
-The Holographic Trading Card Showcase template is not a winery site, but its booster box reservation form is the pattern to copy. Ask your AI agent to replace the reservation form with a wine club signup, keep the local save behaviour, and label the fields for name, email and bottles per shipment. Then point the confirmation copy at your own mailing list instead of a checkout.
+### How do I change the brand, series name, box price and pack count in the Holographic Trading Card Showcase?
+The Holographic Trading Card Showcase template exposes four variables: BRAND, SERIES_NAME, BOX_PRICE and PACK_COUNT. Set them in the prompt before you generate the site, then rewrite every headline, paragraph and label that mentions the defaults so the copy matches your publisher, set and booster box. The template keeps all copy in one content file, so you can swap values later without touching the components.
 
-### Can I use the Holographic Trading Card Showcase for a client project?
-Commercial and client use of the Holographic Trading Card Showcase needs a Pro membership. The template is a Pro template, so the brief, stack and variables are public while the full prompt and the demo source code come with Pro. Free templates and every DESIGN.md are licensed for personal, non-commercial use only.
+### Can I use the Holographic Trading Card Showcase for a real client or commercial card series?
+Yes, with Pro. The Holographic Trading Card Showcase is a Pro template: Pro members see the full prompt and get the source code of the demos, which covers commercial and client use. Free templates' prompts and every DESIGN.md are licensed CC BY-NC 4.0 for personal, non-commercial use only, so a paid card series or client project needs Pro.
 
-### What are the six holographic foil finishes and how do I change them?
-The Holographic Trading Card Showcase ships with Rainbow, Galaxy, Cracked Ice, Etched Gold, Cosmos and Reverse foil treatments, each authored in CSS and shifting with viewing angle. To change them, ask your AI agent to restyle the foil layers in the stylesheet and keep the hover, touch drag and device orientation tilt intact. Visitors with reduced motion enabled see a static foil gradient instead.
+### What does the pack opening and collection binder actually do?
+The Holographic Trading Card Showcase runs a staged Tear, Fan Out, Flip and Rare-Card Flash pack opening, then saves pulled cards into localStorage. The Collection Binder filters owned cards by rarity, habitat type and foil finish, and any card opens in a Detail Inspector with ecological stats and lore. A 6-card expedition Deck Builder tracks live synergy stats, and the booster box reservation is stored locally with no live checkout.
 
-### How do the pack opening and collection binder work without a backend?
-The Holographic Trading Card Showcase runs entirely in the browser. Visitors rip virtual foil packs through a Tear, Fan Out, Flip and Rare-Card Flash sequence, and pulled cards, opened pack tally, the six-card deck and the booster box reservation all save to localStorage. There is no live checkout, no server code and no external API, so nothing is charged or shipped automatically.
+### How do the six holographic foil finishes respond to hover and touch?
+The Holographic Trading Card Showcase has six CSS optical foil treatments: Rainbow, Galaxy, Cracked Ice, Etched Gold, Cosmos and Reverse. Each card tilts in 3D perspective with directional specular glare and prismatic sparkle driven by mouse hover, mobile touch drag or device orientation, and the sheen shifts with viewing angle. When prefers-reduced-motion is on, the foil falls back to a calm static gradient.
 
-### How do I swap the deep-sea creatures for my own card artwork?
-The Holographic Trading Card Showcase draws its twelve deep-sea creatures as layered vector artwork in code, with stats, lore, rarity, habitat and foil type held in a catalog file. Ask your AI agent to replace those drawings with your own illustrations or image assets, then update the catalog entries so rarity, habitat and foil filters in the Collection Binder still match.
+### How do I reserve a booster box or add my own card artwork to the Holographic Trading Card Showcase?
+The Holographic Trading Card Showcase includes a local Booster Box reservation form that stores the request in localStorage, so it collects interest without a payment backend. To use your own creatures, replace the layered vector artwork and the seeded stats, lore, rarity, habitat and foil type for each card, then keep the six foil treatments and the tilt, glare and sparkle motion as they are.
 
 ### How do I build a holographic trading card showcase with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add holographic-trading-card-showcase, replace [BRAND], [SERIES_NAME], [BOX_PRICE] and [PACK_COUNT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Holographic Trading Card Showcase demo?
-The Bathyal drift creature card set case was built by GPT-6.2 Sol in Codex; the Deep-sea bioluminescent card set case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Deep-sea bioluminescent card set case was built by MiniMax M4 in MiniMax Code; the Deep-sea bioluminescent card set case was built by GLM-5.4 in ZCode; the Bathyal drift creature card set case was built by GPT-6.2 Sol in Codex; the Deep-sea bioluminescent card set case was built by Gemini 4 Neon in Antigravity; the Deep-sea bioluminescent card set case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Holographic Trading Card Showcase template use?
 Holographic Trading Card Showcase is a single-page site built with React and Tailwind CSS, with cursor effects, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

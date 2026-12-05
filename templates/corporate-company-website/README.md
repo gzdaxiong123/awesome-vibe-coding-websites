@@ -2,7 +2,7 @@
 
 > An enterprise corporate site for a diversified industrial group with investor charts, global map, and newsroom.
 
-<a href="https://vibefather.ai/templates/corporate-company-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/corporate-company-website/faf9f86b-f892-4ea7-966b-e2528600f9d3/webp.a95654d4f6.webp" width="100%" alt="Corporate Company Website — Industrial Enterprise &amp; Investor Relations Site built by GPT-6.2 Sol and Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/corporate-company-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/corporate-company-website/812fe3db-fbb4-4962-845c-8b6ad34c8d2b/webp.e43a5bc216.webp" width="100%" alt="Corporate Company Website — Industrial Enterprise &amp; Investor Relations Site built by MiniMax M4, GPT-6.2 Sol, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/corporate-company-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,7 +16,7 @@ Corporate Company Website is a multi-page enterprise template designed for diver
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + lucide-react |
 | Pages | 6 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/corporate-company-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -24,14 +24,26 @@ Corporate Company Website is a multi-page enterprise template designed for diver
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/corporate-company-website?case=812fe3db-fbb4-4962-845c-8b6ad34c8d2b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/corporate-company-website/812fe3db-fbb4-4962-845c-8b6ad34c8d2b/shot_desktop.28793e4568.webp" width="100%" alt="Corporate Company Website — Swiss industrial rail &amp; energy group, built by MiniMax M4 in MiniMax Code"></a><br>
+<b>Swiss industrial rail &amp; energy group</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/corporate-company-website?case=812fe3db-fbb4-4962-845c-8b6ad34c8d2b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/corporate-company-website?case=faf9f86b-f892-4ea7-966b-e2528600f9d3&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/corporate-company-website/faf9f86b-f892-4ea7-966b-e2528600f9d3/shot_desktop.35d4e637bf.webp" width="100%" alt="Corporate Company Website — Dutch materials &amp; grid storage group, built by GPT-6.2 Sol in Codex"></a><br>
 <b>Dutch materials &amp; grid storage group</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol in Codex · <a href="https://vibefather.ai/templates/corporate-company-website?case=faf9f86b-f892-4ea7-966b-e2528600f9d3&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/corporate-company-website?case=328fc7d5-d87a-45a3-b0f4-6d8ac04ae1b3&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/corporate-company-website/328fc7d5-d87a-45a3-b0f4-6d8ac04ae1b3/shot_desktop.4e53083f58.webp" width="100%" alt="Corporate Company Website — Swiss industrial rail &amp; energy group, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>Swiss industrial rail &amp; energy group</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/corporate-company-website?case=328fc7d5-d87a-45a3-b0f4-6d8ac04ae1b3&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/corporate-company-website?case=ec2c03b5-b9a6-4173-9c5e-7e8e76bccd8e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/corporate-company-website/ec2c03b5-b9a6-4173-9c5e-7e8e76bccd8e/shot_desktop.05c4ca75d4.webp" width="100%" alt="Corporate Company Website — Swiss industrial rail &amp; energy group, built by Kimi K3.1 Pro in Kimi Code"></a><br>
+<b>Swiss industrial rail &amp; energy group</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/corporate-company-website?case=ec2c03b5-b9a6-4173-9c5e-7e8e76bccd8e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
 </tr>
 </table>
@@ -55,33 +67,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A renewable energy developer: set BRAND and HQ_CITY to your company, rename the three divisions to solar, wind and storage, and replace the share-price series with your own project pipeline figures.
-- A mid-cap infrastructure fund: keep the investor relations route but swap the quarterly table for fund performance, and point the contact form's Investor Relations option at your IR inbox.
-- A manufacturing group preparing for a listing: use the by-the-numbers band for output and capacity, add your regional plants to the global map, and mark every financial figure as illustrative until audited.
-- A trade association or industry body: repurpose the newsroom for member updates and the leadership grid for your board, and route Media inquiries to your press contact.
+- An energy storage group: set BRAND and TICKER, rename the three divisions to your battery, grid and materials units, and link the investor report cards to your filings.
+- A municipal rail contractor: point HQ_CITY at your base, replace the global map offices with your project regions, and route procurement inquiries through the contact form.
+- A family-owned manufacturing holding: set CEO_NAME to your chair, swap the leadership grid for your board, and use the sustainability progress rings for your emissions targets.
+- A trade press or analyst audience: keep the newsroom filter, publish your quarterly commentary as articles, and set the investor events schedule to your earnings calls.
 
 ## FAQ
 
-### What is a company profile template and is this corporate website one?
-A company profile template is a pre-built structure for presenting a business: who it is, what it owns, how it performs and who leads it. The Corporate Company Website template on VibeFather is a full version of that idea, with six hash-routed views covering an executive overview, three business divisions, investor relations, sustainability, newsroom, leadership, careers and a routed contact form.
+### What is included in the Corporate Company Website template?
+The Corporate Company Website template is a six-page enterprise site with hash-routed views: an executive overview with a dusk hero, three business division deep-dives, an animated performance band, and an SVG global presence map with regional office cards. It also includes Investor Relations with a share-price chart, quarterly results table, report cards and events schedule, plus Sustainability, a filterable Newsroom, Leadership and Careers, and a contact form that routes by inquiry type.
 
-### How do I change the company name, ticker, headquarters and CEO in the Corporate Company Website?
-Set the BRAND, TICKER, HQ_CITY and CEO_NAME variables in the Corporate Company Website template, then rewrite the headlines, paragraphs and labels that reference the default values so the prose matches your group. Keep the same length, tone and structure, and keep all copy, image paths and links in one content file so the site can be swapped later without touching layout.
+### How do I adapt the Corporate Company Website to my own company?
+Swap the four variables: set BRAND to your group name, TICKER to your symbol, HQ_CITY to your headquarters and CEO_NAME to your chief executive. Then rewrite the division names, regional offices, financial sample series, sustainability targets, newsroom articles, leadership bios and open roles in the content file. The layout, navy and teal palette, typography and motion stay as designed, so the site keeps its corporate tone while carrying your own story.
 
-### Can I use the Corporate Company Website template for a client's investor relations page?
-Yes, with Pro. The Corporate Company Website template is a Pro template, and commercial or client work needs Pro access, which also gives you the full prompt and the demo source code. The share-price chart, quarterly results table, report cards and investor events schedule are illustrative sample data, so replace every figure with the client's own before publishing.
+### Are the investor charts and financial figures on the Corporate Company Website real?
+No. Every share-price chart, quarterly results table and financial KPI in the Corporate Company Website template is marked as illustrative sample data. The chart has timeframe toggles and the quarterly table is interactive, but the numbers are placeholders for demonstration. Replace them with your own figures and keep the sample-data badges until you do, or remove the badges once the data is genuine and verified.
 
-### What corporate website examples does the Corporate Company Website template include?
-Two live demos built from the same prompt show how far the Corporate Company Website template stretches: a Swiss industrial rail and energy group built with Gemini 4 Neon in Antigravity, and a Dutch materials and grid storage group built with GPT-6.2 Sol in Codex. Both keep the dusk photography, navy, teal and copper palette, and the investor and newsroom views.
+### Can I use the Corporate Company Website template for a client project?
+Commercial and client use of the Corporate Company Website template requires Pro access. Pro members see the full prompt and get the source code of the demos, which is what you need to hand a finished site to a client. Free templates' prompts and every DESIGN.md are for personal, non-commercial use only. The site is in English and built with React, Tailwind CSS and Vite, producing static files you can host anywhere.
 
-### How do I add a new business division or regional office to the Corporate Company Website?
-Add the division or office to the template's data file, keyed from BRAND, TICKER, HQ_CITY and CEO_NAME. The Corporate Company Website template keeps divisions, regional offices, financial sample series, sustainability targets, newsroom articles, leadership bios and open roles in that one data file, so the overview, the global presence map and the regional office cards update together.
+### What should I change first in the Corporate Company Website template?
+Start with the four variables: BRAND, TICKER, HQ_CITY and CEO_NAME. Then replace the three business division deep-dives with your own segments, update the global presence map's regional office cards, and rewrite the Investor Relations sample series and quarterly table with your figures. After that, swap the newsroom articles, leadership bios and careers roles. Check the contact form's inquiry routing still matches your departments before publishing.
 
 ### How do I build a corporate company website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add corporate-company-website, replace [BRAND], [TICKER], [HQ_CITY] and [CEO_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Corporate Company Website demo?
-The Dutch materials & grid storage group case was built by GPT-6.2 Sol in Codex; the Swiss industrial rail & energy group case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Swiss industrial rail & energy group case was built by MiniMax M4 in MiniMax Code; the Dutch materials & grid storage group case was built by GPT-6.2 Sol in Codex; the Swiss industrial rail & energy group case was built by Gemini 4 Neon in Antigravity; the Swiss industrial rail & energy group case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Corporate Company Website template use?
 Corporate Company Website is a 6-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

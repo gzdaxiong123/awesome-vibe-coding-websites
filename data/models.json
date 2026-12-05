@@ -1,10 +1,21 @@
 [
   {
+    "slug": "minimax-m4",
+    "name": "MiniMax M4",
+    "vendor": "MiniMax",
+    "sites": 83,
+    "templates": 83,
+    "tools": [
+      "MiniMax Code"
+    ],
+    "url": "https://vibefather.ai/models/minimax-m4"
+  },
+  {
     "slug": "glm-5-4",
     "name": "GLM-5.4",
     "vendor": "Zhipu AI",
-    "sites": 45,
-    "templates": 45,
+    "sites": 100,
+    "templates": 100,
     "tools": [
       "ZCode"
     ],
@@ -14,8 +25,8 @@
     "slug": "gpt-6-2-sol",
     "name": "GPT-6.2 Sol",
     "vendor": "OpenAI",
-    "sites": 36,
-    "templates": 36,
+    "sites": 84,
+    "templates": 84,
     "tools": [
       "Codex"
     ],
@@ -71,8 +82,8 @@
     "slug": "kimi-k3-1-pro",
     "name": "Kimi K3.1 Pro",
     "vendor": "Moonshot AI",
-    "sites": 108,
-    "templates": 108,
+    "sites": 182,
+    "templates": 182,
     "tools": [
       "Kimi Code"
     ],
@@ -93,8 +104,8 @@
     "slug": "claude-opus-5-5",
     "name": "Claude Opus 5.5",
     "vendor": "Anthropic",
-    "sites": 73,
-    "templates": 59,
+    "sites": 76,
+    "templates": 62,
     "tools": [
       "Claude Code",
       "Cursor"

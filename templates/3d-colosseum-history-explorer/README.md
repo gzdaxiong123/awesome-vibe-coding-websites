@@ -2,7 +2,7 @@
 
 > Explore an ancient amphitheater through arches, cutaways and changing construction states.
 
-<a href="https://vibefather.ai/templates/3d-colosseum-history-explorer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-colosseum-history-explorer/a6bd31ab-6cf3-4ecc-ab6f-7f39ac2de9de/webp.adababc658.webp" width="100%" alt="3D Colosseum History Explorer — Interactive Roman Amphitheater Study built by GPT-6.1 Sol"></a>
+<a href="https://vibefather.ai/templates/3d-colosseum-history-explorer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-colosseum-history-explorer/09136cc4-8a8c-4406-9fa3-b303960cdc35/webp.1ac3b96268.webp" width="100%" alt="3D Colosseum History Explorer — Interactive Roman Amphitheater Study built by MiniMax M4, Kimi K3.1 Pro and GPT-6.1 Sol"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-colosseum-history-explorer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -22,12 +22,24 @@ The prompt suits educators, museum prototypes and architecture studies that need
 | Effects | Drag & Physics, 3D / WebGL, Micro-interactions |
 | Stack | Vite + TypeScript + Vanilla CSS + three |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.1 Sol](../../models/gpt-6-1-sol.md) in Codex |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.1 Sol](../../models/gpt-6-1-sol.md) in Codex |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/3d-colosseum-history-explorer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-colosseum-history-explorer?case=09136cc4-8a8c-4406-9fa3-b303960cdc35&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-colosseum-history-explorer/09136cc4-8a8c-4406-9fa3-b303960cdc35/shot_desktop.ec974152d7.webp" width="100%" alt="3D Colosseum History Explorer — Architectural field study, built by MiniMax M4 in MiniMax Code"></a><br>
+<b>Architectural field study</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/3d-colosseum-history-explorer?case=09136cc4-8a8c-4406-9fa3-b303960cdc35&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-colosseum-history-explorer?case=9bf0ec59-2631-4794-ae15-5a97423555a1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-colosseum-history-explorer/9bf0ec59-2631-4794-ae15-5a97423555a1/shot_desktop.f3be441432.webp" width="100%" alt="3D Colosseum History Explorer — Architectural field study, built by Kimi K3.1 Pro in Kimi Code"></a><br>
+<b>Architectural field study</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/3d-colosseum-history-explorer?case=9bf0ec59-2631-4794-ae15-5a97423555a1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-colosseum-history-explorer?case=a6bd31ab-6cf3-4ecc-ab6f-7f39ac2de9de&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-colosseum-history-explorer/a6bd31ab-6cf3-4ecc-ab6f-7f39ac2de9de/shot_desktop.3a065c18ec.webp" width="100%" alt="3D Colosseum History Explorer — Architectural field study, built by GPT-6.1 Sol in Codex"></a><br>
@@ -61,33 +73,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A university classics department: set [BRAND] to the faculty, make [EDITION] a course exhibit, and rewrite the four learning stops for your syllabus topics.
-- A city archaeology museum: use [BRAND] as the museum name, tune [ACCENT] to your signage, and link the source note to your own collection page.
-- An architecture studio teaching spatial analysis: set [AUDIENCE] to first-year students and rewrite the state labels to match your own construction phases.
-- A heritage tourism board: set [EDITION] to a visitor exhibit, keep the guided tour for walk-in audiences, and point the further reading link to local site information.
+- A university classics department: set BRAND to the department, EDITION to a course exhibit and rewrite the four learning stops for your syllabus.
+- A city archaeology museum: use ACCENT for your signage color and rewrite the state slider labels as your own reconstruction phases.
+- An architecture school: keep the cutaway, set AUDIENCE to first-year students and rewrite the hotspot notes around structure and materials.
+- A heritage tourism site: set BRAND to your destination and rewrite the guided tour notes as an orientation for first-time visitors.
 
 ## FAQ
 
-### How do I change the studio name, exhibit title and audience on the 3D Colosseum History Explorer?
-The 3D Colosseum History Explorer template keeps four variables in one content module: BRAND for the learning studio name, EDITION for the exhibit title, AUDIENCE for who the exhibit addresses, and ACCENT for the interface color. Set those values and rewrite every headline, paragraph and label to match, keeping the same length and tone. The architectural subject stays the Colosseum.
+### What can visitors actually do in the 3D Colosseum History Explorer?
+Visitors to the 3D Colosseum History Explorer drag to orbit the code-built limestone model, zoom toward the arena and choose features from a list. A state slider moves the building from foundations through rising arches to a weathered ruin, a cutaway removes a front section to show seating and underground routes, and four learning stops explain the arena floor, hypogeum, seating tiers and shade canopy. A guided tour adds pause, previous, next and exit controls.
 
-### What does the construction state slider in the 3D Colosseum History Explorer actually show?
-The 3D Colosseum History Explorer template includes a state scrubber that moves the model from foundations through rising arches and a completed interpretation to a weathered ruin. The labels describe physical states rather than calendar years, so no dates appear. Each state pairs the model with a short explanation, and the cutaway stays available as the structure changes.
+### How do I turn the Colosseum explorer into a museum exhibit for my own collection?
+Set BRAND to your museum or studio name, EDITION to your exhibit title, AUDIENCE to your visitors and ACCENT to your house color. Then rewrite the state explanations, hotspot notes and labels in the single content module so they match your subject and tone. The prompt asks you to keep the architectural structure but rewrite every headline and paragraph for your values, which makes a separate museum edition straightforward.
 
-### What are the four learning stops in the 3D Colosseum History Explorer?
-The 3D Colosseum History Explorer template includes four learning stops covering the arena floor, the hypogeum below it, the seating tiers and the shade canopy. Selecting a stop moves the camera to a useful view and shows a short note beside the scene. Visitors can explore freely or follow a guided tour with pause, previous, next and exit controls.
+### Can I use the 3D Colosseum History Explorer for a client or a paid course?
+The 3D Colosseum History Explorer is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the source code of the demos, which is what you need to rebrand it for a client or a paid course. Free prompts and every DESIGN.md on VibeFather are licensed for personal, non-commercial use only.
 
-### Can I adapt the 3D Colosseum History Explorer for a museum prototype or a classroom?
-The 3D Colosseum History Explorer template suits educators, museum prototypes and architecture studies that need a spatial explanation rather than a long article. Set BRAND to your institution, EDITION to the exhibit name and AUDIENCE to your visitors or students, then rewrite the state and hotspot copy in the single content module. The model labels reconstructed details as interpretive and proportions as approximate.
+### Does the Colosseum model need downloaded 3D assets or an outside API?
+No. The 3D Colosseum History Explorer builds the entire amphitheater from original procedural geometry, canvas textures and shaders inside Three.js, so there is no downloaded architectural asset, no backend and no external API. The build outputs static files, which means you can host the exhibit anywhere that serves a static site and the model still loads immediately.
 
-### Does the 3D Colosseum History Explorer need downloaded 3D models or external services to run?
-The 3D Colosseum History Explorer template builds the entire amphitheater from code using Three.js, with original procedural meshes, canvas textures and shaders rather than a downloaded architectural asset. The stack is Vite, TypeScript and Vanilla CSS with no backend, no server code and no external APIs, and the build outputs static files you can host anywhere. A settled high-quality model renders immediately on load.
+### What should I change first in the 3D Colosseum History Explorer prompt?
+Start with the four variables: BRAND, EDITION, AUDIENCE and ACCENT. Then rewrite the copy in the content module, because the default text is written for the default values and the prompt asks you to match tone and length for your own. Check the learning stop notes and the interpretive labels next, since they carry the educational claim of the exhibit.
 
 ### How do I build a 3D colosseum history explorer with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-colosseum-history-explorer, replace [BRAND], [EDITION], [AUDIENCE] and [ACCENT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Colosseum History Explorer demo?
-The Architectural field study case was built by GPT-6.1 Sol in Codex; the Museum learning edition case was built by GPT-6.1 Sol in Codex. Each build used the published prompt with nothing added.
+The Architectural field study case was built by MiniMax M4 in MiniMax Code; the Architectural field study case was built by Kimi K3.1 Pro in Kimi Code; the Architectural field study case was built by GPT-6.1 Sol in Codex; the Museum learning edition case was built by GPT-6.1 Sol in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Colosseum History Explorer template use?
 3D Colosseum History Explorer is a single-page site built with Plain HTML and Three.js, with drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

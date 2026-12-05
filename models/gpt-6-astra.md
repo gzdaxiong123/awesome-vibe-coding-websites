@@ -4,7 +4,7 @@
 
 [See them live on VibeFather →](https://vibefather.ai/models/gpt-6-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model)
 
-**Compare GPT-6 Astra with:** [Gemini 4 Carbon](../compare/gemini-4-carbon-vs-gpt-6-astra.md) <sub>5</sub> · [Gemini 4 Neon](../compare/gemini-4-neon-vs-gpt-6-astra.md) <sub>5</sub> · [Claude Opus 5.5](../compare/claude-opus-5-5-vs-gpt-6-astra.md) <sub>5</sub> · [GLM-5.4](../compare/glm-5-4-vs-gpt-6-astra.md) <sub>4</sub> · [Claude Sonnet 5.5](../compare/claude-sonnet-5-5-vs-gpt-6-astra.md) <sub>4</sub>
+**Compare GPT-6 Astra with:** [GLM-5.4](../compare/glm-5-4-vs-gpt-6-astra.md) <sub>7</sub> · [MiniMax M4](../compare/gpt-6-astra-vs-minimax-m4.md) <sub>6</sub> · [Gemini 4 Carbon](../compare/gemini-4-carbon-vs-gpt-6-astra.md) <sub>5</sub> · [Gemini 4 Neon](../compare/gemini-4-neon-vs-gpt-6-astra.md) <sub>5</sub> · [Kimi K3.1 Pro](../compare/gpt-6-astra-vs-kimi-k3-1-pro.md) <sub>5</sub> · [Claude Opus 5.5](../compare/claude-opus-5-5-vs-gpt-6-astra.md) <sub>5</sub> · [Claude Sonnet 5.5](../compare/claude-sonnet-5-5-vs-gpt-6-astra.md) <sub>4</sub> · [GPT-6.2 Sol](../compare/gpt-6-2-sol-vs-gpt-6-astra.md) <sub>1</sub>
 
 <table>
 <tr>
@@ -45,14 +45,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/generative-art-studio-website?case=83a8bf8a-4fe1-43c8-95c9-8e0cf0bc697c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/generative-art-studio-website/83a8bf8a-4fe1-43c8-95c9-8e0cf0bc697c/shot_desktop.1d23e419e9.webp" width="100%" alt="Generative Art Studio Website built by GPT-6 Astra in Codex"></a><br>
-<b><a href="../templates/generative-art-studio-website">Generative Art Studio Website</a></b><br>
-<sub>Generative print studio · Codex · <a href="https://vibefather.ai/templates/generative-art-studio-website?case=83a8bf8a-4fe1-43c8-95c9-8e0cf0bc697c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/retro-desktop-os-portfolio?case=eec64383-7a25-4814-b3e8-a20916f5b650&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/retro-desktop-os-portfolio/eec64383-7a25-4814-b3e8-a20916f5b650/shot_desktop.f97fcc04d9.webp" width="100%" alt="Retro Desktop OS Portfolio built by GPT-6 Astra in Codex"></a><br>
 <b><a href="../templates/retro-desktop-os-portfolio">Retro Desktop OS Portfolio</a></b> <sup>PRO</sup><br>
 <sub>Motion designer portfolio · Codex · <a href="https://vibefather.ai/templates/retro-desktop-os-portfolio?case=eec64383-7a25-4814-b3e8-a20916f5b650&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/generative-art-studio-website?case=83a8bf8a-4fe1-43c8-95c9-8e0cf0bc697c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/generative-art-studio-website/83a8bf8a-4fe1-43c8-95c9-8e0cf0bc697c/shot_desktop.1d23e419e9.webp" width="100%" alt="Generative Art Studio Website built by GPT-6 Astra in Codex"></a><br>
+<b><a href="../templates/generative-art-studio-website">Generative Art Studio Website</a></b><br>
+<sub>Generative print studio · Codex · <a href="https://vibefather.ai/templates/generative-art-studio-website?case=83a8bf8a-4fe1-43c8-95c9-8e0cf0bc697c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 <tr>

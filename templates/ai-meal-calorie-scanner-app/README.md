@@ -2,7 +2,7 @@
 
 > Mobile-first AI meal scanner & macro tracking PWA with animated ingredient callouts, macro rings, water counter and 7-day trends.
 
-<a href="https://vibefather.ai/templates/ai-meal-calorie-scanner-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/ai-meal-calorie-scanner-app/397f528b-e46f-4937-bdb1-55a168afc384/webp.270657862c.webp" width="100%" alt="AI Meal Calorie Scanner App — Mobile-First AI Meal &amp; Calorie PWA App built by Kimi K3.1 Pro"></a>
+<a href="https://vibefather.ai/templates/ai-meal-calorie-scanner-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/ai-meal-calorie-scanner-app/24770fce-4407-4688-9f91-437f8b3d7705/webp.741a9558fc.webp" width="100%" alt="AI Meal Calorie Scanner App — Mobile-First AI Meal &amp; Calorie PWA App built by GPT-6.2 Sol and Kimi K3.1 Pro"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/ai-meal-calorie-scanner-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ AI Meal Calorie Scanner App is a crisp, daylight-toned mobile-first wellness and
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
 | Access | Free for personal and non-commercial use (CC BY-NC 4.0) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/ai-meal-calorie-scanner-app?case=24770fce-4407-4688-9f91-437f8b3d7705&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/ai-meal-calorie-scanner-app/24770fce-4407-4688-9f91-437f8b3d7705/shot_desktop.8272ea0213.webp" width="100%" alt="AI Meal Calorie Scanner App — Plant-forward nutrition log PWA, built by GPT-6.2 Sol in Codex"></a><br>
+<b>Plant-forward nutrition log PWA</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol in Codex · <a href="https://vibefather.ai/templates/ai-meal-calorie-scanner-app?case=24770fce-4407-4688-9f91-437f8b3d7705&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/ai-meal-calorie-scanner-app?case=397f528b-e46f-4937-bdb1-55a168afc384&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/ai-meal-calorie-scanner-app/397f528b-e46f-4937-bdb1-55a168afc384/shot_desktop.7cb9403ffc.webp" width="100%" alt="AI Meal Calorie Scanner App — AI photo meal &amp; macro tracker, built by Kimi K3.1 Pro in Kimi Code"></a><br>
 <b>AI photo meal &amp; macro tracker</b><br>
@@ -50,33 +55,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A nutrition coaching practice: set [BRAND] to the practice name, [DAILY_GOAL_KCAL] to a typical client target, and replace the six sample dishes with meals from your own plan.
-- A meal-kit or prepared-food startup: swap the six overhead dish photos and ingredient pins for your menu items, and point the Featured Scan at your best-selling bowl.
-- A personal trainer building a habit app: set [USER_NAME] to a sample client, keep the water counter and 7-day trends, and rewrite meal slots around training days.
-- A wellness content creator: set [BRAND] to your channel, use [FEATURED_SCAN] for a recipe you promote, and rewrite the diary labels in your own voice.
+- A plant-based meal planner: set BRAND to your service, swap the six sample dishes for your recipes and rewrite the ingredient pins to your own calorie and macro data.
+- A personal trainer's client portal: set USER_NAME per client, raise DAILY_GOAL_KCAL to their target and use the 7-Day Trends view as a weekly check-in screen.
+- A workplace wellness pilot: keep the water tracker and diary, set BRAND to the program name and relabel the meal slots to match your cafeteria's service times.
+- A recipe creator's demo app: set FEATURED_SCAN to your signature dish and replace the sample photos with your own overhead shots so the scan studio shows your food.
 
 ## FAQ
 
-### Is there a free AI meal calorie scanner app template I can build with AI?
-The AI Meal Calorie Scanner App template on VibeFather is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and the page includes a live demo built by Kimi K3.1 Pro in Kimi Code. Commercial or client work needs Pro, which also brings the source code of the demos.
+### Is the AI Meal Calorie Scanner App template free to use?
+The AI Meal Calorie Scanner App template is free for personal, non-commercial use, and its prompt and DESIGN.md are available under CC BY-NC 4.0. Commercial and client work, plus the source code of the live demos, requires Pro. The page shows the brief, stack and variables publicly, and the full prompt to Pro members.
 
-### How does the simulated meal scan and portion multiplier work in the AI Meal Calorie Scanner App template?
-The Scan a Meal studio in the AI Meal Calorie Scanner App template preloads a featured dish and lets you pick from six sample meals or type a custom description, then runs a short animated scan sweep. It reveals ingredient callout pins with calorie figures and a Portion Multiplier slider from 0.5x to 2.0x that recalculates calories and macros live before you log the meal to Today's Diary.
+### How do I change the daily calorie goal and the featured scanned meal in the AI Meal Calorie Scanner App?
+Open the template's variable block and set DAILY_GOAL_KCAL to your target, FEATURED_SCAN to the dish you want preloaded in the Scan Studio, BRAND to your app name and USER_NAME to the member's first name. The prompt asks the agent to rewrite every headline, paragraph and label to match the new values, so the calorie ring and scan panel read correctly out of the box.
 
-### What can I change first to make the AI Meal Calorie Scanner App template my own wellness product?
-Start with the template variables: set [BRAND] to your app name, [USER_NAME] to the member shown in the rail and portrait card, [DAILY_GOAL_KCAL] to your daily target, and [FEATURED_SCAN] to the dish that should open in the Scan Studio. Then swap the six overhead meal photos and their ingredient data in the content file to match your own food library.
+### Does the AI Meal Calorie Scanner App really scan food photos with AI?
+The AI Meal Calorie Scanner App simulates scanning. Users pick one of six sample dishes or type a custom meal description, then an animated scan sweep reveals ingredient callout pins with calorie and macro figures. The figures come from the template's sample content, not from an image-recognition API, and the app is labeled an illustrative wellness tracker with no medical claims.
 
-### Does the AI Meal Calorie Scanner App template save meals and water intake between visits?
-Yes. The AI Meal Calorie Scanner App template keeps logged meals, portion adjustments, saved favorites and water taps in localStorage, so the calorie and macro rings, the water counter and the 7-day intake trend chart reflect what a visitor entered when they return. There is no backend or external API, so all data stays in the browser.
+### How does the portion multiplier and water tracker work in the AI Meal Calorie Scanner App?
+The Portion Multiplier slider in the Scan Studio runs from 0.5x to 2.0x and recalculates total calories and macros live before you press Log to Today. The water tracker adds 250ml per tap and shows glasses out of eight. Logged meals, portion changes, favorites and water taps persist in localStorage, so the diary and rings keep their state on reload.
 
-### Can I use the AI Meal Calorie Scanner App template for a nutrition coaching or dietitian business?
-Commercial and client use of the AI Meal Calorie Scanner App template requires Pro. For a coaching business, set [BRAND] and [DAILY_GOAL_KCAL] to the practice, rewrite the sample meals and ingredient pins around your own plans, and keep the illustrative wellness note visible, since the template makes no medical claims and is a tracker interface rather than a clinical tool.
+### Can I turn the AI Meal Calorie Scanner App into a nutrition app for my own startup?
+Yes. Set BRAND to your product name, USER_NAME to the member's first name, DAILY_GOAL_KCAL to your target and FEATURED_SCAN to your spotlight dish, then replace the six sample meal photos and their ingredient data with your own. The four views (Today, Scan Studio, Meal Diary, 7-Day Trends) and the localStorage logging stay as built, and commercial use needs Pro.
 
 ### How do I build an AI meal calorie scanner app with AI?
-Copy the prompt from this page or run npx vibefather add ai-meal-calorie-scanner-app, replace [BRAND], [USER_NAME], [DAILY_GOAL_KCAL] and [FEATURED_SCAN] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the prompt from this page or run npx vibefather add ai-meal-calorie-scanner-app, replace [BRAND], [USER_NAME], [DAILY_GOAL_KCAL] and [FEATURED_SCAN] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the AI Meal Calorie Scanner App demo?
-The AI photo meal & macro tracker case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added.
+The Plant-forward nutrition log PWA case was built by GPT-6.2 Sol in Codex; the AI photo meal & macro tracker case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the AI Meal Calorie Scanner App template use?
 AI Meal Calorie Scanner App is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

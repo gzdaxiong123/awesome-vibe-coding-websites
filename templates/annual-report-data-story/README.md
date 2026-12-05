@@ -2,7 +2,7 @@
 
 > A scrolling annual report with count-up numbers, charts that draw themselves and a dot-grid office map.
 
-<a href="https://vibefather.ai/templates/annual-report-data-story?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/annual-report-data-story/358dff4a-4625-4046-8601-4e6d1fe10b5e/webp.4d6ccfd19c.webp" width="100%" alt="Annual Report Data Story — Scroll Data Story Annual Report with Charts built by Claude Opus 5.5 and Claude Sonnet 5.5"></a>
+<a href="https://vibefather.ai/templates/annual-report-data-story?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/annual-report-data-story/10b957a6-9840-4103-a6ea-0647a5b74dda/webp.e5e1284e6e.webp" width="100%" alt="Annual Report Data Story — Scroll Data Story Annual Report with Charts built by Kimi K3.1 Pro, Claude Opus 5.5 and Claude Sonnet 5.5"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/annual-report-data-story?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -22,7 +22,7 @@ To adapt it, replace the values in one content file: names, figures, chapter cla
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + TypeScript + Tailwind CSS 3.4 + gsap + pdf-lib |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Claude Code |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Claude Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/annual-report-data-story?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -30,10 +30,17 @@ To adapt it, replace the values in one content file: names, figures, chapter cla
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/annual-report-data-story?case=10b957a6-9840-4103-a6ea-0647a5b74dda&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/annual-report-data-story/10b957a6-9840-4103-a6ea-0647a5b74dda/shot_desktop.d087844c81.webp" width="100%" alt="Annual Report Data Story — Cold chain freight company, built by Kimi K3.1 Pro in Kimi Code"></a><br>
+<b>Cold chain freight company</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/annual-report-data-story?case=10b957a6-9840-4103-a6ea-0647a5b74dda&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/annual-report-data-story?case=358dff4a-4625-4046-8601-4e6d1fe10b5e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/annual-report-data-story/358dff4a-4625-4046-8601-4e6d1fe10b5e/shot_desktop.e88877d996.webp" width="100%" alt="Annual Report Data Story — Cold chain freight company, built by Claude Opus 5.5 in Claude Code"></a><br>
 <b>Cold chain freight company</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 in Claude Code · <a href="https://vibefather.ai/templates/annual-report-data-story?case=358dff4a-4625-4046-8601-4e6d1fe10b5e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/annual-report-data-story?case=53661be3-9259-42a3-a6e2-f280aa2c5f20&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/annual-report-data-story/53661be3-9259-42a3-a6e2-f280aa2c5f20/shot_desktop.11f7c3fd05.webp" width="100%" alt="Annual Report Data Story — Clean water nonprofit, built by Claude Sonnet 5.5 in Claude Code"></a><br>
 <b>Clean water nonprofit</b><br>
@@ -62,36 +69,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A venture fund writing to its backers: set BRAND to the fund, BUSINESS to its thesis, swap revenue mix for portfolio sectors and the offices map for portfolio companies by city.
-- A membership nonprofit reporting to donors: keep the seven chapters, recast the numbers as donors served and funds spent, and set LEADER to your executive director's letter.
-- A public company founder publishing numbers in the open: use REPORT_YEAR on the cover, replace the invented figures with your reported ones and point the PDF download at your filing.
-- A sustainability or impact team: set HERO_IMAGE to a wide site photo, rewrite the growth chapter as emissions or reach, and keep the dot-grid map for project locations.
+- A nonprofit reporting to donors: set [BRAND] to your charity, [BUSINESS] to your programs, and swap the revenue mix for where each donation went.
+- An investment fund writing to backers: use [LEADER] for the managing partner's letter and replace the office map with portfolio companies by region.
+- A startup founder publishing numbers in public: set [REPORT_YEAR], keep the four headline figures, and rewrite each chapter claim around growth and runway.
+- A membership organization: point the offices chapter at chapters and member counts, and set the download chapter to your annual review PDF.
 
 ## FAQ
 
-### How do I put my own numbers into the Annual Report Data Story template?
-The Annual Report Data Story template keeps every figure in one content file, with sections for the cover, the year in numbers, growth, quarters, revenue mix, offices, the letter and the download. Replace the values there and the count-up numbers, line chart, bars, donut and dot-grid map all read from the same source. Keep the figures consistent with each other whenever you rewrite them, and leave the sample data label in place until they are real.
+### What sections does the Annual Report Data Story template include?
+The Annual Report Data Story template is a single scrolling page in seven chapters: the cover, the year in numbers, growth, revenue mix, global offices, a letter from the chief executive and a PDF download. Each chapter makes one point. Full-screen numbers count up, a sticky line chart steps through years, bars rise in sequence, donut segments sweep open and a dot-grid map pulses over each office.
 
-### Can I use the Annual Report Data Story template for a nonprofit donor report instead of a company?
-Yes. The Annual Report Data Story template ships with two demos, a cold chain freight company and a clean water nonprofit, and the second shows the layout holds when the subject changes. Set BRAND and BUSINESS to the cause, rewrite the chapter claims and revenue segments as donations and program spend, and swap the letter writer to your own LEADER. All figures must stay labeled as sample data until you replace them with audited numbers.
+### How do I change the numbers and the company in the annual report?
+The Annual Report Data Story template keeps all copy and every figure in one content file with keys for meta, cover, numbers, growth, quarters, mix, offices, letter, download and footer. Change the values there and the map markers, charts and downloadable PDF all rebuild from that same file. Keep the figures consistent with one another when you rewrite them, since the chapters reference the same totals.
 
-### What do I change first in the Annual Report Data Story template?
-Start with the five variables: BRAND, BUSINESS, REPORT_YEAR, LEADER and HERO_IMAGE. The Annual Report Data Story template uses REPORT_YEAR as the oversized numeral on the cover and as the last year on every chart, so set it before anything else. Then rewrite the chapter headlines and the letter so they argue about your business rather than the invented freight company.
+### Can I use the Annual Report Data Story template for a client's yearly report?
+Commercial and client use of the Annual Report Data Story template needs Pro, which also gives you the full prompt and the source code of the demos. Free prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0. Pro templates show the brief, stack and variables publicly, with the full prompt available to Pro members.
 
-### Does the Annual Report Data Story template include a downloadable PDF, and how is it made?
-Yes. The Annual Report Data Story template builds a three-page US Letter PDF from the same content file, with a cover carrying the brand and report year, a page of the four headline numbers and the quarterly bars, and a page with the letter. The build script writes it during the build, so the download stays in step with the page whenever you change a figure.
+### How does the downloadable PDF in the annual report get made?
+The Annual Report Data Story template generates its PDF at build time from the same content file, using pdf-lib to write three US Letter pages: a cover with the brand and report year, a page with the four headline numbers and eight quarterly bars, and the letter text. Because the PDF reads the content file, editing your figures updates the download along with the page.
 
-### How do the charts and the office map behave for visitors who prefer reduced motion?
-The Annual Report Data Story template shows every number and chart in its final state when a visitor has reduced motion turned on. The count-ups, the drawing line chart, the rising bars, the sweeping donut segments and the pulsing office markers only run for visitors who allow motion, so nobody loses a figure or an office because an animation was skipped.
+### What happens to the charts for visitors who prefer reduced motion?
+Visitors who prefer reduced motion see every number and chart in its final state on the Annual Report Data Story template. The count-ups, drawing charts, pulses and scroll cue all sit inside a reduced-motion media query, and the hidden starting states are only set in JavaScript within that block, so the default HTML and CSS always show the finished figures.
 
 ### How do I build an annual report data story with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add annual-report-data-story, replace [BRAND], [BUSINESS], [REPORT_YEAR] and [LEADER] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Annual Report Data Story demo?
-The Cold chain freight company case was built by Claude Opus 5.5 in Claude Code; the Clean water nonprofit case was built by Claude Sonnet 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Cold chain freight company case was built by Kimi K3.1 Pro in Kimi Code; the Cold chain freight company case was built by Claude Opus 5.5 in Claude Code; the Clean water nonprofit case was built by Claude Sonnet 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Annual Report Data Story template use?
-Annual Report Data Story is a single-page site built with GSAP, Plain HTML and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Annual Report Data Story is a single-page site built with GSAP, Tailwind CSS and Plain HTML, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Annual Report Data Story template free to use?
 Annual Report Data Story is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

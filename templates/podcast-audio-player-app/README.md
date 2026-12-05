@@ -12,7 +12,7 @@ Podcast & Audio Player App is a responsive mobile-first audio listening PWA craf
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Mobile App](../../types/mobile-app.md) |
-| Style | [Aurora](../../styles/aurora.md), [Dark](../../styles/dark.md), [Editorial](../../styles/editorial.md) |
+| Style | [Aurora](../../styles/aurora.md), [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md) |
 | Effects | Drag & Physics, Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |

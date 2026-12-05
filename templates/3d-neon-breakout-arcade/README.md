@@ -2,7 +2,7 @@
 
 > Five neon rounds on a glass court, with shatter, sparks, and three pickups.
 
-<a href="https://vibefather.ai/templates/3d-neon-breakout-arcade?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-neon-breakout-arcade/84cd8953-5ff8-4b16-9fad-07b70e9b3a6c/webp.6b8934297b.webp" width="100%" alt="3D Neon Breakout Arcade — Neon Sci-Fi 3D Breakout Arena built by Grok 4.7"></a>
+<a href="https://vibefather.ai/templates/3d-neon-breakout-arcade?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-neon-breakout-arcade/e25b0cc9-2f60-46d8-998b-055a29c6175c/webp.489cceb3ed.webp" width="100%" alt="3D Neon Breakout Arcade — Neon Sci-Fi 3D Breakout Arena built by MiniMax M4 and Grok 4.7"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-neon-breakout-arcade?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -22,7 +22,7 @@ Developers and indie hackers can ship the game as static files. Five variables r
 | Effects | 3D / WebGL, Micro-interactions |
 | Stack | Vite 6 + TypeScript + Three.js + Vanilla CSS + three |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/grok.svg"><img src="https://vibefather.ai/icons/tools/grok.svg" width="13" height="13" alt=""></picture> [Grok 4.7](../../models/grok-4-7.md) in Grok Build |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/grok.svg"><img src="https://vibefather.ai/icons/tools/grok.svg" width="13" height="13" alt=""></picture> [Grok 4.7](../../models/grok-4-7.md) in Grok Build |
 | Access | Free for personal and non-commercial use (CC BY-NC 4.0) |
 
 ## Live demos
@@ -30,10 +30,17 @@ Developers and indie hackers can ship the game as static files. Five variables r
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-neon-breakout-arcade?case=e25b0cc9-2f60-46d8-998b-055a29c6175c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-neon-breakout-arcade/e25b0cc9-2f60-46d8-998b-055a29c6175c/shot_desktop.de109f70a3.webp" width="100%" alt="3D Neon Breakout Arcade — Pier arcade cabinet, built by MiniMax M4 in MiniMax Code"></a><br>
+<b>Pier arcade cabinet</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/3d-neon-breakout-arcade?case=e25b0cc9-2f60-46d8-998b-055a29c6175c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-neon-breakout-arcade?case=84cd8953-5ff8-4b16-9fad-07b70e9b3a6c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-neon-breakout-arcade/84cd8953-5ff8-4b16-9fad-07b70e9b3a6c/shot_desktop.bc48c4a174.webp" width="100%" alt="3D Neon Breakout Arcade — Pier arcade cabinet, built by Grok 4.7 in Grok Build"></a><br>
 <b>Pier arcade cabinet</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/grok.svg"><img src="https://vibefather.ai/icons/tools/grok.svg" width="12" height="12" alt=""></picture>&nbsp;Grok 4.7 in Grok Build · <a href="https://vibefather.ai/templates/3d-neon-breakout-arcade?case=84cd8953-5ff8-4b16-9fad-07b70e9b3a6c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-neon-breakout-arcade?case=575ba76d-0854-424a-99dc-9830dc72d7d2&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-neon-breakout-arcade/575ba76d-0854-424a-99dc-9830dc72d7d2/shot_desktop.ca9db98e36.webp" width="100%" alt="3D Neon Breakout Arcade — Campus rec cabinet, built by Grok 4.7 in Grok Build"></a><br>
 <b>Campus rec cabinet</b><br>
@@ -62,33 +69,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A barcade or retro arcade: set BRAND to your cabinet name, VENUE and CITY to your location, and ATTENDANT to the staff member who runs the floor.
-- A university rec center: use the campus rec cabinet setup, set VENUE to your building, and keep the five rounds as a drop-in game for students.
-- An indie game portfolio: set BRAND to your studio name and TAGLINE to a line about the game, then link the cabinet from your project list.
-- A festival or convention booth: rename VENUE and CITY to the event, set ATTENDANT to a host name, and run it full screen on a touch screen.
+- A campus rec room: set BRAND to your arcade name, VENUE to the rec center, CITY to the campus town and ATTENDANT to the student on duty.
+- A retro bar or cafe: use BRAND for the cabinet, VENUE for the address and TAGLINE for a house line that matches the room.
+- A game jam submission: keep the default court, change TAGLINE to the jam theme and rename the five rounds in the content module.
+- An indie studio portfolio piece: set BRAND to the studio name, VENUE to the project title and ATTENDANT to the credited designer.
 
 ## FAQ
 
-### How do I rename the arcade cabinet, venue and city in the 3D Neon Breakout Arcade template?
-The 3D Neon Breakout Arcade template exposes five variables: BRAND, VENUE, CITY, ATTENDANT and TAGLINE. Set BRAND to your cabinet name, VENUE and CITY to the place beside it, and ATTENDANT to the person who runs it. Changing those four rewrites the attendant sentence, the hours line and the five round names to fit the new words. A TAGLINE-only change replaces the start deck and keeps the round names.
+### How do I rename the arcade cabinet and venue on the 3D Neon Breakout Arcade template?
+The 3D Neon Breakout Arcade template exposes five variables: BRAND, VENUE, CITY, ATTENDANT and TAGLINE. Change BRAND to your cabinet name, VENUE and CITY to your location, ATTENDANT to the person running it and TAGLINE to the line under the name. The start card, readout, document title and saved best score key all follow those values, while maps, speeds and colors stay fixed.
 
 ### What are Scatter, Needle and Girder in the 3D Neon Breakout Arcade game?
-Scatter, Needle and Girder are the three falling pickups placed in the maps of the 3D Neon Breakout Arcade template. Scatter adds balls, Needle fires a straight beam from the bar, and Girder stretches the bar for a few seconds. They bob as they fall, and catching one changes how the round plays. Their rules and positions stay fixed when you change the cabinet name or city.
+Scatter, Needle and Girder are the three falling pickups placed in the 3D Neon Breakout Arcade maps. Scatter adds balls, Needle fires a straight beam from the bar and Girder stretches the bar for a few seconds. Catching them is part of the five authored rounds, and the pickup rules stay the same whatever names you give the cabinet.
 
-### Can I change the ball speed, brick maps or neon colors in the 3D Neon Breakout Arcade template?
-The 3D Neon Breakout Arcade template keeps speeds, colors, maps and pickup rules fixed by design. The five authored rounds change the brick map and ball speed on their own, and the neon palette runs from teal and sea to ice, lime and hot orange. Renaming the cabinet, venue, city, attendant or tagline does not touch the court. Changing the actual game feel means editing the simulation and level data in the source, which comes with Pro.
+### Is the 3D Neon Breakout Arcade template free to use?
+The 3D Neon Breakout Arcade template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also covers the source code of the demos and the full prompt. The game itself ships as static files with no server, account or downloaded model.
 
-### Does the 3D Neon Breakout Arcade template need a server or a downloaded 3D model?
-No. The 3D Neon Breakout Arcade template builds to static files with no backend, no accounts and no external APIs. Every mesh is built in code with Three.js, so there are no downloaded models, photographs, HDRIs or brand marks. The only stored data is the best points total and the mute flag, kept in the browser. You can host the built files on any static host.
+### How does the 3D Neon Breakout Arcade handle controls and reduced motion?
+The 3D Neon Breakout Arcade bar follows the mouse, the left and right arrow keys or a finger drag, and a click, tap or Space sends the ball. Pause and a sound toggle sit on the cabinet, and a best points total is stored in the browser. With reduced motion turned on, the particle spray, ball trail and camera shake are removed, but the ball, bar, beam and rounds stay.
 
 ### What should I change first in the 3D Neon Breakout Arcade template?
-Start with the five variables: set BRAND, VENUE, CITY and ATTENDANT to your own names, then rewrite TAGLINE as the one sentence under the cabinet name. That updates the start card, the document title, the hours line and the round names together. After that, review the copy on the start, clear and fail cards so they match the tone of your venue.
+Start with the five variables in the content module: BRAND, VENUE, CITY, ATTENDANT and TAGLINE. Those words rewrite the start card, the attendant sentence, the hours line and the five round names to fit your setting. Leave the maps, ball speeds, colors and pickup cells alone unless you want to redesign the court, then check the start sheet on a phone before shipping.
 
 ### How do I build a 3D neon breakout arcade with AI?
 Copy the prompt from this page or run npx vibefather add 3d-neon-breakout-arcade, replace [BRAND], [VENUE], [CITY] and [ATTENDANT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Neon Breakout Arcade demo?
-The Pier arcade cabinet case was built by Grok 4.7 in Grok Build; the Campus rec cabinet case was built by Grok 4.7 in Grok Build. Each build used the published prompt with nothing added.
+The Pier arcade cabinet case was built by MiniMax M4 in MiniMax Code; the Pier arcade cabinet case was built by Grok 4.7 in Grok Build; the Campus rec cabinet case was built by Grok 4.7 in Grok Build. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Neon Breakout Arcade template use?
 3D Neon Breakout Arcade is a single-page site built with Plain HTML and Three.js, with 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

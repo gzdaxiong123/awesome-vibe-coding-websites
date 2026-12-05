@@ -2,7 +2,7 @@
 
 > Two-page salon site with stylist portraits, services with prices, a four-step booking flow stored in the browser.
 
-<a href="https://vibefather.ai/templates/hair-salon-and-barbershop-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/hair-salon-and-barbershop-website/6c66894e-9023-4420-96be-6aed1cd05490/webp.f08941246f.webp" width="100%" alt="Hair Salon and Barbershop Website — Salon Site with Booking Flow built by DeepSeek V4.1 Flash"></a>
+<a href="https://vibefather.ai/templates/hair-salon-and-barbershop-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/hair-salon-and-barbershop-website/eeb70b05-6934-4ce6-bb0a-920780400605/webp.d7500952f0.webp" width="100%" alt="Hair Salon and Barbershop Website — Salon Site with Booking Flow built by MiniMax M4 and DeepSeek V4.1 Flash"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/hair-salon-and-barbershop-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ A two-page website for an independent salon and barbershop: a home page with ser
 | Effects | Scroll Animation, Marquee, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 2 |
-| Built with | <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
 | Access | Free for personal and non-commercial use (CC BY-NC 4.0) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/hair-salon-and-barbershop-website?case=eeb70b05-6934-4ce6-bb0a-920780400605&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/hair-salon-and-barbershop-website/eeb70b05-6934-4ce6-bb0a-920780400605/shot_desktop.ec0f8ff45c.webp" width="100%" alt="Hair Salon and Barbershop Website — Neighborhood salon in Chicago, built by MiniMax M4 in MiniMax Code"></a><br>
+<b>Neighborhood salon in Chicago</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/hair-salon-and-barbershop-website?case=eeb70b05-6934-4ce6-bb0a-920780400605&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/hair-salon-and-barbershop-website?case=6c66894e-9023-4420-96be-6aed1cd05490&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/hair-salon-and-barbershop-website/6c66894e-9023-4420-96be-6aed1cd05490/shot_desktop.dd5ec2c064.webp" width="100%" alt="Hair Salon and Barbershop Website — Barbershop in Seattle, built by DeepSeek V4.1 Flash in DeepSeek Harness"></a><br>
 <b>Barbershop in Seattle</b><br>
@@ -50,36 +55,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A single-chair barber working alone: set BRAND to your name, cut the stylist cards to one, and list your own services, prices and working days in the content file.
-- A color-focused salon: keep the four-step booking flow, rewrite the service groups around balayage and highlights, and update durations so time slots match longer appointments.
-- A neighborhood shop in another city: set CITY, STREET and FOUNDED, then rewrite the hero eyebrow, story line and footer address so every mention matches the new location.
-- A grooming studio for walk-ins: keep the open-now indicator and hours block, adjust the service list to beard and shave work, and point clients to the booking page for chair times.
+- A one-chair barber working alone: set BRAND and STREET, cut the stylist list to yourself, and keep only the cuts and beard groups in the price list.
+- A color-focused salon: keep the four stylists, expand the color group with your own services and durations, and point the gallery at your finished work.
+- A grooming studio for walk-ins: set FOUNDED to your year, rewrite the policies section around walk-in rules, and keep the open-now pill on the hours block.
+- A mobile stylist with no shopfront: set CITY to your service area, replace the getting-here line with a travel note, and trim the stylist cards to one.
 
 ## FAQ
 
 ### How does the booking flow on the Hair Salon and Barbershop Website template work?
-The Hair Salon and Barbershop Website template walks clients through four steps: service, stylist, day and time slot, then name. Each stylist's working days filter the calendar and closed weekdays disable their dates. The flow validates on the client and ends in a confirmation card with a reference number, saved in the browser. Nothing is submitted to a server and no accounts are created.
+The booking page walks a client through four steps: service, stylist, day and time slot, then name and phone. Each step validates before it moves on, and closed weekdays plus each stylist's working days filter the calendar. The finished booking shows a confirmation card with a reference number and is saved in the browser, so it survives a reload. Nothing is sent to a server and no accounts are created.
 
-### Can I change the stylists, services and prices in the Hair Salon and Barbershop Website template?
-Yes. The Hair Salon and Barbershop Website template reads every service, price, duration, stylist, working day, opening hour and review from one content file. Rewrite that file to match your shop and the home page, booking calendar and time slots update together. The four variables CITY, BRAND, STREET and FOUNDED cover the shop name, address and founding year used across both pages.
+### Is there a free hair salon website template I can build with an AI coding agent?
+The Hair Salon and Barbershop Website template on VibeFather is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and the brief, stack and variables are public. Commercial or client work needs Pro, which also brings the full prompt and the demo source code. You can add it to a project with the VibeFather command and hand the prompt to Claude Code, Codex, Cursor or another agent.
 
-### Does the Hair Salon and Barbershop Website template show whether the shop is open right now?
-The Hair Salon and Barbershop Website template includes an open-now indicator driven by the opening hours table and the visitor's clock. The home page also lists opening hours, and the booking page uses the same hours to build the next fourteen bookable days. Change the hours in the content file and both the indicator and the calendar follow.
+### Can I change the salon name, city and street on this template for my own shop?
+Yes. The Hair Salon and Barbershop Website template is driven by four variables: BRAND, CITY, STREET and FOUNDED. Changing BRAND updates the wordmark, page titles, footer, email address, saved booking key and the initials in booking reference numbers. CITY and STREET appear in the hero eyebrow, the getting-here line and the footer, and FOUNDED drives the Est. line and the story copy. All strings live in one content file.
 
-### What photography does the Hair Salon and Barbershop Website template need?
-The Hair Salon and Barbershop Website template is built around full-bleed photographs of the room and the tools, never faces. The home page opens on a photo of the shop, and the gallery shows finished work shot from behind plus tool still lifes. Supply your own images in the same slots and keep that no-faces rule if you want the same editorial tone.
+### What sections come with the Hair Salon and Barbershop Website template?
+The home page has a full-bleed hero photograph of the room, a price list grouped into cuts, color, beard and treatments with durations, four stylist cards with chairs, specialties and working days, a gallery of finished work, three customer reviews, a pull-quote marquee and an opening hours block with a live open-now indicator. The booking page adds the four-step flow, a confirmation card and a policies section. Both pages share a header and footer.
 
-### Is the Hair Salon and Barbershop Website template free to use?
-The Hair Salon and Barbershop Website template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also includes the source code of the demos. The page shows the brief, stack and variables publicly, and the full prompt to Pro members.
+### How do I add a new stylist or service to the Hair Salon and Barbershop Website template?
+Open the content file and add an entry to the services or stylists list. Each service carries its group, price and duration, and each stylist carries a chair, specialties and working days. The price list, stylist cards and booking calendar all read from those lists, so a new stylist's days automatically filter the available slots. Keep the copy short and concrete, in the same tone as the default shop.
 
 ### How do I build a hair salon and barbershop website with AI?
-Copy the prompt from this page or run npx vibefather add hair-salon-and-barbershop-website, replace [BRAND], [CITY], [STREET] and [FOUNDED] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the prompt from this page or run npx vibefather add hair-salon-and-barbershop-website, replace [BRAND], [CITY], [STREET] and [FOUNDED] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Hair Salon and Barbershop Website demo?
-The Barbershop in Seattle case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added.
+The Neighborhood salon in Chicago case was built by MiniMax M4 in MiniMax Code; the Barbershop in Seattle case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Hair Salon and Barbershop Website template use?
-Hair Salon and Barbershop Website is a 2-page site built with React, Motion and Tailwind CSS, with scroll animation, marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Hair Salon and Barbershop Website is a 2-page site built with React, Tailwind CSS and Motion, with scroll animation, marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Hair Salon and Barbershop Website template for a client or a business?
 The Hair Salon and Barbershop Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

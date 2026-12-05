@@ -2,7 +2,7 @@
 
 > Pilot a hovercar up a wet neon canyon, thread surge arches, and reach the berth.
 
-<a href="https://vibefather.ai/templates/neon-hovercar-city-runner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/neon-hovercar-city-runner/18ae29db-3619-4451-b596-bf475ef1c1e4/webp.8c53edb7bb.webp" width="100%" alt="Neon Hovercar City Runner — Neon Canyon Hovercar Racing Game built by Grok 4.7"></a>
+<a href="https://vibefather.ai/templates/neon-hovercar-city-runner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/neon-hovercar-city-runner/be2d0b0f-b80b-42f4-afa0-e023ce17c1d9/webp.a9a3a8cf5c.webp" width="100%" alt="Neon Hovercar City Runner — Neon Canyon Hovercar Racing Game built by MiniMax M4 and Grok 4.7"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/neon-hovercar-city-runner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -20,7 +20,7 @@ Default copy is a night courier shift: Lumenlane, desk 4 on the lower quay of Am
 | Effects | 3D / WebGL, Micro-interactions |
 | Stack | Vite 6 + TypeScript 5 + Vanilla CSS + three + lucide |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/grok.svg"><img src="https://vibefather.ai/icons/tools/grok.svg" width="13" height="13" alt=""></picture> [Grok 4.7](../../models/grok-4-7.md) in Grok Build |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/grok.svg"><img src="https://vibefather.ai/icons/tools/grok.svg" width="13" height="13" alt=""></picture> [Grok 4.7](../../models/grok-4-7.md) in Grok Build |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/neon-hovercar-city-runner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -28,10 +28,17 @@ Default copy is a night courier shift: Lumenlane, desk 4 on the lower quay of Am
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/neon-hovercar-city-runner?case=be2d0b0f-b80b-42f4-afa0-e023ce17c1d9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/neon-hovercar-city-runner/be2d0b0f-b80b-42f4-afa0-e023ce17c1d9/shot_desktop.a1b173c973.webp" width="100%" alt="Neon Hovercar City Runner — Saltarcade salvage run, built by MiniMax M4 in MiniMax Code"></a><br>
+<b>Saltarcade salvage run</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/neon-hovercar-city-runner?case=be2d0b0f-b80b-42f4-afa0-e023ce17c1d9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/neon-hovercar-city-runner?case=18ae29db-3619-4451-b596-bf475ef1c1e4&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/neon-hovercar-city-runner/18ae29db-3619-4451-b596-bf475ef1c1e4/shot_desktop.a0e4a1578d.webp" width="100%" alt="Neon Hovercar City Runner — Amberwharf courier run, built by Grok 4.7 in Grok Build"></a><br>
 <b>Amberwharf courier run</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/grok.svg"><img src="https://vibefather.ai/icons/tools/grok.svg" width="12" height="12" alt=""></picture>&nbsp;Grok 4.7 in Grok Build · <a href="https://vibefather.ai/templates/neon-hovercar-city-runner?case=18ae29db-3619-4451-b596-bf475ef1c1e4&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/neon-hovercar-city-runner?case=92c5f293-19cd-49af-9a03-a4c61d741ae9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/neon-hovercar-city-runner/92c5f293-19cd-49af-9a03-a4c61d741ae9/shot_desktop.831f889ecc.webp" width="100%" alt="Neon Hovercar City Runner — Saltarcade salvage run, built by Grok 4.7 in Grok Build"></a><br>
 <b>Saltarcade salvage run</b><br>
@@ -61,33 +68,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A studio launching an indie arcade title: set BRAND to your game name, CITY to your fictional district, and VEHICLE to your craft, then rewrite the start card and pilot notes.
-- A developer portfolio piece: keep the neon canyon but set CARGO to your project names and DESTINATION to your contact page, so each crystal collected reads as a shipped build.
-- A brand activation or event page: set DISPATCHER to the host name and DESTINATION to the venue, then rewrite the results sentences to invite players to the booth.
-- A tabletop or lore site: set CITY and VEHICLE to your setting's names and rewrite the pilot notes as in-world briefing text, leaving the course and hazards untouched.
+- A solo indie developer shipping a jam entry: set BRAND and CITY to your invented world, rename CARGO to your pickups and keep the 1.5 km lane and hit numbers as they are.
+- A studio making a promo mini-game for a nightlife brand: swap VEHICLE and DESTINATION for your product and venue, and rewrite the dispatcher lines as in-world radio chatter.
+- A coding teacher building a Three.js lesson: keep the default Amberwharf run, then have students change DISPATCHER and CARGO and watch how the start card and results sentences follow.
+- A tabletop designer turning a campaign into a browser teaser: set CITY to your setting, CARGO to your relic name and DESTINATION to your final location, leaving the canyon mesh untouched.
 
 ## FAQ
 
-### What do I actually change to reskin the Neon Hovercar City Runner game for my own brand?
-The Neon Hovercar City Runner template keeps every visible word in one content file, driven by six variables: BRAND, CITY, VEHICLE, CARGO, DESTINATION and DISPATCHER. Change those and rewrite the start card, pilot notes, signs, results sentences and flank decal so no default names remain. The mesh, palette, placements and hit numbers stay the same, so the lane plays identically.
+### What do you actually do in Neon Hovercar City Runner, and how long is one run?
+Neon Hovercar City Runner is a one-screen arcade drive up a fixed 1.5 km night canyon. You pilot a hovercar locked to one hover height, bend across the lane, push a faster pace, spend a surge meter to kick through arches, pocket crystals and dodge drones. The frame meter ends the run if it empties. A clean run takes about a minute, then a results card lists haul, crystals, arches, peak pace, frame left and time.
 
-### How do the controls work on the Neon Hovercar City Runner, and can phones play it?
-The Neon Hovercar City Runner uses keys on desktop and large on-screen buttons on phones, which can be held together for steering plus surge. Pace and frame sit low on the left, surge along the bottom, haul and berth distance up on the right, and a vertical ribbon shows the lane ahead. Reduced motion drops bloom, bob and camera kick while keeping steering and hazards.
+### Can I change the city, car and cargo names without redrawing the course?
+Yes. Six variables control the words: CITY, BRAND, CARGO, VEHICLE, DISPATCHER and DESTINATION. Changing them rewrites the start card, pilot notes, signs, results sentences and flank decal, while the mesh, palette, placements and hit numbers stay fixed. The prompt also asks that no default names remain once you swap values, so the Saltarcade salvage run demo reads as a different shift on the same lane.
 
-### Can I run the Neon Hovercar City Runner game without a server or downloaded models?
-The Neon Hovercar City Runner template builds to minified static files with no backend, no external APIs and no downloaded 3D models. The hovercar, canyon and arches are drawn in code with Three.js. Fonts are self-hosted and the favicon is code-drawn, so you can host the output on any static host. Source maps are off in the build.
+### What are the controls on desktop and on a phone?
+Desktop uses keys for steering, pace and surge, with the lane, pace, frame, surge, haul and berth distance shown in the corner HUD and a vertical ribbon for the lane ahead. Phones get large on-screen buttons that can be held together. Reduced motion drops bloom, camera bob and camera kick but keeps steering and hazards, and the simulation pauses when the tab is hidden until you resume.
 
-### How does a run end in the Neon Hovercar City Runner, and what does the results card show?
-A run in the Neon Hovercar City Runner ends at the berth after a fixed 1.5 km course, or early if the frame meter empties. The results card lists haul, crystals, arches, peak pace, frame left and time, then offers the same lane again. Drones cut the frame on contact, wall scrapes cost you, and surge is spent to kick through arches.
+### Do I need a server, a physics engine or a downloaded 3D model to run this game?
+No. Neon Hovercar City Runner builds to minified static files with source maps off, so it can sit on any static host. The hovercar, canyon and arches are code-built meshes in Three.js, and the prompt explicitly rules out a physics engine, a game engine, React and a separate postprocessing package. Fonts are self-hosted and the favicon is drawn in code, so nothing is fetched from a CDN at runtime.
 
-### Can I use the Neon Hovercar City Runner template for a client project or a commercial game?
-Commercial and client use of the Neon Hovercar City Runner requires Pro. The brief, stack and variables are public, the full prompt is available to Pro members, and the demo source code comes with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0.
+### Can I use Neon Hovercar City Runner for a client project or a paid game?
+Neon Hovercar City Runner is a Pro template, so commercial and client use needs Pro. The full prompt and the source code of the demos come with Pro, while the brief, stack and variables are public. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can add the template to a project with the VibeFather CLI command npx vibefather add neon-hovercar-city-runner.
 
 ### How do I build a neon hovercar city runner with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add neon-hovercar-city-runner, replace [BRAND], [CITY], [VEHICLE] and [CARGO] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Neon Hovercar City Runner demo?
-The Amberwharf courier run case was built by Grok 4.7 in Grok Build; the Saltarcade salvage run case was built by Grok 4.7 in Grok Build. Each build used the published prompt with nothing added.
+The Saltarcade salvage run case was built by MiniMax M4 in MiniMax Code; the Amberwharf courier run case was built by Grok 4.7 in Grok Build; the Saltarcade salvage run case was built by Grok 4.7 in Grok Build. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Neon Hovercar City Runner template use?
 Neon Hovercar City Runner is a single-page site built with Three.js, with 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

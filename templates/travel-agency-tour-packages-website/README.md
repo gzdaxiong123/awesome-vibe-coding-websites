@@ -2,7 +2,7 @@
 
 > Three-page tour operator site with filterable packages, day-by-day itineraries, drawn route maps and booking requests.
 
-<a href="https://vibefather.ai/templates/travel-agency-tour-packages-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/travel-agency-tour-packages-website/28519468-e7f7-4ae9-b373-0113902ab56a/webp.b7229e04fd.webp" width="100%" alt="Travel Agency Tour Packages Website — Tour Operator Site with Itineraries built by DeepSeek V4.1 Flash and GLM-5.3"></a>
+<a href="https://vibefather.ai/templates/travel-agency-tour-packages-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/travel-agency-tour-packages-website/383216e1-f7b6-42eb-b71b-fc6a0a77dcd3/webp.7e0fe152c4.webp" width="100%" alt="Travel Agency Tour Packages Website — Tour Operator Site with Itineraries built by GLM-5.4, Kimi K3.1 Pro, DeepSeek V4.1 Flash and GLM-5.3"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/travel-agency-tour-packages-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,12 +16,24 @@ A three-page website for a small-group tour operator: a home page with the promi
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 3 |
-| Built with | <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/travel-agency-tour-packages-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/travel-agency-tour-packages-website?case=383216e1-f7b6-42eb-b71b-fc6a0a77dcd3&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/travel-agency-tour-packages-website/383216e1-f7b6-42eb-b71b-fc6a0a77dcd3/shot_desktop.3b566fe26c.webp" width="100%" alt="Travel Agency Tour Packages Website — Nordic and Highland tours, built by GLM-5.4 in ZCode"></a><br>
+<b>Nordic and Highland tours</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 in ZCode · <a href="https://vibefather.ai/templates/travel-agency-tour-packages-website?case=383216e1-f7b6-42eb-b71b-fc6a0a77dcd3&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/travel-agency-tour-packages-website?case=29cba28e-2e3c-4dc5-8afb-8a970eb6da59&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/travel-agency-tour-packages-website/29cba28e-2e3c-4dc5-8afb-8a970eb6da59/shot_desktop.b918ca675f.webp" width="100%" alt="Travel Agency Tour Packages Website — Nordic and Highland tours, built by Kimi K3.1 Pro in Kimi Code"></a><br>
+<b>Nordic and Highland tours</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/travel-agency-tour-packages-website?case=29cba28e-2e3c-4dc5-8afb-8a970eb6da59&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/travel-agency-tour-packages-website?case=28519468-e7f7-4ae9-b373-0113902ab56a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/travel-agency-tour-packages-website/28519468-e7f7-4ae9-b373-0113902ab56a/shot_desktop.3f7f52d082.webp" width="100%" alt="Travel Agency Tour Packages Website — Iberian and Moroccan tours, built by DeepSeek V4.1 Flash in DeepSeek Harness"></a><br>
@@ -55,36 +67,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A walking-tour company: set [DESTINATIONS] to your trail regions, [GROUP_MAX] to your walking group cap, and rewrite each day's itinerary with distances and ascent instead of ferry crossings.
-- A food and wine tour operator: keep the filter rail but relabel style to tasting, cooking or market, and swap the route map stops for vineyards and producers in your content file.
-- A solo guide running photo expeditions: set [BRAND] to your name and [GROUP_MAX] to six, then change the why-us strip and testimonials to speak to photographers rather than general travelers.
-- A cycling holiday specialist: point the day-by-day accordion at ride stages with mileage and climb, and replace the included and excluded lists with bike hire, luggage transfer and support van details.
+- A walking and hiking tour company: set DESTINATIONS to your three trail regions, rewrite each itinerary day around distances and ascent, and keep the style filter for pace and difficulty.
+- A food and wine tour operator: set BRAND to your company, swap the photography brief for vineyards and markets, and rewrite inclusions to name tastings and meals instead of ferries and passes.
+- A solo guide running small departures: set GROUP_MAX to your real cap, trim the listing to your few tours, and point the booking request form at your own email address.
+- A cycling tour specialist: set DESTINATIONS to your ride regions, rewrite the day accordion around daily mileage and climbs, and use the route map to sketch each stage.
 
 ## FAQ
 
-### How do the tour filters work on the Travel Agency Tour Packages Website template?
-The tour listing page on the Travel Agency Tour Packages Website template combines four filters: region, length, price band and style. They narrow the results together rather than one at a time, and a live count updates as you combine them. The regions come from your DESTINATIONS variable, so changing it to your own three regions rewires the region picker and every tour assignment without touching the filter logic.
+### How do I change the destinations and tours in the Travel Agency Tour Packages Website template?
+The Travel Agency Tour Packages Website template reads every tour, day, departure and price from one content file, and the DESTINATIONS variable sets the three regions the operator runs. Change DESTINATIONS to your three regions, then rewrite each tour entry with your own towns, itineraries, prices and departure dates. The region filter, the hero line, the eight tour assignments and the drawn route maps all follow from that file, so nothing else needs editing.
 
-### How do I change the tours, prices and departures in the Travel Agency Tour Packages Website template?
-Every tour, day, price and departure in the Travel Agency Tour Packages Website template reads from one content file. Rewrite that file with your own trips and the listing, detail page, itinerary accordion, route map and booking form all follow. The four variables BRAND, FOUNDED, GROUP_MAX and DESTINATIONS sit at the top and flow into the wordmark, footer, group cap and region filter.
+### Can the Travel Agency Tour Packages Website take real bookings and payments?
+No. The booking request form on the Travel Agency Tour Packages Website template confirms client-side with a reference built from your brand initials and stores the draft in the browser; nothing is submitted anywhere. To take real bookings, connect the form to your own booking system or email service. The departure select, travelers stepper and note field give you the fields to send, and the reference format is set in the content file.
 
-### What happens when someone submits the booking request form on the Travel Agency Tour Packages Website template?
-The booking request form on the Travel Agency Tour Packages Website template confirms in the browser and shows a reference built from your brand initials. Nothing is sent anywhere because the template has no backend. To receive real requests, connect the form to your own email service or booking tool, keeping the departure select, travelers stepper and reference card as they are.
+### How do the filters on the tour listing work in the Travel Agency Tour Packages Website template?
+The Travel Agency Tour Packages Website template's listing page combines region, length, price band and style filters and keeps a live count as they narrow. The bands and style options are defined in the content file, so you can rename them to match your own trip styles. When no tour matches, the results grid shows an empty state instead of a blank page. Opening a tour from the listing carries its slug in the query, and opening the detail page directly shows the first tour rather than an error.
 
-### Who is the Travel Agency Tour Packages Website template designed for?
-The Travel Agency Tour Packages Website template suits small-group tour operators and travel agencies that want a three-page site with filterable packages, day-by-day itineraries, drawn route maps and booking requests. The default content follows an invented operator running trips across Norway, Scotland and the Alps for groups capped at twelve, but the structure fits any destination set once you change the variables and rewrite the copy.
+### What should I change first to make the Travel Agency Tour Packages Website template my own tour operator site?
+Start with the four variables: set BRAND to your operator name, FOUNDED to your founding year, GROUP_MAX to your small-group cap and DESTINATIONS to your three regions. Then rewrite the home page promise, the why-us strip and the testimonials in the content file. After that, replace the tour entries and their day-by-day itineraries, and check the drawn route maps still make sense for your geography.
 
 ### Can I use the Travel Agency Tour Packages Website template for a client's travel business?
-Commercial and client use of the Travel Agency Tour Packages Website template needs Pro. The template is a Pro one: its brief, stack and variables are public, and Pro members get the full prompt plus the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
+Commercial and client use of the Travel Agency Tour Packages Website template needs Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Every site built from the template is in English.
 
 ### How do I build a travel agency tour packages website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add travel-agency-tour-packages-website, replace [BRAND], [DESTINATIONS], [FOUNDED] and [GROUP_MAX] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Travel Agency Tour Packages Website demo?
-The Iberian and Moroccan tours case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Nordic and Highland tours case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Nordic and Highland tours case was built by GLM-5.4 in ZCode; the Nordic and Highland tours case was built by Kimi K3.1 Pro in Kimi Code; the Iberian and Moroccan tours case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Nordic and Highland tours case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Travel Agency Tour Packages Website template use?
-Travel Agency Tour Packages Website is a 3-page site built with React, Motion and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Travel Agency Tour Packages Website is a 3-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Travel Agency Tour Packages Website template free to use?
 Travel Agency Tour Packages Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

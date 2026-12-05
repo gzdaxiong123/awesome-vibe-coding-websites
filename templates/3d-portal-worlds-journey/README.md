@@ -17,7 +17,7 @@ To adapt it, change the brand, intro line, city and audience variables and the d
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Agency](../../types/agency.md), [Portfolio](../../types/portfolio.md) |
+| Site type | [Portfolio](../../types/portfolio.md), [Agency](../../types/agency.md) |
 | Style | [Aurora](../../styles/aurora.md), [Cinematic](../../styles/cinematic.md) |
 | Effects | Generative / Canvas, Page Transitions, 3D / WebGL |
 | Stack | Vite 5 + TypeScript + three.js + Vanilla CSS + three + lucide |

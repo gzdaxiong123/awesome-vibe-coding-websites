@@ -2,7 +2,7 @@
 
 > Tactile physics-driven task & focus workspace with spring drag-reorder, slingshot complete, Web Audio chimes and ⌘K bar.
 
-<a href="https://vibefather.ai/templates/physics-gesture-task-workspace?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/physics-gesture-task-workspace/daad9aad-9a71-4208-8981-fa8786d76bfe/webp.48c402c1c1.webp" width="100%" alt="Physics Gesture Task Workspace — Tactile Physics Gesture Task App built by Claude Opus 5.5"></a>
+<a href="https://vibefather.ai/templates/physics-gesture-task-workspace?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/physics-gesture-task-workspace/47f3aed3-6968-4498-8e71-f6b10ac3445f/webp.c6b1b5b652.webp" width="100%" alt="Physics Gesture Task Workspace — Tactile Physics Gesture Task App built by MiniMax M4 and Claude Opus 5.5"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/physics-gesture-task-workspace?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ Physics Gesture Task Workspace is a joyful, tactile personal task and deep-focus
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/physics-gesture-task-workspace?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/physics-gesture-task-workspace?case=47f3aed3-6968-4498-8e71-f6b10ac3445f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/physics-gesture-task-workspace/47f3aed3-6968-4498-8e71-f6b10ac3445f/shot_desktop.e4f4faf3b6.webp" width="100%" alt="Physics Gesture Task Workspace — Indie maker launch task studio, built by MiniMax M4 in MiniMax Code"></a><br>
+<b>Indie maker launch task studio</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/physics-gesture-task-workspace?case=47f3aed3-6968-4498-8e71-f6b10ac3445f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/physics-gesture-task-workspace?case=daad9aad-9a71-4208-8981-fa8786d76bfe&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/physics-gesture-task-workspace/daad9aad-9a71-4208-8981-fa8786d76bfe/shot_desktop.d532c99591.webp" width="100%" alt="Physics Gesture Task Workspace — Product designer sprint workspace, built by Claude Opus 5.5 in Claude Code"></a><br>
 <b>Product designer sprint workspace</b><br>
@@ -50,33 +55,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A freelance product designer: set [BRAND] to your studio name, [WORKSPACE_OWNER] to yourself and [FOCUS_SPRINT] to the client project you are shipping this week.
-- A small engineering team lead: keep the spring reorder and slingshot complete, but rewrite the seeded tasks for code review, release prep and documentation passes.
-- A founder tracking a launch: set [DAILY_GOAL] to the number of launch tasks you can finish a day and use the Focus Sprint timer for deep work blocks.
-- A design student building a portfolio piece: change [FOCUS_SPRINT] to your thesis or course project and replace the seeded tasks with your own critique and delivery steps.
+- A design studio lead: set BRAND to your studio, WORKSPACE_OWNER to the lead's name, and rewrite the seeded tasks as real sprint items for the current project.
+- An indie founder shipping a launch: set FOCUS_SPRINT to the launch name and DAILY_GOAL to your daily task target, then replace the sample tasks with launch checklist items.
+- A developer building a focus routine: keep the 25-minute Focus Session and Daily Momentum Ring, but rewrite the seeded tasks around code review, writing and deep-work blocks.
+- A personal productivity creator: set BRAND and WORKSPACE_OWNER to your own name, and swap the sample tasks for a public demo of your weekly planning method.
 
 ## FAQ
 
-### What does the Physics Gesture Task Workspace template actually include?
-The Physics Gesture Task Workspace template is a single-page React app with spring drag-to-reorder tasks, a slingshot pull or click to complete, a notched rotary priority dial for P1, P2 and P3, and optional Web Audio chimes with a top-bar mute toggle. It adds a 25-minute Focus Session timer, an animated SVG Daily Momentum Ring, Today, Upcoming, Someday and Archive views, a working ⌘K quick-capture command palette, a daylight and dark theme toggle, and eight pre-seeded fictional tasks saved in localStorage.
+### How do the drag-to-reorder and slingshot-to-complete gestures work in the Physics Gesture Task Workspace?
+The Physics Gesture Task Workspace lets you grab a task and drag it with spring motion to reorder it, or pull it horizontally like a slingshot to complete and archive it. A click also completes a task. Each gesture triggers a synthesized Web Audio chime, and the sound stays muted until you click and is controlled by the top-bar toggle.
 
-### How do I change the brand name, owner and sprint details in this task workspace?
-The Physics Gesture Task Workspace template keeps its copy in one content file, so you set [BRAND], [WORKSPACE_OWNER], [FOCUS_SPRINT] and [DAILY_GOAL] in a single place. The defaults are Tactil, Theo Alverez, Design System Q3 and 5 tasks. When you change them, rewrite every headline, paragraph and label to match the new values while keeping the layout, colors, type and motion as described.
+### Can I save my own tasks in the Physics Gesture Task Workspace, or does it reset every visit?
+The Physics Gesture Task Workspace persists your tasks automatically in localStorage. It ships with 8 realistic fictional sprint tasks across Today, Upcoming and Someday, and any additions, reorders, completions, theme choice and sound mute state stay in your browser between visits. There is no backend or account, so data stays on that device and browser.
 
-### Can I use the Physics Gesture Task Workspace for a client project?
-Commercial and client use of the Physics Gesture Task Workspace needs Pro. The template is a Pro template, so its brief, stack and variables are public while the full prompt is available to Pro members, and the source code of the demo comes with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### What is the ⌘K Quick-Capture Command Palette for in this task workspace?
+The ⌘K Quick-Capture Command Palette in the Physics Gesture Task Workspace is a working keyboard shortcut for adding a task without leaving the current view. Press ⌘K, type the task, and it joins your workspace. The palette is part of the template's keyboard-first design, alongside the notched priority dial and the segmented Today, Upcoming, Someday and Completed views.
 
-### Which AI coding tools can build the Physics Gesture Task Workspace?
-The live Physics Gesture Task Workspace demo was built by Claude Opus 5.5 in Claude Code. The published prompt is plain English with a defined stack of Vite, React, TypeScript and Tailwind CSS, so you can hand it to any capable AI coding agent, including Codex, Cursor, Windsurf, Gemini CLI or GitHub Copilot. You can also add the template to a project with the command npx vibefather add physics-gesture-task-workspace.
+### How do I customize the brand, owner name and sprint labels in the Physics Gesture Task Workspace?
+The Physics Gesture Task Workspace uses four variables: BRAND for the app name, WORKSPACE_OWNER for the person using it, FOCUS_SPRINT for the active project label and DAILY_GOAL for the momentum ring target. Change them in the content file, then rewrite the seeded tasks and any copy that mentions the defaults so the workspace reads as yours.
 
-### Do the sound effects and saved tasks in the task workspace need a backend?
-No. The Physics Gesture Task Workspace template has no backend, no server code and no external APIs. Sound is synthesized in the browser with a zero-dependency Web Audio module that stays muted until your first click and follows the top-bar toggle. Tasks, reorders, completions, theme and mute state persist in localStorage, and the build produces static files you can host anywhere.
+### Can I use the Physics Gesture Task Workspace for a client project or a commercial product?
+The Physics Gesture Task Workspace is a Pro template. Commercial and client use needs Pro, and Pro members get the full prompt plus the source code of the demos. Free prompts and every DESIGN.md on VibeFather are licensed for personal, non-commercial use only, so a client-facing build should be done under Pro.
 
 ### How do I build a physics gesture task workspace with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add physics-gesture-task-workspace, replace [BRAND], [WORKSPACE_OWNER], [FOCUS_SPRINT] and [DAILY_GOAL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add physics-gesture-task-workspace, replace [BRAND], [WORKSPACE_OWNER], [FOCUS_SPRINT] and [DAILY_GOAL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Physics Gesture Task Workspace demo?
-The Product designer sprint workspace case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added.
+The Indie maker launch task studio case was built by MiniMax M4 in MiniMax Code; the Product designer sprint workspace case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Physics Gesture Task Workspace template use?
 Physics Gesture Task Workspace is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

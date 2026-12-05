@@ -2,7 +2,7 @@
 
 > A working analytics app with onboarding, account tables, team settings, keys, and local billing flows.
 
-<a href="https://vibefather.ai/templates/saas-app-dashboard-starter?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/saas-app-dashboard-starter/a64a33a3-7965-4275-a61a-ca072cb99b5c/webp.7a697be339.webp" width="100%" alt="SaaS App Dashboard Starter — Cobalt Analytics Dashboard and App Shell built by Gemini 4 Neon and GPT-6 Astra"></a>
+<a href="https://vibefather.ai/templates/saas-app-dashboard-starter?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/saas-app-dashboard-starter/9f2fb2d1-0ca2-4fd6-9cd0-b57461042152/webp.ab3d205cce.webp" width="100%" alt="SaaS App Dashboard Starter — Cobalt Analytics Dashboard and App Shell built by MiniMax M4, GLM-5.4, Gemini 4 Neon, Kimi K3.1 Pro and GPT-6 Astra"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/saas-app-dashboard-starter?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -24,7 +24,7 @@ Change the brand, workspace, audience, measurement focus, and owner to make anot
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite + React + TypeScript + Vanilla CSS + lucide-react |
 | Pages | 11 |
-| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6 Astra](../../models/gpt-6-astra.md) in Codex |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6 Astra](../../models/gpt-6-astra.md) in Codex |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/saas-app-dashboard-starter?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -32,10 +32,29 @@ Change the brand, workspace, audience, measurement focus, and owner to make anot
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/saas-app-dashboard-starter?case=9f2fb2d1-0ca2-4fd6-9cd0-b57461042152&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/saas-app-dashboard-starter/9f2fb2d1-0ca2-4fd6-9cd0-b57461042152/shot_desktop.6731bfa3d1.webp" width="100%" alt="SaaS App Dashboard Starter — Commerce operations analytics, built by MiniMax M4 in MiniMax Code"></a><br>
+<b>Commerce operations analytics</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/saas-app-dashboard-starter?case=9f2fb2d1-0ca2-4fd6-9cd0-b57461042152&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/saas-app-dashboard-starter?case=8e870933-556c-4d27-b8c2-5f0cd4d1f191&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/saas-app-dashboard-starter/8e870933-556c-4d27-b8c2-5f0cd4d1f191/shot_desktop.4db03dc103.webp" width="100%" alt="SaaS App Dashboard Starter — Subscription product analytics, built by GLM-5.4 in ZCode"></a><br>
+<b>Subscription product analytics</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 in ZCode · <a href="https://vibefather.ai/templates/saas-app-dashboard-starter?case=8e870933-556c-4d27-b8c2-5f0cd4d1f191&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/saas-app-dashboard-starter?case=a64a33a3-7965-4275-a61a-ca072cb99b5c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/saas-app-dashboard-starter/a64a33a3-7965-4275-a61a-ca072cb99b5c/shot_desktop.0c1e1249dd.webp" width="100%" alt="SaaS App Dashboard Starter — Commerce operations analytics, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>Commerce operations analytics</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/saas-app-dashboard-starter?case=a64a33a3-7965-4275-a61a-ca072cb99b5c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/saas-app-dashboard-starter?case=fecc80f5-7483-4d1d-8c81-f8ee451d2870&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/saas-app-dashboard-starter/fecc80f5-7483-4d1d-8c81-f8ee451d2870/shot_desktop.d68bc6dc4e.webp" width="100%" alt="SaaS App Dashboard Starter — Subscription product analytics, built by Kimi K3.1 Pro in Kimi Code"></a><br>
+<b>Subscription product analytics</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/saas-app-dashboard-starter?case=fecc80f5-7483-4d1d-8c81-f8ee451d2870&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/saas-app-dashboard-starter?case=aa4ad3fa-4a25-4da0-b2db-41b21e198663&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/saas-app-dashboard-starter/aa4ad3fa-4a25-4da0-b2db-41b21e198663/shot_desktop.749b8fb899.webp" width="100%" alt="SaaS App Dashboard Starter — Subscription product analytics, built by GPT-6 Astra in Codex"></a><br>
 <b>Subscription product analytics</b><br>
@@ -64,33 +83,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A developer tools startup: set BRAND to your platform, FOCUS to API usage and error rates, and rewrite the account table columns around keys and environments.
-- A subscription commerce team: point WORKSPACE at your store, set FOCUS to retention and expansion, and swap the sample accounts for customer records with plan and health fields.
-- An agency building dashboards for clients: keep the shell, set OWNER to the client contact, and replace the billing screens with the plan tiers you actually sell.
-- A product analytics side project: set AUDIENCE to indie founders, FOCUS to activation and churn, and trim the account directory to the fields you can seed yourself.
+- A developer tools startup: set [BRAND] to your product, [FOCUS] to API usage and error rates, and rewrite the integration list for your own SDK connections.
+- A subscription analytics team: keep [AUDIENCE] as product teams, set [FOCUS] to expansion revenue, and adjust the account health and expansion value fields to your metrics.
+- A founder building a client portal: set [WORKSPACE] to the client name, [OWNER] to the account lead, and trim the settings sections to profile and invoices.
+- An internal operations tool: point [AUDIENCE] at your ops staff, set [FOCUS] to fulfillment tracking, and replace the seeded account records with your supplier or order list.
 
 ## FAQ
 
 ### What screens does the SaaS App Dashboard Starter include after someone signs in?
-The SaaS App Dashboard Starter covers the logged-in product in 11 pages: a populated overview with comparison charts, an account directory with search, filters, selectable columns, pagination, bulk actions and a detail drawer, integrations, settings for profile, member roles, pending invitations, demo API keys, plan selection, usage and invoice downloads, plus sign-in, sign-up, password reset and a four-step onboarding flow.
+The SaaS App Dashboard Starter covers the logged-in product: a populated overview with comparison charts and account health, an account directory with search, filters, columns, pagination and a detail drawer, a workspace switcher, notifications, and settings for profile, member roles, pending invitations, demo API keys, plan selection, usage and invoice downloads. Sign-in, sign-up, password reset and a four-step onboarding flow are included too.
 
-### How do I change the brand, workspace and audience in this dashboard template?
-The SaaS App Dashboard Starter is driven by five variables: BRAND, WORKSPACE, AUDIENCE, FOCUS and OWNER. Set BRAND to your product name, WORKSPACE to your organization, AUDIENCE to who you serve, FOCUS to what you measure and OWNER to the demo account. Every headline, sample record, metric label and .test email rewrites to match, and the second workspace, Fable Quarry Lab, updates too.
+### How do I connect the SaaS App Dashboard Starter to a real backend or payment provider?
+All simulated service calls and persistence live in one local adapter file, including loadState, saveState, signIn, signUp, inviteMember, connectIntegration, createApiKey, changePlan and makeInvoiceDownload. Replace those functions with your own API calls to connect real authentication, billing or email. The interface screens never fetch directly, so the adapter is the only boundary you need to change.
 
-### Does the SaaS App Dashboard Starter connect to a real backend, payment or email service?
-No. The SaaS App Dashboard Starter runs entirely in the browser. Every simulated external operation, including sign-in, invitations, API keys, plan changes and invoice downloads, passes through one local adapter, and browser storage preserves changes with an in-memory fallback. No real email, payment or authentication service is called, so you can explore the full flow and then replace that adapter with your own services.
+### Can I use the SaaS App Dashboard Starter as the base for a client project?
+Commercial and client use of the SaaS App Dashboard Starter needs a Pro membership, which also gives you the full prompt and the demo source code. The published brief, stack and variables are visible publicly. Free prompts and DESIGN.md files across VibeFather are licensed for personal, non-commercial use only.
 
-### Can I use the SaaS App Dashboard Starter for a client project or a commercial product?
-Commercial and client use of the SaaS App Dashboard Starter requires Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### How do I change the brand, audience and metrics in the SaaS App Dashboard Starter?
+Set [BRAND], [WORKSPACE], [AUDIENCE], [FOCUS] and [OWNER] in the content file, then rewrite every matching headline, label and sample record so the copy stays coherent. Metric names, chart descriptions, account detail labels and insight copy follow [FOCUS], while onboarding guidance and account examples follow [AUDIENCE]. The second seeded workspace, Fable Quarry Lab, should be rewritten the same way.
 
-### How do I run the SaaS App Dashboard Starter locally and start editing it?
-Add the SaaS App Dashboard Starter to a project with npx vibefather add saas-app-dashboard-starter, then run the dev and build commands the prompt specifies. All copy, seed records, chart arrays, plan definitions and integration definitions live in one content file, so you change brand, workspace and sample data there. The single adapter file is the only place to swap in real services.
+### Does the SaaS App Dashboard Starter save my changes, and what happens if browser storage is blocked?
+The SaaS App Dashboard Starter persists changes in browser storage after successful mutations, so theme, workspace selection and edits survive a reload. If storage is denied, full or malformed, the app recovers to valid seed state, falls back to an in-memory store and shows a compact Session only indicator. No real passwords or credentials are ever stored.
 
 ### How do I build a SaaS app dashboard starter with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add saas-app-dashboard-starter, replace [BRAND], [WORKSPACE], [AUDIENCE] and [FOCUS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the SaaS App Dashboard Starter demo?
-The Commerce operations analytics case was built by Gemini 4 Neon in Antigravity; the Subscription product analytics case was built by GPT-6 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Commerce operations analytics case was built by MiniMax M4 in MiniMax Code; the Subscription product analytics case was built by GLM-5.4 in ZCode; the Commerce operations analytics case was built by Gemini 4 Neon in Antigravity; the Subscription product analytics case was built by Kimi K3.1 Pro in Kimi Code; the Subscription product analytics case was built by GPT-6 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the SaaS App Dashboard Starter template use?
 SaaS App Dashboard Starter is a 11-page site built with React, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

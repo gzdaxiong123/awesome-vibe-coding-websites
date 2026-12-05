@@ -2,7 +2,7 @@
 
 > A neo-brutalist home and blog for a writer-illustrator: thick borders, hard shadows and one loud orange.
 
-<a href="https://vibefather.ai/templates/neo-brutalist-blog-and-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/stickerbomb/95b6de1a-5ae4-4fff-a146-bf26b7084d23/webp.6e1c105e62.webp" width="100%" alt="Neo-Brutalist Blog and Portfolio — Neo-Brutalist Portfolio and Blog Template with Hard Shadows and Marquee built by Claude Opus 5.5"></a>
+<a href="https://vibefather.ai/templates/neo-brutalist-blog-and-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/neo-brutalist-blog-and-portfolio/ea746b8f-6b4a-470a-a617-456235f3af60/webp.076131c751.webp" width="100%" alt="Neo-Brutalist Blog and Portfolio — Neo-Brutalist Portfolio and Blog Template with Hard Shadows and Marquee built by MiniMax M4 and Claude Opus 5.5"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/neo-brutalist-blog-and-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -22,7 +22,7 @@ The blog index filters posts by tag and by title on the client, and the post pag
 | Effects | Scroll Animation, Marquee, Micro-interactions |
 | Stack | Vite 5 + vanilla HTML/CSS/JS + Vanilla CSS + lucide |
 | Pages | 3 |
-| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Cursor |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Cursor |
 | Access | Free for personal and non-commercial use (CC BY-NC 4.0) |
 
 ## Live demos
@@ -30,10 +30,17 @@ The blog index filters posts by tag and by title on the client, and the post pag
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/neo-brutalist-blog-and-portfolio?case=ea746b8f-6b4a-470a-a617-456235f3af60&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/neo-brutalist-blog-and-portfolio/ea746b8f-6b4a-470a-a617-456235f3af60/shot_desktop.dc795c555d.webp" width="100%" alt="Neo-Brutalist Blog and Portfolio — Writer and illustrator, built by MiniMax M4 in MiniMax Code"></a><br>
+<b>Writer and illustrator</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/neo-brutalist-blog-and-portfolio?case=ea746b8f-6b4a-470a-a617-456235f3af60&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/neo-brutalist-blog-and-portfolio?case=95b6de1a-5ae4-4fff-a146-bf26b7084d23&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/stickerbomb/95b6de1a-5ae4-4fff-a146-bf26b7084d23/shot_desktop.087fb2bba1.webp" width="100%" alt="Neo-Brutalist Blog and Portfolio — Writer and illustrator, built by Claude Opus 5.5 in Cursor"></a><br>
 <b>Writer and illustrator</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 in Cursor · <a href="https://vibefather.ai/templates/neo-brutalist-blog-and-portfolio?case=95b6de1a-5ae4-4fff-a146-bf26b7084d23&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/neo-brutalist-blog-and-portfolio?case=52eff5b3-4807-4d1f-993b-691bb5412aef&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/stickerbomb/52eff5b3-4807-4d1f-993b-691bb5412aef/shot_desktop.86313fa6e0.webp" width="100%" alt="Neo-Brutalist Blog and Portfolio — Food writer and printmaker, built by Claude Opus 5.5 in Cursor"></a><br>
 <b>Food writer and printmaker</b><br>
@@ -62,33 +69,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A food writer and printmaker: set BRAND and ROLE to your name, point BEAT at markets and seasonal cooking, and swap the drawing titles for your prints.
-- A travel sketcher: keep the marquee and grid, set LOCATION to your base city, and rewrite the posts as trip notes with inline SVG sketches of places.
-- A poet who sells prints: use the big contact link for commission enquiries, retitle the illustration grid as limited prints, and shorten posts to single poems.
-- A comics artist: set BEAT to short strips, use the post page for one panel per figure, and keep tags for series names so the blog index filters cleanly.
+- A food writer and printmaker: set BRAND and BEAT to your kitchen obsessions, swap the illustration titles for your prints and point CONTACT_EMAIL at commission enquiries.
+- A travel sketcher: set LOCATION to the city you draw most, rewrite the eight posts as trip notes and keep the marquee for recent sketchbook pages.
+- A poet who makes prints: set ROLE to poet and printmaker, use the about facts for readings and editions, and link the big contact block to your mailing list.
+- A comics artist: keep the sticker tilt and orange chips, replace the selected illustrations grid with comic panels and use the post page for process notes.
 
 ## FAQ
 
-### How do I change the name, role and subject on the Neo-Brutalist Blog and Portfolio template?
-Set the five variables in the prompt: BRAND is the person's name used as the wordmark and giant hero headline, ROLE is the short line like writer and illustrator, BEAT is what the work is about, LOCATION appears in the hero label row and footer, and CONTACT_EMAIL feeds every mailto link. Then rewrite the posts and illustration titles in the same voice.
+### How do I change the name, role and subject in the Neo-Brutalist Blog and Portfolio template?
+The Neo-Brutalist Blog and Portfolio template keeps all copy in one content file. Change the values for BRAND (your name), ROLE (writer and illustrator, for example), BEAT (what your work is about), LOCATION and CONTACT_EMAIL, then rewrite the post titles, excerpts and illustration titles in the same voice so the whole site reads as one person. The layout, borders, shadows and orange accent stay as they are.
 
-### What does the Neo-Brutalist Blog and Portfolio template include beyond the home page?
-The Neo-Brutalist Blog and Portfolio template has three pages: a home page with a giant name, a marquee of recent posts, a selected illustrations grid with lightbox, latest writing, an about block and a big contact link; a blog index that filters posts by tag and by title on the client; and a single post layout with a narrow reading column, drop cap, pull quotes, an inline figure and previous/next cards.
+### Can I use the Neo-Brutalist Blog and Portfolio template for free?
+The Neo-Brutalist Blog and Portfolio template is free. Its prompt and the DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, client work and the source code of the demos come with Pro. You can run the live demos from the page before deciding, and the brief, stack and variables are shown publicly.
 
-### Are the illustrations in the Neo-Brutalist Blog and Portfolio real image files I need to license?
-No. Every illustration in the Neo-Brutalist Blog and Portfolio template is drawn as inline SVG from simple shapes, so there are no image files to license or replace. If your subject changes, the prompt allows redrawing the SVGs using the same construction rules: thick ink strokes, flat fills and the orange accent for highlights.
+### How does the blog filtering work on the Neo-Brutalist Blog and Portfolio?
+The blog index on the Neo-Brutalist Blog and Portfolio filters posts by tag and by title in the browser, using the eight posts stored in the content file. Visitors click a pill-shaped tag chip or type in the search field and the list narrows without a page reload. To add a post, add an entry with a slug, title, date, reading time, tags, excerpt and body blocks to that file.
 
-### How do I add my own posts and drawings to the Neo-Brutalist Blog and Portfolio template?
-All copy lives in one content file: the six illustrations with title, medium and year, and the eight posts with slug, title, tags, excerpt, art key and body blocks. Rewrite those entries for your own writing and drawings, keep the slugs matching the post links, and the blog index filtering and previous/next cards follow automatically.
+### Where do the drawings on the Neo-Brutalist Blog and Portfolio come from?
+Every illustration in the Neo-Brutalist Blog and Portfolio is drawn in inline SVG from simple shapes, so there are no image files to license or replace. Six illustrations appear in the home page grid with a lightbox, and posts can include an inline figure. If your subject changes, you can redraw the SVGs following the same construction rules: thick dark strokes, flat fills and orange highlights.
 
-### What should I change first to make the Neo-Brutalist Blog and Portfolio feel like my own site?
-Start with the variables, then the content: set BRAND, ROLE, BEAT, LOCATION and CONTACT_EMAIL, rewrite the hero sentence, about facts and contact copy, and replace the six illustration titles and eight post titles with your own. The thick black borders, hard offset shadows and single orange accent stay as they are.
+### What should I check first after building the Neo-Brutalist Blog and Portfolio?
+Start with the hero: the giant name should fit the page width, and the orange highlight block and rotating sticker should sit where you want them. Then open the blog index and confirm tag and title filtering return the posts you expect, click through to a post and test the copy-link button and previous/next cards, and check the marquee pauses on hover. On a phone, confirm the mobile menu opens and the shadows step down as designed.
 
 ### How do I build a Neo-Brutalist blog and portfolio with AI?
 Copy the prompt from this page or run npx vibefather add neo-brutalist-blog-and-portfolio, replace [BRAND], [ROLE], [BEAT] and [LOCATION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Neo-Brutalist Blog and Portfolio demo?
-The Writer and illustrator case was built by Claude Opus 5.5 in Cursor; the Food writer and printmaker case was built by Claude Opus 5.5 in Cursor. Each build used the published prompt with nothing added.
+The Writer and illustrator case was built by MiniMax M4 in MiniMax Code; the Writer and illustrator case was built by Claude Opus 5.5 in Cursor; the Food writer and printmaker case was built by Claude Opus 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Neo-Brutalist Blog and Portfolio template use?
 Neo-Brutalist Blog and Portfolio is a 3-page site built with Plain HTML, with scroll animation, marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

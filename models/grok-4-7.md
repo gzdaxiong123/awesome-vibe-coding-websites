@@ -4,6 +4,8 @@
 
 [See them live on VibeFather →](https://vibefather.ai/models/grok-4-7?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model)
 
+**Compare Grok 4.7 with:** [MiniMax M4](../compare/grok-4-7-vs-minimax-m4.md) <sub>5</sub>
+
 <table>
 <tr>
 <td width="50%" valign="top">

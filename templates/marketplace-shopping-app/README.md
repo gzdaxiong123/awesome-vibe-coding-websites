@@ -2,7 +2,7 @@
 
 > A lively multi-store marketplace with connected product, coupon, and cart interactions.
 
-<a href="https://vibefather.ai/templates/marketplace-shopping-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/marketplace-shopping-app/5014bb9f-827d-4a36-86a9-cef237424383/webp.1d735bb919.webp" width="100%" alt="Marketplace Shopping App — Interactive Marketplace Shopping App built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
+<a href="https://vibefather.ai/templates/marketplace-shopping-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/marketplace-shopping-app/e02fab4a-96fa-4f8b-8519-3351551dbe3a/webp.2db09d22be.webp" width="100%" alt="Marketplace Shopping App — Interactive Marketplace Shopping App built by GLM-5.4, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/marketplace-shopping-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -22,7 +22,7 @@ Adapt the brand, audience, featured collection, and product catalog in one conte
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 3 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/marketplace-shopping-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -30,10 +30,17 @@ Adapt the brand, audience, featured collection, and product catalog in one conte
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/marketplace-shopping-app?case=e02fab4a-96fa-4f8b-8519-3351551dbe3a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/marketplace-shopping-app/e02fab4a-96fa-4f8b-8519-3351551dbe3a/shot_desktop.60cbfb8e6a.webp" width="100%" alt="Marketplace Shopping App — Home and lifestyle, built by GLM-5.4 in ZCode"></a><br>
+<b>Home and lifestyle</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 in ZCode · <a href="https://vibefather.ai/templates/marketplace-shopping-app?case=e02fab4a-96fa-4f8b-8519-3351551dbe3a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/marketplace-shopping-app?case=5014bb9f-827d-4a36-86a9-cef237424383&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/marketplace-shopping-app/5014bb9f-827d-4a36-86a9-cef237424383/shot_desktop.a02552204e.webp" width="100%" alt="Marketplace Shopping App — Home and lifestyle, built by Kimi K3.1 Pro in Kimi Code"></a><br>
 <b>Home and lifestyle</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/marketplace-shopping-app?case=5014bb9f-827d-4a36-86a9-cef237424383&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/marketplace-shopping-app?case=ce3088f1-5dd2-4a67-8bbc-24ffbb064376&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/marketplace-shopping-app/ce3088f1-5dd2-4a67-8bbc-24ffbb064376/shot_desktop.fbead00a18.webp" width="100%" alt="Marketplace Shopping App — Outdoor and travel, built by DeepSeek V4.1 Flash in DeepSeek Harness"></a><br>
 <b>Outdoor and travel</b><br>
@@ -62,33 +69,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An outdoor gear co-op: set BRAND and FEATURED_COLLECTION to your season, swap the catalog for tents and trail gear, and keep the multi-store cart for member sellers.
-- A stationery maker collective: point AUDIENCE at paper and pen enthusiasts, replace the category chips with notebooks, inks and desk tools, and use coupons for bundle offers.
-- A hobby supply marketplace: set CURRENCY for your region, rewrite the flash-sale story around a featured kit, and group the cart by independent hobby shops.
-- A small retail team testing a storefront: keep the sample catalog, change BRAND and TAGLINE, and use the saved cart and coupon behavior to demo the shopping flow to stakeholders.
+- An outdoor gear co-op: set BRAND to your shop, point FEATURED_COLLECTION at a seasonal kit, and swap categories and product copy for tents, packs and trail gear.
+- A stationery maker's multi-seller market: rewrite AUDIENCE for paper lovers, replace the catalog with notebooks and pens, and keep the coupon and cart logic for your own stores.
+- A hobby supply marketplace: change CURRENCY and product variants to sizes and colors that fit model kits or yarn, and rewrite reviews and sale copy for hobbyists.
+- An indie home goods collective: keep the warm ivory and plum palette, set FEATURED_COLLECTION to your weekend edit, and relabel stores and shipping lines for your sellers.
 
 ## FAQ
 
-### How do coupons and cart totals work across multiple stores in the Marketplace Shopping App?
-The Marketplace Shopping App groups cart lines by store, and each store gets its own subtotal, coupon eligibility check, discount and shipping line. Claimed coupons are stored with the cart, so a coupon claimed on the storefront travels into the cart and applies only to the store it belongs to. All calculations run locally against sample data, and the checkout is a simulation rather than a payment flow.
+### How does the multi-store cart work in the Marketplace Shopping App template?
+The Marketplace Shopping App template groups cart lines by store, so each seller gets its own subtotal, coupon eligibility check, discount and shipping line before you review the simulated order. Claimed coupons travel from the storefront into the cart, and quantities are validated against current stock when the saved cart is loaded. Everything runs on shared client-side state with browser persistence, so no backend is needed.
 
-### How do I change the products, stores and categories in the Marketplace Shopping App template?
-Every product, store, category, coupon, review and navigation label lives in one content file, so you replace the sample catalog there rather than editing components. Set the BRAND, TAGLINE, AUDIENCE, CURRENCY and FEATURED_COLLECTION variables at the same time, then rewrite the headlines, category descriptions and promotional copy so they match your collection. The commerce behavior stays the same while the catalog and copy change.
+### Can I change the products, stores and currency to my own marketplace?
+Yes. The Marketplace Shopping App template keeps every product, store, category, coupon, review and label in one content file, and exposes BRAND, TAGLINE, AUDIENCE, CURRENCY and FEATURED_COLLECTION as variables. Set CURRENCY to your own code and all prices reformat through Intl.NumberFormat while calculations stay in integer minor units. Rewrite the copy for your audience and the layout keeps the same commerce behavior.
 
-### Can I use the Marketplace Shopping App template for a client project or a real shop?
-The Marketplace Shopping App is a Pro template, so commercial and client use requires Pro. Pro gives you the full prompt, the source code of the demos and the published brief, stack and variables. The template is a static front end with browser persistence and a simulated checkout, so a real shop would need its own payment and order handling added separately.
+### What do shoppers actually see on the product page and storefront?
+The Marketplace Shopping App storefront offers search with suggestion chips, category filters, a flash sale with countdown, coupon panels and an endless waterfall of compact product cards. The product view adds a gallery, exact color and size variants that resolve to one SKU with its own stock level, photo reviews and recommendation batches. A seller-grouped cart completes the flow, and checkout is clearly labeled as a simulation.
 
-### What shopping features does the Marketplace Shopping App include?
-The Marketplace Shopping App template includes search with suggestion chips, category filters, a flash sale with a countdown, claimable coupons, an endless product waterfall, product galleries with photo reviews, exact color and size variant selection tied to stock levels, and a cart grouped by store with per-store subtotals, discounts and shipping. Recommendations come in batches, and cart contents and claimed coupons persist in the browser.
+### Can I use the Marketplace Shopping App template for a client project?
+The Marketplace Shopping App template is a Pro template, so commercial and client use is covered by Pro membership. Pro members see the full prompt, stack and variables, and get the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use, but this marketplace template is not one of the free ones.
 
-### How do variant selection and stock limits work in the Marketplace Shopping App?
-In the Marketplace Shopping App, choosing a color and a size resolves to one SKU with its own stock level, so the quantity controls never let a shopper exceed what is available. Stored cart quantities are validated against current stock when the page loads. Stock messages and filters use Inter so they stay easy to scan, and all of this runs on the sample data in the content file.
+### How do I add a flash sale or coupon to the Marketplace Shopping App template?
+The Marketplace Shopping App template already ships a flash sale tied to FEATURED_COLLECTION and coupon panels that feed the cart. To change them, edit the sale name, countdown copy, coupon codes and discount rules in the content file, then confirm each coupon's eligibility check still matches the store subtotals you intend. The cart recalculates discounts and shipping locally, so you can test the full flow in the browser.
 
 ### How do I build a marketplace shopping app with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add marketplace-shopping-app, replace [BRAND], [TAGLINE], [AUDIENCE] and [FEATURED_COLLECTION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Marketplace Shopping App demo?
-The Home and lifestyle case was built by Kimi K3.1 Pro in Kimi Code; the Outdoor and travel case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Home and lifestyle case was built by GLM-5.4 in ZCode; the Home and lifestyle case was built by Kimi K3.1 Pro in Kimi Code; the Outdoor and travel case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Marketplace Shopping App template use?
 Marketplace Shopping App is a 3-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

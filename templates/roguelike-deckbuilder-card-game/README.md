@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add roguelike-de
 The Beacon Drift · Warden Corvus case was built by GPT-6.2 Sol in Codex; the Lantern Spire · Keeper Mira case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Roguelike Deckbuilder Card Game template use?
-Roguelike Deckbuilder Card Game is a single-page site built with React, Vite and Typescript, with card animations, interactive map and procedural svg. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Roguelike Deckbuilder Card Game is a single-page site built with React, Typescript and Vite, with card animations, interactive map and procedural svg. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Roguelike Deckbuilder Card Game template free to use?
 Roguelike Deckbuilder Card Game is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

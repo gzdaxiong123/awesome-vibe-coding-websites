@@ -2,7 +2,7 @@
 
 > A six-scene scroll explainer where a hand-drawn stick figure sketches any process while you scroll.
 
-<a href="https://vibefather.ai/templates/hand-drawn-scroll-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/hand-drawn-scroll-explainer/2a75af7e-817b-4a70-ad93-7fef287c34fc/webp.07d7bc9b64.webp" width="100%" alt="Hand-Drawn Scroll Explainer — Hand-Drawn Scroll Storytelling Explainer Page with Animated SVG Stick Figure built by Claude Opus 5.5"></a>
+<a href="https://vibefather.ai/templates/hand-drawn-scroll-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/hand-drawn-scroll-explainer/7fffdce7-d15e-4f7f-ac4e-952bdaf67a84/webp.a4ecbcd345.webp" width="100%" alt="Hand-Drawn Scroll Explainer — Hand-Drawn Scroll Storytelling Explainer Page with Animated SVG Stick Figure built by MiniMax M4, GLM-5.4, Kimi K3.1 Pro and Claude Opus 5.5"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/hand-drawn-scroll-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -19,10 +19,10 @@ To adapt it, change the variables and rewrite the copy in the one content file. 
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Interactive Explainer](../../types/explainer.md) |
 | Style | [Playful](../../styles/playful.md), [Hand-drawn](../../styles/hand-drawn.md) |
-| Effects | Scroll Animation, Text Animation, Micro-interactions |
+| Effects | Text Animation, Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + TypeScript + Vanilla CSS + gsap |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/hand-drawn-scroll-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -30,10 +30,29 @@ To adapt it, change the variables and rewrite the copy in the one content file. 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/hand-drawn-scroll-explainer?case=7fffdce7-d15e-4f7f-ac4e-952bdaf67a84&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/hand-drawn-scroll-explainer/7fffdce7-d15e-4f7f-ac4e-952bdaf67a84/shot_desktop.82fd21e9f0.webp" width="100%" alt="Hand-Drawn Scroll Explainer — Photosynthesis, built by MiniMax M4 in MiniMax Code"></a><br>
+<b>Photosynthesis</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/hand-drawn-scroll-explainer?case=7fffdce7-d15e-4f7f-ac4e-952bdaf67a84&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/hand-drawn-scroll-explainer?case=66c8b009-84dd-41fd-bd9e-13b27165db2e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/hand-drawn-scroll-explainer/66c8b009-84dd-41fd-bd9e-13b27165db2e/shot_desktop.620006ecaa.webp" width="100%" alt="Hand-Drawn Scroll Explainer — Photosynthesis, built by GLM-5.4 in ZCode"></a><br>
+<b>Photosynthesis</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 in ZCode · <a href="https://vibefather.ai/templates/hand-drawn-scroll-explainer?case=66c8b009-84dd-41fd-bd9e-13b27165db2e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/hand-drawn-scroll-explainer?case=7f52e2e2-6699-43fa-827f-77b9cd60b88c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/hand-drawn-scroll-explainer/7f52e2e2-6699-43fa-827f-77b9cd60b88c/shot_desktop.a8a3fc5bd8.webp" width="100%" alt="Hand-Drawn Scroll Explainer — How a web page loads, built by Kimi K3.1 Pro in Kimi Code"></a><br>
+<b>How a web page loads</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/hand-drawn-scroll-explainer?case=7f52e2e2-6699-43fa-827f-77b9cd60b88c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/hand-drawn-scroll-explainer?case=2a75af7e-817b-4a70-ad93-7fef287c34fc&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/hand-drawn-scroll-explainer/2a75af7e-817b-4a70-ad93-7fef287c34fc/shot_desktop.294ea30624.webp" width="100%" alt="Hand-Drawn Scroll Explainer — Photosynthesis, built by Claude Opus 5.5 in Claude Code"></a><br>
 <b>Photosynthesis</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 in Claude Code · <a href="https://vibefather.ai/templates/hand-drawn-scroll-explainer?case=2a75af7e-817b-4a70-ad93-7fef287c34fc&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/hand-drawn-scroll-explainer?case=bd9271da-e69f-4c16-9b4f-03d0f433db92&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/hand-drawn-scroll-explainer/bd9271da-e69f-4c16-9b4f-03d0f433db92/shot_desktop.ed8d02473d.webp" width="100%" alt="Hand-Drawn Scroll Explainer — How a web page loads, built by Claude Opus 5.5 in Claude Code"></a><br>
 <b>How a web page loads</b><br>
@@ -62,36 +81,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A science communicator explaining how a vaccine works: set TOPIC to the immune response, name the six KEY_PARTS as its stages, and keep the narrator friendly and plain-spoken.
-- An edtech product teaching onboarding: set BRAND to your product, make TOPIC your setup flow, and rewrite the six scenes as the steps a new user takes.
-- A cooking school explaining a technique: set TOPIC to bread fermentation, choose six KEY_PARTS such as flour, water, yeast and time, and swap the cheat sheet for your key ratios.
-- An internal training team explaining a company process: set AUDIENCE to new hires, set TOPIC to your request workflow, and use the recap diagram as the one-page summary they keep.
+- A science teacher: set TOPIC to the water cycle, list its six stages in KEY_PARTS, name the narrator after your class mascot and print the recap as a handout.
+- A product team: explain how your signup flow works, swap the labels for real steps and point the hand-drawn button at your onboarding page.
+- A recipe publisher: use six cooking stages as KEY_PARTS, pick fitting doodles and rewrite the speech bubbles in a warm, plain-spoken voice.
+- An internal training lead: explain a compliance process to new staff, set AUDIENCE to new hires and keep the cheat sheet as the takeaway summary.
 
 ## FAQ
 
-### How do I change the topic from photosynthesis to something else?
-The Hand-Drawn Scroll Explainer template keeps the topic in a single content file, so you set the TOPIC variable, rewrite the six scene titles, notes, labels and speech bubbles, and pick a doodle from the twelve-glyph library for each scene. The structure stays six scenes plus a recap, so the process you explain has to split cleanly into six parts.
+### How do I change the photosynthesis topic to something else, like how a web page loads?
+Set TOPIC, KEY_PARTS and AUDIENCE in the content file, then rewrite every headline, note, speech bubble, label and recap line to match. KEY_PARTS must be exactly six comma-separated items, one per scene, and each scene needs a glyph picked from the built-in library of twelve doodles. The two demo topics on the page show the same structure explaining a plant and a web request.
 
-### Can I use the Hand-Drawn Scroll Explainer for client work or a paid course?
-Yes, with Pro. The Hand-Drawn Scroll Explainer is a Pro template: Pro members see the full prompt and get the source code of the demos, which covers commercial and client use. Free templates' prompts and every DESIGN.md stay free for personal, non-commercial use only. If you are building an explainer for a paying client or a paid course, you need Pro.
+### Can I use the Hand-Drawn Scroll Explainer for a client project or a paid course?
+Commercial and client use of the Hand-Drawn Scroll Explainer needs Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but this is a Pro template: the brief, stack and variables are public, the full prompt is for Pro members, and the demo source code comes with Pro.
 
-### What can I change about the stick-figure narrator?
-The narrator's name is the NARRATOR_NAME variable, so you can rename the stick figure to fit your brand. The figure switches between pointing, thinking, shrugging, holding and cheering poses per scene, and it blinks. The poses and the drawing style stay as built; you choose which pose each of the six scenes uses when you write the scene list.
+### What can I change in the Hand-Drawn Scroll Explainer without touching the drawings?
+Everything is drawn in code, so there are no bitmaps to replace. You change the five variables (BRAND, TOPIC, AUDIENCE, KEY_PARTS, NARRATOR_NAME), rewrite the copy in the one content file, and choose a glyph for each of the six scenes from the twelve-doodle library. Each scene also has its own highlighter colour and a narrator pose such as pointing, thinking or cheering.
 
-### How does the scroll animation work, and what happens if someone prefers reduced motion?
-The Hand-Drawn Scroll Explainer draws each scene stroke by stroke as the visitor scrolls, using GSAP ScrollTrigger to scrub the SVG stroke offsets. A highlighter scribble fills the doodle, labels and curved arrows appear, and the speech bubble writes itself letter by letter. With reduced motion turned on, the whole page shows fully drawn and static.
+### Can I use the Hand-Drawn Scroll Explainer in Claude Code or Cursor?
+Yes. The Hand-Drawn Scroll Explainer prompt is plain text, so you can paste it into Claude Code, Cursor, Codex, Windsurf, Gemini CLI or GitHub Copilot. The published demos were built in Claude Code with Claude Opus 5.5, in MiniMax Code with MiniMax M4, in Kimi Code with Kimi K3.1 Pro and in ZCode with GLM-5.4, and the model comparison pages show the results.
 
-### Can I print or share the recap diagram from the Hand-Drawn Scroll Explainer?
-Yes. The Hand-Drawn Scroll Explainer includes a print stylesheet that hides the top bar, progress trail, intro and the six scenes, and prints only the recap diagram and cheat sheet on white. The recap brings all six doodles into one flow diagram with the full equation, and the closing hand-drawn button starts the page over so a visitor can replay it.
+### How does the scroll animation work if a visitor prefers reduced motion?
+With reduced motion turned on, the Hand-Drawn Scroll Explainer shows every scene fully drawn and static, with no stroke drawing, no boiling lines and no letter-by-letter speech bubbles. On desktop the dotted progress trail with circled scene numbers runs down the right edge; on mobile it runs along the bottom. A print stylesheet also prints only the recap diagram and cheat sheet on white.
 
 ### How do I build a Hand-Drawn scroll explainer with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add hand-drawn-scroll-explainer, replace [BRAND], [TOPIC], [AUDIENCE] and [KEY_PARTS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Hand-Drawn Scroll Explainer demo?
-The Photosynthesis case was built by Claude Opus 5.5 in Claude Code; the How a web page loads case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added.
+The Photosynthesis case was built by MiniMax M4 in MiniMax Code; the Photosynthesis case was built by GLM-5.4 in ZCode; the How a web page loads case was built by Kimi K3.1 Pro in Kimi Code; the Photosynthesis case was built by Claude Opus 5.5 in Claude Code; the How a web page loads case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Hand-Drawn Scroll Explainer template use?
-Hand-Drawn Scroll Explainer is a single-page site built with GSAP and Plain HTML, with scroll animation, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Hand-Drawn Scroll Explainer is a single-page site built with GSAP and Plain HTML, with text animation, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Hand-Drawn Scroll Explainer template free to use?
 Hand-Drawn Scroll Explainer is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

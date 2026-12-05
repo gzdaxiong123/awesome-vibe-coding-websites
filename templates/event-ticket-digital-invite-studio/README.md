@@ -2,7 +2,7 @@
 
 > 3D-tilting VIP conference pass & digital invite studio with 5 art styles, live SVG QR code and 2x PNG/PDF export.
 
-<a href="https://vibefather.ai/templates/event-ticket-digital-invite-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/event-ticket-digital-invite-studio/d078b1bd-f390-4900-b2ef-5cd3942bda65/webp.5fbd52a9fe.webp" width="100%" alt="Event Ticket Digital Invite Studio — 3D Event Ticket &amp; Digital Invite Maker built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/event-ticket-digital-invite-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/event-ticket-digital-invite-studio/b355f0ed-8e5e-41e6-9fbb-71abe7379359/webp.7e120bada8.webp" width="100%" alt="Event Ticket Digital Invite Studio — 3D Event Ticket &amp; Digital Invite Maker built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/event-ticket-digital-invite-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ Event Ticket Digital Invite Studio is a tactile browser-based generator for craf
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Free for personal and non-commercial use (CC BY-NC 4.0) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/event-ticket-digital-invite-studio?case=b355f0ed-8e5e-41e6-9fbb-71abe7379359&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/event-ticket-digital-invite-studio/b355f0ed-8e5e-41e6-9fbb-71abe7379359/shot_desktop.927f632158.webp" width="100%" alt="Event Ticket Digital Invite Studio — Botanical gallery opening invite, built by GPT-6.2 Sol in Codex"></a><br>
+<b>Botanical gallery opening invite</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol in Codex · <a href="https://vibefather.ai/templates/event-ticket-digital-invite-studio?case=b355f0ed-8e5e-41e6-9fbb-71abe7379359&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/event-ticket-digital-invite-studio?case=d078b1bd-f390-4900-b2ef-5cd3942bda65&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/event-ticket-digital-invite-studio/d078b1bd-f390-4900-b2ef-5cd3942bda65/shot_desktop.8449fea9cd.webp" width="100%" alt="Event Ticket Digital Invite Studio — Design summit VIP pass generator, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>Design summit VIP pass generator</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie conference team: set the studio name and event title, switch to Holographic Tech Pass, and fill the seat and gate fields with real room and access codes.
-- A wedding planner: choose Editorial Wedding Invite, put the couple and venue in the attendee and venue fields, and use a soft accent foil instead of vermilion.
-- A music promoter: use Vinyl Concert Stub for door passes, randomize serials per guest, and export 2x PNGs for social posts and email attachments.
-- A hackathon organizer: pick Neon Hackathon Badge, set tiers for mentors and finalists, and print the cut-out sheet for badge pickup at the registration desk.
+- A conference organizer: set EVENT_TITLE and VENUE_LINE to your summit, then use the Neon Hackathon Badge style and the vertical lanyard layout for speaker passes.
+- A wedding planner: switch to Editorial Wedding Invite, set ATTENDEE_NAME to each guest and PASS_TIER to their table, then export a 2x PNG per invite.
+- A gallery or museum: use Minimal Gallery Pass with the cobalt accent, put the exhibition name in EVENT_TITLE and the opening time in the schedule field.
+- An indie venue or record shop: pick Vinyl Concert Stub, set the venue line to your address and randomize the serial for each show night.
 
 ## FAQ
 
-### What can I actually customize on the ticket, and are the art styles different designs?
-Event Ticket Digital Invite Studio exposes event title, attendee name, pass tier, seat or gate, schedule, venue and an accent foil color, all edited live on the ticket. Five art styles are separate designs, not color swaps: Minimal Gallery Pass, Holographic Tech Pass, Editorial Wedding Invite, Vinyl Concert Stub and Neon Hackathon Badge. Each restyles the paper, typography, guilloché line art and foil treatment while keeping your details intact.
+### What art styles and ticket formats does the Event Ticket Digital Invite Studio template include?
+The Event Ticket Digital Invite Studio template ships with five art styles: Minimal Gallery Pass (the default warm cream stock), Holographic Tech Pass, Editorial Wedding Invite, Vinyl Concert Stub and Neon Hackathon Badge. You can switch between a horizontal ticket stub and a vertical lanyard badge, and the live stage shows the pass with perforated tear notches, a foil seal, a barcode strip and a generated QR code.
 
-### How does the QR code and serial number on the pass work without a backend?
-Event Ticket Digital Invite Studio generates the QR code in the browser from the ticket serial and attendee string, drawing a deterministic SVG matrix with proper corner finder squares. The serial, such as #PF-2048, can be randomized with the Randomize Serial button in the top toolbar. Because nothing calls an external service, the QR stays consistent for the same details and the PNG export never runs into cross-origin image problems.
+### How does the QR code on the event pass get generated?
+The Event Ticket Digital Invite Studio template draws the QR code itself: a deterministic 21x21 SVG matrix built from the ticket serial and attendee string, with proper corner finder squares. It updates live as you type in the editor and needs no external API, which is also why the 2x PNG export never breaks on cross-origin image errors. Change the serial or attendee name and the pattern changes with it.
 
-### Can I print the invites as a cut-out sheet instead of downloading a PNG?
-Yes. Event Ticket Digital Invite Studio has a Print Sheet button that outputs a clean print stylesheet, so the active ticket prints as a cut-out sheet with the perforated stub edges intact. The Download PNG (2x) button is the other path, drawing the full pass natively on an offscreen HTML5 Canvas at 2x for a crisp image you can drop into email, chat or a slide deck.
+### How do I export a pass as a PNG or print a sheet of tickets?
+Click Download PNG (2x) in the top toolbar and the Event Ticket Digital Invite Studio template redraws the exact active ticket on an offscreen HTML5 Canvas at double resolution, then downloads it with a confirmation toast. Print Sheet instead outputs a clean cut-out sheet through the print stylesheet, so you can print multiple passes and trim them along the perforation.
 
-### Is there a free event ticket and digital invite generator I can run in the browser with AI?
-Event Ticket Digital Invite Studio is a free template on VibeFather: one page, no login and no backend, built with React and Tailwind CSS and generated from a published prompt. You can run the live demo, copy the prompt into an AI coding agent, or add it with npx vibefather add event-ticket-digital-invite-studio. Free use covers personal, non-commercial projects; commercial or client work needs Pro.
+### What can I change in the editor of the Event Ticket Digital Invite Studio template?
+The left editor rail holds three groups: five art style cards, six accent foil color swatches, and event details covering event title, attendee name, pass tier, seat or gate, schedule and venue line. The template's variables PASS_TIER, VENUE_LINE, EVENT_TITLE, STUDIO_NAME and ATTENDEE_NAME set the starting values, so you can bake in your own event before handing the site to hosts.
 
-### What is on the back of the ticket when I flip it?
-The Flip Front / Back control on Event Ticket Digital Invite Studio turns the pass over to a reverse side with a small venue entry map drawn as SVG and guest check-in instructions. A 3D Tilt toggle lets you turn the pointer-driven tilt and foil sheen off, and the ticket falls back to a flat display when the visitor's system asks for reduced motion.
+### Is the Event Ticket Digital Invite Studio free, and can I run it for a paid event?
+The Event Ticket Digital Invite Studio template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0; commercial and client use, including paid events, needs Pro, which also gives you the source code of the demos. You can install it with the VibeFather command line and run it on any static host.
 
 ### How do I build an event ticket digital invite studio with AI?
-Copy the prompt from this page or run npx vibefather add event-ticket-digital-invite-studio, replace [STUDIO_NAME], [EVENT_TITLE], [ATTENDEE_NAME] and [PASS_TIER] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the prompt from this page or run npx vibefather add event-ticket-digital-invite-studio, replace [STUDIO_NAME], [EVENT_TITLE], [ATTENDEE_NAME] and [PASS_TIER] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Event Ticket Digital Invite Studio demo?
-The Design summit VIP pass generator case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
+The Botanical gallery opening invite case was built by GPT-6.2 Sol in Codex; the Design summit VIP pass generator case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Event Ticket Digital Invite Studio template use?
 Event Ticket Digital Invite Studio is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

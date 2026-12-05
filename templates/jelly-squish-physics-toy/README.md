@@ -2,7 +2,7 @@
 
 > Poke, pull, and drop a glossy jelly with springy physics and a soft little squelch.
 
-<a href="https://vibefather.ai/templates/jelly-squish-physics-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/jelly-squish-physics-toy/670172d8-dc9f-4e27-83f7-7045f2a9caf1/webp.db08a23285.webp" width="100%" alt="Jelly Squish Physics Toy — Soft-body Dessert Playground built by GPT-6.1 Sol"></a>
+<a href="https://vibefather.ai/templates/jelly-squish-physics-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/jelly-squish-physics-toy/1f01bcdc-6923-465d-967a-b1b6315e33b9/webp.25073c8fd1.webp" width="100%" alt="Jelly Squish Physics Toy — Soft-body Dessert Playground built by MiniMax M4 and GPT-6.1 Sol"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/jelly-squish-physics-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -22,7 +22,7 @@ Change the fictional studio name, introductory copy, flavor collection, and acce
 | Effects | Drag & Physics, 3D / WebGL, Micro-interactions |
 | Stack | Vite + TypeScript + Three.js + Vanilla CSS + three |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.1 Sol](../../models/gpt-6-1-sol.md) in Codex |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.1 Sol](../../models/gpt-6-1-sol.md) in Codex |
 | Access | Free for personal and non-commercial use (CC BY-NC 4.0) |
 
 ## Live demos
@@ -30,10 +30,17 @@ Change the fictional studio name, introductory copy, flavor collection, and acce
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/jelly-squish-physics-toy?case=1f01bcdc-6923-465d-967a-b1b6315e33b9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/jelly-squish-physics-toy/1f01bcdc-6923-465d-967a-b1b6315e33b9/shot_desktop.048398982a.webp" width="100%" alt="Jelly Squish Physics Toy — Soft fruit jelly studio, built by MiniMax M4 in MiniMax Code"></a><br>
+<b>Soft fruit jelly studio</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/jelly-squish-physics-toy?case=1f01bcdc-6923-465d-967a-b1b6315e33b9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/jelly-squish-physics-toy?case=670172d8-dc9f-4e27-83f7-7045f2a9caf1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/jelly-squish-physics-toy/670172d8-dc9f-4e27-83f7-7045f2a9caf1/shot_desktop.6b708df451.webp" width="100%" alt="Jelly Squish Physics Toy — Soft fruit jelly studio, built by GPT-6.1 Sol in Codex"></a><br>
 <b>Soft fruit jelly studio</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.1 Sol in Codex · <a href="https://vibefather.ai/templates/jelly-squish-physics-toy?case=670172d8-dc9f-4e27-83f7-7045f2a9caf1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/jelly-squish-physics-toy?case=2e7f616b-19ae-40f6-8746-ac23e171ebc0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/jelly-squish-physics-toy/2e7f616b-19ae-40f6-8746-ac23e171ebc0/shot_desktop.c45c9d6036.webp" width="100%" alt="Jelly Squish Physics Toy — Tropical jelly tasting room, built by GPT-6.1 Sol in Codex"></a><br>
 <b>Tropical jelly tasting room</b><br>
@@ -62,33 +69,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A dessert brand running a playful campaign: set BRAND to the label, rename the three FLAVORS to your products and match each hex value to the real jelly color.
-- A creative coding portfolio: keep the studio stage, set HEADLINE to a short personal phrase and INTRO to an invitation, and use ACCENT to match your portfolio palette.
-- A candy or confectionery shop: point FLAVORS at your best-selling gummies, rewrite the flavor labels, and set ACCENT to a dark shade that stays readable on the control tray.
-- A design studio making a seasonal greeting page: set BRAND to the studio, write a short HEADLINE and INTRO for the occasion, and keep the Drop it button as the first interaction.
+- A dessert brand's campaign page: set BRAND to the label, rename the three FLAVORS to your products and match their hex colors to the packaging.
+- A creative coding portfolio: keep the toy as the landing page, rewrite HEADLINE and INTRO to introduce your work and set ACCENT to your personal color.
+- A museum or gallery kids' corner: use a friendly BRAND and INTRO, pick three bright FLAVORS and keep the stiffness slider as the main discovery.
+- A conference or event microsite: set BRAND to the event, use HEADLINE for the theme line and color the three FLAVORS after the event palette.
 
 ## FAQ
 
-### What can visitors actually do on the Jelly Squish Physics Toy page?
-Visitors poke, pull and drop a translucent fluted jelly sitting on a ceramic plate. Pressing the surface makes a local indentation, dragging an edge stretches it, and releasing produces a damped wobble. A Drop it button lifts the jelly about one jelly-height and lets it fall, compress and settle. Three flavor chips change the color, a stiffness slider moves the feel from loose to firm, and synthesized squelch sound starts only after a deliberate action.
+### What can visitors actually do with the Jelly Squish Physics Toy?
+Visitors can poke, grab, stretch, squash and drop a glossy fluted jelly sitting on a ceramic plate. The surface deforms under the pointer and ripples back with springy physics, a stiffness slider changes how loose or firm it feels, three flavor chips recolor it, and a Drop it button lets it fall and rebound. Sound starts only after a deliberate action and can be muted.
 
-### How do I change the jelly flavors and accent color in the Jelly Squish Physics Toy?
-The Jelly Squish Physics Toy is controlled by the FLAVORS and ACCENT variables. FLAVORS takes exactly three flavor names with matching jelly color hex values, and ACCENT sets the primary button, active flavor outline, focus state and slider thumb. Set ACCENT to a sufficiently dark shade so labels and buttons stay readable, then rewrite the related flavor labels naturally so the copy matches the new names.
+### Is the Jelly Squish Physics Toy template free to use?
+The Jelly Squish Physics Toy prompt and its DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, client work and the demo source code need Pro. The page shows the brief, stack and variables publicly, and Pro members see the full prompt.
 
-### How do I turn the Jelly Squish Physics Toy into a page for my own studio or brand?
-Change BRAND to your studio name, HEADLINE to a short playful phrase, INTRO to your invitation line, and FLAVORS and ACCENT to your edition's colors. The shape, lighting, control hierarchy and deformation behavior stay as they are, so the page keeps working while the content changes. Keep the headline to five to seven words and the intro short, because the layout is built around a compact invitation beside the playable stage.
+### How do I change the jelly's flavors and colors in the template?
+Set the FLAVORS variable to exactly three flavor names with matching jelly color hex values, and the three flavor chips and jelly color follow. BRAND, HEADLINE, INTRO and ACCENT control the studio name, invitation, introduction and interface accent. All edition-specific copy and colors live in one content file, so you can swap them without touching the scene.
 
-### Does the Jelly Squish Physics Toy need a server, account or external media to run?
-No. The Jelly Squish Physics Toy builds into static files with no backend, no server code and no external APIs, and there is no account or checkout to configure. All visuals are created in code with Three.js, the squelch sounds are synthesized in the browser rather than loaded from recordings, and the fonts are bundled locally. You can host the built files on any static host.
+### Can I add the jelly toy to a campaign or portfolio page?
+The Jelly Squish Physics Toy builds into static files with no account, checkout or server to configure, so you can host the single page anywhere static files are served. It suits creative coding portfolios, playful campaign extras and dessert concepts. To fit a larger site, set BRAND, HEADLINE and INTRO to the host project and link back from its own navigation.
 
-### What should I check first after generating the Jelly Squish Physics Toy on a phone?
-Check that the jelly and the Drop it control both appear on the first screen without a tall blank gap, since the mobile scene is 300 to 340px tall and the jelly should fill about 65 to 75 percent of the stage width. Confirm the flavor chips and stiffness slider have thumb-sized tap areas, and that dragging the jelly does not scroll the page while the rest of the page still scrolls normally.
+### Does the jelly toy need sound or external media files?
+No recordings or images are needed. The squelches are synthesized in the browser with Web Audio, sound begins only after a deliberate action and a header control mutes it, and every visual including the jelly, plate, lighting and favicon is drawn in code with Three.js. Fonts are bundled locally, so there are no external media requests.
 
 ### How do I build a jelly squish physics toy with AI?
 Copy the prompt from this page or run npx vibefather add jelly-squish-physics-toy, replace [BRAND], [HEADLINE], [INTRO] and [FLAVORS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Jelly Squish Physics Toy demo?
-The Soft fruit jelly studio case was built by GPT-6.1 Sol in Codex; the Tropical jelly tasting room case was built by GPT-6.1 Sol in Codex. Each build used the published prompt with nothing added.
+The Soft fruit jelly studio case was built by MiniMax M4 in MiniMax Code; the Soft fruit jelly studio case was built by GPT-6.1 Sol in Codex; the Tropical jelly tasting room case was built by GPT-6.1 Sol in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Jelly Squish Physics Toy template use?
 Jelly Squish Physics Toy is a single-page site built with Plain HTML and Three.js, with drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

@@ -4,7 +4,7 @@
 
 [See them live on VibeFather →](https://vibefather.ai/models/claude-fable-5-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model)
 
-**Compare Claude Fable 5.2 with:** [Claude Opus 5.5](../compare/claude-fable-5-2-vs-claude-opus-5-5.md) <sub>2</sub>
+**Compare Claude Fable 5.2 with:** [Claude Opus 5.5](../compare/claude-fable-5-2-vs-claude-opus-5-5.md) <sub>5</sub>
 
 <table>
 <tr>

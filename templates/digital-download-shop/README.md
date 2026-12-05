@@ -18,7 +18,7 @@ Adapt the shop by changing four variables for the brand, product focus, audience
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [E-commerce](../../types/ecommerce.md) |
-| Style | [Playful](../../styles/playful.md), [Editorial](../../styles/editorial.md) |
+| Style | [Editorial](../../styles/editorial.md), [Playful](../../styles/playful.md) |
 | Effects | Scroll Animation, Page Transitions, Micro-interactions |
 | Stack | Vite 6 + React 19 + TypeScript 5 + Tailwind CSS 4 + lucide-react |
 | Pages | 3 |

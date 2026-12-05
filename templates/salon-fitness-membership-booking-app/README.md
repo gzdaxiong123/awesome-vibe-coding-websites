@@ -2,7 +2,7 @@
 
 > Mobile-first boutique movement & wellness studio booking PWA with class schedule, credit pass, QR check-in and waitlist.
 
-<a href="https://vibefather.ai/templates/salon-fitness-membership-booking-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/salon-fitness-membership-booking-app/acf3304f-e7fb-4667-8a00-8e279340e41d/webp.0980467d0c.webp" width="100%" alt="Salon Fitness Membership Booking App — Boutique Fitness &amp; Studio Booking PWA built by Kimi K3.1 Pro"></a>
+<a href="https://vibefather.ai/templates/salon-fitness-membership-booking-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/salon-fitness-membership-booking-app/8f8a8a1b-5f6f-481a-83e4-205ab001858c/webp.465aa43357.webp" width="100%" alt="Salon Fitness Membership Booking App — Boutique Fitness &amp; Studio Booking PWA built by MiniMax M4 and Kimi K3.1 Pro"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/salon-fitness-membership-booking-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ Salon Fitness Membership Booking App is a serene, architectural mobile-first boo
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
 | Access | Free for personal and non-commercial use (CC BY-NC 4.0) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/salon-fitness-membership-booking-app?case=8f8a8a1b-5f6f-481a-83e4-205ab001858c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/salon-fitness-membership-booking-app/8f8a8a1b-5f6f-481a-83e4-205ab001858c/shot_desktop.28242180c8.webp" width="100%" alt="Salon Fitness Membership Booking App — Architectural salon &amp; spa booking app, built by MiniMax M4 in MiniMax Code"></a><br>
+<b>Architectural salon &amp; spa booking app</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/salon-fitness-membership-booking-app?case=8f8a8a1b-5f6f-481a-83e4-205ab001858c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/salon-fitness-membership-booking-app?case=acf3304f-e7fb-4667-8a00-8e279340e41d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/salon-fitness-membership-booking-app/acf3304f-e7fb-4667-8a00-8e279340e41d/shot_desktop.75d817faa0.webp" width="100%" alt="Salon Fitness Membership Booking App — Boutique Pilates &amp; recovery studio PWA, built by Kimi K3.1 Pro in Kimi Code"></a><br>
 <b>Boutique Pilates &amp; recovery studio PWA</b><br>
@@ -50,33 +55,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique Pilates reformer studio: set [BRAND] to your studio, rename the modality pills to your class types and link the waitlist to your front-desk email.
-- A recovery spa: swap the Reformer and Strength filters for sauna, cold plunge and massage sessions, and replace the amenities photos with your treatment rooms.
-- A personal training club: use the 1-on-1 Private filter for trainer sessions, set [PASS_PLAN] to your session pack and list your trainers as instructors.
-- A hair or beauty salon: rename the schedule rows to treatments, set [STUDIO_LOCATION] to your address and change the credit pass to a prepaid service pack.
+- A boutique Pilates reformer studio: set BRAND and STUDIO_LOCATION to your loft, keep the Reformer and Mat Mobility filters, and swap the six studio photographs for your own rooms.
+- A recovery spa or infrared studio: lead with the Cedar Recovery Suite space card, rename the Recovery modality to your treatments, and set PASS_PLAN to your session bundle.
+- A personal training club: make 1-on-1 Private the default filter, rename instructors to your coaches, and adjust the credit cost per session in the schedule rows.
+- A salon with membership packs: relabel the four tabs to your services, set PASS_PLAN to your loyalty tier, and rewrite the pass and visit history copy for appointments.
 
 ## FAQ
 
-### Is there a free mobile booking app template for a Pilates or fitness studio I can build with AI?
-The Salon Fitness Membership Booking App is a free VibeFather template: a mobile-first booking PWA for boutique Pilates studios, recovery spas, personal training clubs and salons. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client work needs Pro, which also unlocks the full prompt and the demo source code.
+### How do I add a wine club signup to a winery website built with AI?
+The Salon Fitness Membership Booking App template does not include a wine club signup, so a winery build starts by repurposing its membership pass. Set BRAND to your estate, PASS_PLAN to your club tier and MEMBER_NAME to a sample member, then rewrite the pass copy and the Top Up button into a club join action. The credit counter becomes bottles or shipments per year.
 
-### How do the class credits, cancellation policy and waitlist work in the Salon Fitness Membership Booking App?
-Each booking deducts 1 credit from the member's pack, and cancelling refunds it, respecting the 12-hour cancellation notice shown in the confirmation sheet. Full classes show a 'Join Waitlist' button instead of a booking action. The Digital Membership Pass displays remaining credits against the plan, a member ID and a scannable SVG check-in QR code, with a mock top-up button for testing.
+### Is there a free booking app template I can build with AI?
+Yes. The Salon Fitness Membership Booking App template is free on VibeFather, and its prompt plus the DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client work needs Pro, which also covers the full prompt and the demo source code. You get one page: a mobile-first booking PWA built with Vite, React, TypeScript and Tailwind CSS.
 
-### How do I change the studio name, location, member name and pass plan in the template?
-The Salon Fitness Membership Booking App uses four variables: [BRAND] for the studio name, [STUDIO_LOCATION] for the neighborhood and street line, [MEMBER_NAME] for the member shown on the pass, and [PASS_PLAN] for the membership tier. Set them in the prompt, then rewrite every headline, paragraph, label and image caption for your own studio, keeping the same length and tone.
+### What does the class schedule and credit system actually do?
+The template stores a 7-day schedule of classes and 1-on-1 sessions with four instructors, filterable by modality (Reformer, Mat Mobility, Strength, Infrared Recovery, 1-on-1 Private) or instructor. Booking a seat deducts one credit and flips the row to a sage Booked badge; cancelling refunds the credit, following a 12-hour cancellation notice. Full classes offer a waitlist toggle instead, and bookings persist in localStorage.
 
-### Can I turn the Salon Fitness Membership Booking App into a salon booking site instead of a fitness studio?
-Yes. The template is built for boutique movement and wellness studios, but the schedule rows, modality filters and credit pass adapt to salon services. Swap the Reformer, Mat Mobility, Strength and Infrared Recovery filters for your treatment categories, edit the instructor list and portraits for your stylists, and rewrite the class titles and amenities strip for salon services.
+### How does the QR check-in code on the membership pass work?
+The Digital Membership Pass shows a deterministic 21x21 SVG check-in QR code generated in the browser, so it stays sharp and works offline with no external service. It sits on the charcoal pass card beside your remaining credits, member ID and validity badge. The front desk scans it as a check-in code; it is a visual starter, not connected to a real access-control system.
 
-### How is the 7-day schedule and the digital membership pass stored in the Salon Fitness Membership Booking App?
-The Salon Fitness Membership Booking App stores 7 days of classes and 1-on-1 sessions, 4 instructors, 8 remaining credits and 4 past visits in localStorage, with all copy kept in one content file. There is no backend and no external API, so bookings and credit changes live in the browser. The check-in QR code is a deterministic SVG generated offline, ready for front-desk scanning.
+### What should I change first to make this booking app my own studio?
+Start with the four variables: BRAND for your studio name, STUDIO_LOCATION for the neighborhood and street line, MEMBER_NAME for the sample member and PASS_PLAN for the membership tier. Then replace the six studio photographs in the assets folder with your own rooms, and rewrite the class titles, instructors and schedule times in the single content file so nothing reads as sample data.
 
 ### How do I build a salon fitness membership booking app with AI?
-Copy the prompt from this page or run npx vibefather add salon-fitness-membership-booking-app, replace [BRAND], [STUDIO_LOCATION], [MEMBER_NAME] and [PASS_PLAN] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the prompt from this page or run npx vibefather add salon-fitness-membership-booking-app, replace [BRAND], [STUDIO_LOCATION], [MEMBER_NAME] and [PASS_PLAN] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Salon Fitness Membership Booking App demo?
-The Boutique Pilates & recovery studio PWA case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added.
+The Architectural salon & spa booking app case was built by MiniMax M4 in MiniMax Code; the Boutique Pilates & recovery studio PWA case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Salon Fitness Membership Booking App template use?
 Salon Fitness Membership Booking App is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
